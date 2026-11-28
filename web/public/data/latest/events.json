@@ -1,8 +1,134 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T03:31:15.964Z",
+  "generatedAt": "2026-11-28T17:01:16.818Z",
   "events": [
+    {
+      "id": "ev-3ed112f776fa",
+      "headline": "School Explosion in Eastern Afghanistan Kills 10",
+      "summary": "An explosion near a middle school in Asadabad, the capital of Afghanistan's Kunar province, killed 10 people and wounded 110 others on Saturday. Officials stated that the blast likely originated from a neighboring explosives depot used by mining companies due to negligence.",
+      "whyItMatters": "The tragedy resulted in numerous casualties, predominantly school children, prompting widespread hospitalizations and calls for an official investigation into workplace safety at mining storage sites.",
+      "topic": "disaster",
+      "time": "2026-11-28T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Asadabad",
+          "at": [
+            71.147,
+            34.8731
+          ],
+          "country": "AF"
+        },
+        {
+          "name": "Kabul",
+          "at": [
+            69.1833,
+            34.5167
+          ],
+          "country": "AF"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "url": "https://bbc.co.uk/news/articles/ckp80jyz6dl8o",
+          "publishedAt": "2026-11-28T14:10:01.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "At least seven killed, 97 injured in explosion at a middle school in eastern Afghanistan",
+          "url": "https://thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+          "publishedAt": "2026-11-28T11:06:29.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "publishedAt": "2026-11-28T11:32:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "iowapublicradio.org",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://iowapublicradio.org/news-from-npr/2026-11-28/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110",
+          "publishedAt": "2026-11-28T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgal.com",
+          "title": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+          "url": "https://wgal.com/article/afghanistan-school-explosion/74553577",
+          "publishedAt": "2026-11-28T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "AF"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 71.147,
+          "lat": 34.8731,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "AF",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              71.147,
+              34.8731
+            ],
+            "label": "Asadabad",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              69.1833,
+              34.5167
+            ],
+            "label": "Kabul",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The sources state that the explosion occurred at an explosives depot located in a house near Shagai Middle School, where explosives were being prepared for mining and blasting rock.",
+        "keyPlayers": [
+          {
+            "name": "Abdul Mateen Qani",
+            "role": "Taliban government's interior ministry spokesperson"
+          },
+          {
+            "name": "Sami ul Haq Bayan",
+            "role": "Kunar province culture and information director"
+          }
+        ],
+        "whatNext": "An investigation into the incident is ongoing.",
+        "timeline": [
+          {
+            "date": "28 November 2026",
+            "label": "Explosion occurs near a middle school in Asadabad"
+          }
+        ],
+        "simpler": "A blast near a school in eastern Afghanistan killed 10 people and injured 110, mostly children, after an accidental explosion at a nearby mining explosives depot."
+      }
+    },
     {
       "id": "ev-602ef309c84a",
       "headline": "Zelenskyy criticizes Trump over Putin 'friend' comment and urges U.S. pressure",
@@ -170,6 +296,394 @@
       }
     },
     {
+      "id": "ev-3a43fa00a770",
+      "headline": "Nine Killed in Ukraine Drone Attacks as Russia Reports Interceptions",
+      "summary": "Russian drone strikes killed at least nine civilians across Ukraine on Saturday, including seven in the northern Chernihiv region and two in Russian-occupied Zaporizhzhia. Meanwhile, Russia's Defense Ministry reported shooting down 1,246 Ukrainian drones overnight.",
+      "whyItMatters": "The escalation highlights ongoing heavy aerial warfare affecting civilian infrastructure, medical transport, and enterprises near front lines.",
+      "topic": "conflict",
+      "time": "2026-11-28T16:31:39.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
+          "url": "https://thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
+          "publishedAt": "2026-11-28T16:31:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "yakimaherald.com",
+          "title": "At least 9 reported killed across Ukraine, while Russia downs near-record number of drones",
+          "url": "https://yakimaherald.com/news/nation_and_world/world/at-least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article_adbc9586-b003-5548-8428-3d8ab3ce11d3.html",
+          "publishedAt": "2026-11-28T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Drone Attacks Ukraine: At least nine civilians killed in Ukraine as Russia claims near-record drone interceptions",
+          "url": "https://timesofindia.indiatimes.com/world/europe/at-least-nine-civilians-killed-in-ukraine-as-russia-claims-near-record-drone-interceptions/articleshow/136249395.cms",
+          "publishedAt": "2026-11-28T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "estrepublicain.fr",
+          "title": "Guerre en Ukraine. Moscou affirme avoir abattu plus de 1 200 drones ukrainiens en une nuit",
+          "url": "https://estrepublicain.fr/defense-guerre-conflit/2026/11/28/moscou-affirme-avoir-abattu-plus-de-1-200-drones-ukrainiens-en-une-nuit",
+          "publishedAt": "2026-11-28T07:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "news.az",
+          "title": "Russia says it shot down over 1,200 Ukrainian drones overnight",
+          "url": "https://news.az/news/russia-says-it-shot-down-over-1-200-ukrainian-drones-overnight",
+          "publishedAt": "2026-11-28T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 91.7,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The incidents are part of ongoing drone attacks and military operations between Russia and Ukraine.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "28 November 2026",
+            "label": "Drone attacks across Ukraine and heavy nighttime interceptions reported by Russia"
+          }
+        ],
+        "simpler": "Drone attacks in Ukraine killed nine people, while Russia stated it intercepted a near-record number of Ukrainian drones overnight."
+      }
+    },
+    {
+      "id": "ev-cd5a634e4d4c",
+      "headline": "DMK supports Delimitation Bill while Rahul Gandhi criticizes it",
+      "summary": "The DMK party announced it will support the proposed Delimitation Bill, provided Tamil Nadu's share of seats remains protected. Meanwhile, opposition leader Rahul Gandhi criticized the central government and the proposed legislation.",
+      "whyItMatters": "The proposed Delimitation Bill involves a major increase in parliamentary seats across states, sparking significant political debate over representation and democracy in India.",
+      "topic": "politics",
+      "time": "2026-11-28T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tamil Nadu",
+          "at": [
+            78,
+            11
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Delhi",
+          "at": [
+            77.2167,
+            28.6667
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "DMK Announces Support For Delimitation Bill",
+          "url": "https://deccanchronicle.com/nation/politics/dmk-announces-support-for-delimitation-bill-2008771",
+          "publishedAt": "2026-11-28T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "\"850 represents murder of Indian democracy\": Rahul Gandhi slams PM Modi, Amit Shah & CEC Gyanesh Kumar over Delimitation Bill",
+          "url": "https://calcuttanews.net/news/279470976/850-represents-murder-of-indian-democracy-rahul-gandhi-slams-pm-modi-amit-shah-cec-gyanesh-kumar-over-delimitation-bill",
+          "publishedAt": "2026-11-28T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiagazette.com",
+          "title": "\"For 40 years, you can forget social justice\": Rahul Gandhi targets Centre over proposed Delimitation Bill",
+          "url": "https://indiagazette.com/news/279471046/for-40-years-you-can-forget-social-justice-rahul-gandhi-targets-centre-over-proposed-delimitation-bill",
+          "publishedAt": "2026-11-28T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "businesstoday.in",
+          "title": "BJP wants to turn India into a dictatorship, alleges Rahul Gandhi amid delimitation row",
+          "url": "https://businesstoday.in/india/story/bjp-wants-to-turn-india-into-a-dictatorship-alleges-rahul-gandhi-amid-delimitation-row-570099-2026-11-28",
+          "publishedAt": "2026-11-28T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "neworleanssun.com",
+          "title": "INDIA bloc closes ranks against Delimitation Bill, demands delinking of women's quota",
+          "url": "https://neworleanssun.com/news/279470938/india-bloc-closes-ranks-against-delimitation-bill-demands-delinking-of-women-a",
+          "publishedAt": "2026-11-28T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 89,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 78,
+          "lat": 11,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              78,
+              11
+            ],
+            "label": "Tamil Nadu",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.2167,
+              28.6667
+            ],
+            "label": "Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Centre proposed a delimitation exercise and a 50 percent increase in parliamentary seats across states, prompting discussions and opposition from various political figures and parties.",
+        "keyPlayers": [
+          {
+            "name": "A Raja",
+            "role": "DMK MP"
+          },
+          {
+            "name": "M. K. Stalin",
+            "role": "DMK president and former Chief Minister"
+          },
+          {
+            "name": "Rahul Gandhi",
+            "role": "Opposition leader"
+          },
+          {
+            "name": "PM Modi",
+            "role": "Prime Minister"
+          },
+          {
+            "name": "Amit Shah",
+            "role": "Union Minister"
+          },
+          {
+            "name": "Gyanesh Kumar",
+            "role": "CEC"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Political parties in India are disagreeing over a new plan to change parliamentary seats. One party says it will back the plan if its home state keeps its current share, while another leader strongly opposes the proposal."
+      }
+    },
+    {
+      "id": "ev-ebbd0d150e8d",
+      "headline": "Israeli Strike on Gaza Medical Clinic Kills Two MSF Staff",
+      "summary": "An Israeli strike hit a clinic run by Médecins Sans Frontières (MSF) in Gaza City, killing two of the charity's staff members. MSF stated the location was well-marked and known to the military, while the Israeli military claimed the two men were Hamas operatives acting as security guards.",
+      "whyItMatters": "The deaths increase the toll of humanitarian and medical workers killed during the conflict, drawing strong condemnation from international health organizations.",
+      "topic": "conflict",
+      "time": "2026-11-28T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Gaza City",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "url": "https://bbc.co.uk/news/articles/cm5y10yydln3o",
+          "publishedAt": "2026-11-28T10:34:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+          "url": "https://theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "publishedAt": "2026-11-28T12:14:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "url": "https://france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+          "publishedAt": "2026-11-28T11:23:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "url": "https://thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
+          "publishedAt": "2026-11-28T11:41:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rockymounttelegram.com",
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news",
+          "url": "https://rockymounttelegram.com/news/national/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_54154068-f386-537a-8bfa-71e7432830d8.html",
+          "publishedAt": "2026-11-28T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 87.6,
+      "countries": [
+        "IL",
+        "YE",
+        "SA",
+        "DJ"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.3333,
+          "lat": 31.4167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "YE",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "SA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza City",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The attack adds to ongoing hostilities in Gaza, where medical facilities and humanitarian personnel have repeatedly been caught in the conflict.",
+        "keyPlayers": [
+          {
+            "name": "Tedros Adhanom Ghebreyesus",
+            "role": "World Health Organization Head"
+          },
+          {
+            "name": "Ahmad Abou Hassira",
+            "role": "Killed MSF staff member"
+          },
+          {
+            "name": "Moaz Alitsbach",
+            "role": "Killed MSF staff member"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "28 November 2026",
+            "label": "Strike on MSF clinic in Gaza City"
+          }
+        ],
+        "simpler": "An Israeli airstrike hit a Doctors Without Borders clinic in Gaza, killing two staff members. The charity and the military offered conflicting accounts about the victims' identities."
+      }
+    },
+    {
       "id": "ev-b23a5ce5c879",
       "headline": "MotoGP champion Marc Marquez announces shock retirement",
       "summary": "Eight-time MotoGP champion Marc Marquez announced he will retire from professional motorcycle racing following the 2026 season finale in Valencia. The 33-year-old Spaniard made the announcement days after securing his record-equalling eighth premier-class title in Portugal.",
@@ -321,6 +835,165 @@
           }
         ],
         "simpler": "Eight-time champion Marc Marquez announced he will retire from MotoGP after the final race in Valencia, citing the heavy physical and mental toll of past injuries."
+      }
+    },
+    {
+      "id": "ev-31c7f1f96f2b",
+      "headline": "Tribunal rejects Argentina's bid to stop Falklands oil project",
+      "summary": "An international tribunal has rejected Argentina's legal attempt to halt the Sea Lion offshore oil project near the Falkland Islands. The court stated it was the wrong venue to rule on sovereignty questions, dealing a blow to Argentine President Javier Milei.",
+      "whyItMatters": "The decision clears the way for oil extraction near the Falkland Islands, which could significantly boost the local economy. Meanwhile, the UK government has called on Argentina to end its economic pressure against the territory.",
+      "topic": "politics",
+      "time": "2026-11-28T16:45:30.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Buenos Aires",
+          "at": [
+            -58.6725,
+            -34.5875
+          ],
+          "country": "AR"
+        },
+        {
+          "name": "Hamburg",
+          "at": [
+            10,
+            53.55
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://bbc.co.uk/news/articles/c84gnq3qq9rno",
+          "publishedAt": "2026-11-28T16:45:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Argentina fails to block oil drilling off Falkland Islands",
+          "url": "https://theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "publishedAt": "2026-11-28T13:22:10.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "International tribunal rejects Argentina's bid to halt oil drilling near Falkland Islands",
+          "url": "https://aa.com.tr/en/world/international-tribunal-rejects-argentinas-bid-to-halt-oil-drilling-near-falkland-islands/4141413",
+          "publishedAt": "2026-11-28T13:11:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+          "url": "https://aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+          "publishedAt": "2026-11-28T13:24:24.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kentonline.co.uk",
+          "title": "International court rejects Argentina's bid to block Falklands oil drilling",
+          "url": "https://kentonline.co.uk/news/national/international-court-rejects-argentina-s-bid-to-block-falklands-oil-drilling-174884",
+          "publishedAt": "2026-11-28T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 84.1,
+      "countries": [
+        "AR",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "AR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -58.6725,
+              -34.5875
+            ],
+            "label": "Buenos Aires",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              10,
+              53.55
+            ],
+            "label": "Hamburg",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Argentina attempted to stop an offshore oil exploration project near the Falkland Islands by filing a case with a UN-backed international tribunal, arguing an ongoing sovereignty dispute over the British overseas territory. The UK rejected the sovereignty claim and defended the project.",
+        "keyPlayers": [
+          {
+            "name": "Javier Milei",
+            "role": "President of Argentina"
+          },
+          {
+            "name": "Ellie Reeves",
+            "role": "Attorney General for England and Wales"
+          },
+          {
+            "name": "Ed Miliband",
+            "role": "UK Foreign Secretary"
+          }
+        ],
+        "whatNext": "Two oil companies, Rockhopper Exploration and Navitas Petroleum, are scheduled to begin extracting oil from the Sea Lion field within two years.",
+        "timeline": [
+          {
+            "date": "1982",
+            "label": "The UK and Argentina fought a 74-day war over the islands."
+          },
+          {
+            "date": "28 November 2026",
+            "label": "The international tribunal rejected Argentina's application to suspend the oil project."
+          }
+        ],
+        "simpler": "An international court turned down Argentina's request to stop a UK-linked oil project near the Falkland Islands. While the UK welcomed the decision as a clear win, Argentina's president stated the ruling is not the final word."
       }
     },
     {
@@ -843,6 +1516,143 @@
       }
     },
     {
+      "id": "ev-ead9211b520d",
+      "headline": "Marco Bezzecchi takes pole position at the Valencia Grand Prix",
+      "summary": "Italian MotoGP rider Marco Bezzecchi set a circuit record at the Circuit Ricardo Tormo to claim his third consecutive pole position. He edged out Marc Márquez and Raúl Fernández in qualifying.",
+      "whyItMatters": "Bezzecchi enters the sprint and main races as the favorite to win, while Marc Márquez competes in his final Grand Prix before retirement.",
+      "topic": "sports",
+      "time": "2026-11-28T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Valencia",
+          "at": [
+            -68.0039,
+            10.1806
+          ],
+          "country": "VE"
+        },
+        {
+          "name": "Lleida",
+          "at": [
+            1.16667,
+            42
+          ],
+          "country": "ES"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "diariosur.es",
+          "title": "Marco Bezzecchi arrebata a Marc Márquez su última pole",
+          "url": "https://diariosur.es/deportes/motor/motociclismo/marco-bezzecchi-arrebata-marc-marquez-ultima-pole-20261128121445-ntrc.html",
+          "publishedAt": "2026-11-28T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "estadiodeportivo.com",
+          "title": "Marco Bezzecchi vuela y le quita la última pole a Marc Márquez",
+          "url": "https://estadiodeportivo.com/motor/motogp/marco-bezzecchi-vuela-y-le-quita-la-ultima-pole-a-marc-marquez-20261128-551539.html",
+          "publishedAt": "2026-11-28T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elcomercio.es",
+          "title": "Marco Bezzecchi arrebata a Marc Márquez su última pole | El Comercio: Diario de Asturias",
+          "url": "https://elcomercio.es/deportes/motor/motociclismo/marco-bezzecchi-arrebata-marc-marquez-ultima-pole-20261128121445-ntrc.html",
+          "publishedAt": "2026-11-28T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "cope.es",
+          "title": "Bezzecchi impide a Márquez lograr la última pole de su carrera",
+          "url": "https://cope.es/programas/tiempo-de-juego/noticias/bezzecchi-impide-marquez-lograr-ultima-pole-carrera-20261128_3484213.html",
+          "publishedAt": "2026-11-28T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "lagazzettadelmezzogiorno.it",
+          "title": "Bezzecchi vola a Valencia, sua l'ultima pole della stagione",
+          "url": "https://lagazzettadelmezzogiorno.it/news/ultima-ora/2229001/bezzecchi-vola-a-valencia-sua-lultima-pole-della-stagione.html",
+          "publishedAt": "2026-11-28T11:45:00Z",
+          "language": "it"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 73.9,
+      "countries": [
+        "ES",
+        "IT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -68.0039,
+          "lat": 10.1806,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IT",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -68.0039,
+              10.1806
+            ],
+            "label": "Valencia",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              1.16667,
+              42
+            ],
+            "label": "Lleida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The qualifying sessions took place during cold morning conditions at the Circuit Ricardo Tormo in Valencia for the final Grand Prix of the season.",
+        "keyPlayers": [
+          {
+            "name": "Marco Bezzecchi",
+            "role": "MotoGP rider"
+          },
+          {
+            "name": "Marc Márquez",
+            "role": "MotoGP rider"
+          },
+          {
+            "name": "Raúl Fernández",
+            "role": "MotoGP rider"
+          }
+        ],
+        "whatNext": "Bezzecchi is positioned as the favorite for both the Saturday sprint race and Sunday's main race.",
+        "timeline": [
+          {
+            "date": "28 November 2026",
+            "label": "Qualifying session"
+          }
+        ],
+        "simpler": "Italian motorcycle rider Marco Bezzecchi broke the track record in Valencia to win the last pole position of the season, beating Marc Márquez."
+      }
+    },
+    {
       "id": "ev-c75b4b5d0bb0",
       "headline": "Pakistan hosts trilateral defense talks with Saudi Arabia and Turkey",
       "summary": "Pakistan is hosting high-level defense talks in Islamabad with Saudi Arabia and Turkey under a trilateral pact where an attack on one is treated as an attack on all three. Discussions focus on regional security in West Asia, including ongoing Houthi rebel attacks on Saudi Arabia.",
@@ -1161,6 +1971,286 @@
           }
         ],
         "simpler": "The U.S. military disabled a commercial ship in the Gulf of Oman after it tried to break the naval blockade on Iranian ports."
+      }
+    },
+    {
+      "id": "ev-3ca5cdc0a2ee",
+      "headline": "UK benefits and pension services offline after cyber incident",
+      "summary": "Online pension and benefits services in the UK were taken offline following a serious cyber incident. The Department for Work and Pensions shut down portals such as universal credit and state pension checks after detecting unusual activity.",
+      "whyItMatters": "People are currently unable to check their state pensions, apply for disability benefits, or claim universal credit online, though regular payments are expected to continue.",
+      "topic": "technology",
+      "time": "2026-11-28T16:01:09.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "West Midlands",
+          "at": [
+            -1.96667,
+            52.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
+          "url": "https://theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
+          "publishedAt": "2026-11-28T10:52:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Pensions and benefits services still down after 'cyber incident'",
+          "url": "https://bbc.co.uk/news/articles/cm1wrgqyq4d8o",
+          "publishedAt": "2026-11-28T16:01:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "yorkpress.co.uk",
+          "title": "Pensions and benefits services remain down after 'cyber incident'",
+          "url": "https://yorkpress.co.uk/news/national/26771434.pensions-benefits-services-remain-cyber-incident",
+          "publishedAt": "2026-11-28T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "chesterstandard.co.uk",
+          "title": "Pensions and benefits services remain down after 'cyber incident' | Chester and District Standard",
+          "url": "https://chesterstandard.co.uk/news/national/26771434.pensions-benefits-services-remain-cyber-incident",
+          "publishedAt": "2026-11-28T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bridportnews.co.uk",
+          "title": "Pensions and benefits services remain down after 'cyber incident' | Bridport and Lyme Regis News",
+          "url": "https://bridportnews.co.uk/news/national/26771434.pensions-benefits-services-remain-cyber-incident",
+          "publishedAt": "2026-11-28T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.7,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -1.96667,
+              52.5
+            ],
+            "label": "West Midlands",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Department for Work and Pensions detected unusual activity late on Thursday and chose to take several online systems offline to secure sensitive systems.",
+        "keyPlayers": [
+          {
+            "name": "David Knott",
+            "role": "Former UK chief technology officer"
+          },
+          {
+            "name": "Pat McFadden",
+            "role": "Work and Pensions Secretary"
+          },
+          {
+            "name": "John Curry",
+            "role": "Cyber security expert at Bath Spa University"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "Thursday",
+            "label": "The Department for Work and Pensions shut down systems after detecting unusual activity."
+          },
+          {
+            "date": "Friday",
+            "label": "Work and Pensions Secretary Pat McFadden reported a serious cyber incident, and Downing Street stated no other departments were targeted."
+          },
+          {
+            "date": "Saturday morning",
+            "label": "Online benefits and pension portals remained unavailable."
+          }
+        ],
+        "simpler": "The computers for UK benefits and pensions were turned off after a computer problem was found. Experts think someone tried to hack into the system, but regular payments are still supposed to happen."
+      }
+    },
+    {
+      "id": "ev-82d72a92e0c8",
+      "headline": "Cargo Ship Hijacked Off Southern Yemen Coast",
+      "summary": "Armed assailants hijacked a cargo ship off the southern coast of Yemen, according to the British maritime agency UKMTO. The vessel was boarded about 120km southwest of Balhaf before the crew was left safe and the armed men departed.",
+      "whyItMatters": "Piracy incidents and regional conflict continue to threaten commercial shipping routes around the Arabian Peninsula and the Horn of Africa.",
+      "topic": "conflict",
+      "time": "2026-11-28T15:32:05.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Balhaf",
+          "at": [
+            48.1833,
+            13.9667
+          ],
+          "country": "YE"
+        },
+        {
+          "name": "Red Sea",
+          "at": [
+            39.5,
+            19
+          ],
+          "country": "DJ"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Ship hijacked off southern Yemen coast, says maritime agency",
+          "url": "https://freemalaysiatoday.com/category/world/2026/11/28/ship-hijacked-off-southern-yemen-coast-says-maritime-agency",
+          "publishedAt": "2026-11-28T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arynews.tv",
+          "title": "Ship hijacked off southern Yemen coast: maritime agency",
+          "url": "https://arynews.tv/ship-hijacked-off-southern-yemen-coast-maritime-agency",
+          "publishedAt": "2026-11-28T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Crew safe after armed men leave hijacked cargo ship off Yemen: UK maritime agency",
+          "url": "https://aa.com.tr/en/middle-east/crew-safe-after-armed-men-leave-hijacked-cargo-ship-off-yemen-uk-maritime-agency/4141540",
+          "publishedAt": "2026-11-28T15:32:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "'Unauthorised persons in command': Cargo ship hijacked off Yemen coast",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/unauthorised-persons-in-command-cargo-ship-hijacked-off-yemen-coast/articleshow/136242583.cms",
+          "publishedAt": "2026-11-28T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cedarnews.net",
+          "title": "Cargo ship captain reports hijacking off Yemen's coast",
+          "url": "https://cedarnews.net/newstasks/1207077/cargo-ship-captain-reports-hijacking-off-yemens-coast",
+          "publishedAt": "2026-11-28T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 64.6,
+      "countries": [
+        "YE",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 48.1833,
+          "lat": 13.9667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "YE",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              48.1833,
+              13.9667
+            ],
+            "label": "Balhaf",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              39.5,
+              19
+            ],
+            "label": "Red Sea",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Shipping lanes in the region have frequently been caught in crossfire and faced rising piracy threats over the past year.",
+        "keyPlayers": [],
+        "whatNext": "Authorities are investigating the incident and advising vessels to transit with caution.",
+        "timeline": [
+          {
+            "date": "28 November 2026",
+            "label": "Cargo ship hijacked and subsequently cleared after armed men left"
+          }
+        ],
+        "simpler": "Armed men took control of a cargo ship off the coast of Yemen, but later left safely, leaving the crew unharmed."
       }
     },
     {
@@ -6772,94 +7862,6 @@
       "deeper": null
     },
     {
-      "id": "ev-089dc658c1d4",
-      "headline": "Supreme Court orders Karthigai Deepam lamp lighting in Madurai",
-      "summary": "The Supreme Court of India directed that the ceremonial Karthigai Deepam lamp be lit at the Deepathoon stone pillar on Thiruparankundram hill in Madurai on November 28. The bench also suspended the temple's board of trustees, appointed retired judges as receivers, and ordered the deployment of the CRPF for security.",
-      "whyItMatters": "The intervention addresses a tense local dispute between political and religious groups over the site of the annual ritual while initiating contempt notices against senior state officials for non-compliance with previous orders.",
-      "topic": "society",
-      "time": "2026-11-28T00:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Tamil Nadu",
-          "at": [
-            78,
-            11
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "openthemagazine.com",
-          "title": "Supreme Court Suspends Thiruparankundram Temple Trust, Orders Karthigai Deepam Lighting on Nov 28",
-          "url": "https://openthemagazine.com/india/tamil-nadu-sc-suspends-thiruparankundram-temple-trust-orders-deepam-lighting-on-nov-28",
-          "publishedAt": "2026-11-27T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiablooms.com",
-          "title": "Supreme Court orders Karthigai Deepam at Thiruparankundram Deepathoon, issues contempt notices to TN officials",
-          "url": "https://indiablooms.com/news/supreme-court-orders-karthigai-deepam-at-thiruparankundram-deepathoon-issues-contempt-notices-to-tn-officials/details",
-          "publishedAt": "2026-11-27T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Thiruparankundram Deepathoon issue: SC orders Karthigai Deepam to be lit on Saturday, suspends temple trust board and hands hill security to CRPF",
-          "url": "https://economictimes.indiatimes.com/news/india/thiruparankundram-deepam-row-supreme-court-warns-tamil-nadu-against-creating-constitutional-chaos-says-its-november-20-order-was-not-an-invitation-to-negotiate/articleshow/136216650.cms",
-          "publishedAt": "2026-11-27T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newstodaynet.com",
-          "title": "SC orders Deepathoon lamp lighting at Thiruparankundram on Nov 28, suspends temple board",
-          "url": "https://newstodaynet.com/2026/11/27/sc-orders-deepathoon-lamp-lighting-at-thiruparankundram-on-nov-28-suspends-temple-board",
-          "publishedAt": "2026-11-27T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "pragativadi.com",
-          "title": "​'Victory to Lord Murugan': PM Modi Hails Supreme Court Order Directing Karthigai Deepam Lamp Lighting at Thiruparankundram Deepathoon on Saturday",
-          "url": "https://pragativadi.com/victory-to-lord-murugan-pm-modi-hails-supreme-court-order-directing-karthigai-deepam-lamp-lighting-at-thiruparankundram-deepathoon-on-saturday",
-          "publishedAt": "2026-11-27T19:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 41.6,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 78,
-          "lat": 11,
-          "zoom": 5.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              78,
-              11
-            ],
-            "label": "Tamil Nadu",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-b52ca5ab0668",
       "headline": "Brazil Supreme Court extends inquiry into film financing",
       "summary": "Supreme Federal Court President Edson Fachin granted a 60-day extension to the Federal Police investigation regarding the financing of the movie 'Dark Horse' about former president Jair Bolsonaro. The probe includes inquiries into transactions involving banker Daniel Vorcaro and several political figures.",
@@ -11410,147 +12412,6 @@
       },
       "images": [],
       "deeper": null
-    },
-    {
-      "id": "ev-b2e5c9d0a7b5",
-      "headline": "UK man jailed for online blackmail and forcing vulnerable girls to self-harm",
-      "summary": "Beau-jack Mensforth, 20, has been sentenced to 14 years and six months in prison at Newcastle Crown Court. He was convicted of blackmailing young girls online into sending explicit images and forcing them to self-harm.",
-      "whyItMatters": "The case highlights the dangers of online grooming networks targeting vulnerable minors across the UK and the US.",
-      "topic": "society",
-      "time": "2026-11-28T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Northumbria",
-          "at": [
-            -2.5,
-            55
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "Newcastle",
-          "at": [
-            -1.602,
-            55.002
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "United Kingdom",
-          "at": [
-            -2.116,
-            54.403
-          ],
-          "country": "GB"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "wisbechstandard.co.uk",
-          "title": "'Calculating predator' who blackmailed young girls online 'for content' jailed",
-          "url": "https://wisbechstandard.co.uk/news/national/26771057.calculating-predator-blackmailed-young-girls-online-for-content-jailed",
-          "publishedAt": "2026-11-28T00:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dumbartonreporter.co.uk",
-          "title": "'Calculating predator' who blackmailed young girls online 'for content' jailed | Dumbarton and Vale of Leven Reporter",
-          "url": "https://dumbartonreporter.co.uk/news/national/26771057.calculating-predator-blackmailed-young-girls-online-for-content-jailed",
-          "publishedAt": "2026-11-28T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailyrecord.co.uk",
-          "title": "'Psychopath' predator blackmailed girls for explicit content and tried to get one to sacrifice pet",
-          "url": "https://dailyrecord.co.uk/news/uk-world-news/psychopath-predator-blackmailed-girls-explicit-37923892",
-          "publishedAt": "2026-11-27T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "theguardian.com",
-          "title": "UK man jailed for online blackmail of vulnerable girls around the world",
-          "url": "https://theguardian.com/uk-news/2026/nov/27/man-jailed-in-newcastle-for-blackmailing-vulnerable-girls-online",
-          "publishedAt": "2026-11-27T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aol.co.uk",
-          "title": "Man jailed in Newcastle for blackmailing vulnerable girls online",
-          "url": "https://aol.co.uk/articles/man-jailed-newcastle-blackmailing-vulnerable-172703000.html",
-          "publishedAt": "2026-11-27T18:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 35.8,
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -2.5,
-          "lat": 55,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "US",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -2.5,
-              55
-            ],
-            "label": "Northumbria",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -1.602,
-              55.002
-            ],
-            "label": "Newcastle",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "An investigation identified nine victims under 18 in the UK and US who were groomed and extorted by online harm groups in which Mensforth played a leading role.",
-        "keyPlayers": [
-          {
-            "name": "Beau-jack Mensforth",
-            "role": "Defendant and online predator"
-          },
-          {
-            "name": "Charlotte Hole",
-            "role": "Prosecutor"
-          }
-        ],
-        "whatNext": "The sources don't say.",
-        "timeline": [
-          {
-            "date": "27 November 2026",
-            "label": "Sentencing at Newcastle Crown Court"
-          }
-        ],
-        "simpler": "A 20-year-old man in the UK has been jailed for over 14 years for blackmailing young girls online and forcing them to hurt themselves."
-      }
     },
     {
       "id": "ev-3606a1030482",
