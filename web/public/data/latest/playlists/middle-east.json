@@ -4,12 +4,13 @@
   "scope": "middle-east",
   "title": "Middle East",
   "eventIds": [
+    "ev-1a6d6c79f10a",
+    "ev-2c6537ab30da",
     "ev-0f15527b46e2",
     "ev-e9f8fcc850c1",
     "ev-e5496373d2bc",
     "ev-3836b9970bfa",
     "ev-a18d0f33233d",
-    "ev-ffe4486e357a",
-    "ev-79660d4b4975"
+    "ev-ffe4486e357a"
   ]
 }

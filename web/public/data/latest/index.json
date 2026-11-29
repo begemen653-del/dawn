@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T03:31:07.291Z",
+  "generatedAt": "2026-11-29T17:01:15.789Z",
   "sample": false,
   "scopes": [
     {
@@ -12,12 +12,12 @@
     {
       "scope": "europe",
       "file": "playlists/europe.json",
-      "count": 6
+      "count": 8
     },
     {
       "scope": "asia",
       "file": "playlists/asia.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "north-america",
@@ -32,7 +32,7 @@
     {
       "scope": "middle-east",
       "file": "playlists/middle-east.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "africa",
@@ -262,7 +262,7 @@
     {
       "scope": "CN",
       "file": "playlists/CN.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "CO",
@@ -437,7 +437,7 @@
     {
       "scope": "GR",
       "file": "playlists/GR.json",
-      "count": 1
+      "count": 2
     },
     {
       "scope": "GL",
@@ -507,7 +507,7 @@
     {
       "scope": "IN",
       "file": "playlists/IN.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "ID",
@@ -537,7 +537,7 @@
     {
       "scope": "IL",
       "file": "playlists/IL.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "IT",
@@ -862,7 +862,7 @@
     {
       "scope": "PH",
       "file": "playlists/PH.json",
-      "count": 2
+      "count": 3
     },
     {
       "scope": "PL",
@@ -957,7 +957,7 @@
     {
       "scope": "SA",
       "file": "playlists/SA.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "SN",
@@ -1027,7 +1027,7 @@
     {
       "scope": "ES",
       "file": "playlists/ES.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "LK",
@@ -1052,7 +1052,7 @@
     {
       "scope": "CH",
       "file": "playlists/CH.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "SY",
@@ -1062,7 +1062,7 @@
     {
       "scope": "TW",
       "file": "playlists/TW.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "TJ",
@@ -1142,7 +1142,7 @@
     {
       "scope": "US",
       "file": "playlists/US.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "VI",
@@ -1192,7 +1192,7 @@
     {
       "scope": "YE",
       "file": "playlists/YE.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "ZM",

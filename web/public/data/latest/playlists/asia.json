@@ -4,12 +4,13 @@
   "scope": "asia",
   "title": "Asia",
   "eventIds": [
+    "ev-8bcb84dc5d46",
+    "ev-b63152660017",
+    "ev-ab47401ad190",
     "ev-8630d2e2cf58",
     "ev-5ed4ff240f7d",
     "ev-0a0e8185f45c",
     "ev-ce8ad56ccb84",
-    "ev-6c6099ecbe02",
-    "ev-3bf4809699d8",
-    "ev-4b8c6849fc1d"
+    "ev-6c6099ecbe02"
   ]
 }
