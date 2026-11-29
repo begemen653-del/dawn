@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "AL",
   "title": "Albania",
   "eventIds": [
-    "ev-be2e94a56d31",
-    "ev-89950c161e43"
+    "ev-7c2bde6f5ae4",
+    "ev-1321247ffd98",
+    "ev-0621f0b83913"
   ]
 }

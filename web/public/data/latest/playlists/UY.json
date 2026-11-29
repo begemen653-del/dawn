@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "UY",
   "title": "Uruguay",
   "eventIds": [
-    "ev-beee2e5d62bb"
+    "ev-20c67486e452",
+    "ev-036c0ccaac43"
   ]
 }

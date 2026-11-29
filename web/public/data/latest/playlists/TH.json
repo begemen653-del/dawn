@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "TH",
   "title": "Thailand",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Thailand in the last 24 hours."
+  "eventIds": [
+    "ev-0b023fc76f7b",
+    "ev-c48a5ea38c21"
+  ]
 }

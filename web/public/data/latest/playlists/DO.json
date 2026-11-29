@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "DO",
   "title": "Dominican Republic",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Dominican Republic in the last 24 hours."
+  "eventIds": [
+    "ev-3b58bd67b837"
+  ]
 }

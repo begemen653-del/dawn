@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "DK",
   "title": "Denmark",
   "eventIds": [
-    "ev-99e0af7cc15b",
-    "ev-50aa18514c18",
-    "ev-464a7840e957"
+    "ev-b2ad466051c3",
+    "ev-4ee83a78e933"
   ]
 }

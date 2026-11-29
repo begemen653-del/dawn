@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "ES",
   "title": "Spain",
   "eventIds": [
-    "ev-ead9211b520d",
-    "ev-b23a5ce5c879",
-    "ev-33d113c2bb05",
-    "ev-6bda71e8f2e0",
-    "ev-ba07d4e43b14",
-    "ev-5757a6fb6674",
-    "ev-176e428469fa",
-    "ev-ed661729677e"
+    "ev-f0a80a2b2fab",
+    "ev-4c9713606ccf",
+    "ev-6e82478315a0",
+    "ev-07cf58e03f32",
+    "ev-8ec0632aca98",
+    "ev-f89bb148aee2",
+    "ev-88613c4c2bc1"
   ]
 }

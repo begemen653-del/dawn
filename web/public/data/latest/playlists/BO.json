@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "BO",
   "title": "Bolivia",
   "eventIds": [
-    "ev-e3dc458ecf25",
-    "ev-bb01ea0c48ad"
+    "ev-54418f5d35d3",
+    "ev-5d700d115b72",
+    "ev-6f6e62d63c3e"
   ]
 }

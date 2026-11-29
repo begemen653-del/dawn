@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "BT",
   "title": "Bhutan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Bhutan in the last 24 hours."
+  "eventIds": [
+    "ev-4c19d90091fb",
+    "ev-0db28d9c190f"
+  ]
 }

@@ -1,12 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "scope": "BS",
   "title": "Bahamas",
   "eventIds": [
-    "ev-0bf37bc47e34",
-    "ev-593a3967e5a9",
-    "ev-d7b99872f7a4",
-    "ev-0eae58db2ad4"
+    "ev-66c9d67731dc"
   ]
 }
