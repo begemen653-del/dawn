@@ -1,8 +1,145 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T03:31:11.504Z",
+  "generatedAt": "2026-11-30T17:01:22.212Z",
   "events": [
+    {
+      "id": "ev-db7b7e563b94",
+      "headline": "French court upholds Nicolas Sarkozy's five-year prison sentence",
+      "summary": "A Paris appeals court confirmed former French President Nicolas Sarkozy's five-year prison sentence. The ruling comes in a case concerning illegal campaign financing linked to Libya.",
+      "whyItMatters": "The decision upholds a significant legal penalty against a former head of state, marking a major development in high-profile political corruption proceedings in France.",
+      "topic": "politics",
+      "time": "2026-11-30T16:49:28.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        },
+        {
+          "name": "Tripoli",
+          "at": [
+            13.18,
+            32.8925
+          ],
+          "country": "LY"
+        },
+        {
+          "name": "Libya",
+          "at": [
+            18.011,
+            26.639
+          ],
+          "country": "LY"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+          "url": "https://france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
+          "publishedAt": "2026-11-30T15:46:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Paris appeals court upholds Sarkozy’s 5-year prison sentence in Libyan financing case",
+          "url": "https://aa.com.tr/en/europe/paris-appeals-court-upholds-sarkozy-s-5-year-prison-sentence-in-libyan-financing-case/4143061",
+          "publishedAt": "2026-11-30T14:32:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+          "url": "https://aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+          "publishedAt": "2026-11-30T13:32:07.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Paris appeals court sentences former French President Sarkozy to five years in jail",
+          "url": "https://thehindu.com/news/international/paris-appeals-court-sentences-sarkozy-to-five-years-in-jail/article71761813.ece",
+          "publishedAt": "2026-11-30T14:38:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+          "url": "https://bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+          "publishedAt": "2026-11-30T15:42:06.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "FR",
+        "LY"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 2.33333,
+          "lat": 48.8667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "FR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "LY",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              13.18,
+              32.8925
+            ],
+            "label": "Tripoli",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The sources don't say.",
+        "keyPlayers": [
+          {
+            "name": "Nicolas Sarkozy",
+            "role": "Former French President"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "30 November 2026",
+            "label": "Paris appeals court confirms the five-year sentence."
+          }
+        ],
+        "simpler": "A French court decided that former President Nicolas Sarkozy must serve a five-year prison sentence for taking illegal money from Libya for a political campaign."
+      }
+    },
     {
       "id": "ev-f3c6f8d6ebed",
       "headline": "Mike Love, Beach Boys Co-Founder and Singer, Dies at 85",
@@ -326,6 +463,126 @@
       }
     },
     {
+      "id": "ev-051b078ead76",
+      "headline": "Pedro Sánchez resigns after Spanish election defeat",
+      "summary": "Spanish Prime Minister Pedro Sánchez announced his resignation as general secretary of the Socialist Party after the conservative Partido Popular and the Vox party secured a majority in the general election. Sánchez stated he would also not take his seat in the new Congress, acknowledging the decisive election outcome.",
+      "whyItMatters": "The shift in power ends eight years of Socialist government in Spain and paves the way for a new administration led by the conservative opposition.",
+      "topic": "politics",
+      "time": "2026-11-30T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Madrid",
+          "at": [
+            -3.68333,
+            40.4
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Spain",
+          "at": [
+            -3.465,
+            40.091
+          ],
+          "country": "ES"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "sdpnoticias.com",
+          "title": "Pedro Sánchez felicita a Feijóo por su victoria en elecciones de España",
+          "url": "https://sdpnoticias.com/internacional/pedro-sanchez-felicita-a-feijoo-por-su-victoria-en-elecciones-de-espana",
+          "publishedAt": "2026-11-30T03:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "ntn24.com",
+          "title": "Pedro Sánchez dimite como secretario general del Partido Socialista tras dura derrota en elecciones en España",
+          "url": "https://ntn24.com/noticias-politica/pedro-sanchez-dimite-como-secretario-general-del-partido-socialista-tras-dura-derrota-en-elecciones-en-espana-669754",
+          "publishedAt": "2026-11-30T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elheraldo.co",
+          "title": "Sánchez dimite como secretario general del PSOE tras derrota en elecciones en España",
+          "url": "https://elheraldo.co/mundo/2026/11/30/sanchez-dimite-como-secretario-general-del-psoe-tras-derrota-en-elecciones-en-espana",
+          "publishedAt": "2026-11-30T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "ultimahora.com",
+          "title": "Tras derrota de Pedro Sánchez, España da un giro a la derecha",
+          "url": "https://ultimahora.com/tras-derrota-de-pedro-sanchez-espana-da-un-giro-a-la-derecha",
+          "publishedAt": "2026-11-30T03:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "noticierodigital.com",
+          "title": "Pedro Sánchez dimite como secretario general del Partido Socialista tras derrota",
+          "url": "https://noticierodigital.com/2026/11/pedro-sanchez-dimite-como-secretario-general-del-partido-socialista-tras-derrota",
+          "publishedAt": "2026-11-30T13:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 82.2,
+      "countries": [
+        "ES"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -3.68333,
+          "lat": 40.4,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -3.68333,
+              40.4
+            ],
+            "label": "Madrid",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Voters cast ballots following a campaign marked by scrutiny over corruption scandals surrounding the outgoing government.",
+        "keyPlayers": [
+          {
+            "name": "Pedro Sánchez",
+            "role": "Outgoing Spanish Prime Minister and former PSOE leader"
+          },
+          {
+            "name": "Alberto Núñez Feijóo",
+            "role": "Leader of the Partido Popular"
+          }
+        ],
+        "whatNext": "A caretaker management committee will oversee the Socialist Party until a new leadership is chosen, and a new government is expected to be formed under Alberto Núñez Feijóo.",
+        "timeline": [
+          {
+            "date": "29 November 2026",
+            "label": "General elections held in Spain."
+          },
+          {
+            "date": "30 November 2026",
+            "label": "Pedro Sánchez announces his resignation."
+          }
+        ],
+        "simpler": "After his party lost the general election in Spain, Prime Minister Pedro Sánchez resigned from his leadership role and stepped down, clearing the path for a conservative government."
+      }
+    },
+    {
       "id": "ev-93b5f996add8",
       "headline": "Spain's Conservative People's Party Wins Election, Needs Far-Right Vox to Govern",
       "summary": "Spain's center-right People's Party won the most seats in a national election dominated by housing affordability concerns, defeating incumbent Prime Minister Pedro Sanchez. However, the conservatives will need the support of the far-right Vox party to form a majority government.",
@@ -490,6 +747,131 @@
           }
         ],
         "simpler": "Spain held a national election where the conservative party won the most votes, but they must team up with a far-right party to create a government."
+      }
+    },
+    {
+      "id": "ev-d2c5d1a44232",
+      "headline": "Powerful earthquake strikes near Alaska's Aleutian Islands",
+      "summary": "A 7.4-magnitude earthquake struck near Alaska's Aleutian Islands in the Bering Sea. The tremor prompted a temporary tsunami warning for parts of the island chain before it was canceled.",
+      "whyItMatters": "While the powerful quake triggered immediate safety warnings across the region, no widespread tsunami threat materialized for the broader Pacific coasts of the United States or Canada.",
+      "topic": "disaster",
+      "time": "2026-11-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Aleutian Islands",
+          "at": [
+            -173.501,
+            52.0969
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Alaska",
+          "at": [
+            -152.268,
+            61.385
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+          "url": "https://bbc.co.uk/news/articles/cq39g7dxl293o",
+          "publishedAt": "2026-11-30T09:52:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wn.com",
+          "title": "7.5-magnitude earthquake strikes off Alaska, tsunami warning issued",
+          "url": "https://article.wn.com/view/2026/11/30/75magnitude_earthquake_strikes_off_Alaska_tsunami_warning_is",
+          "publishedAt": "2026-11-30T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "Tsunami warning issued by US after 7.5-magnitude earthquake near Alaska",
+          "url": "https://hindustantimes.com/world-news/us-news/us-issues-tsunami-warning-after-powerful-7-5-magnitude-earthquake-near-alaska-101796009558271.html",
+          "publishedAt": "2026-11-30T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kxly920.com",
+          "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+          "url": "https://kxly920.com/2026/11/29/magnitude-7-4-earthquake-near-alaskas-aleutian-islands-prompts-tsunami-warning",
+          "publishedAt": "2026-11-30T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbclosangeles.com",
+          "title": "Magnitude-7.4 earthquake shakes Alaska, prompting tsunami warning",
+          "url": "https://nbclosangeles.com/news/national-international/alaska-earthquake-tsunami-warning/3976247",
+          "publishedAt": "2026-11-30T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 80.2,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -173.501,
+          "lat": 52.0969,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -173.501,
+              52.0969
+            ],
+            "label": "Aleutian Islands",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -152.268,
+              61.385
+            ],
+            "label": "Alaska",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Alaska is situated along the Pacific Ring of Fire, a geologically active area prone to frequent earthquakes and volcanic activity.",
+        "keyPlayers": [],
+        "whatNext": "Authorities continue to monitor for potential minor aftershocks following the initial quake.",
+        "timeline": [
+          {
+            "date": "30 November 2026",
+            "label": "Earthquake strikes and tsunami warnings are issued then canceled."
+          }
+        ],
+        "simpler": "A strong earthquake shook the Aleutian Islands in Alaska, causing a brief tsunami alert that was soon lifted with no major damage reported."
       }
     },
     {
@@ -948,6 +1330,105 @@
       }
     },
     {
+      "id": "ev-a349035bf964",
+      "headline": "Indian government introduces women's reservation bill",
+      "summary": "The Indian government has introduced a bill in Parliament aimed at implementing a 33 percent reservation for women in the Lok Sabha and State Assemblies. Prime Minister Narendra Modi emphasized the importance of respecting women, while opposition members have raised concerns regarding the linked delimitation process.",
+      "whyItMatters": "The bill seeks to significantly change the representation of women in Indian politics, though the proposed increase in total seats and the timeline for implementation have sparked debate.",
+      "topic": "politics",
+      "time": "2026-11-30T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "asianage.com",
+          "title": "As Govt Moves Women's Reservation Bill, Modi Says Women Are No Less Than Goddesses",
+          "url": "https://asianage.com/nation/current-affairs/as-govt-moves-womens-reservation-bill-modi-says-women-are-no-less-than-goddesses-2009268",
+          "publishedAt": "2026-11-30T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "As Govt brings women's reservation bill in Parliament, PM Modi equates women to goddesses",
+          "url": "https://bignewsnetwork.com/news/279474013/as-govt-brings-women-reservation-bill-in-parliament-pm-modi-equates-women-to-goddesses",
+          "publishedAt": "2026-11-30T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aninews.in",
+          "title": "Women's reservation supported, but government's intention behind delimitation questionable: Akhilesh Yadav",
+          "url": "https://aninews.in/news/national/politics/women8217s-reservation-supported-but-government8217s-intention-behind-delimitation-questionable-akhilesh-yadav20261130123350",
+          "publishedAt": "2026-11-30T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "oneindia.com",
+          "title": "PM Modi's Lunch With Women MPs: Kanimozhi, Supriya Sule Sit Alongside PM Amid Delimitation Debate",
+          "url": "https://oneindia.com/india/pm-modis-lunch-with-women-mps-kanimozhi-supriya-sule-sit-alongside-pm-amid-delimitation-debate-8274485.html",
+          "publishedAt": "2026-11-30T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newindianexpress.com",
+          "title": "Tharoor accuses Centre of 'backroom deal-making' over delimitation-linked bills",
+          "url": "https://newindianexpress.com/india/2026/Nov/30/tharoor-accuses-centre-of-backroom-deal-making-over-delimitation-linked-bills",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 70.8,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The government is moving to pass legislation that would increase the number of seats in the Lok Sabha and reserve a portion for women.",
+        "keyPlayers": [
+          {
+            "name": "Narendra Modi",
+            "role": "Prime Minister of India"
+          }
+        ],
+        "whatNext": "The delimitation exercise is expected to take at least two years.",
+        "timeline": [],
+        "simpler": "The Indian government is trying to pass a new law to reserve one-third of seats in parliament for women. Some politicians are arguing about how the new seats will be decided."
+      }
+    },
+    {
       "id": "ev-0d1e0bbb3c8a",
       "headline": "White House downplays security risks following Nvidia CEO affair",
       "summary": "President Donald Trump's top economic adviser, Kevin Hassett, minimized concerns that potential security lapses involving Nvidia CEO Jensen Huang could allow advanced U.S. chips to reach foreign adversaries. Hassett's remarks came ahead of Huang's scheduled closed-door interviews with three House committees.",
@@ -1239,6 +1720,259 @@
           }
         ],
         "simpler": "Opposition leaders in India asked a regional party chief to help defeat a proposed expansion of Parliament, arguing it would hurt democracy, but the local leader remained firm on a different path."
+      }
+    },
+    {
+      "id": "ev-1753cd36e5b4",
+      "headline": "Magnitude 6.8 Earthquake Strikes Southern Mexico",
+      "summary": "A powerful magnitude 6.8 earthquake shook southern Mexico on Monday morning, with its epicenter located near Julián Grajales in the state of Chiapas. The tremor triggered seismic alarms and light shaking in Mexico City, and was felt as far away as Guatemala.",
+      "whyItMatters": "Strong earthquakes can cause severe structural damage and disruption, though initial official reports indicated no immediate casualties or major damage.",
+      "topic": "disaster",
+      "time": "2026-11-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Chiapas",
+          "at": [
+            -91.75,
+            16.5
+          ],
+          "country": "MX"
+        },
+        {
+          "name": "Mexico City",
+          "at": [
+            -99.1386,
+            19.4342
+          ],
+          "country": "MX"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "fox17.com",
+          "title": "Magnitude 6.8 earthquake shakes southern Mexico, triggers alarm in Mexico City",
+          "url": "https://fox17.com/news/nation-world/magnitude-6-point-8-earthquake-shakes-southern-mexico-triggers-alarm-in-mexico-city-president-claudia-sheinbaum-us-geological-survey-chiapas-seismic-activity",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "Powerful 6.8 earthquake rocks southern Mexico",
+          "url": "https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Magnitude 6.8 earthquake strikes southern Mexico's Chiapas state",
+          "url": "https://aa.com.tr/en/americas/magnitude-68-earthquake-strikes-southern-mexicos-chiapas-state/4143014",
+          "publishedAt": "2026-11-30T14:03:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kmbc.com",
+          "title": "Powerful 6.8 earthquake rocks southern Mexico, with no immediate damage reported",
+          "url": "https://kmbc.com/article/powerful-magnitude-earthquake-southern-mexico/74564046",
+          "publishedAt": "2026-11-30T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abc7chicago.com",
+          "title": "Powerful 6.8-magnitude earthquake rocks Chiapas in southern Mexico, US Geological Survey says",
+          "url": "https://abc7chicago.com/post/powerful-68-magnitude-quake-rocks-chiapas-southern-mexico-us-geological-survey-says/20102673",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.2,
+      "countries": [
+        "MX",
+        "GT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -91.75,
+          "lat": 16.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MX",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GT",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -91.75,
+              16.5
+            ],
+            "label": "Chiapas",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -99.1386,
+              19.4342
+            ],
+            "label": "Mexico City",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The earthquake struck at a depth of about 70 miles, following other recent seismic activity including a magnitude 5.0 quake in Southern California and a magnitude 7.4 earthquake near Alaska.",
+        "keyPlayers": [
+          {
+            "name": "Claudia Sheinbaum",
+            "role": "President of Mexico"
+          },
+          {
+            "name": "Eduardo Ramírez",
+            "role": "Governor of Chiapas"
+          }
+        ],
+        "whatNext": "State authorities are carrying out a wider assessment of the earthquake's effects across the region.",
+        "timeline": [
+          {
+            "date": "30 November 2026",
+            "label": "A magnitude 6.8 earthquake struck Chiapas, Mexico."
+          }
+        ],
+        "simpler": "A strong earthquake hit southern Mexico's Chiapas state, waking up residents and shaking buildings all the way in Mexico City, but leaders said there were no immediate reports of damage."
+      }
+    },
+    {
+      "id": "ev-cb08e43c037a",
+      "headline": "Swedish parliament re-elects Ulf Kristersson as prime minister",
+      "summary": "Lawmakers in Sweden elected outgoing Prime Minister Ulf Kristersson to a second term. Kristersson will lead a new centre-right minority coalition government following months of political deadlock after September's general election.",
+      "whyItMatters": "The vote ends a 78-day political stalemate and establishes a new governing alignment consisting of four parties, excluding the far-right Sweden Democrats from formal cabinet seats.",
+      "topic": "politics",
+      "time": "2026-11-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Stockholm",
+          "at": [
+            18.05,
+            59.3333
+          ],
+          "country": "SE"
+        },
+        {
+          "name": "Sweden",
+          "at": [
+            19.017,
+            65.859
+          ],
+          "country": "SE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Swedish MPs re-elect Ulf Kristersson as prime minister",
+          "url": "https://freemalaysiatoday.com/category/world/2026/11/30/swedish-mps-elect-outgoing-pm-ulf-kristersson-as-new-prime-minister",
+          "publishedAt": "2026-11-30T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "euronews.com",
+          "title": "Swedish lawmakers elect Ulf Kristersson to second term as prime minister",
+          "url": "https://euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+          "publishedAt": "2026-11-30T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "Swedish parliament re-elects Kristersson as PM",
+          "url": "https://bignewsnetwork.com/news/279475205/swedish-parliament-re-elects-kristersson-as-pm",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "borsen.dk",
+          "title": "Ulf Kristersson bliver ny statsminister i Sverige",
+          "url": "https://borsen.dk/nyheder/udland/ulf-kristersson-bliver-ny-statsminister-i-sverige",
+          "publishedAt": "2026-11-30T13:45:00Z",
+          "language": "da"
+        },
+        {
+          "outlet": "aa.com.tr",
+          "title": "Swedish parliament reelects Ulf Kristersson as prime minister, ending 78-day deadlock",
+          "url": "https://aa.com.tr/en/europe/swedish-parliament-reelects-ulf-kristersson-as-prime-minister-ending-78-day-deadlock/4142978",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62.4,
+      "countries": [
+        "SE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 18.05,
+          "lat": 59.3333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "SE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              18.05,
+              59.3333
+            ],
+            "label": "Stockholm",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Government formation talks stalled after the September general election, where the centre-left bloc won slightly more seats than the right-wing bloc before the Centre Party shifted its support.",
+        "keyPlayers": [
+          {
+            "name": "Ulf Kristersson",
+            "role": "Prime Minister of Sweden"
+          },
+          {
+            "name": "Magdalena Andersson",
+            "role": "Social Democrat Leader"
+          }
+        ],
+        "whatNext": "The new minority government will begin implementing its political agenda focused on economic growth and welfare.",
+        "timeline": [
+          {
+            "date": "September 2026",
+            "label": "Sweden holds a general election leading to coalition talks deadlock."
+          },
+          {
+            "date": "30 November 2026",
+            "label": "Swedish parliament re-elects Ulf Kristersson as prime minister."
+          }
+        ],
+        "simpler": "Sweden's parliament chose Ulf Kristersson to remain prime minister, finally ending a long delay in forming a new government after the country's election."
       }
     },
     {
@@ -1912,6 +2646,137 @@
       }
     },
     {
+      "id": "ev-8a782ecad6ae",
+      "headline": "Bus crash in Myanmar kills at least 24",
+      "summary": "A bus carrying high school students and teachers plunged into a ravine in central Myanmar on Sunday evening, killing at least 24 people. The group was returning to Mandalay from a trip to Pyin Oo Lwin when the vehicle veered off a mountain road.",
+      "whyItMatters": "The accident resulted in a significant loss of life, with 14 others injured, seven of whom are in critical condition.",
+      "topic": "disaster",
+      "time": "2026-11-30T12:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Mandalay",
+          "at": [
+            96.0833,
+            22
+          ],
+          "country": "MM"
+        },
+        {
+          "name": "Naypyidaw",
+          "at": [
+            96.1297,
+            19.745
+          ],
+          "country": "MM"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
+          "url": "https://euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
+          "publishedAt": "2026-11-30T08:43:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
+          "url": "https://thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece",
+          "publishedAt": "2026-11-30T09:19:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cedarnews.net",
+          "title": "Bus carrying students and school staff crashes in Myanmar ravine, killing 24 people",
+          "url": "https://cedarnews.net/newstasks/1214642/bus-carrying-students-school-staff-crashes-myanmar",
+          "publishedAt": "2026-11-30T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "panow.com",
+          "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
+          "url": "https://panow.com/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-ravine-killing-24-people",
+          "publishedAt": "2026-11-30T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "singletonargus.com.au",
+          "title": "Myanmar school bus plunges into ravine, killing 24",
+          "url": "https://singletonargus.com.au/story/9400922/myanmar-school-bus-plunges-into-ravine-killing-24",
+          "publishedAt": "2026-11-30T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53.6,
+      "countries": [
+        "MM"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 96.1065,
+          "lat": 20.872500000000002,
+          "zoom": 6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MM",
+            "tone": "alert"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              96.1297,
+              19.745
+            ],
+            "to": [
+              96.0833,
+              22
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              96.0833,
+              22
+            ],
+            "label": "Mandalay",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              96.1297,
+              19.745
+            ],
+            "label": "Naypyidaw",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The bus was transporting 38 people in total when it crashed at a bend on the hill road.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "29 November",
+            "label": "Bus crash occurred"
+          }
+        ],
+        "simpler": "A bus carrying students and teachers in Myanmar crashed into a deep valley. At least 24 people died, and many others were hurt."
+      }
+    },
+    {
       "id": "ev-506794a4b609",
       "headline": "Attacks across Ukraine and Russia kill several people",
       "summary": "Aerial strikes in Ukraine and Russia left at least four people dead and over 20 wounded on Sunday. Meanwhile, Moscow claimed it had successfully intercepted more than 1,000 Ukrainian drones for the second consecutive night.",
@@ -2044,6 +2909,134 @@
           }
         ],
         "simpler": "Drone and bomb attacks in Ukraine and Russia killed several people, while Russia reported shooting down many drones."
+      }
+    },
+    {
+      "id": "ev-47bc6670a3c5",
+      "headline": "Estonia closes border with Russia following sabotage concerns",
+      "summary": "Estonia has closed its border crossings with Russia for at least six months starting December 1. The decision follows an alleged sabotage attempt on a drone factory near Tallinn, which the government links to Moscow.",
+      "whyItMatters": "The closure cuts off one of the few remaining overland routes between Russia and the European Union, further escalating regional tensions.",
+      "topic": "politics",
+      "time": "2026-11-30T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tallinn",
+          "at": [
+            24.7281,
+            59.4339
+          ],
+          "country": "EE"
+        },
+        {
+          "name": "Kaliningrad",
+          "at": [
+            20.511,
+            54.7065
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Estonia closes border with Russia amid tensions",
+          "url": "https://hurriyetdailynews.com/estonia-closes-border-with-russia-amid-tensions-229997",
+          "publishedAt": "2026-11-30T11:21:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Last pedestrians cross as Estonia prepares to close border with Russia",
+          "url": "https://france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+          "publishedAt": "2026-11-30T15:44:01.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "breakingnews.ie",
+          "title": "'We will not be intimidated': Estonia closes border with Russia over sabotage attacks",
+          "url": "https://breakingnews.ie/world/we-will-not-be-intimidated-estonia-closes-border-with-russia-over-sabotage-attacks-1960732.html",
+          "publishedAt": "2026-11-30T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "philstar.com",
+          "title": "Estonia set to close border with Russia amid mounting tensions",
+          "url": "https://philstar.com/world/2026/11/30/2573685/estonia-set-close-border-russia-amid-mounting-tensions",
+          "publishedAt": "2026-11-30T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "en.apa.az",
+          "title": "Kremlin regrets Estonia's decision to close border with Russia",
+          "url": "https://en.apa.az/cis-countries/kremlin-regrets-estonias-decision-to-close-border-with-russia-539332",
+          "publishedAt": "2026-11-30T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53,
+      "countries": [
+        "EE",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 24.7281,
+          "lat": 59.4339,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "EE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              24.7281,
+              59.4339
+            ],
+            "label": "Tallinn",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              20.511,
+              54.7065
+            ],
+            "label": "Kaliningrad",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Tensions have been high between the two nations, with Estonia accusing Russia of waging a hybrid war.",
+        "keyPlayers": [],
+        "whatNext": "The border will remain closed for at least six months.",
+        "timeline": [
+          {
+            "date": "30 November",
+            "label": "Last people cross before border closure"
+          },
+          {
+            "date": "1 December",
+            "label": "Official border closure takes effect"
+          }
+        ],
+        "simpler": "Estonia is closing its border with Russia for at least six months. This happened after an attack on a factory in Estonia, which the country blames on Russia."
       }
     },
     {
@@ -3167,6 +4160,110 @@
           }
         ],
         "simpler": "Thousands of migrants arrived on the Greek island of Crete, overwhelming local facilities."
+      }
+    },
+    {
+      "id": "ev-b3a68a7b9bf6",
+      "headline": "Gold and Silver Prices Rise as Investors Await US Data",
+      "summary": "Precious metals prices climbed in both domestic and international markets on November 30 as investors anticipated upcoming US Federal Reserve monetary policy decisions and economic data. In India, gold and silver futures saw positive movement on the Multi Commodity Exchange.",
+      "whyItMatters": "Fluctuations in gold and silver prices impact individual buyers and investors, while reflecting broader global financial market expectations regarding US interest rates.",
+      "topic": "economy",
+      "time": "2026-11-30T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "indiainfoline.com",
+          "title": "Gold Price Today: Gold rises to ₹1.27 Lakh, Silver 1.39%",
+          "url": "https://indiainfoline.com/news/gold/gold-price-today-gold-rises-to-1-27-lakh-silver-1-39",
+          "publishedAt": "2026-11-30T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Gold and silver price today, November 30: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+          "url": "https://moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-november-30-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14091398.html",
+          "publishedAt": "2026-11-30T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sakshipost.com",
+          "title": "Gold and Silver Prices Rise Today, November 30, 2026: Check City-Wise Rates",
+          "url": "https://sakshipost.com/news/business/gold-and-silver-prices-rise-today-november-30-2026-check-city-wise-rates-483644",
+          "publishedAt": "2026-11-30T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ianslive.in",
+          "title": "Gold and silver trade mixed ahead of US economic data",
+          "url": "https://ianslive.in/gold-and-silver-trade-mixed-ahead-of-us-economic-data--20261130123608",
+          "publishedAt": "2026-11-30T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Gold price today: Gold rate suffers major crash in November, check bullion forecast predictions for December, silver remains flat",
+          "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-suffers-major-crash-in-november-check-bullion-forecast-predictions-for-december-silver-remains-flat/articleshow/136299056.cms",
+          "publishedAt": "2026-11-30T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 44,
+      "countries": [
+        "IN",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 79.358,
+          "lat": 22.687,
+          "zoom": 3.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Precious metal prices extended earlier gains amid a rebound in global technology stocks and continued focus on potential Federal Reserve interest rate adjustments.",
+        "keyPlayers": [],
+        "whatNext": "Market direction will remain closely linked to upcoming US economic data and the Federal Reserve's December FOMC meeting.",
+        "timeline": [
+          {
+            "date": "30 November 2026",
+            "label": "Gold and silver prices rose in global and Indian domestic markets."
+          }
+        ],
+        "simpler": "Prices for gold and silver went up as investors waited for important economic news and interest rate decisions from the United States."
       }
     },
     {
@@ -4571,84 +5668,6 @@
         ],
         "simpler": "The leader of Ukraine said the country is ready to stop fighting where the armies currently stand and start talking, calling it a big compromise."
       }
-    },
-    {
-      "id": "ev-92a8d98248c3",
-      "headline": "'The Hunger Games' leads Thanksgiving box office as Disney's 'Hexed' struggles",
-      "summary": "'The Hunger Games: Sunrise on the Reaping' retained the top spot at the domestic box office over the Thanksgiving weekend, pulling in $56.8 million over three days. The comedy 'Focker In-Law' finished in second place. Disney's new animated film 'Hexed' opened in third place with a disappointing $20 million weekend haul.",
-      "whyItMatters": "The weak opening for 'Hexed' marks a rare holiday disappointment for Disney's animated releases, which typically dominate Thanksgiving moviegoing.",
-      "topic": "culture",
-      "time": "2026-11-30T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "idahostatejournal.com",
-          "title": "'The Hunger Games' dominates Thanksgiving box office while Disney's 'Hexed' starts slow",
-          "url": "https://idahostatejournal.com/news/national/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/article_d1acf22c-a073-53cc-ab34-459aac3ce92c.html",
-          "publishedAt": "2026-11-29T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "nbcnewyork.com",
-          "title": "'The Hunger Games' dominates Thanksgiving box office",
-          "url": "https://nbcnewyork.com/entertainment/entertainment-news/the-hunger-games-thanksgiving-box-office-hexed/6577236",
-          "publishedAt": "2026-11-30T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "abc15.com",
-          "title": "'The Hunger Games' dominates Thanksgiving holiday box office",
-          "url": "https://abc15.com/entertainment/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow",
-          "publishedAt": "2026-11-29T23:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "nbcsandiego.com",
-          "title": "'The Hunger Games' dominates Thanksgiving box office – NBC 7 San Diego",
-          "url": "https://nbcsandiego.com/entertainment/entertainment-news/the-hunger-games-thanksgiving-box-office-hexed/4107526",
-          "publishedAt": "2026-11-30T00:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newser.com",
-          "title": "The Hunger Games Feasts on Smaller Crowds",
-          "url": "https://newser.com/story/400786/the-hunger-games-feasts-on-smaller-crowds.html",
-          "publishedAt": "2026-11-29T20:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 39.9,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -97.483,
-          "lat": 39.538,
-          "zoom": 2.7
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-f7982d31c3f2",
@@ -13253,112 +14272,6 @@
             ],
             "label": "Washington",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-26f41cac9c41",
-      "headline": "Tata Sons board meets to discuss listing and chairman reappointment",
-      "summary": "The board of Tata Sons is holding a meeting in Mumbai to discuss key issues, including regulatory compliance for public listing and the reappointment of Executive Chairman N Chandrasekaran. The discussions follow ongoing legal disputes involving majority shareholder Tata Trusts and its chairman, Noel Tata.",
-      "whyItMatters": "The decisions made could shape the governance and future public offering of India's largest business house amid internal leadership friction.",
-      "topic": "business",
-      "time": "2026-11-30T01:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Bombay",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "dailyexcelsior.com",
-          "title": "Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns",
-          "url": "https://dailyexcelsior.com/tata-sons-board-to-discuss-way-ahead-on-listing-chandra-reappointment-amid-noel-concerns",
-          "publishedAt": "2026-11-29T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Tata Sons board meet today likely to see heated debate over listing, EGM and governance dispute",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-meet-today-likely-to-see-heated-debate-over-listing-egm-and-governance-dispute/articleshow/136275365.cms",
-          "publishedAt": "2026-11-30T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "webindia123.com",
-          "title": "Tata Sons board set to meet on Monday after Bombay HC refuses deferment amid leadership dispute",
-          "url": "https://news.webindia123.com/news/Articles/Business/20261129/4525977.html",
-          "publishedAt": "2026-11-29T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "livemint.com",
-          "title": "Debt-strapped-SP Group presses Tata Sons for a swift buyback",
-          "url": "https://livemint.com/companies/news/shapoorji-pallonji-tata-sons-listing-noel-tata-edited-11795963351744.html",
-          "publishedAt": "2026-11-30T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aninews.in",
-          "title": "Tata Sons board set to meet on Monday after Bombay HC refuses deferment amid leadership dispute",
-          "url": "https://aninews.in/news/business/tata-sons-board-set-to-meet-on-monday-after-bombay-hc-refuses-deferment-amid-leadership-dispute20261129135547",
-          "publishedAt": "2026-11-29T12:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 28.3,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 72.8258,
-          "lat": 18.975,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Bombay",
-            "emphasis": "secondary"
           }
         ]
       },
