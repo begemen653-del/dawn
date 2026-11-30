@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "AZ",
   "title": "Azerbaijan",
-  "eventIds": [
-    "ev-8286ae8dac19",
-    "ev-53d90a700d13",
-    "ev-ef0907ac3a68"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Azerbaijan in the last 24 hours."
 }

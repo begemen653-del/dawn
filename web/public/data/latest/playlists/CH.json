@@ -1,15 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "CH",
   "title": "Switzerland",
   "eventIds": [
-    "ev-acebc5386208",
-    "ev-5ad9ec95cd40",
-    "ev-2e3e2e98c6f7",
-    "ev-bdf1601c0cce",
-    "ev-11d92ecf6a44",
-    "ev-fff571bc20fc",
-    "ev-56de0e790daf"
+    "ev-1f71af8395c5",
+    "ev-e8015b05c24d",
+    "ev-2ced76ebf0a4",
+    "ev-4c1c89988d28"
   ]
 }

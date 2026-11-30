@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "africa",
   "title": "Africa",
   "eventIds": [
-    "ev-176be4585b52",
-    "ev-ebcf4c01fbf3",
-    "ev-f58abbe7cf5c",
-    "ev-3dcf07cad0d5",
-    "ev-85d593e891a2"
+    "ev-3315855131b8",
+    "ev-391cb46dab8e",
+    "ev-f427a575dfe9",
+    "ev-cdae9ca9a926"
   ]
 }

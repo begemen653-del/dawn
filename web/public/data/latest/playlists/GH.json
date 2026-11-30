@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "GH",
   "title": "Ghana",
-  "eventIds": [
-    "ev-4f2c76c6828b",
-    "ev-49298c07ec1e",
-    "ev-6771bf397234"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Ghana in the last 24 hours."
 }

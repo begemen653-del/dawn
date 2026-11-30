@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "SS",
   "title": "South Sudan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about South Sudan in the last 24 hours."
+  "eventIds": [
+    "ev-26efe32da1ad"
+  ]
 }

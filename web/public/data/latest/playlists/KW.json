@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "KW",
   "title": "Kuwait",
   "eventIds": [
-    "ev-944c53a9bee0",
-    "ev-7fb2b0253325",
-    "ev-5b38ea3e5799"
+    "ev-65e9e8349a53",
+    "ev-36d039afc237"
   ]
 }

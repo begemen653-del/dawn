@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "KN",
   "title": "Saint Kitts and Nevis",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Saint Kitts and Nevis in the last 24 hours."
+  "eventIds": [
+    "ev-74f1b3a6814b"
+  ]
 }

@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "KH",
   "title": "Cambodia",
   "eventIds": [
-    "ev-4b8c6849fc1d",
-    "ev-c48a5ea38c21",
-    "ev-21ef8c890759"
+    "ev-d632c964e039"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "scope": "NP",
   "title": "Nepal",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Nepal in the last 24 hours."
+  "eventIds": [
+    "ev-98864a8d1b1d",
+    "ev-009aa96b0cec"
+  ]
 }
