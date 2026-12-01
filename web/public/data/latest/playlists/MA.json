@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "scope": "MA",
   "title": "Morocco",
   "eventIds": [
-    "ev-652eec26de45"
+    "ev-194dc5d46f80",
+    "ev-d1c4ddc1d88e",
+    "ev-344bdcf7b4f1"
   ]
 }

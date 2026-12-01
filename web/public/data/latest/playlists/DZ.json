@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "scope": "DZ",
   "title": "Algeria",
   "eventIds": [
-    "ev-65e9e8349a53"
+    "ev-dedf61e85931",
+    "ev-1163ca3161f5"
   ]
 }

@@ -2,16 +2,18 @@
   "schemaVersion": 1,
   "ok": true,
   "mode": "live",
-  "date": "2026-11-30",
-  "startedAt": "2026-11-30T17:01:22.212Z",
-  "finishedAt": "2026-11-30T17:03:51.212Z",
+  "date": "2026-12-01",
+  "startedAt": "2026-12-01T03:31:07.890Z",
+  "finishedAt": "2026-12-01T04:29:18.114Z",
   "counts": {
-    "articles": 952,
-    "events": 345,
+    "articles": 7279,
+    "events": 334,
     "playlists": 240
   },
   "warnings": [
-    "Evening update: 9 new stories added."
+    "AI budget reached: some lower-priority chapters have fewer stories today.",
+    "100 events dropped: 71 failed the fact check, 28 not news, 1 incomplete.",
+    "8 image searches failed."
   ],
   "errors": []
 }

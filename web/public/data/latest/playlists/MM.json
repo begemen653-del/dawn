@@ -1,12 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "scope": "MM",
   "title": "Myanmar",
   "eventIds": [
-    "ev-8a782ecad6ae",
-    "ev-65faf2f39d86",
-    "ev-0b26d600eff8",
-    "ev-62b334e4cd25"
+    "ev-90480d2373e9"
   ]
 }
