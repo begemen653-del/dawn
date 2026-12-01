@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T03:31:07.890Z",
+  "generatedAt": "2026-12-01T17:01:26.277Z",
   "events": [
     {
       "id": "ev-bf44cdaf2e0b",
@@ -332,6 +332,328 @@
           }
         ],
         "simpler": "A French court upheld a five-year jail sentence for former President Nicolas Sarkozy for trying to get campaign money from Libya."
+      }
+    },
+    {
+      "id": "ev-e6895d17920e",
+      "headline": "Israeli settlers set fire to West Bank churches",
+      "summary": "Israeli settlers set fire to three churches, destroyed Christmas decorations, and sprayed anti-Christian and Hebrew slogans in overnight attacks in the West Bank villages of Taybeh and Aboud. The violence drew unanimous condemnation from Israeli politicians and international officials, including the U.S. ambassador.",
+      "whyItMatters": "The incidents heighten tensions during the Christian season of Advent and add to growing concerns over surging settler violence against Palestinians in the occupied territory.",
+      "topic": "conflict",
+      "time": "2026-12-01T16:54:27.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Ramallah",
+          "at": [
+            35.1955,
+            31.9026
+          ],
+          "country": "PS"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Israeli settler attacks on West Bank churches spark outcry",
+          "url": "https://thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+          "publishedAt": "2026-12-01T16:54:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
+          "url": "https://euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
+          "publishedAt": "2026-12-01T09:26:03.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israeli settlers set fire to three churches in West Bank",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
+          "publishedAt": "2026-12-01T12:00:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+          "url": "https://dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-01T09:54:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+          "url": "https://bbc.co.uk/news/articles/cv5y1pzre737o",
+          "publishedAt": "2026-12-01T06:12:20.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 92.1,
+      "countries": [
+        "IL",
+        "US",
+        "PS"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.2333,
+          "lat": 31.7667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "PS",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              35.1955,
+              31.9026
+            ],
+            "label": "Ramallah",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The attacks occurred during a period of surging settler violence in the Israeli-occupied West Bank, with perpetrators very rarely held to account.",
+        "keyPlayers": [
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Israeli caretaker Prime Minister"
+          },
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Israeli politician"
+          },
+          {
+            "name": "Mike Huckabee",
+            "role": "U.S. Ambassador"
+          },
+          {
+            "name": "Jack Abed",
+            "role": "Priest of the Melkite Greek Catholic church in Taybeh"
+          }
+        ],
+        "whatNext": "Israeli police have launched investigations into both attacks, and EU foreign ministers are considering potential sanctions on violent settlers.",
+        "timeline": [
+          {
+            "date": "December 1, 2026",
+            "label": "Settlers launch overnight attacks on churches in the West Bank."
+          }
+        ],
+        "simpler": "Israeli settlers set fire to three churches and spray-painted graffiti in the West Bank, sparking widespread condemnation from international leaders and Israeli politicians."
+      }
+    },
+    {
+      "id": "ev-f97abc97bd21",
+      "headline": "Nvidia CEO Jensen Huang testifies on Capitol Hill",
+      "summary": "Nvidia CEO Jensen Huang appeared before U.S. lawmakers on Capitol Hill for closed-door questioning regarding his relationship with a woman linked to a Chinese tech firm. Huang stated that he did not believe she was a spy and maintained that his company complied with all U.S. export control laws.",
+      "whyItMatters": "The high-profile inquiry touches on national security questions surrounding advanced artificial intelligence technology and U.S. export controls on microchips.",
+      "topic": "technology",
+      "time": "2026-12-01T16:46:08.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Capitol Hill",
+          "at": [
+            -77.0003,
+            38.889
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Nvidia’s Jensen Huang appears for questioning on Capitol Hill, plans to apologise for affairs",
+          "url": "https://thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece",
+          "publishedAt": "2026-12-01T15:30:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
+          "url": "https://euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+          "publishedAt": "2026-12-01T04:44:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Nvidia's Huang appears for questioning at US Congress",
+          "url": "https://france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
+          "publishedAt": "2026-12-01T15:17:44.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Jensen Huang arrives on Capitol Hill for closed-door hearing",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss",
+          "publishedAt": "2026-12-01T16:19:16.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Nvidia's Huang: Did not believe affair was with Chinese spy",
+          "url": "https://dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-01T15:23:00.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 87.9,
+      "countries": [
+        "US",
+        "CN",
+        "SG"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0003,
+          "lat": 38.889,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "SG",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0003,
+              38.889
+            ],
+            "label": "Capitol Hill",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Huang recently faced a brief resignation and reinstatement following multiple affairs, including one with a woman associated with a Singapore-based company that U.S. intelligence suspects of working for Beijing.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "Nvidia CEO"
+          },
+          {
+            "name": "Alice Huang",
+            "role": "Megaspeed executive"
+          }
+        ],
+        "whatNext": "Huang is scheduled to testify in a public hearing before the Senate Banking Committee.",
+        "timeline": [
+          {
+            "date": "December 1, 2026",
+            "label": "Jensen Huang appears for closed-door questioning on Capitol Hill."
+          }
+        ],
+        "simpler": "Nvidia's chief executive answered questions from US lawmakers about his personal relationships and whether his company's advanced computer chips were illegally sent to China."
       }
     },
     {
@@ -834,6 +1156,158 @@
       }
     },
     {
+      "id": "ev-ab21458e240f",
+      "headline": "UN report accuses Israel of war crimes in Lebanon",
+      "summary": "A report from the United Nations human rights office concluded there are reasonable grounds to believe Israel committed war crimes and crimes against humanity during the conflict in Lebanon since March. The report also cited indiscriminate and targeted attacks by Hezbollah that could amount to war crimes.",
+      "whyItMatters": "While the UN report is not legally binding, international prosecutors could use its findings in current or future investigations or trials.",
+      "topic": "conflict",
+      "time": "2026-12-01T16:02:10.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Geneva",
+          "at": [
+            6.14811,
+            46.1956
+          ],
+          "country": "CH"
+        },
+        {
+          "name": "Beirut",
+          "at": [
+            35.5097,
+            33.8719
+          ],
+          "country": "LB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "publishedAt": "2026-12-01T10:38:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Israel might have committed war crimes in Lebanon",
+          "url": "https://dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-01T11:58:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "UN says Israel likely committed war crimes in Lebanon",
+          "url": "https://france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
+          "publishedAt": "2026-12-01T16:02:10.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "UN accuses Israel of likely 'crimes against humanity' in Lebanon",
+          "url": "https://euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+          "publishedAt": "2026-12-01T10:27:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+          "url": "https://theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+          "publishedAt": "2026-12-01T11:33:37.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 72.1,
+      "countries": [
+        "LB",
+        "IL",
+        "CH"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 6.14811,
+          "lat": 46.1956,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "LB",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IL",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "CH",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              6.14811,
+              46.1956
+            ],
+            "label": "Geneva",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              35.5097,
+              33.8719
+            ],
+            "label": "Beirut",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-7600610",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/St_georges_orthodox_cathedral_beirut.jpg/500px-St_georges_orthodox_cathedral_beirut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_georges_orthodox_cathedral_beirut.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Vladanr",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "St. George's Greek-Orthodox Cathedral in Downtown Beirut. In the background spires of Mohammad Al-Amin Mosque can be seen.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The latest conflict began on March 2 when Hezbollah fired missiles across the border following the start of a war involving Israel, the U.S., and Iran.",
+        "keyPlayers": [
+          {
+            "name": "Jonathan Peled",
+            "role": "Israeli Ambassador in Geneva"
+          }
+        ],
+        "whatNext": "International prosecutors may consider the findings in current or future investigations.",
+        "timeline": [
+          {
+            "date": "December 1, 2026",
+            "label": "The U.N. human rights office publishes its report on the war in Lebanon."
+          }
+        ],
+        "simpler": "The United Nations published a report stating that Israel likely committed war crimes in Lebanon, while also noting that Hezbollah carried out attacks on civilians that could also be considered war crimes."
+      }
+    },
+    {
       "id": "ev-dbd2c244b1b4",
       "headline": "Former Philippine President Rodrigo Duterte pleads not guilty at ICC trial",
       "summary": "Former Philippine President Rodrigo Duterte went on trial at the International Criminal Court in The Hague, pleading not guilty to charges of crimes against humanity. The charges cover thousands of extra-judicial killings and murders allegedly committed during his war on drugs between November 2011 and March 2019.",
@@ -988,6 +1462,118 @@
           }
         ],
         "simpler": "The former leader of the Philippines is on trial in the Netherlands for killings that happened during his campaign against drugs."
+      }
+    },
+    {
+      "id": "ev-9c27ed70ff11",
+      "headline": "Lok Sabha debates Delimitation Bills amidst opposition friction",
+      "summary": "The Lok Sabha engaged in a crucial debate and vote on delimitation bills, drawing sharp barbs between government and opposition figures. Home Minister Amit Shah criticized opposition leaders during the session.",
+      "whyItMatters": "The legislative process over delimitation shapes parliamentary representation and triggers intense political rivalry in India.",
+      "topic": "politics",
+      "time": "2026-12-01T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "calcuttanews.net",
+          "title": "\"Rahul ji, you're not coming in 2029 or 2034\": Amit Shah takes swipe at Congress in Lok Sabha",
+          "url": "https://calcuttanews.net/news/279476729/rahul-ji-youre-not-coming-in-2029-or-2034-amit-shah-takes-swipe-at-congress-in-lok-sabha",
+          "publishedAt": "2026-12-01T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "organiser.org",
+          "title": "Women Reservation Bill: Amit Shah takes a jibe at Rahul Gandhi",
+          "url": "https://organiser.org/2026/12/01/430060/bharat/you-wont-come-to-power-in-2029-or-2034-amit-shah-takes-a-swipe-at-rahul-gandhi-over-women-reservation-bill-timeline",
+          "publishedAt": "2026-12-01T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aninews.in",
+          "title": "Day 2 of delimitation debate in house, Gandhis to lead opposition offensive",
+          "url": "https://aninews.in/news/national/politics/day-2-of-delimitation-debate-in-house-gandhis-to-lead-opposition-offensive20261201111146",
+          "publishedAt": "2026-12-01T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newstodaynet.com",
+          "title": "Lok Sabha braces for crucial vote on Delimitation Bills at 4 pm",
+          "url": "https://newstodaynet.com/2026/12/01/lok-sabha-braces-for-crucial-vote-on-delimitation-bills-at-4-pm",
+          "publishedAt": "2026-12-01T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "\"PM-HM Jodi has assaulted constitution\": Congress's Jairam Ramesh slams Centre after Delimitation Bill passes in Lok Sabha",
+          "url": "https://news.webindia123.com/news/Articles/India/20261201/4527040.html",
+          "publishedAt": "2026-12-01T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 68,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The debate follows ongoing opposition pushback and strategic disputes regarding proposed legislative changes in Parliament.",
+        "keyPlayers": [
+          {
+            "name": "Amit Shah",
+            "role": "Union Home Minister of India"
+          }
+        ],
+        "whatNext": "The Lok Sabha proceeds with votes on the key legislation following the debate.",
+        "timeline": [
+          {
+            "date": "1 December 2026",
+            "label": "Delimitation debate and voting held in the Lok Sabha"
+          }
+        ],
+        "simpler": "India's parliament debated and voted on major delimitation bills, with leaders from opposing political parties exchanging sharp criticisms."
       }
     },
     {
@@ -1243,6 +1829,162 @@
       }
     },
     {
+      "id": "ev-4cc0af4c2b88",
+      "headline": "UK ambassador's Kyiv residence hit by shrapnel",
+      "summary": "The British ambassador's residence in Kyiv was damaged by shrapnel during a morning Russian drone attack on Ukraine. UK Prime Minister Andy Burnham confirmed that all staff are safe and accounted for, while the UK government summoned the Russian charge d'affaires in response.",
+      "whyItMatters": "The incident highlights the ongoing risks faced by diplomatic staff during Russia's continued aerial bombardment of Ukrainian cities.",
+      "topic": "conflict",
+      "time": "2026-12-01T16:45:53.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Politico Europe",
+          "title": "UK residence in Kyiv struck by shrapnel from Russian attack",
+          "url": "https://politico.eu/article/uk-residence-kyiv-struck-by-russian-attack",
+          "publishedAt": "2026-12-01T13:33:32.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says",
+          "url": "https://theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+          "publishedAt": "2026-12-01T16:45:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bracknellnews.co.uk",
+          "title": "UK ambassador's residence hit by shrapnel from Russian attack in Ukraine",
+          "url": "https://bracknellnews.co.uk/news/national/26778372.uk-ambassadors-residence-hit-shrapnel-russian-attack-ukraine---pm",
+          "publishedAt": "2026-12-01T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bbc.com",
+          "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+          "url": "https://bbc.com/news/articles/c9vg28l85ev1o",
+          "publishedAt": "2026-12-01T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "huntspost.co.uk",
+          "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
+          "url": "https://huntspost.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
+          "publishedAt": "2026-12-01T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.1,
+      "countries": [
+        "GB",
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-59256129",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/80-391-5003_Kyiv_Volodymyrska_Hirka_RB.jpg/500px-80-391-5003_Kyiv_Volodymyrska_Hirka_RB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:80-391-5003_Kyiv_Volodymyrska_Hirka_RB.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Rbrechko",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Saint Volodymyr Hill , Kyiv, Ukraine",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Russia has maintained a prolonged campaign of missile and drone attacks targeting various Ukrainian cities and infrastructure.",
+        "keyPlayers": [
+          {
+            "name": "Andy Burnham",
+            "role": "UK Prime Minister"
+          },
+          {
+            "name": "Ed Miliband",
+            "role": "UK Foreign Secretary"
+          }
+        ],
+        "whatNext": "The UK Government is summoning the top Russian diplomat over the incident.",
+        "timeline": [
+          {
+            "date": "December 1, 2026",
+            "label": "Shrapnel from a Russian attack hits the British ambassador's residence in Kyiv."
+          }
+        ],
+        "simpler": "The home of the British ambassador in Kyiv was struck by flying metal fragments from a Russian attack, causing minor damage while leaving all staff safe."
+      }
+    },
+    {
       "id": "ev-b0c4fd98647c",
       "headline": "Magnitude 7.4 earthquake strikes Alaska, tsunami warning lifted",
       "summary": "A 7.4 magnitude earthquake struck near Alaska's Aleutian Islands in the Bering Sea at a shallow depth of six miles. The tremor triggered a tsunami warning for the Aleutian and Pribilof islands, which was subsequently downgraded to an advisory and then canceled entirely after no tsunami was observed. Officials confirmed there was no tsunami threat to the rest of Alaska, Washington state, or British Columbia.",
@@ -1390,6 +2132,169 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-5ca21b95b2ba",
+      "headline": "Estonia closes Russian border amid sabotage fears",
+      "summary": "Estonia has closed its border crossings with Russia after its domestic intelligence service blamed Moscow for recent sabotage and arson plots targeting the Baltic nation's defense sector. Estonian military personnel subsequently blocked border roads with concrete anti-tank barriers and razor wire.",
+      "whyItMatters": "The closure reflects heightened security concerns across European nations as intelligence agencies warn of covert Russian targeting of companies supporting Ukraine.",
+      "topic": "politics",
+      "time": "2026-12-01T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tallinn",
+          "at": [
+            24.7281,
+            59.4339
+          ],
+          "country": "EE"
+        },
+        {
+          "name": "Ivangorod",
+          "at": [
+            54.85,
+            54.4167
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Zelensky talks ‘concrete’ security guarantees with top NATO commander",
+          "url": "https://hurriyetdailynews.com/zelensky-talks-concrete-security-guarantees-with-top-nato-commander-230030",
+          "publishedAt": "2026-12-01T10:01:34.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "whtimes.co.uk",
+          "title": "Estonia closes border with Russia as officials blame Moscow for sabotage plots",
+          "url": "https://whtimes.co.uk/news/national/26776539.estonia-closes-border-russia-officials-blame-moscow-sabotage-plots",
+          "publishedAt": "2026-12-01T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Estonia closes its border with Russia over alleged sabotage",
+          "url": "https://france24.com/en/video/20261201-estonia-closes-its-border-with-russia-over-alleged-sabotage",
+          "publishedAt": "2026-12-01T13:58:14.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cecildaily.com",
+          "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+          "url": "https://cecildaily.com/ap/world/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/article_3a7b6699-f6ea-577c-991c-6a1102d742bd.html",
+          "publishedAt": "2026-12-01T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsbradio.com",
+          "title": "Estonia closes border with Russia as fears of sabotage grow",
+          "url": "https://wsbradio.com/news/world/estonia-closes-its/Z3F2J3PZ4UZX3OQK7FKYADDITA",
+          "publishedAt": "2026-12-01T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 60.6,
+      "countries": [
+        "EE",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 24.7281,
+          "lat": 59.4339,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "EE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              24.7281,
+              59.4339
+            ],
+            "label": "Tallinn",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              54.85,
+              54.4167
+            ],
+            "label": "Ivangorod",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-21529421",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Catedral_de_Alejandro_Nevsky%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_20.JPG/500px-Catedral_de_Alejandro_Nevsky%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_Alejandro_Nevsky,_Tallin,_Estonia,_2012-08-05,_DD_20.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Diego Delso",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Alexander Nevsky Cathedral, Tallinn, Estonia",
+          "illustrative": true
+        },
+        {
+          "id": "commons-21529439",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Catedral_de_Alejandro_Nevsky%2C_Tallin%2C_Estonia%2C_2012-08-11%2C_DD_46.JPG/500px-Catedral_de_Alejandro_Nevsky%2C_Tallin%2C_Estonia%2C_2012-08-11%2C_DD_46.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_Alejandro_Nevsky,_Tallin,_Estonia,_2012-08-11,_DD_46.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Diego Delso",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Alexander Nevsky Cathedral, Tallinn, Estonia",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Estonia's internal security service linked Russian intelligence to an arson attack in Tallinn in August and an attempted attack in November on defense companies producing military vehicles and drones for Ukraine.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "August 2026",
+            "label": "Arson attack on a defense company in Tallinn."
+          },
+          {
+            "date": "November 2026",
+            "label": "Attempted attack on another Estonian defense company."
+          },
+          {
+            "date": "November 30, 2026",
+            "label": "Border crossings at Narva close."
+          }
+        ],
+        "simpler": "Estonia shut down its border with Russia and blocked roads with concrete barriers following suspected Russian sabotage attempts against local defense companies."
+      }
     },
     {
       "id": "ev-80079e54fdcd",
@@ -1578,6 +2483,184 @@
       }
     },
     {
+      "id": "ev-bc1e181dabda",
+      "headline": "Ford to end car production in Cologne by 2028",
+      "summary": "Ford Motor Company plans to stop manufacturing cars at its historic Cologne factory in Germany by mid-2028. The decision puts 2,300 jobs at risk and comes as European automakers face intense pressure from lower-cost Chinese electric vehicle brands.",
+      "whyItMatters": "The closure ends a century of car production by Ford in Germany and marks another major blow to the country's struggling auto sector.",
+      "topic": "business",
+      "time": "2026-12-01T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Cologne",
+          "at": [
+            6.948,
+            50.932
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Ford to end car production in Germany after more than 100 years",
+          "url": "https://bbc.co.uk/news/articles/crly5z4ppvjko",
+          "publishedAt": "2026-12-01T13:54:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Germany: Ford to end Cologne vehicle production",
+          "url": "https://dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-01T11:46:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ford to end car production in Germany after nearly a century",
+          "url": "https://theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+          "publishedAt": "2026-12-01T12:52:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cnbc.com",
+          "title": "Ford stops car production in Germany after nearly a century",
+          "url": "https://cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html",
+          "publishedAt": "2026-12-01T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dw.com",
+          "title": "Germany: Ford to reportedly end Cologne vehicle production",
+          "url": "https://dw.com/en/germany-ford-to-reportedly-end-cologne-vehicle-production/a-80104444",
+          "publishedAt": "2026-12-01T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.7,
+      "countries": [
+        "DE",
+        "CN",
+        "GB",
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 6.948,
+          "lat": 50.932,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              6.948,
+              50.932
+            ],
+            "label": "Cologne",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28110738",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/500px-K%C3%B6lner_Dom_nachts_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Thomas Wolf , www.foto-tw.de",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0 de",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+          },
+          "alt": "Cathedral in Cologne , Germany .",
+          "illustrative": true
+        },
+        {
+          "id": "commons-39971739",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cologne_Main_Station_May_2015.JPG/500px-Cologne_Main_Station_May_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cologne_Main_Station_May_2015.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Cologne Hauptbahnhof as seen from the central platform of the main hall",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The Cologne factory opened in the 1930s under founder Henry Ford and produced classic models like the Fiesta before being converted to build electric vehicles. Ford previously closed its other German plant in Saarlouis last year.",
+        "keyPlayers": [
+          {
+            "name": "Jim Baumbick",
+            "role": "President of Ford Europe"
+          },
+          {
+            "name": "Knut Giesler",
+            "role": "IG Metall union representative"
+          }
+        ],
+        "whatNext": "Ford will explore options to repurpose the assembly plant alongside the city of Cologne and the state of North Rhine-Westphalia.",
+        "timeline": [
+          {
+            "date": "1930",
+            "label": "First foundation stone laid by Henry Ford"
+          },
+          {
+            "date": "2023",
+            "label": "Production of the Ford Fiesta ended"
+          },
+          {
+            "date": "mid-2028",
+            "label": "Vehicle production scheduled to stop"
+          }
+        ],
+        "simpler": "Ford is closing its big car factory in Cologne, Germany, by 2028 because it costs too much to run and faces tough competition from cheaper electric cars made in China. The shutdown will affect 2,300 workers."
+      }
+    },
+    {
       "id": "ev-3fc45549f036",
       "headline": "DWP deploys extra staff as online benefits systems stay offline after cyber attack",
       "summary": "Millions of people have lost access to online benefits and pensions services for a fourth day following a deliberate cyber attack on the Department for Work and Pensions. In response, the government has deployed 600 extra staff to handle phone lines and warned welfare claimants to watch out for fraudsters taking advantage of the situation.",
@@ -1689,6 +2772,147 @@
           }
         ],
         "simpler": "A cyber attack has knocked parts of the UK government's online benefits and pensions system offline for several days. Although regular payments are supposed to continue, people cannot make new claims online, and the government has added 600 extra staff to help answer phone calls."
+      }
+    },
+    {
+      "id": "ev-f71f74e0a858",
+      "headline": "Canada detects AI-assisted cyberattack on government networks",
+      "summary": "The Canadian government announced it detected unauthorized activity linked to artificial intelligence tools within its networks. Officials temporarily shut down a foreign ministry system used for export permits as a precaution while installing security patches.",
+      "whyItMatters": "The incident highlights growing concerns over sophisticated cyber threats utilizing artificial intelligence against public infrastructure.",
+      "topic": "technology",
+      "time": "2026-12-01T13:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Ottawa",
+          "at": [
+            -75.7,
+            45.4167
+          ],
+          "country": "CA"
+        },
+        {
+          "name": "Toronto",
+          "at": [
+            -79.4167,
+            43.6667
+          ],
+          "country": "CA"
+        },
+        {
+          "name": "Canada",
+          "at": [
+            -101.911,
+            60.324
+          ],
+          "country": "CA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "publishedAt": "2026-12-01T06:21:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "Canada Detects AI-Enabled Cyberattack on Government Networks",
+          "url": "https://deccanchronicle.com/world/canada-detects-ai-enabled-cyberattack-on-government-networks-2009611",
+          "publishedAt": "2026-12-01T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wcbe.org",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://wcbe.org/npr-news/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack",
+          "publishedAt": "2026-12-01T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "idahopress.com",
+          "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+          "url": "https://idahopress.com/news/world/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/article_1d05f2ca-b732-56bb-93c0-e1c9bcf70b8f.html",
+          "publishedAt": "2026-12-01T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "iheart.com",
+          "title": "Canada Faces Cyber Attack Using AI Tools",
+          "url": "https://jetradio1400.iheart.com/content/2026-12-01-canada-faces-cyber-attack-using-ai-tools",
+          "publishedAt": "2026-12-01T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 56.7,
+      "countries": [
+        "CA",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -75.7,
+          "lat": 45.4167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CA",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -75.7,
+              45.4167
+            ],
+            "label": "Ottawa",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -79.4167,
+              43.6667
+            ],
+            "label": "Toronto",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Office of the Chief Information Officer detected unauthorized network activity over the preceding several weeks, including a November 25 breach in the foreign ministry's export permit system.",
+        "keyPlayers": [
+          {
+            "name": "Anita Anand",
+            "role": "Foreign Affairs Minister of Canada"
+          }
+        ],
+        "whatNext": "The government is investigating the breach, contacting affected users, and notifying organizations if personal information was compromised.",
+        "timeline": [
+          {
+            "date": "25 November 2026",
+            "label": "Export permit system breach discovered"
+          },
+          {
+            "date": "30 November 2026",
+            "label": "Government publicly announces the suspected AI-assisted cyberattack"
+          }
+        ],
+        "simpler": "Canada's government found that hackers used artificial intelligence tools to break into some of its computer systems. Officials temporarily shut down certain online services to install security fixes."
       }
     },
     {
@@ -1811,6 +3035,116 @@
           }
         ],
         "simpler": "The Russian leader approved the country's spending and income plans for the next three years."
+      }
+    },
+    {
+      "id": "ev-525ff641ee1d",
+      "headline": "Former NFL star Haloti Ngata dies at 42",
+      "summary": "Haloti Ngata, a former defensive tackle who won a Super Bowl title with the Baltimore Ravens and earned two All-Pro selections, has died at the age of 42. The Ravens announced his sudden passing without revealing a cause of death.",
+      "whyItMatters": "Ngata was a prominent figure in American football, remembered as a dominant player for Baltimore and later honored in the team's Ring of Honor and the College Football Hall of Fame.",
+      "topic": "sports",
+      "time": "2026-12-01T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "ktre.com",
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for Ravens, dies at 42",
+          "url": "https://ktre.com/2026/12/01/haloti-ngata-all-pro-defensive-tackle-who-helped-baltimore-ravens-win-super-bowl-dies-42",
+          "publishedAt": "2026-12-01T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Former Super Bowl champion Haloti Ngata dies at 42",
+          "url": "https://aa.com.tr/en/sports/former-super-bowl-champion-haloti-ngata-dies-at-42/4144290",
+          "publishedAt": "2026-12-01T14:54:22.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tspr.org",
+          "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+          "url": "https://tspr.org/npr-news/2026-12-01/haloti-ngata-super-bowl-champion-for-the-ravens-dies-at-42",
+          "publishedAt": "2026-12-01T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ktvo.com",
+          "title": "Haloti Ngata, All-Pro defensive tackle and Super Bowl champion for the Ravens, dies at 42",
+          "url": "https://ktvo.com/news/nation-world/haloti-ngata-all-pro-defensive-tackle-and-super-bowl-champion-for-the-ravens-dies-at/article_bf36b606-71cc-5510-9805-63b498e93cae.html",
+          "publishedAt": "2026-12-01T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "macombdaily.com",
+          "title": "Former Lions DT Haloti Ngata, All-Pro and Super Bowl champion for the Ravens, dies at 42",
+          "url": "https://macombdaily.com/2026/12/01/haloti-ngata-all-pro-defensive-tackle-and-super-bowl-champion-for-the-ravens-dies-at-42",
+          "publishedAt": "2026-12-01T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.7,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Born to Tongan immigrants, Ngata played college football at Oregon before being selected by the Ravens in the first round of the 2006 NFL draft.",
+        "keyPlayers": [
+          {
+            "name": "Haloti Ngata",
+            "role": "Former NFL Defensive Tackle"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "January 21, 1984",
+            "label": "Haloti Ngata is born."
+          },
+          {
+            "date": "2006",
+            "label": "Drafted in the first round by the Baltimore Ravens."
+          },
+          {
+            "date": "2012",
+            "label": "Wins Super Bowl title with the Ravens."
+          },
+          {
+            "date": "2021",
+            "label": "Inducted into the Ravens' Ring of Honor."
+          },
+          {
+            "date": "2025",
+            "label": "Inducted into the College Football Hall of Fame."
+          }
+        ],
+        "simpler": "Haloti Ngata, a famous American football player who won a Super Bowl with the Baltimore Ravens, has died at 42."
       }
     },
     {
@@ -2256,6 +3590,171 @@
       }
     },
     {
+      "id": "ev-eb89d3983cf3",
+      "headline": "Ford ends vehicle production in Germany by 2028",
+      "summary": "Car maker Ford will stop building vehicles in Germany by mid-2028 due to ongoing financial losses and weak demand. The decision affects about 2,300 jobs at the plant, though administration, parts production, and development will stay open.",
+      "whyItMatters": "Thousands of workers face job losses, and a nearly 100-year tradition of car manufacturing at the site comes to an end.",
+      "topic": "business",
+      "time": "2026-12-01T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Niehl",
+          "at": [
+            6.96667,
+            51
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Saarland",
+          "at": [
+            6.96083,
+            49.4047
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
+          "url": "https://tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+          "publishedAt": "2026-12-01T11:35:39.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "saarbruecker-zeitung.de",
+          "title": "Ford stellt Autoproduktion in Deutschland ein",
+          "url": "https://saarbruecker-zeitung.de/nachrichten/politik/topthemen/ford-stellt-autoproduktion-in-deutschland-ein_aid-159295577",
+          "publishedAt": "2026-12-01T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "nwzonline.de",
+          "title": "Ford stellt Autoproduktion in Deutschland 2028 ein",
+          "url": "https://nwzonline.de/wirtschaft/ford-stellt-autoproduktion-in-deutschland-2028-ein-H2ZXWCD7XVDITJMJOWDFQMSAPE.html",
+          "publishedAt": "2026-12-01T12:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "infranken.de",
+          "title": "Medien: Ford stellt Autoproduktion in Deutschland ein",
+          "url": "https://infranken.de/deutschland/medien-ford-stellt-autoproduktion-in-deutschland-ein-art-6415292",
+          "publishedAt": "2026-12-01T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "epochtimes.de",
+          "title": "Bericht: Ford stellt Autoproduktion in Deutschland ein",
+          "url": "https://epochtimes.de/wirtschaft/bericht-ford-stellt-autoproduktion-in-deutschland-ein-a5678231.html",
+          "publishedAt": "2026-12-01T10:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.4,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 6.96667,
+          "lat": 51,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              6.96667,
+              51
+            ],
+            "label": "Niehl",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              6.96083,
+              49.4047
+            ],
+            "label": "Saarland",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28110738",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/500px-K%C3%B6lner_Dom_nachts_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Thomas Wolf , www.foto-tw.de",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0 de",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+          },
+          "alt": "Cathedral in Cologne , Germany .",
+          "illustrative": true
+        },
+        {
+          "id": "commons-39971739",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cologne_Main_Station_May_2015.JPG/500px-Cologne_Main_Station_May_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cologne_Main_Station_May_2015.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Cologne Hauptbahnhof as seen from the central platform of the main hall",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The factory in Niehl opened in 1931 and was recently converted for electric vehicle production, but demand fell short of original plans.",
+        "keyPlayers": [
+          {
+            "name": "Ford Motor Company",
+            "role": "Autom vehicle manufacturer"
+          }
+        ],
+        "whatNext": "The company plans to offer severance packages to affected workers together with employee representatives based on a social plan.",
+        "timeline": [
+          {
+            "date": "1931",
+            "label": "Opening of the factory"
+          },
+          {
+            "date": "2028",
+            "label": "Scheduled end of vehicle production"
+          }
+        ],
+        "simpler": "Ford is stopping car production at its factory by mid-2028 because of money losses and low sales, which will cut about 2,300 jobs."
+      }
+    },
+    {
       "id": "ev-06921124263d",
       "headline": "Ulf Kristersson re-elected as Swedish prime minister",
       "summary": "Ulf Kristersson was re-elected as Sweden's prime minister after the Centre Party switched sides to support a new right-leaning minority government. The vote follows months of political deadlock after September's general election.",
@@ -2503,120 +4002,6 @@
         "timeline": [],
         "simpler": "Milan won a football match against Cagliari 1-0 after taking advantage of a mistake by the opposing goalkeeper."
       }
-    },
-    {
-      "id": "ev-1bb82d76a740",
-      "headline": "Browns QB Deshaun Watson out for season with leg injuries",
-      "summary": "Cleveland Browns quarterback Deshaun Watson will miss the remainder of the season after sustaining a fractured left leg and knee ligament damage during a game against the Las Vegas Raiders. Watson was injured in the fourth quarter and admitted to University Hospitals, where he is scheduled to undergo multiple surgeries. Shedeur Sanders has been named the starting quarterback for the upcoming games.",
-      "whyItMatters": "The loss of their starting quarterback is a major blow to the Browns as they navigate the remainder of the NFL season and playoff positioning.",
-      "topic": "sports",
-      "time": "2026-12-01T01:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Cincinnati",
-          "at": [
-            -84.4569,
-            39.162
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Las Vegas",
-          "at": [
-            -115.137,
-            36.175
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "iheart.com",
-          "title": "Browns QB Faces Multiple Surgeries",
-          "url": "https://wsfcam.iheart.com/content/2026-11-30-browns-qb-faces-multiple-surgeries",
-          "publishedAt": "2026-12-01T00:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ktop1490.com",
-          "title": "Browns QB Deshaun Watson likely out for season",
-          "url": "https://ktop1490.com/2026/11/30/browns-qb-deshaun-watson-likely-out-for-season",
-          "publishedAt": "2026-11-30T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "hiphopnc.com",
-          "title": "Browns QB Deshaun Watson Hospitalized After Leg Injury",
-          "url": "https://hiphopnc.com/8828775/browns-qb-deshaun-watson-hospitalized-after-leg-injury",
-          "publishedAt": "2026-11-30T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "Browns QB Deshaun Watson (knee) out for season",
-          "url": "https://bignewsnetwork.com/news/279475572/browns-qb-deshaun-watson-knee-out-for-season",
-          "publishedAt": "2026-11-30T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "tsn.ca",
-          "title": "Deshaun Watson suffers 'significant' leg injury in closing minutes of Cleveland Browns' loss",
-          "url": "https://tsn.ca/nfl/article/watson-suffers-significant-leg-injury-in-closing-minutes-of-browns-loss-n1-50641755",
-          "publishedAt": "2026-11-30T08:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 46.1,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -84.4569,
-          "lat": 39.162,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -84.4569,
-              39.162
-            ],
-            "label": "Cincinnati",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -115.137,
-              36.175
-            ],
-            "label": "Las Vegas",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-1a8962526015",
@@ -7772,84 +9157,6 @@
       }
     },
     {
-      "id": "ev-21cd65f8b013",
-      "headline": "Petition against extending BBC TV licence to streaming hits milestone",
-      "summary": "A UK petition calling for the BBC TV licence not to be extended to streaming services has surpassed 470,000 to 500,000 signatures. Reports suggest services like Netflix, Amazon Prime Video, and Disney+ could face an annual £180 fee under upcoming proposals for the BBC's charter renewal. The government is expected to publish a white paper on the broadcaster's future funding model ahead of the royal charter's expiration in December 2027.",
-      "whyItMatters": "If approved, subscribers to popular streaming platforms could be required to pay the £180 annual licence fee regardless of whether they watch BBC content, marking a major overhaul of the broadcaster's funding model.",
-      "topic": "politics",
-      "time": "2026-11-30T19:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "United Kingdom",
-          "at": [
-            -2.116,
-            54.403
-          ],
-          "country": "GB"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "harwichandmanningtreestandard.co.uk",
-          "title": "Petition to stop BBC TV license for streaming reaches 470k",
-          "url": "https://harwichandmanningtreestandard.co.uk/news/national/uk-today/26772961.petition-stop-bbc-tv-license-streaming-reaches-470k",
-          "publishedAt": "2026-11-30T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "birminghammail.co.uk",
-          "title": "7 streaming services which could face £180 BBC licence fee as petition hits 500,000",
-          "url": "https://birminghammail.co.uk/news/showbiz-tv/7-streaming-services-could-face-34986982",
-          "publishedAt": "2026-11-30T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aol.co.uk",
-          "title": "Petition calling for huge BBC TV licence fee change hits major milestone",
-          "url": "https://aol.co.uk/articles/petition-calling-huge-bbc-tv-132400000.html",
-          "publishedAt": "2026-11-30T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailystar.co.uk",
-          "title": "Andy Burnham's government under pressure as 550,000 Brits sign anti-licence fee petition",
-          "url": "https://dailystar.co.uk/news/latest-news/andy-burnhams-government-under-pressure-37928590",
-          "publishedAt": "2026-11-30T12:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "advanced-television.com",
-          "title": "Netflix users to pay BBC licence fee?",
-          "url": "https://advanced-television.com/2026/11/30/netflix-users-to-pay-bbc-licence-fee",
-          "publishedAt": "2026-11-30T15:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 35.6,
-      "countries": [
-        "GB"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -2.116,
-          "lat": 54.403,
-          "zoom": 5
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-17d48a102b5e",
       "headline": "Former Moldovan Prime Minister Iurie Leancă sentenced to prison",
       "summary": "The Chisinau Court sentenced former Prime Minister Iurie Leancă to six years in a semi-closed prison over the concession of Chisinau International Airport. Former Economy Minister Valeriu Lazăr received a five-year suspended sentence in the same case.",
@@ -8245,137 +9552,6 @@
         ],
         "simpler": "Mercedes driver George Russell won the pole position for the Qatar Grand Prix, while teammate Kimi Antonelli qualified second. At the same time, reports say Lewis Hamilton will earn less money next year because he did not win a championship with Ferrari."
       }
-    },
-    {
-      "id": "ev-db04ac3b1714",
-      "headline": "Gold and silver prices rise in India following recent drops",
-      "summary": "Gold and silver prices have increased in India after a period of sharp drops, as investors returned to buy following recent lows. Prices rose in early trading alongside global market movements and expectations regarding United States monetary policy.",
-      "whyItMatters": "Consumers and investors looking to buy precious metals face higher retail and futures rates across major Indian cities.",
-      "topic": "business",
-      "time": "2026-11-30T13:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Chennai",
-          "at": [
-            80.2833,
-            13.0833
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "pudhari.news",
-          "title": "Gold Silver Price Today 30 November 2026 City-Wise Rates|Gold-Silver Price Today: सोन्याच्या दरात पुन्हा तेजी! चांदीही महागली; खरेदी करण्यापूर्वी आजचे भाव पाहा",
-          "url": "https://pudhari.news/features/arthabhan/gold-silver-price-today-gold-and-silver-prices-rise-after-recent-fall-check-city-wise-rates-rs98",
-          "publishedAt": "2026-11-30T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "livemint.com",
-          "title": "Gold, silver prices today, 30 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-          "url": "https://livemint.com/money/personal-finance/gold-silver-prices-today-30-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796008186940.html",
-          "publishedAt": "2026-11-30T04:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Gold price prediction today: What's the gold outlook for November 30, 2026 week?",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-november-30-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136282931.cms",
-          "publishedAt": "2026-11-30T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "thehindubusinessline.com",
-          "title": "Gold Rate Today November 30: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-          "url": "https://thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-november-30-2026/article71760273.ece",
-          "publishedAt": "2026-11-30T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "samacharjagat.com",
-          "title": "Gold-Silver Prices: आज भी गिरी है सोने-चांदी की कीमतें, ये है ताजा भाव",
-          "url": "https://samacharjagat.com/gold-silver-prices-aaja-bha-gara-ha-sana-catha-kamata-ya-ha-taja-bhava-1796028143",
-          "publishedAt": "2026-11-30T10:15:00Z",
-          "language": "hi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 34.6,
-      "countries": [
-        "IN",
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2167,
-          "lat": 28.6667,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "US",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "secondary"
-          },
-          {
-            "type": "marker",
-            "id": "place-2",
-            "at": [
-              80.2833,
-              13.0833
-            ],
-            "label": "Chennai",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-6140cbb77eac",
@@ -11777,77 +12953,6 @@
             ],
             "label": "Brussels",
             "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-19de9a1863ff",
-      "headline": "Leaks point to Honor X90 Pro Max featuring massive 13,500 mAh battery",
-      "summary": "Industry leaks indicate that Honor is preparing to launch the X90 Pro Max smartphone in China in December. Reports suggest the device will feature a large 6.96-inch screen and a massive battery capacity estimated at around 13,500 mAh.",
-      "whyItMatters": "The rumored specifications point to a continuing trend toward exceptionally large batteries and screens in mobile devices.",
-      "topic": "technology",
-      "time": "2026-12-01T01:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "China",
-          "at": [
-            106.337,
-            32.498
-          ],
-          "country": "CN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "techenet.com",
-          "title": "Honor X90 Pro Max pode disparar para os 13 500 mAh",
-          "url": "https://techenet.com/2026/11/honor-x90-pro-max-bateria-13500-mah-ecra",
-          "publishedAt": "2026-11-30T11:15:00Z",
-          "language": "pt"
-        },
-        {
-          "outlet": "techblog.gr",
-          "title": "Honor X90 Pro Max: Διαρροή για μπαταρία 13.500 mAh και 90 W",
-          "url": "https://techblog.gr/mobile/honor-x90-pro-max-diarroi-gia-bataria-13-500-mah-kai-90-w",
-          "publishedAt": "2026-11-30T19:15:00Z",
-          "language": "el"
-        },
-        {
-          "outlet": "donanimhaber.com",
-          "title": "Honor X90 Pro Max ortaya çıktı: 13.500 mAh batarya ile gelecek",
-          "url": "https://donanimhaber.com/honor-x90-pro-max-ortaya-cikti-13-500-mah-batarya-ile-gelecek--213578",
-          "publishedAt": "2026-11-30T21:15:00Z",
-          "language": "tr"
-        },
-        {
-          "outlet": "vietgiaitri.com",
-          "title": "HONOR X90 Pro Max rò rỉ: pin 13.500 mAh, màn hình 6,96 inch, sạc 90W, dự kiến ra mắt tháng 12",
-          "url": "https://vietgiaitri.com/honor-x90-pro-max-ro-ri-pin-13500-mah-man-hinh-696-inch-sac-90w-du-kien-ra-mat-thang-12-20261201i7825256",
-          "publishedAt": "2026-12-01T01:15:00Z",
-          "language": "vi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 30.1,
-      "countries": [
-        "CN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 106.337,
-          "lat": 32.498,
-          "zoom": 2.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "CN",
-            "tone": "focus"
           }
         ]
       },
