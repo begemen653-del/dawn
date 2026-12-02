@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "scope": "CZ",
   "title": "Czech Republic",
   "eventIds": [
-    "ev-1349c2d16c15",
-    "ev-f8c5600deebf",
-    "ev-afacc4533313",
-    "ev-4627989da086"
+    "ev-d0a27318f4fb",
+    "ev-e1c777ba03da",
+    "ev-eadb5534496f",
+    "ev-a25495912dc6"
   ]
 }

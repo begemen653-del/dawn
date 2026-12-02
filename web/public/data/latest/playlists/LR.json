@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "scope": "LR",
   "title": "Liberia",
-  "eventIds": [
-    "ev-1ceb244c738d"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Liberia in the last 24 hours."
 }

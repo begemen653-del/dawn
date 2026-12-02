@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "scope": "US",
   "title": "United States",
   "eventIds": [
-    "ev-e6895d17920e",
-    "ev-f97abc97bd21",
-    "ev-525ff641ee1d",
-    "ev-bf44cdaf2e0b",
-    "ev-34f6263cd01a",
-    "ev-98c919ecc823",
-    "ev-b0c4fd98647c",
-    "ev-fda3e1de382b"
+    "ev-2398c7f5ddc6",
+    "ev-b3f713528ea1",
+    "ev-48aabdac868e",
+    "ev-9410a0b2117e",
+    "ev-903bb14166ff",
+    "ev-64a8464d6ed9",
+    "ev-9a6732bf7e28",
+    "ev-1138b789ac2f"
   ]
 }

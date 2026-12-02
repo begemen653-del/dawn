@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "scope": "BA",
   "title": "Bosnia and Herzegovina",
   "eventIds": [
-    "ev-88607bedf7a1",
-    "ev-812930f5a907"
+    "ev-7f9bdf2ca506",
+    "ev-5f83ae292694",
+    "ev-e1bf5d958ebd",
+    "ev-9bf903613647"
   ]
 }

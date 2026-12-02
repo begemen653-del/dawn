@@ -1,12 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "scope": "BB",
   "title": "Barbados",
   "eventIds": [
-    "ev-fda3e1de382b",
-    "ev-c82b7e6c6653",
-    "ev-c676eeb1347a",
-    "ev-25909c1b9309"
+    "ev-fd758345bb6b"
   ]
 }

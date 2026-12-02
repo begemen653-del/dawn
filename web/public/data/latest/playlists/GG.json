@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "scope": "GG",
   "title": "Guernsey",
-  "eventIds": [
-    "ev-d3a374d3c33f"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Guernsey in the last 24 hours."
 }
