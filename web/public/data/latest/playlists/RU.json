@@ -4,11 +4,13 @@
   "scope": "RU",
   "title": "Russia",
   "eventIds": [
+    "ev-d1f56489f904",
+    "ev-effb76f52005",
+    "ev-7b6e63f2a86f",
     "ev-3bb124a8f5e6",
     "ev-3497b7180142",
     "ev-236d5c1bbe42",
     "ev-2f2fa43ba92f",
-    "ev-a723f79d3e50",
-    "ev-daa044f80380"
+    "ev-a723f79d3e50"
   ]
 }

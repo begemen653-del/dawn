@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T03:17:48.016Z",
+  "generatedAt": "2026-12-02T17:01:31.072Z",
   "events": [
     {
       "id": "ev-2398c7f5ddc6",
@@ -517,6 +517,192 @@
       }
     },
     {
+      "id": "ev-db9053cfa27d",
+      "headline": "Nvidia chief Jensen Huang grilled by US lawmakers over national security",
+      "summary": "Nvidia CEO Jensen Huang faced a nearly 12-hour closed-door grilling by US lawmakers on Capitol Hill regarding national security and his ties to a former executive at a customer firm. Top Republican lawmakers accused Huang of 'willful blindness,' while President Donald Trump stood by him.",
+      "whyItMatters": "The scrutiny highlights growing tensions between U.S. technology leadership and national security concerns surrounding semiconductor access and foreign intelligence risks.",
+      "topic": "technology",
+      "time": "2026-12-02T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Capitol Hill",
+          "at": [
+            -77.0003,
+            38.889
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+          "url": "https://thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
+          "publishedAt": "2026-12-02T08:02:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "url": "https://bbc.co.uk/news/articles/ckjrej1x8zdno",
+          "publishedAt": "2026-12-02T16:12:07.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+          "url": "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+          "publishedAt": "2026-12-02T04:13:24.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wtvr.com",
+          "title": "Lawmakers accuse Nvidia CEO of 'willful blindness' to national security risks",
+          "url": "https://wtvr.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks",
+          "publishedAt": "2026-12-02T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kenya-today.com",
+          "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China chip concerns",
+          "url": "https://kenya-today.com/report-nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-chip-concerns-36645",
+          "publishedAt": "2026-12-02T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 89.3,
+      "countries": [
+        "US",
+        "CN",
+        "SG"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0003,
+          "lat": 38.889,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "SG",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0003,
+              38.889
+            ],
+            "label": "Capitol Hill",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28253642",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/500px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol at dusk as seen from the eastern side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Jensen Huang faced congressional questioning following revelations of an extramarital affair with Alice Huang, a former executive at Nvidia's Singapore-based customer Megaspeed whom U.S. intelligence suspects of working with Chinese intelligence.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "Nvidia Chief Executive"
+          },
+          {
+            "name": "Brian Mast",
+            "role": "House Foreign Affairs Committee Chairman"
+          },
+          {
+            "name": "John Moolenaar",
+            "role": "House Select Committee on China Chairman"
+          },
+          {
+            "name": "Alice Huang",
+            "role": "Former executive at Megaspeed"
+          }
+        ],
+        "whatNext": "Jensen Huang is scheduled to make another appearance before the Banking Committee on Thursday.",
+        "timeline": [
+          {
+            "date": "Tuesday",
+            "label": "Jensen Huang appears before two congressional committees in a marathon session lasting nearly 12 hours."
+          },
+          {
+            "date": "Wednesday",
+            "label": "Huang appears at an Nvidia conference in Washington and Nvidia shares fall in early trading."
+          }
+        ],
+        "simpler": "Nvidia CEO Jensen Huang was questioned by U.S. politicians for nearly 12 hours about his relationship with a woman suspected of spying for China and whether chips reached the country."
+      }
+    },
+    {
       "id": "ev-48aabdac868e",
       "headline": "Trump Says He and Israel's Eisenkot Agree on Iran; West Bank Churches Attacked",
       "summary": "US President Donald Trump stated he is on the same wavelength regarding Iran with Israeli Prime Minister-designate Gadi Eisenkot following a phone call. Meanwhile, Israeli military and religious authorities reported that settlers set fire to churches and a vehicle in the occupied West Bank villages of Taybeh and Aboud.",
@@ -835,6 +1021,211 @@
       }
     },
     {
+      "id": "ev-d1f56489f904",
+      "headline": "Pentagon confirms China recently tested a space-based weapon",
+      "summary": "The Pentagon stated it is aware that China tested a kinetic weapon system in low-Earth orbit in late October. The test involved a system capable of attacking other satellites, prompting concerns from U.S. officials about the militarization of space.",
+      "whyItMatters": "The event emphasizes that space is treated as a warfighting domain, raising international security concerns as major powers race to develop orbital defense and attack capabilities.",
+      "topic": "conflict",
+      "time": "2026-12-02T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Pentagon says China tested a space weapon",
+          "url": "https://dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-02T12:13:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "China tested a new space-based weapon, Pentagon says",
+          "url": "https://bbc.co.uk/news/articles/cqzjr0mk9g1do",
+          "publishedAt": "2026-12-02T11:10:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "China tested new space weapon in orbit in October: report",
+          "url": "https://thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+          "publishedAt": "2026-12-02T08:05:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "China recently conducted space-based weapons system test, Pentagon says",
+          "url": "https://euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+          "publishedAt": "2026-12-02T10:44:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "union-bulletin.com",
+          "title": "Pentagon says China recently tested a space weapon",
+          "url": "https://union-bulletin.com/news/national/pentagon-says-china-recently-tested-a-space-weapon/article_91d1a0bc-a6e5-5ed1-8f1d-a97170d06c74.html",
+          "publishedAt": "2026-12-02T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dw.com",
+          "title": "Pentágono afirma que China probó un arma espacial",
+          "url": "https://dw.com/es/pent%C3%A1gono-afirma-que-china-prob%C3%B3-un-arma-espacial/a-80115139",
+          "publishedAt": "2026-12-02T11:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "laopinion.com",
+          "title": "El Pentágono afirma que China probó un arma espacial",
+          "url": "https://laopinion.com/2026/12/02/pentagono-afirma-que-china-probo-un-arma-espacial",
+          "publishedAt": "2026-12-02T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "eluniverso.com",
+          "title": "El Pentágono afirma que China realizó una prueba de un arma espacial",
+          "url": "https://eluniverso.com/internacional/estados-unidos/el-pentagono-afirma-que-china-realizo-una-prueba-de-un-arma-espacial-nota",
+          "publishedAt": "2026-12-02T13:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elpais.com.uy",
+          "title": "Pentágono afirma que China probó en el espacio un arma que amenaza la seguridad de nacional de Estados Unidos",
+          "url": "https://elpais.com.uy/mundo/estados-unidos/pentagono-afirma-que-china-probo-en-el-espacio-un-arma-que-amenaza-la-seguridad-de-nacional-de-estados-unidos",
+          "publishedAt": "2026-12-02T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "correiodopovo.com.br",
+          "title": "Pentágono afirma que China testou arma espacial",
+          "url": "https://correiodopovo.com.br/not%C3%ADcias/mundo/pentagono-afirma-que-china-testou-arma-espacial-1.1769634",
+          "publishedAt": "2026-12-02T12:45:00Z",
+          "language": "pt"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 79.6,
+      "countries": [
+        "CN",
+        "US",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The test took place in late October in low-Earth orbit. The 1967 Outer Space Treaty bans weapons of mass destruction in orbit, but the U.S., China, and Russia have continued to explore military capabilities in space.",
+        "keyPlayers": [
+          {
+            "name": "Mao Ning",
+            "role": "Chinese Foreign Affairs Ministry Spokesperson"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President"
+          },
+          {
+            "name": "Troy Meink",
+            "role": "U.S. Secretary of the Air Force"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "2018",
+            "label": "Donald Trump orders the creation of the U.S. Space Force."
+          },
+          {
+            "date": "September",
+            "label": "The U.S. admits for the first time that it tested space weapons."
+          },
+          {
+            "date": "Late October",
+            "label": "China conducts a space weapon test in low-Earth orbit."
+          }
+        ],
+        "simpler": "The U.S. Pentagon says China recently tested a weapon in space capable of hitting satellites, adding to worries about a space arms race."
+      }
+    },
+    {
       "id": "ev-2e0dcca3d080",
       "headline": "Canada detects AI cyberattacks and warns of temporary website outages",
       "summary": "The Canadian government reported unauthorized network activity involving artificial intelligence tools over the past several weeks. Officials warned that some public websites and services may temporarily go offline as a precautionary measure while security patches are applied.",
@@ -955,6 +1346,146 @@
       }
     },
     {
+      "id": "ev-aa7d9792db42",
+      "headline": "Indian lower house passes bill to enlarge Parliament and reserve seats for women",
+      "summary": "India's lower house passed new legislation to expand Parliament's size by at least half, raising the Lok Sabha seats from 543 up to 850 using 2011 census figures. The bill reserves 33% of these seats for women to address their political underrepresentation.",
+      "whyItMatters": "The legislation alters the balance of representation across states and marks a major step toward women's empowerment in the world's most populous country.",
+      "topic": "politics",
+      "time": "2026-12-02T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "url": "https://npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "publishedAt": "2026-12-02T12:59:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "delawarepublic.org",
+          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "url": "https://delawarepublic.org/npr-headlines/2026-12-02/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "publishedAt": "2026-12-02T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sitkasentinel.com",
+          "title": "A bigger Parliament, redrawn voting boundaries: What Modi's plan could mean for India",
+          "url": "https://sitkasentinel.com/stories/a-bigger-parliament-redrawn-voting-boundaries-what-modis-plan-could-mean-for-india,190277",
+          "publishedAt": "2026-12-02T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "openthemagazine.com",
+          "title": "Amit Shah vs Mallikarjun Kharge: Heated Rajya Sabha Debate Over Women's Reservation and Delimitation Bills",
+          "url": "https://openthemagazine.com/politics/anti-woman-mindset-exposed-amit-shah-kharge-clash-in-rajya-sabha-over-delimitation-bills",
+          "publishedAt": "2026-12-02T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aninews.in",
+          "title": "\"Not a matter of victory or defeat\": PM Modi thanks MPs, parties for supporting women's reservation bill",
+          "url": "https://aninews.in/news/national/general-news/not-a-matter-of-victory-or-defeat-pm-modi-thanks-mps-parties-for-supporting-womens-reservation-bill20261202185139",
+          "publishedAt": "2026-12-02T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 73.2,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-50647461",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg/500px-Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Bijay chaurasia",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "The Lotus Temple, located in New Delhi, India, is a Bahá'í House of Worship completed in 1986. NOTE: This image is a panorama consisting of multiple frames that were merged or stitched in software. A…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Prime Minister Narendra Modi's plan involves redrawing parliamentary voting boundaries and expanding the legislature based on population figures from the 2011 census.",
+        "keyPlayers": [
+          {
+            "name": "Narendra Modi",
+            "role": "Indian Prime Minister"
+          },
+          {
+            "name": "Amit Shah",
+            "role": "Politician involved in parliamentary debate"
+          },
+          {
+            "name": "Mallikarjun Kharge",
+            "role": "Politician involved in parliamentary debate"
+          }
+        ],
+        "whatNext": "The legislation must be approved by Parliament's upper house before being sent to the president for final approval to become law.",
+        "timeline": [
+          {
+            "date": "20 July 2026",
+            "label": "PM Narendra Modi addresses the media on the opening day of the monsoon session."
+          },
+          {
+            "date": "Tuesday",
+            "label": "The lower house of Parliament passes the new legislation."
+          }
+        ],
+        "simpler": "India's lower house passed a plan to make Parliament 50% bigger and reserve one-third of the seats for women."
+      }
+    },
+    {
       "id": "ev-9410a0b2117e",
       "headline": "Chuck Schumer re-elected as US Senate majority leader",
       "summary": "Senate Democrats voted to select Chuck Schumer as their majority leader for the upcoming congressional term. Schumer defeated a challenge from Maryland Senator Chris Van Hollen in a closed-door vote.",
@@ -1069,130 +1600,6 @@
         ],
         "simpler": "Democratic senators chose Chuck Schumer to continue leading their party in the Senate when they take control of the chamber next year."
       }
-    },
-    {
-      "id": "ev-903bb14166ff",
-      "headline": "Powerful winter storm strikes SouthernCalifornia with heavy rain",
-      "summary": "A strong winter storm fueled by El Niño brought heavy rain, flash flood warnings, and evacuation orders to parts of Southern California, including the Los Angeles area. Attractions such as Universal Studios Hollywood and the Getty Center were closed as emergency teams prepared for potential mudslides.",
-      "whyItMatters": "The severe weather poses risks of life-threatening flash floods and mudslides, particularly in areas scarred by recent wildfires.",
-      "topic": "disaster",
-      "time": "2026-12-02T03:00:00Z",
-      "developing": true,
-      "locations": [
-        {
-          "name": "Los Angeles",
-          "at": [
-            -118.244,
-            34.0522
-          ],
-          "country": "US"
-        },
-        {
-          "name": "California",
-          "at": [
-            -119.746,
-            36.17
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-          "url": "https://bbc.co.uk/news/videos/cwdd15ye27gyo",
-          "publishedAt": "2026-12-01T20:00:58.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "enfieldindependent.co.uk",
-          "title": "Hundreds ordered to evacuate as storm threatens LA with floods and mudslides",
-          "url": "https://enfieldindependent.co.uk/news/national/26780242.hundreds-ordered-evacuate-storm-threatens-la-floods-mudslides",
-          "publishedAt": "2026-12-01T21:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "gulfcoastnewsnow.com",
-          "title": "Storm starts pounding Southern California with potential for deadly flash flooding",
-          "url": "https://gulfcoastnewsnow.com/article/storm-southern-california-deadly-flash-flooding/74578555",
-          "publishedAt": "2026-12-01T18:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bostonherald.com",
-          "title": "Storm pounds Southern California with potential for flash flooding",
-          "url": "https://bostonherald.com/2026/12/01/southern-california-storms-flooding",
-          "publishedAt": "2026-12-01T16:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bakersfieldnow.com",
-          "title": "Storm pounding Southern California with heavy rains and causing water rescues",
-          "url": "https://bakersfieldnow.com/news/local/storm-pounding-southern-california-with-heavy-rains-and-causing-water-rescues",
-          "publishedAt": "2026-12-01T22:00:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 68.9,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -118.244,
-          "lat": 34.0522,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "alert"
-          },
-          {
-            "type": "area",
-            "id": "area",
-            "center": [
-              -118.244,
-              34.0522
-            ],
-            "radiusKm": 150,
-            "tone": "alert"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -118.244,
-              34.0522
-            ],
-            "label": "Los Angeles",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -119.746,
-              36.17
-            ],
-            "label": "California",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-ab21458e240f",
@@ -1378,27 +1785,218 @@
       }
     },
     {
-      "id": "ev-64a8464d6ed9",
-      "headline": "FAA chief blames router installation for national flight ground stop",
-      "summary": "The head of the Federal Aviation Administration told Congress that last month's nationwide ground stop was triggered by a faulty router installation in El Dorado, Arkansas. A contractor forced the device onto a network fiber optic line, creating a cascading flood of data that overwhelmed air traffic control systems.",
-      "whyItMatters": "The incident caused the longest nationwide ground stop since September 11, 2001, disrupting thousands of commercial flights across the United States.",
-      "topic": "technology",
-      "time": "2026-12-02T03:00:00Z",
+      "id": "ev-effb76f52005",
+      "headline": "Rubio warns Ukraine war risks spreading and 'metastasizing' to other nations",
+      "summary": "U.S. Secretary of State Marco Rubio warned that Russia's war in Ukraine risks spreading to other countries due to increasing drone incursions, missile incidents, and sabotage operations. Speaking ahead of a NATO meeting in Brussels, Rubio stressed the growing dangers of the conflict encroaching on allied territory.",
+      "whyItMatters": "The escalating spillover threats and cross-border incidents heighten the risk of unintended military escalation involving NATO nations and other countries.",
+      "topic": "conflict",
+      "time": "2026-12-02T16:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "El Dorado",
+          "name": "Brussels",
           "at": [
-            -92.6663,
-            33.2076
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://bbc.co.uk/news/articles/cqe85n2mmkg3o",
+          "publishedAt": "2026-12-02T15:39:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Rubio warns of growing threat of Ukraine war spilling over",
+          "url": "https://hurriyetdailynews.com/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over-230080",
+          "publishedAt": "2026-12-02T10:13:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
+          "url": "https://aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
+          "publishedAt": "2026-12-02T12:17:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Rubio warns of growing threat of Ukraine war spilling over",
+          "url": "https://thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+          "publishedAt": "2026-12-02T11:31:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newcastleherald.com.au",
+          "title": "Rubio warns Ukraine war could spill into NATO nations",
+          "url": "https://newcastleherald.com.au/story/9402363/rubio-warns-ukraine-war-could-spill-into-nato-nations",
+          "publishedAt": "2026-12-02T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 64.1,
+      "countries": [
+        "RU",
+        "UA",
+        "PL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "PL",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-204159072",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Secretary_Rubio_Participates_in_the_North_Atlantic_Council_Meeting_%2855685996636%29.jpg/500px-Secretary_Rubio_Participates_in_the_North_Atlantic_Council_Meeting_%2855685996636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Participates_in_the_North_Atlantic_Council_Meeting_(55685996636).jpg",
+          "provider": "wikimedia-commons",
+          "author": "U.S. Department of State",
+          "license": {
+            "id": "public-domain",
+            "name": "Public domain"
+          },
+          "alt": "Secretary Marco Rubio participates in the North Atlantic Council Meeting in Brussels, Belgium, December 2, 2026. (Official State Department photo by Freddie Everett)",
+          "illustrative": false
+        },
+        {
+          "id": "commons-204153626",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Secretary_Rubio_Participates_in_North_Atlantic_Council_Meeting_%2855685837066%29.jpg/500px-Secretary_Rubio_Participates_in_North_Atlantic_Council_Meeting_%2855685837066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Participates_in_North_Atlantic_Council_Meeting_(55685837066).jpg",
+          "provider": "wikimedia-commons",
+          "author": "U.S. Department of State",
+          "license": {
+            "id": "public-domain",
+            "name": "Public domain"
+          },
+          "alt": "Secretary Marco Rubio participates in the North Atlantic Council Meeting in Brussels, Belgium, December 2, 2026. (Official State Department photo by Freddie Everett)",
+          "illustrative": false
+        }
+      ],
+      "deeper": {
+        "background": "Since Russia's full-scale invasion of Ukraine in 2022, drones and missiles from both sides have frequently crossed into neighboring nations. Recent weeks have seen Russian missiles landing in Poland, warnings of sabotage in Denmark, and Ukrainian drone strikes on Russian ships.",
+        "keyPlayers": [
+          {
+            "name": "Marco Rubio",
+            "role": "U.S. Secretary of State"
+          }
+        ],
+        "whatNext": "NATO allies are debating how to respond to threats from Moscow on their soil during the meeting in Brussels.",
+        "timeline": [
+          {
+            "date": "2022",
+            "label": "Russia launches its full-scale invasion of Ukraine."
+          },
+          {
+            "date": "22 November",
+            "label": "An attack occurs on two Russian ships off the coast of Benghazi."
+          },
+          {
+            "date": "2 December",
+            "label": "Marco Rubio warns of war spillover in Brussels, and a Russian strike kills six in Kharkiv."
+          }
+        ],
+        "simpler": "U.S. Secretary of State Marco Rubio warned that the war in Ukraine could spread into other countries because stray drones and missiles are increasingly hitting NATO territory."
+      }
+    },
+    {
+      "id": "ev-aa1b797fc0b2",
+      "headline": "US Supreme Court Hears Challenge to Assault Weapon Bans",
+      "summary": "The U.S. Supreme Court heard oral arguments on Wednesday in a high-profile case examining whether state and local bans on semiautomatic weapons like AR-15s violate the Second Amendment. The challenges involve laws from Connecticut and Cook County, Illinois, with a final decision expected by June 2027.",
+      "whyItMatters": "The ruling could fundamentally reshape gun control laws across the United States by determining whether local governments and states have the authority to ban certain types of semiautomatic rifles.",
+      "topic": "politics",
+      "time": "2026-12-02T16:53:30.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Connecticut",
+          "at": [
+            -72.7622,
+            41.5834
           ],
           "country": "US"
         },
         {
-          "name": "Arkansas",
+          "name": "Cook County",
           "at": [
-            -92.3809,
-            34.9513
+            -87.8501,
+            41.8334
           ],
           "country": "US"
         },
@@ -1414,143 +2012,37 @@
       "sources": [
         {
           "outlet": "The Guardian",
-          "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-          "url": "https://theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
-          "publishedAt": "2026-12-01T18:36:16.000Z",
+          "title": "US supreme court hears challenge to assault weapon bans in key gun case",
+          "url": "https://theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+          "publishedAt": "2026-12-02T15:44:41.000Z",
           "language": "en"
         },
-        {
-          "outlet": "NPR",
-          "title": "FAA head details causes behind November national ground stop",
-          "url": "https://npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
-          "publishedAt": "2026-12-02T00:05:37.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ky3.com",
-          "title": "FAA contractor says incompatible routers caused nationwide ground stop",
-          "url": "https://ky3.com/2026/12/01/nationwide-ground-stop-was-caused-by-incompatible-routers-faa-contractor-says",
-          "publishedAt": "2026-12-01T10:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "netscape.com",
-          "title": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
-          "url": "https://isp.netscape.com/news/story/0001/20261201/f2aaaa3cde2fe6af57298ee59b9bd686",
-          "publishedAt": "2026-12-01T07:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ksl.com",
-          "title": "FAA leader to face Congress as contractor says incompatible routers caused ground stop",
-          "url": "https://ksl.com/article/51649022/faa-leader-to-face-congress-as-contractor-says-incompatible-routers-caused-ground-stop",
-          "publishedAt": "2026-12-01T16:00:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 62,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -92.6663,
-          "lat": 33.2076,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -92.6663,
-              33.2076
-            ],
-            "label": "El Dorado",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -92.3809,
-              34.9513
-            ],
-            "label": "Arkansas",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-9a6732bf7e28",
-      "headline": "U.S. House passes bill to release more Epstein files",
-      "summary": "The U.S. House of Representatives passed a bill to compel the release of additional files related to Jeffrey Epstein. The legislation also creates a pathway for survivors and state attorneys to sue the Justice Department over withheld or mishandled documents.",
-      "whyItMatters": "The bill aims to bring more transparency to the Epstein investigation and gives survivors legal avenues to access unredacted records.",
-      "topic": "politics",
-      "time": "2026-12-02T03:00:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Kentucky",
-          "at": [
-            -84.6514,
-            37.669
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
         {
           "outlet": "The Hindu",
-          "title": "U.S. House approves Bill to force release of more Epstein files",
-          "url": "https://thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
-          "publishedAt": "2026-12-01T23:16:28.000Z",
+          "title": "U.S. Supreme Court to hear challenge to AR-15 bans",
+          "url": "https://thehindu.com/news/international/us-supreme-court-to-hear-challenge-to-ar-15-bans/article71767895.ece",
+          "publishedAt": "2026-12-02T05:50:46.000Z",
           "language": "en"
         },
         {
-          "outlet": "NPR",
-          "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-          "url": "https://npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-          "publishedAt": "2026-12-01T23:14:12.000Z",
+          "outlet": "Al Jazeera",
+          "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+          "url": "https://aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+          "publishedAt": "2026-12-02T10:38:46.000Z",
           "language": "en"
         },
         {
-          "outlet": "Anadolu Agency",
-          "title": "US House passes bill requiring release of additional Epstein files",
-          "url": "https://aa.com.tr/en/americas/us-house-passes-bill-requiring-release-of-additional-epstein-files/4144715",
-          "publishedAt": "2026-12-01T23:41:52.000Z",
+          "outlet": "wfdd.org",
+          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+          "url": "https://wfdd.org/national/2026-12-02/supreme-court-tackles-its-latest-gun-controversy-in-test-of-ar-15-style-weapon-bans",
+          "publishedAt": "2026-12-02T10:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "kktv.com",
-          "title": "House passes bill to compel the release of more Epstein records",
-          "url": "https://kktv.com/us-news/crime/epstein-files/house-passes-bill-to-compel-the-release-of-more-epstein-records",
-          "publishedAt": "2026-12-02T00:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "inquirer.com",
-          "title": "House voting on bill to compel the release of more Epstein records",
-          "url": "https://inquirer.com/politics/house-bill-compel-release-epstein-files-victims-atate-attorneys-general-sue-massie-johnson-trump-20261201.html",
-          "publishedAt": "2026-12-02T03:00:00Z",
+          "outlet": "klcc.org",
+          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "url": "https://klcc.org/npr-news/2026-12-02/supreme-court-tackles-its-latest-gun-controversy-in-test-of-ar-15-style-weapons-bans",
+          "publishedAt": "2026-12-02T13:45:00Z",
           "language": "en"
         }
       ],
@@ -1561,9 +2053,9 @@
       ],
       "scene": {
         "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
+          "lng": -72.7622,
+          "lat": 41.5834,
+          "zoom": 5.4
         },
         "elements": [
           {
@@ -1576,114 +2068,50 @@
             "type": "marker",
             "id": "place-0",
             "at": [
-              -77.0364,
-              38.8951
+              -72.7622,
+              41.5834
             ],
-            "label": "Washington",
+            "label": "Connecticut",
             "emphasis": "primary"
           },
           {
             "type": "marker",
             "id": "place-1",
             "at": [
-              -84.6514,
-              37.669
+              -87.8501,
+              41.8334
             ],
-            "label": "Kentucky",
+            "label": "Cook County",
             "emphasis": "secondary"
           }
         ]
       },
       "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-1138b789ac2f",
-      "headline": "SpaceX approved to build orbital AI data centers",
-      "summary": "The Federal Communications Commission approved SpaceX's proposal to deploy up to one million satellites for functioning as data centers in orbit. The Starmind constellation aims to use solar energy in space to handle heavy AI computing demands.",
-      "whyItMatters": "This move could offer a new way to power and scale artificial intelligence computing while reducing strain on Earth's power grids.",
-      "topic": "technology",
-      "time": "2026-12-02T03:00:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "abc23.com",
-          "title": "Fact Check Team: SpaceX gets FCC approval for plan to build AI data centers in space",
-          "url": "https://abc23.com/news/nation-world/fact-check-team-spacex-gets-fcc-approval-for-plan-to-build-ai-data-centers-in-space-astronomers-satellite",
-          "publishedAt": "2026-12-01T21:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newjerseytelegraph.com",
-          "title": "Google eyes more SpaceX computing capacity, Musk says",
-          "url": "https://newjerseytelegraph.com/news/279471511/google-eyes-more-spacex-computing-capacity-musk-says",
-          "publishedAt": "2026-12-01T11:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "thailandnews.net",
-          "title": "SpaceX could expand $920 million-a-month Google cloud deal, Musk hints",
-          "url": "https://thailandnews.net/news/279471511/spacex-could-expand-usd920-million-a-month-google-cloud-deal-musk-hints",
-          "publishedAt": "2026-12-01T11:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "finanzen.ch",
-          "title": "Tesla-SpaceX Merger To Boost Musk's AI, Robotics Ambitions",
-          "url": "https://finanzen.ch/nachrichten/aktien/tesla-spacex-merger-to-boost-musks-ai-robotics-ambitions-1036814854",
-          "publishedAt": "2026-12-01T23:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aol.com",
-          "title": "Elon Musk SpaceX shares pledge could impact millions in Ohio",
-          "url": "https://aol.com/articles/elon-musk-spacex-shares-pledge-141643000.html",
-          "publishedAt": "2026-12-01T15:00:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 59.9,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
+      "deeper": {
+        "background": "The dispute centers on challenges to ordinances and laws restricting semiautomatic weapons, including a Connecticut statute enacted after the 2012 Sandy Hook Elementary School shooting and a county rule in Illinois.",
+        "keyPlayers": [
           {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
+            "name": "Sonia Sotomayor",
+            "role": "Supreme Court Justice"
           },
           {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
+            "name": "John Sauer",
+            "role": "U.S. Solicitor General"
           }
-        ]
-      },
-      "images": [],
-      "deeper": null
+        ],
+        "whatNext": "The Supreme Court is expected to issue its ruling in or before June 2027.",
+        "timeline": [
+          {
+            "date": "2 December 2026",
+            "label": "Oral arguments held at the Supreme Court"
+          },
+          {
+            "date": "June 2027",
+            "label": "Expected decision deadline"
+          }
+        ],
+        "simpler": "The top court in the U.S. is looking at whether laws banning AR-15 rifles are allowed under the Constitution, following challenges from gun owners in states like Connecticut and Illinois."
+      }
     },
     {
       "id": "ev-6416daded126",
@@ -2655,6 +3083,167 @@
           }
         ],
         "simpler": "Leticia Ocampos, the wife of Paraguay's former president, was arrested at her home in Asunción as part of an investigation into Ueno Bank."
+      }
+    },
+    {
+      "id": "ev-7b6e63f2a86f",
+      "headline": "Russian Strikes Target Ukrainian Transport and Cities, Killing Over a Dozen",
+      "summary": "Russian attacks hit cities and transportation networks across Ukraine on Wednesday, killing 14 people in Kyiv and Kharkiv according to officials. A strike on a bus station in Kharkiv left six dead and twelve wounded, while infrastructure in several regions sustained damage.",
+      "whyItMatters": "The intensified strikes on urban centers and transport hubs compound civilian casualties and strain critical infrastructure as Ukraine faces another winter amid the ongoing conflict.",
+      "topic": "conflict",
+      "time": "2026-12-02T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Odesa",
+          "at": [
+            30.7386,
+            46.4639
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "milfordmercury.co.uk",
+          "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+          "url": "https://milfordmercury.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+          "publishedAt": "2026-12-02T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "winnipegfreepress.com",
+          "title": "Russian attacks target Ukrainian railways, buses and ports as 6 are killed in Kharkiv",
+          "url": "https://winnipegfreepress.com/breakingnews/2026/12/02/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12",
+          "publishedAt": "2026-12-02T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Several people killed in Russian strike on Ukraine bus station",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
+          "publishedAt": "2026-12-02T15:11:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "2news.com",
+          "title": "Russian attacks on Kyiv and Kharkiv have killed 14 people on Wednesday, Ukrainian officials say",
+          "url": "https://2news.com/news/national/russian-attacks-on-kyiv-and-kharkiv-have-killed-14-people-on-wednesday-ukrainian-officials-say/article_d6e5b959-e6e4-5a83-8d65-1e359ebb5718.html",
+          "publishedAt": "2026-12-02T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news4jax.com",
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+          "url": "https://news4jax.com/news/world/2026/12/02/a-russian-attack-on-a-bus-station-in-kharkiv-kills-6-people-ukrainian-officials-say",
+          "publishedAt": "2026-12-02T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53.4,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.7386,
+          "lat": 46.4639,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.7386,
+              46.4639
+            ],
+            "label": "Odesa",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Russia has increasingly targeted Ukrainian railways, bridges, and energy facilities as the war approaches its fifth winter.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "President of Ukraine"
+          },
+          {
+            "name": "Serhii Koretskyi",
+            "role": "Prime Minister of Ukraine"
+          },
+          {
+            "name": "Oleh Syniehubov",
+            "role": "Kharkiv Regional Head"
+          }
+        ],
+        "whatNext": "The sources do not specify immediate future military actions.",
+        "timeline": [
+          {
+            "date": "2 December 2026",
+            "label": "Attacks hit Kyiv, Kharkiv, and other Ukrainian regions"
+          }
+        ],
+        "simpler": "Russian missile and drone attacks struck bus stations and cities in Ukraine, killing at least 14 people in Kharkiv and Kyiv."
       }
     },
     {
@@ -4076,6 +4665,154 @@
       }
     },
     {
+      "id": "ev-ca07c67ec9a9",
+      "headline": "Two children and police officer killed in New Jersey shooting",
+      "summary": "A gunman killed two children and wounded two adults at a home in Stafford Township, New Jersey, late Tuesday. He then shot and killed a police officer during a traffic stop before police fatally shot him in Lacey Township.",
+      "whyItMatters": "The multi-town violence resulted in multiple casualties, including law enforcement officers, and left local communities mourning and dealing with power outages.",
+      "topic": "disaster",
+      "time": "2026-12-02T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Ocean County",
+          "at": [
+            -74.2163,
+            39.9001
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Barnegat",
+          "at": [
+            -74.2229,
+            39.7532
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Two children and police officer killed by man in New Jersey",
+          "url": "https://bbc.co.uk/news/articles/c8qlqkpr4n0wo",
+          "publishedAt": "2026-12-02T16:11:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsbradio.com",
+          "title": "New Jersey man kills 2 children, police officer, then killed by police, authorities say",
+          "url": "https://wsbradio.com/news/national/new-jersey-man-who/KNYRFM6WEIY3PBD5VS525XICGE",
+          "publishedAt": "2026-12-02T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newsday.com",
+          "title": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
+          "url": "https://newsday.com/news/nation/new-jersey-shooting-police-officer-j13363",
+          "publishedAt": "2026-12-02T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nydailynews.com",
+          "title": "NJ man who authorities say killed 2 children, officer is fatally shot",
+          "url": "https://nydailynews.com/2026/12/02/new-jersey-shooting",
+          "publishedAt": "2026-12-02T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bostonglobe.com",
+          "title": "New Jersey police shooting: Two children, officer killed",
+          "url": "https://bostonglobe.com/2026/12/02/nation/new-jersey-shooting-stafford-township",
+          "publishedAt": "2026-12-02T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47.3,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -74.2196,
+          "lat": 39.82665,
+          "zoom": 6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "alert"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              -74.2163,
+              39.9001
+            ],
+            "to": [
+              -74.2229,
+              39.7532
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -74.2163,
+              39.9001
+            ],
+            "label": "Ocean County",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -74.2229,
+              39.7532
+            ],
+            "label": "Barnegat",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The violence began late Tuesday night after emergency services received 911 calls about a man pointing a firearm at a residence in Stafford Township.",
+        "keyPlayers": [
+          {
+            "name": "Landy Acevedo-Rodriguez",
+            "role": "Suspect identified by authorities"
+          },
+          {
+            "name": "Evan Sands",
+            "role": "Barnegat Township police officer killed in the incident"
+          },
+          {
+            "name": "Bradley Billhimer",
+            "role": "Ocean County Prosecutor"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "Tuesday night",
+            "label": "Stafford Township police receive 911 calls about a gun incident"
+          },
+          {
+            "date": "Wednesday morning",
+            "label": "Ocean County Prosecutor releases a statement on the shootings"
+          }
+        ],
+        "simpler": "A man in New Jersey killed two children and hurt two adults at a home late Tuesday. He then shot and killed a police officer before police shot and killed him during a shootout."
+      }
+    },
+    {
       "id": "ev-f6d1ee85ee41",
       "headline": "EU applies temporary limits on hybrid vehicle imports",
       "summary": "The European Union has introduced temporary import limits on hybrid vehicles from countries outside the bloc, including China, Japan, and Turkey. The measure aims to safeguard the European industry following a sharp rise in such imports, setting a ceiling that will last provisionally until June 2027.",
@@ -4201,6 +4938,148 @@
           }
         ],
         "simpler": "The European Union is placing temporary limits on the number of certain foreign cars brought in from countries like China to protect its own local factories."
+      }
+    },
+    {
+      "id": "ev-6a3e6efa0c83",
+      "headline": "Deadly unrest and building fires leave multiple dead in Indonesia's Papua",
+      "summary": "Six people died after unknown attackers set fire to numerous buildings and vehicles in Jayapura, located in Indonesia's Papua region. The violence followed protests marking an independence anniversary and clashes between security forces and separatists.",
+      "whyItMatters": "The flare-up highlights ongoing tensions and violence related to the long-standing separatist movement in the resource-rich region.",
+      "topic": "conflict",
+      "time": "2026-12-02T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Jakarta",
+          "at": [
+            106.829,
+            -6.17444
+          ],
+          "country": "ID"
+        },
+        {
+          "name": "Indonesia",
+          "at": [
+            101.893,
+            -0.954
+          ],
+          "country": "ID"
+        },
+        {
+          "name": "Netherlands",
+          "at": [
+            5.611,
+            52.422
+          ],
+          "country": "NL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "dailyliberal.com.au",
+          "title": "Six killed as buildings torched in Indonesia's Papua",
+          "url": "https://dailyliberal.com.au/story/9402367/six-killed-as-buildings-torched-in-indonesias-papua",
+          "publishedAt": "2026-12-02T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+          "url": "https://aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+          "publishedAt": "2026-12-02T16:08:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura",
+          "url": "https://scmp.com/news/asia/southeast-asia/article/3376566/six-killed-indonesias-papua-after-arson-attacks-clashes-jayapura",
+          "publishedAt": "2026-12-02T08:53:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thenews.com.pk",
+          "title": "6 killed in Indonesia's Papua after independence anniversary attack",
+          "url": "https://thenews.com.pk/latest/1426048-6-killed-in-indonesias-papua-after-independence-anniversary-attack",
+          "publishedAt": "2026-12-02T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news4jax.com",
+          "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
+          "url": "https://news4jax.com/business/2026/12/02/violent-clashes-in-indonesias-papua-region-after-independence-anniversary-protests-leave-17-dead",
+          "publishedAt": "2026-12-02T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46,
+      "countries": [
+        "ID",
+        "NL",
+        "AU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 106.829,
+          "lat": -6.17444,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ID",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "NL",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "AU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              106.829,
+              -6.17444
+            ],
+            "label": "Jakarta",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A low-level battle for independence has long persisted in the western half of Papua. Protests were held to mark Papua's 1961 independence declaration from Dutch rule, which was followed by a United Nations-sanctioned referendum placing the region under Indonesian control.",
+        "keyPlayers": [
+          {
+            "name": "Cahyo Sukarnito",
+            "role": "Local police spokesman"
+          },
+          {
+            "name": "Sebby Sambom",
+            "role": "Rebel movement spokesman"
+          }
+        ],
+        "whatNext": "Police stated they are investigating the motives behind the torching of the buildings and identifying the perpetrators.",
+        "timeline": [
+          {
+            "date": "Tuesday",
+            "label": "Protests held to mark independence anniversary; military reports five separatist rebels killed in a clash elsewhere; one person killed and 22 injured on Sulawesi island"
+          },
+          {
+            "date": "Wednesday",
+            "label": "At least 30 buildings and dozens of vehicles set ablaze in Jayapura, resulting in six deaths from trapped civilians, clashes, and a police officer"
+          }
+        ],
+        "simpler": "Six people were killed after buildings and vehicles were set on fire in Indonesia's Papua region following protests about independence."
       }
     },
     {
@@ -4799,154 +5678,6 @@
       },
       "images": [],
       "deeper": null
-    },
-    {
-      "id": "ev-eabb8cd6cf28",
-      "headline": "Police drop false statement investigation into Seoul Mayor Oh Se-hoon",
-      "summary": "Police in Seoul have decided not to send forward an election law violation case against Seoul Mayor Oh Se-hoon regarding statements about the Han River bus project. The Democratic Party had accused the mayor of spreading false information about an audit agency's reasoning and public comments on the project. Investigators concluded that it was difficult to prove intentional misconduct or election-related motives, noting possible memory lapses in official questioning.",
-      "whyItMatters": "The decision clears the mayor of these specific false statement allegations ahead of the election law prosecution deadline, though separate investigations into related financial allegations continue.",
-      "topic": "politics",
-      "time": "2026-12-02T01:00:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Seoul",
-          "at": [
-            127,
-            37.5664
-          ],
-          "country": "KR"
-        },
-        {
-          "name": "Boryeong",
-          "at": [
-            127.638,
-            38.0814
-          ],
-          "country": "KR"
-        },
-        {
-          "name": "Dobong",
-          "at": [
-            126.952,
-            37.2778
-          ],
-          "country": "KR"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "newspim.com",
-          "title": "경찰, '한강버스 허위사실 공표' 혐의 오세훈 불송치",
-          "url": "https://newspim.com/news/view/20261201001103",
-          "publishedAt": "2026-12-01T08:00:00Z",
-          "language": "ko"
-        },
-        {
-          "outlet": "etoday.co.kr",
-          "title": "경찰 '한강버스 허위사실 공표 의혹' 오세훈 서울시장 불송치",
-          "url": "https://etoday.co.kr/news/view/2655482",
-          "publishedAt": "2026-12-01T11:00:00Z",
-          "language": "ko"
-        },
-        {
-          "outlet": "edaily.co.kr",
-          "title": "경찰, '한강버스 허위사실 공표' 오세훈 서울시장 불송치",
-          "url": "https://edaily.co.kr/News/Read?newsId=04313206645674256&mediaCodeNo=257",
-          "publishedAt": "2026-12-01T09:00:00Z",
-          "language": "ko"
-        },
-        {
-          "outlet": "chosun.com",
-          "title": "'불법 정치자금 혐의' 전광훈 목사 구속영장 기각",
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/01/FOHEZRITLFEBPMQ4NCJKL3HETE",
-          "publishedAt": "2026-12-01T13:00:00Z",
-          "language": "ko"
-        },
-        {
-          "outlet": "newsway.co.kr",
-          "title": "오스코텍, 신동준 각자대표 추가 선임···3인 대표 체제로",
-          "url": "https://newsway.co.kr/news/view?ud=2026120119093527351",
-          "publishedAt": "2026-12-01T13:00:00Z",
-          "language": "ko"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 42.8,
-      "countries": [
-        "KR"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 127,
-          "lat": 37.5664,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "KR",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              127,
-              37.5664
-            ],
-            "label": "Seoul",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              127.638,
-              38.0814
-            ],
-            "label": "Boryeong",
-            "emphasis": "secondary"
-          },
-          {
-            "type": "marker",
-            "id": "place-2",
-            "at": [
-              126.952,
-              37.2778
-            ],
-            "label": "Dobong",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "The Democratic Party filed a complaint in October accusing Mayor Oh of making misleading remarks regarding an audit request and business selection criteria to benefit his political standing during previous local election contexts.",
-        "keyPlayers": [
-          {
-            "name": "Oh Se-hoon",
-            "role": "Seoul Mayor"
-          },
-          {
-            "name": "Park Joo-min",
-            "role": "Democratic Party Lawmaker"
-          }
-        ],
-        "whatNext": "Police are continuing a separate investigation into a rebate and fund-flow suspicion associated with the Han River bus project.",
-        "timeline": [
-          {
-            "date": "October 29, 2026",
-            "label": "The Democratic Party files a complaint against Seoul Mayor Oh Se-hoon."
-          },
-          {
-            "date": "December 1, 2026",
-            "label": "Police announce the non-prosecution decision regarding the false statement allegations."
-          }
-        ],
-        "simpler": "Police dropped an investigation accusing Seoul's mayor of lying about a public transit project, saying they found no clear proof of intentional wrongdoing."
-      }
     },
     {
       "id": "ev-052d7fac99a8",
