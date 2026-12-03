@@ -1,8 +1,161 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T03:31:27.702Z",
+  "generatedAt": "2026-12-03T17:01:33.302Z",
   "events": [
+    {
+      "id": "ev-c0c19774a1ce",
+      "headline": "Nvidia CEO Jensen Huang testifies before US Senate",
+      "summary": "Nvidia CEO Jensen Huang testified publicly before a US Senate committee in Washington following an international espionage scandal and his brief resignation. Lawmakers questioned him about his relationship with an alleged Chinese spy and how advanced semiconductor chips reached China.",
+      "whyItMatters": "The high-profile hearing highlights intense government scrutiny over the intersection of artificial intelligence, global geopolitics, and national security.",
+      "topic": "technology",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Capitol Hill",
+          "at": [
+            -77.0003,
+            38.889
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "US lawmakers grill Nvidia’s Jensen Huang over affair with alleged Chinese spy",
+          "url": "https://theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+          "publishedAt": "2026-12-03T15:57:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Nvidia's top lawyer contradicts Huang testimony in widening inquiry",
+          "url": "https://france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry",
+          "publishedAt": "2026-12-03T11:45:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ypradio.org",
+          "title": "WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee",
+          "url": "https://ypradio.org/npr-news/2026-12-03/watch-live-nvidia-ceo-jensen-huang-testifies-to-senate-committee",
+          "publishedAt": "2026-12-03T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcchicago.com",
+          "title": "Nvidia's CEO Jensen Huang to testify publicly Thursday",
+          "url": "https://nbcchicago.com/news/national-international/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/4024174",
+          "publishedAt": "2026-12-03T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wboi.org",
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+          "url": "https://wboi.org/npr-news/2026-12-03/nvidias-huang-to-tell-senate-he-did-not-see-clearly-chinas-geopolitical-risks",
+          "publishedAt": "2026-12-03T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0003,
+              38.889
+            ],
+            "label": "Capitol Hill",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28253642",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/500px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol at dusk as seen from the eastern side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Jensen Huang became embroiled in an international espionage scandal involving reports of affairs with an alleged Chinese spy and company employees, leading to his brief resignation and subsequent reinstatement as Nvidia's CEO.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "Nvidia CEO"
+          },
+          {
+            "name": "Tim Scott",
+            "role": "US Republican Senator and Senate banking committee chair"
+          },
+          {
+            "name": "Alice Huang",
+            "role": "Alleged Chinese spy"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "3 December 2026",
+            "label": "Jensen Huang testifies publicly in Washington"
+          }
+        ],
+        "simpler": "The head of chip giant Nvidia testified before US lawmakers in Washington after controversy involving an alleged spy and company rules, answering questions about national security and technology sales."
+      }
+    },
     {
       "id": "ev-00289b62fc52",
       "headline": "Investing legend Warren Buffett dies at 96",
@@ -147,6 +300,401 @@
           }
         ],
         "simpler": "Warren Buffett, one of the world's richest and most famous investors, has died at 96. He planned to give almost all of his money to charity instead of leaving it to his family."
+      }
+    },
+    {
+      "id": "ev-f0eec6bfda83",
+      "headline": "UN warns strongest El Niño on record will peak soon",
+      "summary": "The United Nations warned that the current El Niño, the strongest ever recorded, is set to peak between December and January and persist well into 2027. The World Meteorological Organization noted that the weather phenomenon will continue driving extreme heat and altering rainfall patterns globally.",
+      "whyItMatters": "The prolonged extreme weather conditions threaten to cause severe droughts, floods, and disruptions to marine ecosystems around the world.",
+      "topic": "climate",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Geneva",
+          "at": [
+            6.14811,
+            46.1956
+          ],
+          "country": "CH"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Strongest El Nino ever recorded set to peak: UN",
+          "url": "https://hurriyetdailynews.com/strongest-el-nino-ever-recorded-set-to-peak-un-230114",
+          "publishedAt": "2026-12-03T12:25:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Strongest El Niño on record set to peak in coming weeks, UN warns",
+          "url": "https://euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
+          "publishedAt": "2026-12-03T15:01:44.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+          "url": "https://aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
+          "publishedAt": "2026-12-03T12:01:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+          "url": "https://thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+          "publishedAt": "2026-12-03T07:29:10.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wdsu.com",
+          "title": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods",
+          "url": "https://wdsu.com/article/un-weather-agency-forecasts-el-nino-march/74598235",
+          "publishedAt": "2026-12-03T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 88.7,
+      "countries": [
+        "CH"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 6.14811,
+          "lat": 46.1956,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CH",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              6.14811,
+              46.1956
+            ],
+            "label": "Geneva",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Modern measurements of El Niño began in 1950, and the current 2026-2027 event has reached unprecedented strength.",
+        "keyPlayers": [
+          {
+            "name": "Antonio Guterres",
+            "role": "UN Chief"
+          },
+          {
+            "name": "Celeste Saulo",
+            "role": "WMO Secretary-General"
+          }
+        ],
+        "whatNext": "The event is expected to peak in December or January and run on well into 2027, with impacts persisting afterwards.",
+        "timeline": [
+          {
+            "date": "3 December 2026",
+            "label": "UN issues warning on El Niño peak"
+          }
+        ],
+        "simpler": "The United Nations warns that the most powerful El Niño weather pattern ever measured will peak in the coming weeks and keep causing extreme weather into next year."
+      }
+    },
+    {
+      "id": "ev-43fb3a322870",
+      "headline": "Four killed in Kyiv shopping mall strike amid daytime raids",
+      "summary": "A direct Russian strike on a shopping mall in Kyiv killed four people and wounded 12 others during a third consecutive day of daytime aerial attacks. Ukrainian authorities reported that the ongoing wave of strikes has killed at least 33 civilians over three days.",
+      "whyItMatters": "The relentless long-range bombing campaign continues to inflict heavy civilian casualties and strain local infrastructure as defense lines remain deadlocked.",
+      "topic": "conflict",
+      "time": "2026-12-03T16:49:43.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Kharkiv",
+          "at": [
+            36.2527,
+            49.9808
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+          "url": "https://france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+          "publishedAt": "2026-12-03T16:17:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+          "url": "https://thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+          "publishedAt": "2026-12-03T16:20:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Four killed in Russian attack on Kyiv shopping centre",
+          "url": "https://aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
+          "publishedAt": "2026-12-03T13:15:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Russia strikes shopping centre in third day in a row of attacks on Kyiv",
+          "url": "https://theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+          "publishedAt": "2026-12-03T15:20:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://bbc.co.uk/news/articles/ck879rx3ywxxo",
+          "publishedAt": "2026-12-03T16:49:43.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 88,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              36.2527,
+              49.9808
+            ],
+            "label": "Kharkiv",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Russia has stepped up drone and missile attacks on Ukrainian cities as its larger army struggles to breach front-line defenses in eastern and southern Ukraine.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "President of Ukraine"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "3 December 2026",
+            "label": "Shopping mall struck in Kyiv"
+          }
+        ],
+        "simpler": "Russian daytime missile and drone strikes hit a shopping mall in Kyiv, killing four people in the third straight day of attacks on the Ukrainian capital."
+      }
+    },
+    {
+      "id": "ev-e0a08a1dbf6e",
+      "headline": "Trump denies reports of replacing War Secretary Pete Hegseth",
+      "summary": "US President Donald Trump strongly denied reports that he is considering replacing Secretary of War Pete Hegseth. In a social media post, Trump dismissed a Washington Post report about potential successors as false, reiterating his full confidence in Hegseth.",
+      "whyItMatters": "The denial comes as the administration faces potential legislative hurdles with an incoming Congress and debates over military policy.",
+      "topic": "politics",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+          "url": "https://euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+          "publishedAt": "2026-12-03T04:12:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news4sanantonio.com",
+          "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him",
+          "url": "https://news4sanantonio.com/news/nation-world/trump-again-stands-behind-pete-hegseth-slams-false-report-looking-replace-him-washington-post-truth-social-iran-war-impeachment",
+          "publishedAt": "2026-12-03T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "iheart.com",
+          "title": "Trump Denies Report On Replacing Pete Hegseth",
+          "url": "https://1150wima.iheart.com/content/2026-12-03-trump-denies-report-on-replacing-pete-hegseth",
+          "publishedAt": "2026-12-03T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "zerohedge.com",
+          "title": "Trump Blasts WaPo 'Fake' Reporting That He's Planning To Fire Hegseth",
+          "url": "https://zerohedge.com/military/trump-blasts-wapo-fake-reporting-hes-planning-fire-hegseth",
+          "publishedAt": "2026-12-03T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ibtimes.co.uk",
+          "title": "'Fake News Washington Post': Trump Slams Jeff Bezos-Owned Newspaper Over Claims He's Replacing Pete Hegseth",
+          "url": "https://ibtimes.co.uk/trump-denies-hegseth-replacement-report-1836534",
+          "publishedAt": "2026-12-03T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 86.5,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Speculation arose following media reports that Trump had privately discussed potential successors for Hegseth during Thanksgiving.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Pete Hegseth",
+            "role": "US Secretary of War"
+          }
+        ],
+        "whatNext": "Pentagon officials stated that Hegseth plans to continue serving for the entirety of Trump's term.",
+        "timeline": [
+          {
+            "date": "3 December 2026",
+            "label": "Trump posts denial on social media"
+          }
+        ],
+        "simpler": "President Trump pushed back against news reports claiming he wanted to replace his Secretary of War, stating he is very happy with the job Pete Hegseth is doing."
       }
     },
     {
@@ -306,6 +854,940 @@
           }
         ],
         "simpler": "Nvidia's boss, Jensen Huang, was questioned by US lawmakers for 12 hours about national security concerns and a personal relationship with a woman suspected of being a foreign spy."
+      }
+    },
+    {
+      "id": "ev-3198362b82de",
+      "headline": "Germany summons Russian ambassador over Kyiv incident",
+      "summary": "The German Foreign Office summoned the Russian ambassador to Berlin following an incident where a Russian flying object crashed near the German embassy in Kyiv. German Foreign Minister Johann Wadephul called the behavior unacceptable and a deliberate provocation.",
+      "whyItMatters": "The diplomatic reprimand highlights rising tensions between Germany and Russia amid ongoing airstrikes near diplomatic missions in Ukraine.",
+      "topic": "politics",
+      "time": "2026-12-03T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kremlin",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kiev",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+          "url": "https://tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
+          "publishedAt": "2026-12-03T11:08:42.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "handelsblatt.com",
+          "title": "Ukraine-Krieg: Russischer Botschafter nach Vorfall in Kiew einbestellt",
+          "url": "https://handelsblatt.com/politik/international/ukraine-krieg-russischer-botschafter-nach-vorfall-in-kiew-einbestellt/100274701.html",
+          "publishedAt": "2026-12-03T09:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "stimme.de",
+          "title": "Russischer Botschafter nach Vorfall in Kiew einbestellt",
+          "url": "https://stimme.de/politik/welt/politik/ausland/bundesregierung-bestellt-russischen-botschafter-ein-art-5242174",
+          "publishedAt": "2026-12-03T09:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "finanzen.net",
+          "title": "ROUNDUP 3: Russischer Botschafter nach Vorfall in Kiew einbestellt",
+          "url": "https://finanzen.net/nachricht/aktien/roundup-3-russischer-botschafter-nach-vorfall-in-kiew-einbestellt-16100232",
+          "publishedAt": "2026-12-03T12:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "rnz.de",
+          "title": "Krieg gegen die Ukraine: Vier Tote bei Drohnenangriff auf Einkaufszentrum in Kiew",
+          "url": "https://rnz.de/politik/nachrichten_artikel,-Krieg-gegen-die-Ukraine-Vier-Tote-bei-Drohnenangriff-auf-Einkaufszentrum-in-Kiew-_arid,2501715.html",
+          "publishedAt": "2026-12-03T08:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 85.2,
+      "countries": [
+        "DE",
+        "RU",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Kremlin",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kiev",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "A Russian projectile landed close to the German embassy in Kyiv during widespread airstrikes across Ukraine, causing material damage to the building but no injuries to personnel.",
+        "keyPlayers": [
+          {
+            "name": "Johann Wadephul",
+            "role": "German Foreign Minister"
+          },
+          {
+            "name": "Sergej Netschajew",
+            "role": "Russian Ambassador to Germany"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "3 December 2026",
+            "label": "Russian ambassador summoned in Berlin"
+          }
+        ],
+        "simpler": "Germany called in the Russian ambassador to protest after a Russian projectile hit near the German embassy in Kyiv."
+      }
+    },
+    {
+      "id": "ev-267c23e45580",
+      "headline": "Eisenkot's bid to form Israeli government recovers after ally split",
+      "summary": "Former military chief Gadi Eisenkot moved closer to forming a new Israeli government after six lawmakers broke away from right-wing ally Naftali Bennett. Bennett had previously opposed a minority government relying on Arab factions, creating a brief coalition snag.",
+      "whyItMatters": "The political shift could end Benjamin Netanyahu's long hold on power following inconclusive October elections, though the prospective government faces deep divisions over the inclusion of Arab-led parties.",
+      "topic": "politics",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "url": "https://thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+          "publishedAt": "2026-12-03T16:32:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "jagranjosh.com",
+          "title": "Israel Election Row: Eisenkot Close to Forming New Government Amid Protests; Has Netanyahu Lost?",
+          "url": "https://jagranjosh.com/general-knowledge/israel-election-political-row-eisenkot-form-new-government-coalition-talks-pm-netanyahu-protests-lost-1820014416-1",
+          "publishedAt": "2026-12-03T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news.az",
+          "title": "Israeli MPs break with Bennett to join coalition talks with Eisenkot",
+          "url": "https://news.az/news/israeli-mps-break-with-bennett-to-join-coalition-talks-with-eisenkot",
+          "publishedAt": "2026-12-03T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rte.ie",
+          "title": "Key ally throws doubt on Israeli Eisenkot's bid for power",
+          "url": "https://rte.ie/news/world/2026/1203/1601536-eisenkot-coalition-in-doubt-israel",
+          "publishedAt": "2026-12-03T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Israeli MPs enter talks with Eisenkot despite their leader's bid to block coalition",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/03/israeli-mps-enter-talks-with-eisenkot-despite-their-leader-s-bid-to-block-coalition",
+          "publishedAt": "2026-12-03T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 81.1,
+      "countries": [
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.2333,
+          "lat": 31.7667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Following inconclusive national elections in October, opposition groupings and incumbent Prime Minister Benjamin Netanyahu have been deadlocked in efforts to form a governing majority in the 120-member Knesset.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Former Israeli military chief and Yashar party leader attempting to form a government"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Incumbent Israeli Prime Minister"
+          },
+          {
+            "name": "Naftali Bennett",
+            "role": "Right-wing former Prime Minister and alliance leader"
+          }
+        ],
+        "whatNext": "Eisenkot seeks to bring a minority coalition to a confidence vote in Parliament within days.",
+        "timeline": [
+          {
+            "date": "December 1, 2026",
+            "label": "Supporters of Netanyahu rally outside the Knesset in Jerusalem"
+          },
+          {
+            "date": "December 2, 2026",
+            "label": "Naftali Bennett announces he will not agree to a minority government relying on Arab factions"
+          },
+          {
+            "date": "December 3, 2026",
+            "label": "Six of Bennett's faction partners break ranks to negotiate directly with Eisenkot"
+          }
+        ],
+        "simpler": "Politicians in Israel are trying to form a new government after an election where no one won a clear majority. Former military chief Gadi Eisenkot is trying to take power from Prime Minister Benjamin Netanyahu, and his plan got a boost when lawmakers split from an ally who tried to block it."
+      }
+    },
+    {
+      "id": "ev-da00f126ba60",
+      "headline": "Armenia to take over border security from Russia by 2029",
+      "summary": "Armenian Prime Minister Nikol Pashinyan announced that Armenia will take full control of security on its borders with Türkiye and Iran by January 1, 2029. Pashinyan and Russian President Vladimir Putin also discussed the Russian military base in Gyumri, with Pashinyan stating that its presence is no longer seen as necessary.",
+      "whyItMatters": "This agreement marks a significant shift in border control and security cooperation, as Russian border guards have protected these borders since the early 1990s.",
+      "topic": "politics",
+      "time": "2026-12-03T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Yerevan",
+          "at": [
+            44.5136,
+            40.1811
+          ],
+          "country": "AM"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Gyumri",
+          "at": [
+            43.8453,
+            40.7942
+          ],
+          "country": "AM"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Armenia to take over border security from Russia by 2029",
+          "url": "https://hurriyetdailynews.com/armenia-to-take-over-border-security-from-russia-by-2029-230125",
+          "publishedAt": "2026-12-03T13:09:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cambodiantimes.com",
+          "title": "Estonia blames Russia for sabotage attacks, closes borders",
+          "url": "https://cambodiantimes.com/news/279477789/estonia-blames-russia-for-sabotage-attacks-closes-borders",
+          "publishedAt": "2026-12-03T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "Europe warns of rising Russian threats as Estonia shuts borders",
+          "url": "https://calcuttanews.net/news/279477789/europe-warns-of-rising-russian-threats-as-estonia-shuts-borders",
+          "publishedAt": "2026-12-03T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailysabah.com",
+          "title": "Russian border guards set to leave Armenia's border with Türkiye",
+          "url": "https://dailysabah.com/politics/russian-border-guards-set-to-leave-armenias-border-with-turkiye/news",
+          "publishedAt": "2026-12-03T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "georgiatoday.ge",
+          "title": "Putin calls Armenia's EU membership plans a challenge for Russia",
+          "url": "https://georgiatoday.ge/putin-calls-armenias-eu-membership-plans-a-challenge-for-russia",
+          "publishedAt": "2026-12-03T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 79,
+      "countries": [
+        "AM",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 44.5136,
+          "lat": 40.1811,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "AM",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              44.5136,
+              40.1811
+            ],
+            "label": "Yerevan",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              43.8453,
+              40.7942
+            ],
+            "label": "Gyumri",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-48052488",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2014_Prowincja_Szirak%2C_Giumri%2C_Urz%C4%85d_Miasta_%2808%29.jpg/500px-2014_Prowincja_Szirak%2C_Giumri%2C_Urz%C4%85d_Miasta_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Szirak,_Giumri,_Urz%C4%85d_Miasta_(08).jpg",
+          "provider": "wikimedia-commons",
+          "author": "Marcin Konsek",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "City Hall. Gyumri , Shirak Province , Armenia.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Russian border guards have provided security on Armenia’s borders with Türkiye and Iran since Armenia gained independence in the early 1990s, though their presence has reduced in recent years.",
+        "keyPlayers": [
+          {
+            "name": "Nikol Pashinyan",
+            "role": "Armenian Prime Minister"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Russian President"
+          }
+        ],
+        "whatNext": "Security on Armenia's borders with Türkiye and Iran will be transferred fully to the Border Guard Service of Armenia by January 1, 2029. The parameters regarding the Russian military base in Gyumri may be discussed and resolved if Russia decides to keep it.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Russian border guards left Yerevan’s Zvartnots airport"
+          },
+          {
+            "date": "January 2025",
+            "label": "Armenian personnel took over the Agarak crossing on the Iranian border"
+          },
+          {
+            "date": "February 2025",
+            "label": "Armenian personnel took over the Margara crossing on the Turkish border"
+          },
+          {
+            "date": "December 3, 2026",
+            "label": "Armenian Prime Minister Nikol Pashinyan announced the agreement to transfer full border security by 2029"
+          },
+          {
+            "date": "January 1, 2029",
+            "label": "Target date for Armenia to fully take over border security from Russia"
+          }
+        ],
+        "simpler": "Armenia and Russia agreed that Armenian guards will take over all security on Armenia's borders with Türkiye and Iran by the start of 2029. Russian guards have done this job since the 1990s."
+      }
+    },
+    {
+      "id": "ev-8bd95f76afb2",
+      "headline": "EU accuses Meta of failing to stop scam ads on Facebook and Instagram",
+      "summary": "The European Commission accused Meta of violating the Digital Services Act by failing to protect Facebook and Instagram users from millions of deceptive scam ads. Meta faces a potential fine, though a spokesperson firmly rejected the preliminary findings.",
+      "whyItMatters": "Users are exposed to severe financial losses from fraudulent investment schemes, and Meta must change its systems or face a large penalty.",
+      "topic": "technology",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Belgium",
+          "at": [
+            4.8,
+            50.785
+          ],
+          "country": "BE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "arynews.tv",
+          "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+          "url": "https://arynews.tv/eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads",
+          "publishedAt": "2026-12-03T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "euronews.com",
+          "title": "Meta must make it easier to report illegal content on Facebook and Instagram under EU rules",
+          "url": "https://euronews.com/2026/12/03/meta-must-make-it-easier-to-report-illegal-content-on-facebook-and-instagram-under-eu-rule",
+          "publishedAt": "2026-12-03T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "finanzen.net",
+          "title": "ROUNDUP 2/EU-Strafe droht für Meta: Zu viel Betrug auf Instagram und Facebook",
+          "url": "https://finanzen.net/nachricht/aktien/roundup-2-eu-strafe-droht-fuer-meta-zu-viel-betrug-auf-instagram-und-facebook-16100303",
+          "publishedAt": "2026-12-03T13:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "onvista.de",
+          "title": "EU droht: Zu viel Betrug auf Instagram und Facebook",
+          "url": "https://onvista.de/news/2026/12-03-roundup-2-eu-strafe-droht-fuer-meta-zu-viel-betrug-auf-instagram-und-facebook-0-10-26585918",
+          "publishedAt": "2026-12-03T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "mz.de",
+          "title": "Soziale Medien: EU-Strafe droht: zu viel Betrug auf Instagram und Facebook",
+          "url": "https://mz.de/leben/technik/eu-strafe-droht-zu-viel-betrug-auf-instagram-und-facebook-4367241",
+          "publishedAt": "2026-12-03T13:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 78.9,
+      "countries": [
+        "BE",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-26104048",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Royal_Palace_in_Brussels.JPG/500px-Royal_Palace_in_Brussels.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "The Royal Palace of Brussels .",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The European Commission launched an investigation into Meta in April 2024 to check for potential breaches of the Digital Services Act concerning deceptive advertisements, disinformation, and internal complaint systems.",
+        "keyPlayers": [
+          {
+            "name": "Henna Virkkunen",
+            "role": "EU tech chief"
+          },
+          {
+            "name": "Meta",
+            "role": "Tech company operating Facebook and Instagram"
+          }
+        ],
+        "whatNext": "Meta faces a potential large fine and must implement proactive and reactive measures to detect scam ads and make reporting easier for users.",
+        "timeline": [
+          {
+            "date": "April 2024",
+            "label": "European Commission investigation begins"
+          },
+          {
+            "date": "3 December 2026",
+            "label": "EU issues preliminary findings and announces reporting changes"
+          }
+        ],
+        "simpler": "The European Union says Meta is not doing enough to stop scam advertisements on Facebook and Instagram, which could lead to a big fine for the company."
+      }
+    },
+    {
+      "id": "ev-4c0b8ca3dab5",
+      "headline": "Norway's ruling party removes Nobel Peace Prize committee chief",
+      "summary": "Norway's governing Labour party decided not to renew the mandate of Nobel Peace Prize committee president Jørgen Watne Frydnes. This marks the first time in the 125-year history of the awards that a committee head has not been re-appointed for a second term, with theologian Sturla Johan Stålsett nominated to take over from 2027.",
+      "whyItMatters": "The unprecedented removal raises concerns among critics and the committee about the independence of the Nobel Peace Prize from government influence, while drawing praise from U.S. President Donald Trump.",
+      "topic": "politics",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Oslo",
+          "at": [
+            10.75,
+            59.9167
+          ],
+          "country": "NO"
+        },
+        {
+          "name": "Norway",
+          "at": [
+            9.68,
+            61.357
+          ],
+          "country": "NO"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Norway ruling party to axe Nobel Peace Prize committee chief",
+          "url": "https://thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
+          "publishedAt": "2026-12-03T06:26:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "url": "https://bbc.co.uk/news/articles/cw987n7qrqnyo",
+          "publishedAt": "2026-12-03T15:17:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Norway ousts Nobel peace prize head, handing Donald Trump ‘political bias’ ammunition",
+          "url": "https://theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+          "publishedAt": "2026-12-03T16:14:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "perthnow.com.au",
+          "title": "Nobel Peace Prize committee head dropped for new term",
+          "url": "https://perthnow.com.au/news/nobel-peace-prize-committee-head-dropped-for-new-term-c-23249440",
+          "publishedAt": "2026-12-03T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "naroomanewsonline.com.au",
+          "title": "Trump applauds Nobel Peace Prize committee change",
+          "url": "https://naroomanewsonline.com.au/story/9403009/trump-applauds-nobel-peace-prize-committee-change",
+          "publishedAt": "2026-12-03T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hotnews.ro",
+          "title": "Norvegia îl înlocuiește pe șeful comitetului Premiului Nobel pentru Pace",
+          "url": "https://hotnews.ro/norvegia-il-inlocuieste-pe-seful-comitetului-premiului-nobel-pentru-pace-2420914",
+          "publishedAt": "2026-12-03T06:45:00Z",
+          "language": "ro"
+        },
+        {
+          "outlet": "laopinion.com",
+          "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
+          "url": "https://laopinion.com/2026/12/03/la-sorpresiva-y-polemica-destitucion-del-presidente-del-comite-noruego-que-otorga-el-premio-nobel-de-la-paz",
+          "publishedAt": "2026-12-03T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "zazoom.it",
+          "title": "Silurato il presidente del comitato del Nobel per la pace",
+          "url": "https://zazoom.it/2026-12-03/silurato-il-presidente-del-comitato-del-nobel-per-la-pace-e-scandalo-in-norvegia/20009096",
+          "publishedAt": "2026-12-03T12:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "newsmaxbalkans.al",
+          "title": "E paprecedentë në 125 vjet, Norvegjia shkarkon kreun e Komitetit të Çmimit Nobel për Paqen",
+          "url": "https://newsmaxbalkans.al/bote/neper-bote/85078/e-paprecedente-ne-125-vjet-norvegjia-shkarkon-kreun-e-komitetit-te-cmimit-nobel-per-paqen/news",
+          "publishedAt": "2026-12-03T07:45:00Z",
+          "language": "sq"
+        },
+        {
+          "outlet": "stiripesurse.ro",
+          "title": "Controverse înainte de decernarea Premiului Nobel pentru Pace",
+          "url": "https://stiripesurse.ro/controverse-inainte-de-decernarea-premiului-nobel-pentru-pace_3941724",
+          "publishedAt": "2026-12-03T13:45:00Z",
+          "language": "ro"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 75.1,
+      "countries": [
+        "NO",
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 10.75,
+          "lat": 59.9167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "NO",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              10.75,
+              59.9167
+            ],
+            "label": "Oslo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-4553891",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Akershus_festning.jpg/500px-Akershus_festning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akershus_festning.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Pudelek (Marcin Szala)",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Akershus Castle in Oslo, Norway.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The Norwegian Nobel Committee selects the winner of the annual peace prize, with its five members designated by Norway's parliament based on party seat shares. The committee has recently faced strong criticism and politically charged pressure from figures including U.S. President Donald Trump and the Chinese government. Additionally, outgoing chair Jørgen Watne Frydnes faced accusations of financial mismanagement while leading a non-profit that rebuilt Utøya, which he denied.",
+        "keyPlayers": [
+          {
+            "name": "Jørgen Watne Frydnes",
+            "role": "Outgoing chair of the Norwegian Nobel Committee"
+          },
+          {
+            "name": "Sturla Johan Stålsett",
+            "role": "Theologian and academic nominated as the new chair starting in 2027"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President who criticized the committee and reacted to the ouster"
+          }
+        ],
+        "whatNext": "Jørgen Watne Frydnes will leave his role at the end of the year when his current mandate expires.",
+        "timeline": [
+          {
+            "date": "2 December 2026",
+            "label": "Norway's Labour party decides not to renew Frydnes' mandate"
+          },
+          {
+            "date": "31 December 2026",
+            "label": "Frydnes' appointment officially expires"
+          }
+        ],
+        "simpler": "For the first time in 125 years, Norway's ruling party decided not to let the head of the Nobel Peace Prize committee serve a second term. The choice to replace him has sparked worries about whether the prize committee is truly independent from politicians."
+      }
+    },
+    {
+      "id": "ev-e8b7f220f140",
+      "headline": "Sheikh Hasina postpones her planned return to Bangladesh",
+      "summary": "Former Bangladesh Prime Minister Sheikh Hasina stated she will not return to her home country on December 16 as previously announced, but plans to go back before the end of December. Her spokesperson cited reasons including no flights available and considerations for alternative air or land arrangements.",
+      "whyItMatters": "The return of the deposed leader is a significant political development for Bangladesh, as she has been living in India since leaving office following protests.",
+      "topic": "politics",
+      "time": "2026-12-03T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Bangladesh",
+          "at": [
+            89.685,
+            24.215
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Hasina says will not return to Bangladesh on December 16, but later in month",
+          "url": "https://thehindu.com/news/international/hasina-delays-december-return-to-bangladesh-amid-unrest/article71771864.ece",
+          "publishedAt": "2026-12-03T04:55:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pakistantoday.com.pk",
+          "title": "Sheikh Hasina to not disclose date of return to Bangladesh",
+          "url": "https://pakistantoday.com.pk/2026/12/03/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+          "publishedAt": "2026-12-03T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "Sheikh Hasina extends Bangladesh return plan to December 31",
+          "url": "https://bignewsnetwork.com/news/279480713/sheikh-hasina-extends-bangladesh-return-plan-to-december-31",
+          "publishedAt": "2026-12-03T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arabtimesonline.com",
+          "title": "No Flights Available, Sheikh Hasina Delays Return to Bangladesh",
+          "url": "https://arabtimesonline.com/news/no-flights-available-sheikh-hasina-delays-return-to-bangladesh",
+          "publishedAt": "2026-12-03T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "oneindia.com",
+          "title": "Sheikh Hasina Says Will Not Return to Bangladesh On Dec 16",
+          "url": "https://oneindia.com/international/sheikh-hasina-says-will-not-return-to-bangladesh-on-dec-16-8277629.html",
+          "publishedAt": "2026-12-03T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 74.8,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 89.685,
+          "lat": 24.215,
+          "zoom": 5.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina fled Bangladesh in August 2024 after massive protests toppled her government and has since been living in India.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Former Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Syed Mozammel Ali",
+            "role": "Spokesperson for Sheikh Hasina"
+          }
+        ],
+        "whatNext": "Sheikh Hasina plans to return to Bangladesh on any day after December 16 and before December 31, considering alternative air or land arrangements.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Sheikh Hasina flees Bangladesh after protests topple her government"
+          },
+          {
+            "date": "December 1, 2026",
+            "label": "Sheikh Hasina announces in an audio call that she will not return on December 16"
+          }
+        ],
+        "simpler": "Bangladesh's former leader, Sheikh Hasina, is delaying her trip back home from India. She had planned to return on December 16, but now says she will come back before the end of December instead."
       }
     },
     {
@@ -1308,114 +2790,6 @@
           }
         ],
         "simpler": "A court ruled that the military can move forward with executing the man who killed 13 people at Fort Hood in 2009, though his lawyers plan to appeal to the Supreme Court."
-      }
-    },
-    {
-      "id": "ev-c931d6c488e7",
-      "headline": "Guardia Civil asks to investigate acting Prime Minister Pedro Sánchez",
-      "summary": "Spain's Guardia Civil unit has asked to investigate acting Prime Minister Pedro Sánchez over his alleged involvement in a case known as the 'Leire Díez' case. Investigators believe he played a relevant and responsible role in a suspected group that allegedly sought to destabilize judicial cases affecting the PSOE.",
-      "whyItMatters": "The request brings serious scrutiny to the head of government and the ruling party, potentially impacting national politics and leadership.",
-      "topic": "politics",
-      "time": "2026-12-03T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Madrid",
-          "at": [
-            -3.68333,
-            40.4
-          ],
-          "country": "ES"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "latribunadetoledo.es",
-          "title": "La UCO pide investigar a Sánchez por el 'caso Leire Díez'",
-          "url": "https://latribunadetoledo.es/noticia/z2c8f8952-03f3-45e4-a14398d1f246337e/202612/la-uco-pide-investigar-a-sanchez-por-el-caso-leire-diez",
-          "publishedAt": "2026-12-02T14:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "economiadigital.es",
-          "title": "La UCO pide investigar a Sánchez por su \"papel relevante\" en las cloacas del PSOE",
-          "url": "https://economiadigital.es/politica/uco-pide-investigar-sanchez-papel-relevante-cloacas-psoe.html",
-          "publishedAt": "2026-12-02T14:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "efe.com",
-          "title": "La UCO pide investigar a Sánchez en el caso Leire",
-          "url": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire",
-          "publishedAt": "2026-12-02T15:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "malagahoy.es",
-          "title": "La UCO ve \"indicios\" de que Pedro Sánchez tuvo \"un papel relevante\" en el caso Leire",
-          "url": "https://malagahoy.es/espana/uco-ve-indicios-pedro-sanchez_0_2008638332.html",
-          "publishedAt": "2026-12-02T20:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "mundodeportivo.com",
-          "title": "La UCO pide investigar a Pedro Sánchez al ver indicios de su \"papel relevante\" en el caso Leire",
-          "url": "https://mundodeportivo.com/actualidad/20261202/1004258370/uco-pide-investigar-pedro-sanchez-ver-indicios-papel-relevante-caso-leire-dct.html",
-          "publishedAt": "2026-12-02T15:15:00Z",
-          "language": "es"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 63.2,
-      "countries": [
-        "ES"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -3.68333,
-          "lat": 40.4,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "ES",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -3.68333,
-              40.4
-            ],
-            "label": "Madrid",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "The Guardia Civil's central operational unit submitted a report pointing to signs of involvement by Pedro Sánchez in a suspected criminal group investigated by the National Court.",
-        "keyPlayers": [
-          {
-            "name": "Pedro Sánchez",
-            "role": "Acting Prime Minister and former leader of the PSOE"
-          },
-          {
-            "name": "Santiago Pedraz",
-            "role": "National Court judge"
-          }
-        ],
-        "whatNext": "The sources do not say what specific steps will be taken next, though the report was sent to a National Court judge and Sánchez is currently protected by legal immunity.",
-        "timeline": [
-          {
-            "date": "2026-12-02",
-            "label": "The UCO submits a report asking to investigate Pedro Sánchez"
-          }
-        ],
-        "simpler": "Spain's police have asked to investigate the acting Prime Minister, Pedro Sánchez, because they found signs he might have been involved in a group trying to interfere with court cases affecting his political party."
       }
     },
     {
@@ -2445,102 +3819,6 @@
       "deeper": null
     },
     {
-      "id": "ev-e1226b4061d4",
-      "headline": "Maceo Parker, Funk Saxophonist, Dies at 83",
-      "summary": "Maceo Parker, the renowned saxophonist known for his work with James Brown, George Clinton, and Prince, has died at the age of 83. His death was announced on his official social media pages and confirmed by his son.",
-      "whyItMatters": "Parker's distinctive horn solos helped shape the signature sound of soul and funk music across decades.",
-      "topic": "culture",
-      "time": "2026-12-03T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        },
-        {
-          "name": "North Carolina",
-          "at": [
-            -79.8431,
-            35.6411
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "stardem.com",
-          "title": "Maceo Parker, whose saxophone helped define James Brown's funk, dies at 83",
-          "url": "https://stardem.com/ap/nation/maceo-parker-whose-saxophone-helped-define-james-browns-funk-dies-at-83/article_4318dad8-e6a7-5489-8b26-d775c9192719.html",
-          "publishedAt": "2026-12-02T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "fox29.com",
-          "title": "Maceo Parker, saxophonist who shaped James Brown's funk sound, dies at 83",
-          "url": "https://fox29.com/news/maceo-parker-dead",
-          "publishedAt": "2026-12-03T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wjrz.com",
-          "title": "Maceo Parker, Funk Saxophone Legend, Dies at 83",
-          "url": "https://wjrz.com/2026/12/02/maceo-parker-funk-saxophone-legend-dies-at-83",
-          "publishedAt": "2026-12-02T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "timesofmalta.com",
-          "title": "Saxophonist Maceo Parker who played with James Brown dies aged 83",
-          "url": "https://timesofmalta.com/article/saxophonist-maceo-parker-played-james-brown-dies-aged-83.1138014",
-          "publishedAt": "2026-12-02T17:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wmmq.com",
-          "title": "How Maceo Parker Teamed Up with James Brown, P-Funk and Prince",
-          "url": "https://wmmq.com/ixp/295/p/maceo-parker-james-brown-george-clinton-prince",
-          "publishedAt": "2026-12-02T14:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 51.2,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -97.483,
-          "lat": 39.538,
-          "zoom": 2.7
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -79.8431,
-              35.6411
-            ],
-            "label": "North Carolina",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-0049ddecfd36",
       "headline": "Paraguay's ex-president and wife charged with illicit enrichment",
       "summary": "Paraguay's prosecutors filed charges against former president Santiago Peña and his wife, Leticia Ocampos, for alleged illicit enrichment and money laundering. The case is linked to the construction of a luxury home in San Bernardino and forms part of the ongoing Ueno bank investigation.",
@@ -3000,102 +4278,6 @@
         ],
         "simpler": "Russian drone and missile attacks hit the cities of Kyiv and Kharkiv, causing fires, property damage, and many casualties."
       }
-    },
-    {
-      "id": "ev-bdcba5ac17f6",
-      "headline": "Major League Baseball locks out players in labor dispute",
-      "summary": "Major League Baseball locked out its players early Wednesday after negotiations broke off over a proposed salary cap. The work stoppage is the sport's second in five years and threatens opening day and the 2027 season.",
-      "whyItMatters": "The dispute puts the upcoming baseball season at risk as owners and the players' union clash over compensation structures.",
-      "topic": "business",
-      "time": "2026-12-03T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Arizona",
-          "at": [
-            -111.388,
-            33.7712
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "foxcarolina.com",
-          "title": "MLB locks out players, advancing labor fight that risks 2027 season",
-          "url": "https://foxcarolina.com/2026/12/02/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-risks-2027-season",
-          "publishedAt": "2026-12-02T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wbrz.com",
-          "title": "MLB says it is locking out players, advancing labor fight that risks 2027 season",
-          "url": "https://wbrz.com/news/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-risks-2027-season",
-          "publishedAt": "2026-12-02T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ksmu.org",
-          "title": "MLB locks out its players in salary cap fight that risks 2027 season",
-          "url": "https://ksmu.org/2026-12-01/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season",
-          "publishedAt": "2026-12-02T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "whdh.com",
-          "title": "MLB says it is locking out players, advancing labor fight that risks 2027 season - Boston News, Weather, Sports",
-          "url": "https://whdh.com/news/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-risks-2027-season",
-          "publishedAt": "2026-12-02T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "kval.com",
-          "title": "MLB says it is locking out players, advancing labor fight that could risk 2027 season",
-          "url": "https://kval.com/news/entertainment/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-could-risk-2027-season",
-          "publishedAt": "2026-12-02T04:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 47.3,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -97.483,
-          "lat": 39.538,
-          "zoom": 2.7
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -111.388,
-              33.7712
-            ],
-            "label": "Arizona",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-f29533603a44",
