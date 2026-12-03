@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "MN",
   "title": "Mongolia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Mongolia in the last 24 hours."
+  "eventIds": [
+    "ev-2bce21c39453"
+  ]
 }

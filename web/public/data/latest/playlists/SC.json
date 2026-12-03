@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "SC",
   "title": "Seychelles",
-  "eventIds": [
-    "ev-09c7a7931d5b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Seychelles in the last 24 hours."
 }

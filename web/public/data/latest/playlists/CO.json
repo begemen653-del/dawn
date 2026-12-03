@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "CO",
   "title": "Colombia",
   "eventIds": [
-    "ev-8fa072264604",
-    "ev-2fd8cc58e26b",
-    "ev-13d6ef31ab70",
-    "ev-17da16e391b8",
-    "ev-ab97dcb198eb"
+    "ev-c2a89b81ad30",
+    "ev-614567a6d5d2",
+    "ev-69be3928dbd1",
+    "ev-271a667657c2"
   ]
 }

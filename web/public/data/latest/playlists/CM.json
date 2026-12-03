@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "CM",
   "title": "Cameroon",
   "eventIds": [
-    "ev-af8ce6306265",
-    "ev-d0d113f2935b",
-    "ev-9d6e874b538f"
+    "ev-8dfff83b869e"
   ]
 }

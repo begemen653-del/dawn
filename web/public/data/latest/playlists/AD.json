@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "AD",
   "title": "Andorra",
   "eventIds": [
-    "ev-cfc4245dd8c6",
-    "ev-955f79a95198",
-    "ev-e8ff197d1f7f"
+    "ev-d386d9e43c49"
   ]
 }

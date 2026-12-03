@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "NZ",
   "title": "New Zealand",
   "eventIds": [
-    "ev-3c35e9658323",
-    "ev-55fb995803f5"
+    "ev-301b81285d2d"
   ]
 }

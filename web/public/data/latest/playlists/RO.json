@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "RO",
   "title": "Romania",
   "eventIds": [
-    "ev-d308361ae66a",
-    "ev-d0a27318f4fb"
+    "ev-097013aa5289",
+    "ev-3fbb032d9779",
+    "ev-cd4c4e9e0f31",
+    "ev-099ffd67e29a"
   ]
 }

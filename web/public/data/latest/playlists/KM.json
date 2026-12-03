@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "KM",
   "title": "Comoros",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Comoros in the last 24 hours."
+  "eventIds": [
+    "ev-c7a28a3d9c80"
+  ]
 }

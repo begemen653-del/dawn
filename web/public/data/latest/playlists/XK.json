@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "XK",
   "title": "Kosovo",
   "eventIds": [
-    "ev-c3c4db3c3095",
-    "ev-6ab60bbab498",
-    "ev-19cee933a82a"
+    "ev-72fdb1edead2",
+    "ev-3000e4706e00"
   ]
 }

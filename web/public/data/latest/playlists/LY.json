@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "LY",
   "title": "Libya",
-  "eventIds": [
-    "ev-0152c95c4e5f",
-    "ev-42cc1e074084"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Libya in the last 24 hours."
 }

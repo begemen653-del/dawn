@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "LA",
   "title": "Laos",
   "eventIds": [
-    "ev-b11e3d9e8b86"
+    "ev-773cf3d32100",
+    "ev-467b801d71f9"
   ]
 }

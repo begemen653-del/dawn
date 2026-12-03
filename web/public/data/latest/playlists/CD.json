@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "CD",
   "title": "DR Congo",
   "eventIds": [
-    "ev-2d7f6093eb70",
-    "ev-84f5295d2fa7"
+    "ev-d6e89247efeb"
   ]
 }

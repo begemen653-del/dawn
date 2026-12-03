@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "IR",
   "title": "Iran",
   "eventIds": [
-    "ev-76cf636136d7",
-    "ev-4ec19b2bb047",
-    "ev-23c07c727eb2",
-    "ev-3e82e4c41ac7",
-    "ev-5ea19dfb42dd"
+    "ev-38137da2a5f7",
+    "ev-4dea04aefc9a",
+    "ev-348ef4ec1160",
+    "ev-3584a156e5ed",
+    "ev-cb1aff34a2e9",
+    "ev-9ff5244a79e8"
   ]
 }
