@@ -4,13 +4,13 @@
   "scope": "US",
   "title": "United States",
   "eventIds": [
+    "ev-be338cde19ad",
+    "ev-504b6f5cf4e0",
     "ev-7719e3c0df66",
     "ev-39fa231f3973",
     "ev-be36055d03ce",
     "ev-d876780cba87",
     "ev-c8fefc6b201f",
-    "ev-4ca30bf698b6",
-    "ev-69ebd312d22a",
-    "ev-fb2b1532057a"
+    "ev-4ca30bf698b6"
   ]
 }

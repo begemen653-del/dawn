@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T03:24:37.097Z",
+  "generatedAt": "2026-12-04T17:01:23.036Z",
   "events": [
     {
       "id": "ev-7719e3c0df66",
@@ -199,6 +199,128 @@
       }
     },
     {
+      "id": "ev-4d809f38ce7e",
+      "headline": "Explosion at Russian nuclear research center kills five",
+      "summary": "An explosion and fire at Russia's main nuclear research center in Sarov killed five employees. Officials stated that the blast occurred at a conventional ammunition production site and posed no radiation threat.",
+      "whyItMatters": "The incident caused fatalities at a major weapons research facility, but authorities and international monitors confirmed that radiation levels remain normal and there is no danger to the public.",
+      "topic": "disaster",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Sarov",
+          "at": [
+            43.3235,
+            54.9358
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Emergency at Russia's main nuclear research centre leaves five dead",
+          "url": "https://thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+          "publishedAt": "2026-12-04T10:59:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Munitions blast kills five at Russian nuclear research centre",
+          "url": "https://euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+          "publishedAt": "2026-12-04T09:16:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Explosion at Russian nuclear research center kills 5 employees",
+          "url": "https://dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-04T12:17:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "countytimes.co.uk",
+          "title": "Blast inside Russia's main nuclear research centre kills five",
+          "url": "https://countytimes.co.uk/news/national/26788376.blast-inside-russias-main-nuclear-research-centre-kills-five",
+          "publishedAt": "2026-12-04T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "echo-news.co.uk",
+          "title": "Blast at Russia's main nuclear weapons research centre kills five",
+          "url": "https://echo-news.co.uk/news/national/26788376.blast-russias-main-nuclear-weapons-research-centre-kills-five",
+          "publishedAt": "2026-12-04T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 85.9,
+      "countries": [
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 43.3235,
+          "lat": 54.9358,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              43.3235,
+              54.9358
+            ],
+            "label": "Sarov",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Russian Federal Nuclear Center in Sarov serves as a hub for nuclear weapons research and production operated by Rosatom.",
+        "keyPlayers": [
+          {
+            "name": "Dmitry Peskov",
+            "role": "Kremlin spokesperson"
+          }
+        ],
+        "whatNext": "Specialists are repairing the damage at the isolated site while a commission investigates the exact cause of the incident.",
+        "timeline": [
+          {
+            "date": "4 December 2026",
+            "label": "Explosion and fire occur at the Sarov research facility"
+          }
+        ],
+        "simpler": "An accidental explosion at a conventional weapons building inside a Russian research center killed five workers. Officials and monitors said there was no radiation leak or danger to the environment."
+      }
+    },
+    {
       "id": "ev-b432026b6b65",
       "headline": "India's parliament approves plan to expand lower house seats by 50 percent",
       "summary": "Both houses of India's parliament have passed legislation to increase the lower house from 543 to up to 850 seats and reserve one-third of seats for women. The overhaul will lead to redrawing electoral boundaries before the 2029 general election. Opposition parties accused the ruling party of attempting to manipulate voting maps, which the government denies.",
@@ -308,6 +430,485 @@
           }
         ],
         "simpler": "India's government voted to make its parliament much larger, adding hundreds of new seats and reserving a third of all seats for women. Some opposition leaders worry the government will redraw voting districts to help itself win future elections."
+      }
+    },
+    {
+      "id": "ev-dde317d86a43",
+      "headline": "Tech Giants Urge Rapid Upgrades to Encryption Standards",
+      "summary": "Major technology companies have called on organizations to adopt new post-quantum encryption standards as quickly as possible due to advancing artificial intelligence. Bitcoin fell over 14% to a two-year low following concerns over digital wallet security.",
+      "whyItMatters": "Rapid advances in artificial intelligence and quantum technology raise concerns that standard methods protecting bank transfers, online data, and crypto assets could become vulnerable.",
+      "topic": "technology",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Tech giants urge encryption upgrade as AI advances",
+          "url": "https://hurriyetdailynews.com/tech-giants-urge-encryption-upgrade-as-ai-advances-230146",
+          "publishedAt": "2026-12-04T08:11:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "url": "https://bbc.co.uk/news/articles/cw5y12262y5no",
+          "publishedAt": "2026-12-04T10:09:32.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Tech giants sound alarm over AI threat to encryption: What you need to know",
+          "url": "https://aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
+          "publishedAt": "2026-12-04T13:23:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgme.com",
+          "title": "DoorDash says hackers used AI tools to access customer data in security breach",
+          "url": "https://wgme.com/news/nation-world/doordash-says-hackers-used-ai-artificial-intelligence-tools-to-access-customer-data-in-security-breach-names-email-delivery-addresses-phone-numbers-investigation-cybersecurity-national-security-agency-nsa",
+          "publishedAt": "2026-12-04T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abc15.com",
+          "title": "DoorDash warns customers after hackers use AI tools to access personal data",
+          "url": "https://abc15.com/science-and-tech/artificial-intelligence/doordash-warns-customers-after-hackers-use-ai-tools-to-access-personal-data",
+          "publishedAt": "2026-12-04T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.2,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "US cybersecurity authorities and tech firms identified long-term risks to current encryption systems from future quantum computers and advancing AI tools.",
+        "keyPlayers": [],
+        "whatNext": "Cloudflare aims to complete its transition to post-quantum encryption standards by 2027.",
+        "timeline": [
+          {
+            "date": "2 December 2026",
+            "label": "Major tech companies issue a statement calling for faster adoption of post-quantum encryption"
+          }
+        ],
+        "simpler": "Tech companies want websites and apps to update their security codes because new smart computers might eventually break current passwords."
+      }
+    },
+    {
+      "id": "ev-be338cde19ad",
+      "headline": "Former NASA Contractor Pleads Guilty to Stealing Lunar Rover Wheel",
+      "summary": "A former NASA contractor pleaded guilty to theft of government property after stealing a wheel from a lunar rover program and listing it on Facebook Marketplace for $2,000. Authorities stated the part is valued at more than $40,000.",
+      "whyItMatters": "The stolen hardware belonged to NASA's robotic rover program designed to explore the moon for ice and resources.",
+      "topic": "society",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Houston",
+          "at": [
+            -95.3633,
+            29.7633
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Louisiana",
+          "at": [
+            -91.8749,
+            31.1801
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+          "url": "https://thehindu.com/sci-tech/science/former-nasa-contractor-admits-to-stealing-lunar-rover-wheel-and-listing-it-on-facebook-marketplace/article71775882.ece",
+          "publishedAt": "2026-12-04T05:21:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+          "url": "https://abcnews.com/US/wireStory/former-nasa-contractor-admits-stealing-lunar-rover-wheel-138645331",
+          "publishedAt": "2026-12-04T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcwashington.com",
+          "title": "Ex-NASA contractor stole lunar rover wheel to sell on Facebook",
+          "url": "https://nbcwashington.com/news/national-international/ex-nasa-contractor-lists-stolen-lunar-rover-wheel-on-facebook-marketplace/4191497",
+          "publishedAt": "2026-12-04T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "iheart.com",
+          "title": "NASA Contractor Pleads Guilty To Stealing Lunar Rover Wheel",
+          "url": "https://wiba.iheart.com/content/2026-12-04-nasa-contractor-pleads-guilty-to-stealing-lunar-rover-wheel",
+          "publishedAt": "2026-12-04T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mirror.co.uk",
+          "title": "NASA contractor stole lunar rover wheel and listed it on Facebook Marketplace",
+          "url": "https://mirror.co.uk/news/us-news/nasa-lunar-rover-wheel-theft-37943583",
+          "publishedAt": "2026-12-04T05:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.7,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -95.3633,
+          "lat": 29.7633,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -95.3633,
+              29.7633
+            ],
+            "label": "Houston",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -91.8749,
+              31.1801
+            ],
+            "label": "Louisiana",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "In June 2025, a contractor posted a lunar rover wheel for sale online, leading a NASA employee to report the listing to federal authorities in Houston.",
+        "keyPlayers": [
+          {
+            "name": "Christopher Garcia",
+            "role": "Former NASA contractor"
+          }
+        ],
+        "whatNext": "Christopher Garcia faces sentencing in late February, where he could receive up to 10 years in federal prison.",
+        "timeline": [
+          {
+            "date": "June 2025",
+            "label": "Lunar rover wheel listed on Facebook Marketplace"
+          },
+          {
+            "date": "3 December 2026",
+            "label": "Christopher Garcia pleads guilty to theft of government property"
+          }
+        ],
+        "simpler": "A man admitted to stealing a special wheel built for a future moon rover and trying to sell it online for $2,000."
+      }
+    },
+    {
+      "id": "ev-bd3dba58e76f",
+      "headline": "Russia summons UK and French ambassadors over fake call transcript",
+      "summary": "Russia summoned the British and French ambassadors over an online transcript of an alleged phone call discussing the Ukraine war. Both London and Paris dismissed the transcript as ridiculous nonsense and fake.",
+      "whyItMatters": "The diplomatic dispute adds tension between Russia and Western nations who support Ukraine.",
+      "topic": "politics",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kremlin",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
+          "url": "https://dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-04T12:21:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
+          "url": "https://france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+          "publishedAt": "2026-12-04T16:30:03.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thecomet.net",
+          "title": "Fake Burnham phone call move shows Russia is desperate, Miliband claims",
+          "url": "https://thecomet.net/news/national/26788459.fake-burnham-phone-call-move-shows-russia-desperate-miliband-claims",
+          "publishedAt": "2026-12-04T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "richmondandtwickenhamtimes.co.uk",
+          "title": "Tighten the screws on Russia's shadow fleet, Ed Miliband to tell allies",
+          "url": "https://richmondandtwickenhamtimes.co.uk/news/national/26788006.tighten-screws-russias-shadow-fleet-ed-miliband-tell-allies",
+          "publishedAt": "2026-12-04T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mirror.co.uk",
+          "title": "Kremlin's claims about fake Burnham-Macron phone call show how desperate Putin is, Miliband claims",
+          "url": "https://mirror.co.uk/news/politics/burnham-macron-call-russia-ukraine-37944141",
+          "publishedAt": "2026-12-04T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.3,
+      "countries": [
+        "RU",
+        "FR",
+        "GB",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Kremlin",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A transcript of a purported phone call between French Prime Minister Emmanuel Macron and British Prime Minister Andy Burnham emerged on a Japanese blog and was later spread by pro-Russia social media and Moscow officials.",
+        "keyPlayers": [
+          {
+            "name": "Emmanuel Macron",
+            "role": "French Prime Minister"
+          },
+          {
+            "name": "Andy Burnham",
+            "role": "British Prime Minister"
+          },
+          {
+            "name": "Ed Miliband",
+            "role": "Foreign Secretary"
+          },
+          {
+            "name": "Jean-Noel Barrot",
+            "role": "French Foreign Minister"
+          }
+        ],
+        "whatNext": "The Russian Foreign Ministry stated that it reserves the right to take retaliatory measures if the British and French sides continue along their current path.",
+        "timeline": [
+          {
+            "date": "1 December",
+            "label": "Fake document first emerged on a blog in Japanese"
+          },
+          {
+            "date": "4 December",
+            "label": "Russian Foreign Ministry commented on the alleged call and summoned ambassadors"
+          }
+        ],
+        "simpler": "Russia called in British and French diplomats over a fake internet document about a phone call. Both countries said the document is completely untrue."
+      }
+    },
+    {
+      "id": "ev-00d529fe10dc",
+      "headline": "Incident at Russian nuclear center in Sarov leaves five dead",
+      "summary": "An unexpected incident occurred during planned work at a nuclear center site in Sarov, Russia, resulting in five deaths among the staff. The center stated that the situation has been contained and there is no danger to the public or the environment.",
+      "whyItMatters": "The event caused casualties among the personnel, though authorities report that the situation is contained and materials are secure.",
+      "topic": "disaster",
+      "time": "2026-12-04T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Sarov",
+          "at": [
+            43.3235,
+            54.9358
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "5-tv.ru",
+          "title": "При нештатной ситуации в ядерном центре в Сарове погибли сотрудники",
+          "url": "https://5-tv.ru/news/5098091/pri-nestatnoj-situacii-vadernom-centre-vsarove-pogibli-sotrudniki",
+          "publishedAt": "2026-12-04T09:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "bfm.ru",
+          "title": "В ядерном центре Сарова произошла нештатная ситуация",
+          "url": "https://bfm.ru/news/625883",
+          "publishedAt": "2026-12-04T08:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "iz.ru",
+          "title": "ЧП в ядерном центре в Сарове: новости",
+          "url": "https://iz.ru/2213299/2026-12-04/chp-na-neiadernoi-ploshchadke-v-sarove-privelo-k-zhertvam-sredi-personala",
+          "publishedAt": "2026-12-04T08:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "24tv.ua",
+          "title": "Взрыв в российском ядерном центре в Сарове",
+          "url": "https://24tv.ua/ru/vzryv-v-rossijskom-jadernom-centre-v-sarove-pogibli-sotrudniki_n3220144",
+          "publishedAt": "2026-12-04T12:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "life.ru",
+          "title": "ЧП в ядерном центре в Сарове локализовано",
+          "url": "https://life.ru/p/chp-v-yadernom-tsentre-v-sarove-lokalizovano",
+          "publishedAt": "2026-12-04T08:45:00Z",
+          "language": "ru"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.3,
+      "countries": [
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 43.3235,
+          "lat": 54.9358,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              43.3235,
+              54.9358
+            ],
+            "label": "Sarov",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Russian Federal Nuclear Center in Sarov was founded in 1946 and is involved in defense, science, and ensuring the safety of Russia's nuclear weapons.",
+        "keyPlayers": [],
+        "whatNext": "Specialists are working to fix the damage caused by the incident.",
+        "timeline": [
+          {
+            "date": "3 December",
+            "label": "The incident occurred during planned work."
+          },
+          {
+            "date": "4 December",
+            "label": "Reports confirmed five fatalities and that the situation was contained."
+          }
+        ],
+        "simpler": "An accident happened at a nuclear center in Sarov, Russia, killing five workers. Officials say the area is safe now and there is no danger to people outside."
       }
     },
     {
@@ -459,6 +1060,150 @@
           }
         ],
         "simpler": "Russia launched air attacks on Kyiv for the third day in a row, hitting a shopping mall and killing several people."
+      }
+    },
+    {
+      "id": "ev-6f80b3b6cba5",
+      "headline": "Political row in India over Amit Shah's remarks",
+      "summary": "A political controversy erupted in India after Union Home Minister Amit Shah used a derogatory term. Opposition leaders criticized the comments, while BJP members defended him by invoking past remarks by former prime ministers.",
+      "whyItMatters": "The exchange has heightened political tensions between the ruling party and the opposition, sparking debates in Parliament and public statements regarding historical remarks.",
+      "topic": "politics",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "siasat.com",
+          "title": "It was Nehru who first called Muslims 'kathmulla' in LS: BJP MP",
+          "url": "https://siasat.com/it-was-nehru-who-first-called-muslims-kathmulla-in-ls-bjp-mp-3593308",
+          "publishedAt": "2026-12-04T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arabherald.com",
+          "title": "\"Hurled abuse at Muslims\": Rahul Gandhi criticises Amit Shah's comments, urges Muslims to 'not be afraid'",
+          "url": "https://arabherald.com/news/279483041/hurled-abuse-at-muslims-rahul-gandhi-criticises-amit-shah-comments-urges-muslims-to-not-be-afraid",
+          "publishedAt": "2026-12-04T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aninews.in",
+          "title": "Amit Shah's anti-Muslim slur triggers political showdown; BJP invokes Nehru, Rajiv Gandhi to counter Rahul Gandhi's criticism",
+          "url": "https://aninews.in/news/national/general-news/amit-shahs-anti-muslim-slur-triggers-political-showdown-bjp-invokes-nehru-rajiv-gandhi-to-counter-rahul-gandhis-criticism20261204215553",
+          "publishedAt": "2026-12-04T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "'What more could you expect': Rahul Gandhi targets Amit Shah over 'kattmullah' remark",
+          "url": "https://timesofindia.indiatimes.com/india/what-more-could-you-expect-rahul-gandhi-targets-amit-shah-over-kattmullah-remark/articleshow/136441430.cms",
+          "publishedAt": "2026-12-04T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "openthemagazine.com",
+          "title": "Telangana Political Row Intensifies After Delimitation Bills, Congress, BRS And BJP Trade Charges",
+          "url": "https://openthemagazine.com/politics/telangana-political-row-intensifies-after-delimitation-bills-congress-brs-and-bjp-trade-charges",
+          "publishedAt": "2026-12-04T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.6,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-50647461",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg/500px-Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Bijay chaurasia",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "The Lotus Temple, located in New Delhi, India, is a Bahá'í House of Worship completed in 1986. NOTE: This image is a panorama consisting of multiple frames that were merged or stitched in software. A…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Controversy arose following the use of a derogatory term by Union Home Minister Amit Shah, leading to criticism from opposition leaders like Rahul Gandhi. In response, BJP leaders defended the party by pointing to historical parliamentary records.",
+        "keyPlayers": [
+          {
+            "name": "Amit Shah",
+            "role": "Union Home Minister"
+          },
+          {
+            "name": "Nishikant Dubey",
+            "role": "BJP MP"
+          },
+          {
+            "name": "Rahul Gandhi",
+            "role": "Congress leader"
+          },
+          {
+            "name": "Jawaharlal Nehru",
+            "role": "Late Prime Minister"
+          }
+        ],
+        "whatNext": "The sources do not say.",
+        "timeline": [
+          {
+            "date": "22 August 1960",
+            "label": "Jawaharlal Nehru delivered a speech in the Lok Sabha."
+          },
+          {
+            "date": "4 December 2026",
+            "label": "Political figures traded charges and public statements regarding the remarks."
+          }
+        ],
+        "simpler": "Politicians in India are arguing after a government official used an insulting word. The opposition is upset, and the ruling party is defending the comment by talking about things said by past leaders many years ago."
       }
     },
     {
@@ -1394,6 +2139,146 @@
       }
     },
     {
+      "id": "ev-25c5dd473b9d",
+      "headline": "Hong Kong Court Sentences Three Men to Life for Murder of Influencer Abby Choi",
+      "summary": "A Hong Kong court has convicted the ex-husband, former father-in-law, and former brother-in-law of influencer Abby Choi for her murder. Alex Kwong, Kwong Kau, and Anthony Kwong received life sentences following a trial that began in late September. Police discovered Choi's dismembered remains inside a rented apartment in February 2023.",
+      "whyItMatters": "The verdict concludes a prominent murder case that shocked Hong Kong due to the victim's social media fame and the violent nature of the crime.",
+      "topic": "society",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Hong Kong",
+          "at": [
+            114.183,
+            22.307
+          ],
+          "country": "HK"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+          "url": "https://theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "publishedAt": "2026-12-04T05:24:48.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+          "url": "https://bbc.co.uk/news/articles/ckm2my74gn6ro",
+          "publishedAt": "2026-12-04T04:38:48.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theepochtimes.com",
+          "title": "Ex-Husband and Former In-laws of Hong Kong Socialite Abby Choi Found Guilty of Murder",
+          "url": "https://theepochtimes.com/china/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder-6132872",
+          "publishedAt": "2026-12-04T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cbc.ca",
+          "title": "Ex-husband and former in-laws of Hong Kong influencer Abby Choi found guilty of murder",
+          "url": "https://cbc.ca/news/world/abby-choi-trial-guilty-former-in-laws-9.7447686",
+          "publishedAt": "2026-12-04T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cp24.com",
+          "title": "Abby Choi murder case: Ex-husband, in-laws found guilty",
+          "url": "https://cp24.com/news/world/2026/12/04/ex-husband-in-laws-found-guilty-in-murder-of-socialite-described-by-judge-as-butchery",
+          "publishedAt": "2026-12-04T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.6,
+      "countries": [
+        "HK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 114.183,
+          "lat": 22.307,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "HK",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              114.183,
+              22.307
+            ],
+            "label": "Hong Kong",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28396265",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/13-08-09-peak-by-RalfR-04.jpg/500px-13-08-09-peak-by-RalfR-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:13-08-09-peak-by-RalfR-04.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Ralf Roletschek",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Hong Kong; View from Victoria Peak to Victoria Harbour and Kowloon",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Abby Choi was a 28-year-old fashion socialite who went missing in February 2023 before her dismembered body was found by investigators.",
+        "keyPlayers": [
+          {
+            "name": "Abby Choi",
+            "role": "Victim and Hong Kong influencer"
+          },
+          {
+            "name": "Alex Kwong",
+            "role": "Ex-husband convicted of murder"
+          },
+          {
+            "name": "Kwong Kau",
+            "role": "Former father-in-law convicted of murder"
+          },
+          {
+            "name": "Anthony Kwong",
+            "role": "Former brother-in-law convicted of murder"
+          },
+          {
+            "name": "Brian Keith",
+            "role": "Hong Kong High Court Deputy Judge"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "February 2023",
+            "label": "Abby Choi was killed and her remains were located in a rented flat."
+          },
+          {
+            "date": "September 2026",
+            "label": "The murder trial commenced in Hong Kong."
+          }
+        ],
+        "simpler": "Three men were sentenced to life in prison in Hong Kong for killing a famous influencer in 2023."
+      }
+    },
+    {
       "id": "ev-d876780cba87",
       "headline": "Army Prepares for Firing Squad Execution as Nidal Hasan Appeals to Supreme Court",
       "summary": "The U.S. Army is preparing to carry out its first firing squad execution since World War II for former Army Major Nidal Hasan at Fort Hood, Texas. Lawyers for Hasan have made a final appeal to the U.S. Supreme Court to halt the execution after an appeals court overturned a lower judge's temporary pause.",
@@ -1597,6 +2482,100 @@
       }
     },
     {
+      "id": "ev-f4cf4fae41ef",
+      "headline": "Reserve Bank of India raises repo rate to 6 percent",
+      "summary": "The Reserve Bank of India raised its benchmark repo rate by 50 basis points to 6 percent to fight rising inflation. The move will make home, auto, and other retail loans more expensive.",
+      "whyItMatters": "Borrowers will face higher costs for home and auto loans as banks pass on the increased borrowing expenses.",
+      "topic": "economy",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "rediff.com",
+          "title": "RBI Repo Rate Hike: Reserve Bank Raises Rate By 50 Bps To 6% Amid Inflation Pressures",
+          "url": "https://rediff.com/business/report/rbi-repo-rate-hike-reserve-bank-raises-rate-by-50-bps-to-6-amid-inflation-pressures/20261204.htm",
+          "publishedAt": "2026-12-04T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thailandnews.net",
+          "title": "RBI raises repo rate by 50 bps to 6%, retains calibrated tightening stance",
+          "url": "https://thailandnews.net/news/279482902/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance",
+          "publishedAt": "2026-12-04T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cincinnatisun.com",
+          "title": "RBI may hike rates by another 50 bps by April, sees terminal repo rate at 6.5%: BofA Securities",
+          "url": "https://cincinnatisun.com/news/279483763/rbi-may-hike-rates-by-another-50-bps-by-april-sees-terminal-repo-rate-at-65-bofa-securities",
+          "publishedAt": "2026-12-04T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pragativadi.com",
+          "title": "RBI Repo Rate Hike: Impacts on Inflation Trends - Pragativadi I Latest Odisha News in English I Breaking News",
+          "url": "https://pragativadi.com/rbi-repo-rate-hike-insights-from-recent-decisions",
+          "publishedAt": "2026-12-04T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "azerbaijannews.net",
+          "title": "RBI proposes allowing banks to raise funds through general-purpose bonds",
+          "url": "https://azerbaijannews.net/news/279483055/rbi-proposes-allowing-banks-to-raise-funds-through-general-purpose-bonds",
+          "publishedAt": "2026-12-04T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.5,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 79.358,
+          "lat": 22.687,
+          "zoom": 3.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Retail inflation crossed the central bank's upper tolerance limit, reaching 6.1 percent in October, which led to the surprise rate hike.",
+        "keyPlayers": [
+          {
+            "name": "Sanjay Malhotra",
+            "role": "Reserve Bank of India Governor"
+          }
+        ],
+        "whatNext": "The central bank kept a calibrated tightening stance and warned that inflation risks remain high, with analysts suggesting potential for further rate hikes.",
+        "timeline": [
+          {
+            "date": "December 4, 2026",
+            "label": "RBI raised the repo rate by 50 basis points to 6 percent"
+          }
+        ],
+        "simpler": "India's central bank raised its main interest rate to 6 percent to help control rising prices, which means loans for things like houses and cars will cost more money."
+      }
+    },
+    {
       "id": "ev-d9857b660f2b",
       "headline": "Magnitude 5.5 Earthquake Strikes Northern Turkey",
       "summary": "A magnitude 5.5 earthquake struck the İskilip district in Turkey's northern Çorum province at a depth of about 12 kilometers. The tremor was widely felt in Ankara and several surrounding provinces.",
@@ -1741,6 +2720,165 @@
           }
         ],
         "simpler": "A moderate earthquake shook northern Turkey and was felt in several cities, but officials say no injuries or damage have been found."
+      }
+    },
+    {
+      "id": "ev-504b6f5cf4e0",
+      "headline": "Trump Says Putin Unlikely to Attend Florida G20 Summit",
+      "summary": "US President Donald Trump stated he does not expect Russian President Vladimir Putin to attend the G20 leaders' summit in Florida on December 14-15. Trump said Russia will instead send a top official to represent the country. Trump also plans to host attending world leaders for a dinner at his Mar-a-Lago resort in Palm Beach.",
+      "whyItMatters": "Putin's likely absence comes despite an official White House invitation extended to him earlier in the year.",
+      "topic": "politics",
+      "time": "2026-12-04T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Palm Beach",
+          "at": [
+            -80.0364,
+            26.7056
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Miami",
+          "at": [
+            -80.1937,
+            25.7743
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "republicanherald.com",
+          "title": "Trump says he doesn't expect Putin to attend Florida G20 summit",
+          "url": "https://republicanherald.com/2026/12/04/trump-putin-florida-g20-russia",
+          "publishedAt": "2026-12-04T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "reflector.com",
+          "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
+          "url": "https://reflector.com/news/national/trump-says-he-doesnt-expect-putin-to-attend-florida-g20-summit-but-russia-will-send/article_bbcab5a8-bb06-5ec9-998f-75227224f698.html",
+          "publishedAt": "2026-12-04T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Trump says Putin unlikely to attend G20 summit, expects Russia to send top official",
+          "url": "https://aa.com.tr/en/americas/trump-says-putin-unlikely-to-attend-g20-summit-expects-russia-to-send-top-official/4148071",
+          "publishedAt": "2026-12-04T14:27:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsbradio.com",
+          "title": "Trump says he doesn't expect Putin to attend G20 summit in Florida",
+          "url": "https://wsbradio.com/news/politics/trump-says-he-doesnt/WNH5S4KP2MYHZIHT3LTN37Z64Q",
+          "publishedAt": "2026-12-04T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newcastleherald.com.au",
+          "title": "Trump says he doesn't expect Putin to attend G20 summit",
+          "url": "https://newcastleherald.com.au/story/9403636/trump-says-he-doesnt-expect-putin-to-attend-g20-summit",
+          "publishedAt": "2026-12-04T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 57.1,
+      "countries": [
+        "US",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -81.717,
+          "lat": 27.8333,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -80.0364,
+              26.7056
+            ],
+            "label": "Palm Beach",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -80.1937,
+              25.7743
+            ],
+            "label": "Miami",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The US invited Putin to the G20 summit in September, following a meeting between Trump, Putin, and Chinese President Xi Jinping in Shenzhen, China.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Russian President"
+          },
+          {
+            "name": "Marco Rubio",
+            "role": "US Secretary of State"
+          }
+        ],
+        "whatNext": "The G20 summit is scheduled for December 14-15 in Florida, where Trump is expected to hold a one-on-one meeting with Chinese President Xi Jinping.",
+        "timeline": [
+          {
+            "date": "19 November 2026",
+            "label": "Trump met with Putin and Xi Jinping at the APEC summit in China."
+          },
+          {
+            "date": "14-15 December 2026",
+            "label": "The G20 summit will take place in Florida."
+          }
+        ],
+        "simpler": "Donald Trump announced that Vladimir Putin will probably skip the upcoming G20 meeting in Florida, but Russia will send another representative."
       }
     },
     {
@@ -2532,110 +3670,180 @@
       }
     },
     {
-      "id": "ev-fb2b1532057a",
-      "headline": "Berkshire Hathaway shares rise following Warren Buffett's death",
-      "summary": "Berkshire Hathaway Class B shares closed higher on Wednesday, fulfilling a prediction made by billionaire investor Warren Buffett in 2017 that his company's stock would increase if he died. Buffett passed away on Tuesday at the age of 96.",
-      "whyItMatters": "The modest stock increase follows the passing of one of history's most celebrated long-term investors and corporate leaders.",
-      "topic": "business",
-      "time": "2026-12-04T02:00:00Z",
+      "id": "ev-26d180607ab0",
+      "headline": "King Charles III and Tech Leaders Launch Guiding Principles for Artificial Intelligence",
+      "summary": "King Charles III met with technology executives at Buckingham Palace to release ten guiding principles for developing artificial intelligence. The framework urges companies to keep human accountability and environmental needs at the center of AI growth. Top leaders from Google DeepMind, OpenAI, Anthropic, and Nvidia joined the initiative.",
+      "whyItMatters": "The voluntary guidelines aim to keep humans in control of powerful AI decisions as technology rapidly advances worldwide.",
+      "topic": "ai",
+      "time": "2026-12-04T16:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "Omaha",
+          "name": "Buckingham Palace",
           "at": [
-            -95.9378,
-            41.2586
+            -0.133333,
+            51.5
           ],
-          "country": "US"
+          "country": "GB"
         },
         {
-          "name": "Nebraska",
+          "name": "Dumfries House",
           "at": [
-            -98.2883,
-            41.1289
+            -4.3,
+            55.4667
           ],
-          "country": "US"
+          "country": "GB"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
         }
       ],
       "sources": [
         {
-          "outlet": "lowellsun.com",
-          "title": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life",
-          "url": "https://lowellsun.com/2026/12/03/buffett-influenced-investors",
-          "publishedAt": "2026-12-04T02:00:00Z",
+          "outlet": "Politico Europe",
+          "title": "Big Tech sets new AI ‘principles’ with King Charles III",
+          "url": "https://politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind",
+          "publishedAt": "2026-12-04T13:08:50.000Z",
           "language": "en"
         },
         {
-          "outlet": "wokv.com",
-          "title": "He met Warren Buffett at 6. The trips to Omaha shaped his life.",
-          "url": "https://wokv.com/news/business/he-met-warren/JZBELIFUHIZQROTII6WBLLO2AI",
-          "publishedAt": "2026-12-04T00:00:00Z",
+          "outlet": "arynews.tv",
+          "title": "King Charles Unveils 10 Human-Centred AI Principles",
+          "url": "https://arynews.tv/king-charles-unveiling-human-centered-ai-principles-with-tech-giants",
+          "publishedAt": "2026-12-04T14:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "indiatimes.com",
-          "title": "Even after death, Warren Buffett proved himself right once again. Here's how",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/even-after-death-warren-buffett-proved-himself-right-once-again-heres-how/articleshow/136405348.cms",
-          "publishedAt": "2026-12-03T12:00:00Z",
+          "outlet": "batemansbaypost.com.au",
+          "title": "King unveils 'human-centred' AI principles with firms",
+          "url": "https://batemansbaypost.com.au/story/9403633/king-unveils-human-centred-ai-principles-with-firms",
+          "publishedAt": "2026-12-04T14:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "nypost.com",
-          "title": "Ilhan Omar questions if Warren Buffett was an American icon after his death",
-          "url": "https://nypost.com/2026/12/02/media/ilhan-omar-questions-if-warren-buffett-was-an-american-icon-after-his-death",
-          "publishedAt": "2026-12-03T04:00:00Z",
+          "outlet": "fortmorgantimes.com",
+          "title": "King Charles, tech leaders unveil principles to head off risks of AI",
+          "url": "https://fortmorgantimes.com/2026/12/04/king-charles-ai-leaders-meeting",
+          "publishedAt": "2026-12-04T16:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "zerohedge.com",
-          "title": "Watch: Ilhan Omar Laughs When Asked If Warren Buffett Was An American Icon",
-          "url": "https://zerohedge.com/political/breaking-ilhan-omar-laughs-when-asked-if-warren-buffett-was-american-icon",
-          "publishedAt": "2026-12-03T05:00:00Z",
+          "outlet": "clickondetroit.com",
+          "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
+          "url": "https://clickondetroit.com/tech/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai",
+          "publishedAt": "2026-12-04T14:45:00Z",
           "language": "en"
         }
       ],
       "aiGenerated": true,
-      "importance": 51.3,
+      "importance": 51.6,
       "countries": [
-        "US"
+        "GB"
       ],
       "scene": {
         "camera": {
-          "lng": -95.9378,
-          "lat": 41.2586,
+          "lng": -0.133333,
+          "lat": 51.5,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "US",
+            "country": "GB",
             "tone": "focus"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              -95.9378,
-              41.2586
+              -0.133333,
+              51.5
             ],
-            "label": "Omaha",
+            "label": "Buckingham Palace",
             "emphasis": "primary"
           },
           {
             "type": "marker",
             "id": "place-1",
             "at": [
-              -98.2883,
-              41.1289
+              -4.3,
+              55.4667
             ],
-            "label": "Nebraska",
+            "label": "Dumfries House",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
             "emphasis": "secondary"
           }
         ]
       },
-      "images": [],
-      "deeper": null
+      "images": [
+        {
+          "id": "commons-6488843",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Buckingham_Palace%2C_London_-_April_2009.jpg/500px-Buckingham_Palace%2C_London_-_April_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Diliff",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Buckingham Palace in London, England. taken by myself with a Canon 5D and 24-105mm f/4L IS lens.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Initial discussions began in September when King Charles hosted technology figures at Dumfries House in Scotland. The nonprofit Ditchley Foundation helped organize and steward the framework.",
+        "keyPlayers": [
+          {
+            "name": "King Charles III",
+            "role": "Monarch of the United Kingdom"
+          },
+          {
+            "name": "Demis Hassabis",
+            "role": "Chair of Google DeepMind"
+          },
+          {
+            "name": "George Osborne",
+            "role": "International policy chief at OpenAI"
+          },
+          {
+            "name": "Liam Booth Smith",
+            "role": "Head of external affairs at Anthropic"
+          },
+          {
+            "name": "Jensen Huang",
+            "role": "CEO of Nvidia"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "September 2026",
+            "label": "King Charles hosts preliminary discussions on AI safety at Dumfries House in Scotland."
+          },
+          {
+            "date": "4 December 2026",
+            "label": "King Charles and tech leaders release ten human-centred AI principles at Buckingham Palace."
+          }
+        ],
+        "simpler": "King Charles and big tech companies created ten basic rules for artificial intelligence. The rules say humans must stay in control of important decisions."
+      }
     },
     {
       "id": "ev-c3de009cf074",
@@ -9851,117 +11059,6 @@
         "timeline": [],
         "simpler": "A boat carrying people from Senegal to Europe has run aground, leaving more than 100 people feared dead."
       }
-    },
-    {
-      "id": "ev-4125fe55338d",
-      "headline": "Flipkart appoints Rohit Bhagat as executive chair and CEO",
-      "summary": "E-commerce giant Flipkart has named Rohit Bhagat as its new executive chair and CEO, with the transition scheduled for late February 2027. Bhagat brings extensive experience from financial services and technology firms, having previously served as the chairman of the PhonePer board and holding senior roles at BlackRock, Barclays Global Investors, and Boston Consulting Group.",
-      "whyItMatters": "The leadership change brings a seasoned global executive to guide Flipkart through its next phase of growth and digital expansion in India.",
-      "topic": "business",
-      "time": "2026-12-03T13:00:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "thehindu.com",
-          "title": "Rohit Bhagat named executive chair and CEO of Flipkart Group",
-          "url": "https://thehindu.com/business/Industry/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group/article71772020.ece",
-          "publishedAt": "2026-12-03T08:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ibtimes.co.in",
-          "title": "Who is Rohit Bhagat? Meet Flipkart's incoming CEO and former BlackRock executive",
-          "url": "https://ibtimes.co.in/who-rohit-bhagat-meet-flipkarts-incoming-ceo-former-blackrock-executive-908877",
-          "publishedAt": "2026-12-03T13:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "asiabulletin.com",
-          "title": "Rohit Bhagat named Flipkart Group Executive Chair and CEO, to take charge in February 2027",
-          "url": "https://asiabulletin.com/news/279480790/rohit-bhagat-named-flipkart-group-executive-chair-and-ceo-to-take-charge-in-february-2027",
-          "publishedAt": "2026-12-03T10:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "prokerala.com",
-          "title": "Flipkart names Rohit Bhagat as new CEO, effective Feb 2027",
-          "url": "https://prokerala.com/news/articles/a1844143.html",
-          "publishedAt": "2026-12-03T07:00:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "freepressjournal.in",
-          "title": "Who Is Rohit Bhagat? Flipkart's New CEO Is IIT Delhi Alumnus And PhonePe Chairman",
-          "url": "https://freepressjournal.in/business/who-is-rohit-bhagat-flipkarts-new-ceo-is-iit-delhi-alumnus-and-phonepe-chairman",
-          "publishedAt": "2026-12-03T10:00:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 34.3,
-      "countries": [
-        "IN",
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2167,
-          "lat": 28.6667,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "US",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-4af38a11c3c8",
