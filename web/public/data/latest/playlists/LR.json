@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "LR",
   "title": "Liberia",
   "eventIds": [
-    "ev-cdb716b34e63"
+    "ev-97841b8f8184",
+    "ev-bc47abdeccbd"
   ]
 }

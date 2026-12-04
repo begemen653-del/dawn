@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "GE",
   "title": "Georgia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Georgia in the last 24 hours."
+  "eventIds": [
+    "ev-930476462600"
+  ]
 }

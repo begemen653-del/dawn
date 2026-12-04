@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "DJ",
   "title": "Djibouti",
   "eventIds": [
-    "ev-e90eddbc0e33"
+    "ev-77ec0ada4b29",
+    "ev-e2c73eb6d00c"
   ]
 }

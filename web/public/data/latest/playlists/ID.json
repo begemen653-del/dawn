@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "ID",
   "title": "Indonesia",
   "eventIds": [
-    "ev-c843881e31b2",
-    "ev-c3d5c92bd172",
-    "ev-40563a4d2764",
-    "ev-fd98138b8975",
-    "ev-65f3f0bfccd9",
-    "ev-8b2b6583c405",
-    "ev-d1094f5410d0"
+    "ev-7c165a6c1d1c",
+    "ev-a6cd7d10090a",
+    "ev-b28b6b8e8554",
+    "ev-7d5278e621e4",
+    "ev-b97c81c29c93",
+    "ev-7fdfa8f77863",
+    "ev-2a746d932e5d"
   ]
 }

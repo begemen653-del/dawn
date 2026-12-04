@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "IS",
   "title": "Iceland",
-  "eventIds": [
-    "ev-6519cd615b56",
-    "ev-223fbe9bddea"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Iceland in the last 24 hours."
 }

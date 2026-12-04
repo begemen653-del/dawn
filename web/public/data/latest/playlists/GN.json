@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "GN",
   "title": "Guinea",
-  "eventIds": [
-    "ev-6fbefc82e6a1"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Guinea in the last 24 hours."
 }

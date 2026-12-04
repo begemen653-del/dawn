@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "MO",
   "title": "Macau",
   "eventIds": [
-    "ev-13ce0caed53d",
-    "ev-d3d4d2d5ed3f"
+    "ev-023cb5f73618",
+    "ev-2a9150e945d7",
+    "ev-5c61fcb5aa84"
   ]
 }

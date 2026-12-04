@@ -1,15 +1,16 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "BR",
   "title": "Brazil",
   "eventIds": [
-    "ev-590476b0f8dd",
-    "ev-0f92f1891a60",
-    "ev-614567a6d5d2",
-    "ev-9aa6031ad013",
-    "ev-0f87ece79690",
-    "ev-f3b33783b81e",
-    "ev-95cb7a4a9ac2"
+    "ev-e505a447fa0e",
+    "ev-8f3b7194b2bd",
+    "ev-709b86e0c72f",
+    "ev-4af38a11c3c8",
+    "ev-9df57fd9064f",
+    "ev-1421d34685cc",
+    "ev-1b3910861a86",
+    "ev-c59fe4132b1d"
   ]
 }

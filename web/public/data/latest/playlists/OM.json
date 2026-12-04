@@ -1,12 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "OM",
   "title": "Oman",
   "eventIds": [
-    "ev-cb1aff34a2e9",
-    "ev-be570e96e501",
-    "ev-e96511961d35",
-    "ev-4a51f723f50b"
+    "ev-8ed112ed50d4",
+    "ev-6eb4f6fdbb32",
+    "ev-99c594227d2a"
   ]
 }

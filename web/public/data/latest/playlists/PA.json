@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "PA",
   "title": "Panama",
-  "eventIds": [
-    "ev-85b21a87d068",
-    "ev-187057bfa422",
-    "ev-714fc5b07b19"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Panama in the last 24 hours."
 }

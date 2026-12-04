@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "MM",
   "title": "Myanmar",
-  "eventIds": [
-    "ev-9c6d952efcd9",
-    "ev-1836a2dc83d6"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Myanmar in the last 24 hours."
 }

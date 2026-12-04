@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scope": "IT",
   "title": "Italy",
   "eventIds": [
-    "ev-7a7a6f05bf05",
-    "ev-7d4d46647921",
-    "ev-d52d96684f98",
-    "ev-ddef33ffd25c",
-    "ev-5cfdd7e895a1",
-    "ev-758d01976f5f"
+    "ev-12d91b4fbf28",
+    "ev-eb8442a07fe6",
+    "ev-f9489d1a9f31",
+    "ev-5b4832eec47b",
+    "ev-8a7029f45495",
+    "ev-9df57fd9064f",
+    "ev-50cb0b4629ca"
   ]
 }
