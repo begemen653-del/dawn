@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:31:22.494Z",
+  "generatedAt": "2026-12-05T17:01:16.432Z",
   "sample": false,
   "scopes": [
     {
@@ -12,17 +12,17 @@
     {
       "scope": "europe",
       "file": "playlists/europe.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "asia",
       "file": "playlists/asia.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "north-america",
       "file": "playlists/north-america.json",
-      "count": 4
+      "count": 6
     },
     {
       "scope": "south-america",
@@ -32,7 +32,7 @@
     {
       "scope": "middle-east",
       "file": "playlists/middle-east.json",
-      "count": 3
+      "count": 5
     },
     {
       "scope": "africa",
@@ -262,7 +262,7 @@
     {
       "scope": "CN",
       "file": "playlists/CN.json",
-      "count": 6
+      "count": 8
     },
     {
       "scope": "CO",
@@ -402,7 +402,7 @@
     {
       "scope": "FR",
       "file": "playlists/FR.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "PF",
@@ -517,7 +517,7 @@
     {
       "scope": "IR",
       "file": "playlists/IR.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "IQ",
@@ -882,7 +882,7 @@
     {
       "scope": "QA",
       "file": "playlists/QA.json",
-      "count": 1
+      "count": 3
     },
     {
       "scope": "CG",
@@ -897,7 +897,7 @@
     {
       "scope": "RU",
       "file": "playlists/RU.json",
-      "count": 4
+      "count": 7
     },
     {
       "scope": "RW",
@@ -1102,7 +1102,7 @@
     {
       "scope": "TR",
       "file": "playlists/TR.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "TM",
@@ -1127,7 +1127,7 @@
     {
       "scope": "UA",
       "file": "playlists/UA.json",
-      "count": 3
+      "count": 5
     },
     {
       "scope": "AE",
@@ -1137,7 +1137,7 @@
     {
       "scope": "GB",
       "file": "playlists/GB.json",
-      "count": 6
+      "count": 8
     },
     {
       "scope": "US",

@@ -1,8 +1,162 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:31:22.494Z",
+  "generatedAt": "2026-12-05T17:01:16.432Z",
   "events": [
+    {
+      "id": "ev-ce471eb24196",
+      "headline": "Trump Names Mike Waltz as White House Press Secretary",
+      "summary": "U.S. President Donald Trump has named UN Ambassador Mike Waltz as the next White House press secretary. Waltz will take office on January 1, 2027, filling a vacancy left since October.",
+      "whyItMatters": "Waltz takes on a high-profile administration role following a brief stint as national security adviser and a prior controversy involving a messaging app group chat.",
+      "topic": "politics",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+          "url": "https://dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-05T06:25:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Trump names Mike Waltz as White House press secretary",
+          "url": "https://hurriyetdailynews.com/trump-names-mike-waltz-as-white-house-press-secretary-230184",
+          "publishedAt": "2026-12-05T08:37:10.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Trump names Mike Waltz as new White House press secretary",
+          "url": "https://euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
+          "publishedAt": "2026-12-05T09:49:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "url": "https://bbc.co.uk/news/articles/c6894k714nelo",
+          "publishedAt": "2026-12-05T05:25:10.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Trump picks Waltz as press secretary despite Signal chat scandal",
+          "url": "https://france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal",
+          "publishedAt": "2026-12-05T11:59:54.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359031",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/500px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol , west side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The press secretary post had been vacant since Katie Zacharia stepped down after five days in October, following Karoline Leavitt's departure in August. Waltz previously served as national security adviser before moving to the UN post after admitting a journalist to a sensitive military group chat on Signal.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Mike Waltz",
+            "role": "UN Ambassador and incoming White House Press Secretary"
+          }
+        ],
+        "whatNext": "Waltz will assume his new role on January 1, 2027, and his replacement at the United Nations will be announced at a later date.",
+        "timeline": [
+          {
+            "date": "March 2025",
+            "label": "Signal chat security lapse occurs"
+          },
+          {
+            "date": "May 2025",
+            "label": "Waltz leaves national security post"
+          },
+          {
+            "date": "December 4, 2026",
+            "label": "Trump names Waltz as press secretary"
+          },
+          {
+            "date": "January 1, 2027",
+            "label": "Waltz to take up press secretary role"
+          }
+        ],
+        "simpler": "U.S. President Donald Trump has chosen UN Ambassador Mike Waltz to be the new White House spokesperson starting January 1."
+      }
+    },
     {
       "id": "ev-bb026e1cdec2",
       "headline": "John Bolton sentenced to six months in prison for mishandling classified info",
@@ -336,6 +490,135 @@
           }
         ],
         "simpler": "U.S. President Donald Trump defended Nvidia's leader Jensen Huang after lawmakers questioned him about national security concerns and chips going to China."
+      }
+    },
+    {
+      "id": "ev-51ddbd49e71a",
+      "headline": "Highway Tunnel Fire in China Kills 26 People",
+      "summary": "At least 26 people died after a lorry caught fire inside a highway tunnel in Fujian province, China. Most of the victims were passengers on a bus trapped behind the burning semi-trailer.",
+      "whyItMatters": "State media reports indicate this is the world's deadliest road tunnel fire in years, prompting local authorities to detain the truck driver and investigate the cause.",
+      "topic": "disaster",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Fuding",
+          "at": [
+            120.214,
+            27.3273
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Fujian",
+          "at": [
+            117.843,
+            26.545
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "url": "https://bbc.co.uk/news/articles/cmg46g5657e6o",
+          "publishedAt": "2026-12-05T06:05:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "China tunnel fire kills 26, world’s deadliest in years",
+          "url": "https://thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+          "publishedAt": "2026-12-05T16:15:48.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "China: Dozens killed as truck catches fire inside tunnel",
+          "url": "https://dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-05T07:46:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+          "url": "https://euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+          "publishedAt": "2026-12-05T11:33:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "publishedAt": "2026-12-05T13:01:34.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 82.2,
+      "countries": [
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 120.214,
+          "lat": 27.3273,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              120.214,
+              27.3273
+            ],
+            "label": "Fuding",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              117.843,
+              26.545
+            ],
+            "label": "Fujian",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A heavy-duty semi-trailer truck's tires caught fire around 600 meters from the exit of the Jikeng Tunnel on the Shenyang-Haikou expressway, igniting cargo that included woven bags and plastic products.",
+        "keyPlayers": [],
+        "whatNext": "Local authorities are continuing aftermath work, including road traffic control, treatment of the injured, and an accident investigation.",
+        "timeline": [
+          {
+            "date": "December 4, 2026",
+            "label": "Truck catches fire in Jikeng tunnel at around 11:50 p.m."
+          },
+          {
+            "date": "December 5, 2026",
+            "label": "State media confirms 26 deaths"
+          }
+        ],
+        "simpler": "A truck caught fire inside a tunnel in southern China, creating thick smoke and trapping vehicles, resulting in at least 26 deaths."
       }
     },
     {
@@ -854,6 +1137,163 @@
           }
         ],
         "simpler": "A blast at a conventional ammunition building inside a Russian nuclear research center killed five workers, though officials say there is no radiation threat."
+      }
+    },
+    {
+      "id": "ev-f2245949dc9d",
+      "headline": "Nvidia CEO Testifies in Closed-Door US Congressional Interview",
+      "summary": "Nvidia CEO Jensen Huang stated he did not know or could not recall answers more than 200 times during a closed-door interview with two US House committees. Lawmakers are investigating the company's operations and national security risks.",
+      "whyItMatters": "The transcripts highlight rising bipartisan scrutiny in Congress over high-powered chip dealings and potential risks involving China.",
+      "topic": "business",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "thurrockgazette.co.uk",
+          "title": "Nvidia boss says 'I don't know' more than 120 times during closed-door interview",
+          "url": "https://thurrockgazette.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview",
+          "publishedAt": "2026-12-05T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailylocal.com",
+          "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+          "url": "https://dailylocal.com/2026/12/04/nvidia-congress-private-interview",
+          "publishedAt": "2026-12-05T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wkms.org",
+          "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+          "url": "https://wkms.org/npr-news/2026-12-04/nvidias-huang-said-i-do-not-recall-138-times-when-questioned-by-the-house",
+          "publishedAt": "2026-12-05T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "irishtimes.com",
+          "title": "Nvidia boss Huang said 'I don't know' or 'I do not recall' over 250 times in testimony",
+          "url": "https://irishtimes.com/business/2026/12/05/nvidia-boss-huang-said-i-dont-know-or-i-do-not-recall-over-250-times-in-testimony",
+          "publishedAt": "2026-12-05T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dumbartonreporter.co.uk",
+          "title": "Nvidia boss says 'I don't know' more than 120 times during closed-door interview | Dumbarton and Vale of Leven Reporter",
+          "url": "https://dumbartonreporter.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview",
+          "publishedAt": "2026-12-05T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 72,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Lawmakers initiated a wide-reaching probe following disclosures regarding Nvidia's business dealings in high-powered chips and an affair involving Huang and a businesswoman believed by US officials to be a Chinese spy.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "Nvidia CEO"
+          },
+          {
+            "name": "Brian Mast",
+            "role": "House Foreign Affairs Committee Chairman"
+          },
+          {
+            "name": "John Moolenaar",
+            "role": "Select Committee on China Chairman"
+          }
+        ],
+        "whatNext": "House committee leaders have urged Congress to pass export control legislation before the end of the year.",
+        "timeline": [
+          {
+            "date": "Earlier in the week",
+            "label": "Closed-door congressional interview takes place"
+          },
+          {
+            "date": "December 5, 2026",
+            "label": "Transcript and summary released by House committees"
+          }
+        ],
+        "simpler": "Nvidia's boss answered 'I don't know' or 'I do not recall' over 200 times during a secret meeting with U.S. politicians investigating national security."
       }
     },
     {
@@ -1401,6 +1841,163 @@
       }
     },
     {
+      "id": "ev-e671e520ff53",
+      "headline": "UK Spy Chief Says Over 600,000 Russian Troops Killed in Ukraine",
+      "summary": "The head of the UK's MI6 foreign intelligence agency stated that over 600,000 Russian troops have been killed since Moscow's full-scale invasion of Ukraine began. Speaking at the Doha Forum, Blaise Metreweli also warned of emerging artificial intelligence threats.",
+      "whyItMatters": "The new UK estimate highlights massive ongoing casualties and severe economic strains inside Russia as the conflict approaches nearly five years.",
+      "topic": "conflict",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Doha",
+          "at": [
+            51.5333,
+            25.2867
+          ],
+          "country": "QA"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+          "url": "https://thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+          "publishedAt": "2026-12-05T12:20:46.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief",
+          "url": "https://dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-05T13:45:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "niagarafallsreview.ca",
+          "title": "British spy chief warns of AI peril and cyber disruption ahead",
+          "url": "https://niagarafallsreview.ca/business/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead/article_7d0cc093-d31d-5d80-a5ec-f4b2a57f7075.html",
+          "publishedAt": "2026-12-05T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "juneesoutherncross.com.au",
+          "title": "UK spy chief warns of AI peril and Russian",
+          "url": "https://juneesoutherncross.com.au/story/9403777/uk-spy-chief-warns-of-ai-peril-and-russian",
+          "publishedAt": "2026-12-05T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clickondetroit.com",
+          "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+          "url": "https://clickondetroit.com/business/2026/12/05/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead",
+          "publishedAt": "2026-12-05T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 57.9,
+      "countries": [
+        "GB",
+        "RU",
+        "UA",
+        "QA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 51.5333,
+          "lat": 25.2867,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              51.5333,
+              25.2867
+            ],
+            "label": "Doha",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-130077663",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Doha_Qatar_-_Masjid_Katara.jpg/500px-Doha_Qatar_-_Masjid_Katara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doha_Qatar_-_Masjid_Katara.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Chainwit.",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Katara Mosque in Doha, Qatar",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The updated casualty figure is about 100,000 higher than a previous UK estimate issued in September. Meanwhile, Russia's larger army continues trying to break through Ukrainian front-line defenses.",
+        "keyPlayers": [
+          {
+            "name": "Blaise Metreweli",
+            "role": "Head of MI6"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "September 2026",
+            "label": "Previous UK estimate of Russian casualties issued"
+          },
+          {
+            "date": "December 5, 2026",
+            "label": "MI6 chief shares updated figures and AI warnings at Doha Forum"
+          }
+        ],
+        "simpler": "The head of Britain's secret intelligence service announced that more than 600,000 Russian soldiers have died during the war in Ukraine."
+      }
+    },
+    {
       "id": "ev-0512df8606a1",
       "headline": "Gadi Eisenkot Promises New Israeli Government, Rejecting Benjamin Netanyahu's Unity Offer",
       "summary": "Former military chief Gadi Eisenkot announced plans to present a new Israeli government next week after rejecting a last-minute offer from Benjamin Netanyahu to share power. Eisenkot stated he is working to assemble a broad coalition spanning left to right political factions and ultra-Orthodox lawmakers. If broad support cannot be secured, he pledged to propose a national emergency government to parliament or seek a fresh vote.",
@@ -1833,6 +2430,170 @@
       }
     },
     {
+      "id": "ev-d17d9da5c972",
+      "headline": "Leaders at Doha Forum Voice Concern Over U.S.-Iran War and Gaza Crisis",
+      "summary": "Regional and international leaders gathered at the Doha Forum in Qatar expressed frustration regarding the ongoing U.S.-Iran war and the lack of a clear exit strategy. Iran's top diplomat warned that the situation remains volatile and could spiral out of control at any moment.",
+      "whyItMatters": "The annual forum highlighted widespread regional anxiety as critical economic and regional infrastructure continues to face targeted attacks.",
+      "topic": "conflict",
+      "time": "2026-12-05T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Doha",
+          "at": [
+            51.5333,
+            25.2867
+          ],
+          "country": "QA"
+        },
+        {
+          "name": "Tehran",
+          "at": [
+            51.5148,
+            35.75
+          ],
+          "country": "IR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "clickondetroit.com",
+          "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+          "url": "https://clickondetroit.com/news/world/2026/12/05/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on",
+          "publishedAt": "2026-12-05T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsls.com",
+          "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+          "url": "https://wsls.com/news/world/2026/12/05/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on",
+          "publishedAt": "2026-12-05T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Saudi, Iranian foreign ministers discuss regional security at Doha Forum",
+          "url": "https://aa.com.tr/en/middle-east/saudi-iranian-foreign-ministers-discuss-regional-security-at-doha-forum/4149010",
+          "publishedAt": "2026-12-05T15:09:29.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsbradio.com",
+          "title": "Regional leaders warn of stalemate as US-Iran war drags on",
+          "url": "https://wsbradio.com/news/world/leaders-doha-forum/DUZQF2VABY77RLXA2VEUJ4WXOY",
+          "publishedAt": "2026-12-05T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailysabah.com",
+          "title": "Doha Forum exposes regional fears over US-Iran war, Gaza crisis",
+          "url": "https://dailysabah.com/world/mid-east/doha-forum-exposes-regional-fears-over-us-iran-war-gaza-crisis",
+          "publishedAt": "2026-12-05T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 55.1,
+      "countries": [
+        "QA",
+        "IR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 51.5333,
+          "lat": 25.2867,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "QA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              51.5333,
+              25.2867
+            ],
+            "label": "Doha",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              51.5148,
+              35.75
+            ],
+            "label": "Tehran",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-130077659",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Doha_Qatar_-_Souq_Waqif.jpg/500px-Doha_Qatar_-_Souq_Waqif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doha_Qatar_-_Souq_Waqif.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Chainwit.",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Souq Waqif in Doha, Qatar",
+          "illustrative": true
+        },
+        {
+          "id": "commons-130077663",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Doha_Qatar_-_Masjid_Katara.jpg/500px-Doha_Qatar_-_Masjid_Katara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doha_Qatar_-_Masjid_Katara.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Chainwit.",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Katara Mosque in Doha, Qatar",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The region has seen key economic and infrastructure targets struck amid an ongoing war with no clear endpoint, while Qatar continues to play a mediating role.",
+        "keyPlayers": [
+          {
+            "name": "Ahmad al-Sharaa",
+            "role": "Syrian President"
+          },
+          {
+            "name": "Sergey Lavrov",
+            "role": "Russian Foreign Minister"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "December 5, 2026",
+            "label": "Leaders meet and speak at the annual Doha Forum in Qatar"
+          }
+        ],
+        "simpler": "World leaders meeting in Qatar expressed deep worry about the ongoing U.S.-Iran war and the crisis in Gaza, with Iranian diplomats warning things could quickly get out of control."
+      }
+    },
+    {
       "id": "ev-be338cde19ad",
       "headline": "Former NASA contractor pleads guilty to stealing and selling lunar rover wheel",
       "summary": "A former NASA contractor admitted to stealing a lunar rover wheel valued at over $40,000 and listing it for sale on Facebook Marketplace for $2,000. A NASA employee discovered the online listing and reported it to authorities.",
@@ -2095,6 +2856,166 @@
       }
     },
     {
+      "id": "ev-a372b7239c0b",
+      "headline": "2nd Palandöken Economy Forum Begins in Erzurum",
+      "summary": "The 2nd Palandöken Economy Forum opened in Erzurum with participation from numerous countries to discuss investments amid global uncertainties. President Recep Tayyip Erdoğan sent a video message emphasizing economic goals, while Minister Çiftçi spoke on security and migration.",
+      "whyItMatters": "Discussions at the forum focus on long-term investments, security, and economic policies that shape Turkey's role in the global economy.",
+      "topic": "business",
+      "time": "2026-12-05T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Erzurum",
+          "at": [
+            41.2769,
+            39.9086
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Palandoken",
+          "at": [
+            42.915,
+            39.543
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Anatolia",
+          "at": [
+            35,
+            39
+          ],
+          "country": "TR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "TRT Haber",
+          "title": "Cumhurbaşkanı Erdoğan: Türkiye'yi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz",
+          "url": "https://trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-kuresel-ekonominin-guclu-aktorlerinden-biri-haline-getirmek-icin-calisiyoruz-965520.html",
+          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "haberaktuel.com",
+          "title": "Bakan Çiftçi, Palandöken Ekonomi Forumu'nda Konuştu",
+          "url": "https://haberaktuel.com/bakan-ciftci-palandoken-ekonomi-forumunda-konustu-3539867",
+          "publishedAt": "2026-12-05T12:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "haber1.com",
+          "title": "İçişleri Bakanı Çiftçi, 2. Palandöken Ekonomi Forumu'nda konuştu:",
+          "url": "https://haber1.com/ekonomi/icisleri-bakani-ciftci-2-palandoken-ekonomi-forumunda-konustu",
+          "publishedAt": "2026-12-05T11:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "konhaber.com",
+          "title": "Cumhurbaşkanı Erdoğan: Türkiye'yi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz",
+          "url": "https://konhaber.com/guncel/cumhurbaskani_erdogan_turkiye_yi_kuresel_ekonominin_guclu_aktorlerinden_biri_haline_getirmek_icin_calisiyoruz-2015085h",
+          "publishedAt": "2026-12-05T13:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "haber7.com",
+          "title": "Burhanettin Duran'dan 2. Palandöken Ekonomi Forumu'nda önemli açıklamalar",
+          "url": "https://haber7.com/guncel/haber/3682423-burhanettin-durandan-2-palandoken-ekonomi-forumunda-onemli-aciklamalar",
+          "publishedAt": "2026-12-05T09:45:00Z",
+          "language": "tr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53.2,
+      "countries": [
+        "TR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 41.2769,
+          "lat": 39.9086,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              41.2769,
+              39.9086
+            ],
+            "label": "Erzurum",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              42.915,
+              39.543
+            ],
+            "label": "Palandoken",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              35,
+              39
+            ],
+            "label": "Anatolia",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-44162775",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Atat%C3%BCrk_%C3%9Cniversitesi_Camii_-_Mosque_of_Ataturk_University_01.jpg/500px-Atat%C3%BCrk_%C3%9Cniversitesi_Camii_-_Mosque_of_Ataturk_University_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_%C3%9Cniversitesi_Camii_-_Mosque_of_Ataturk_University_01.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Zeynel Cebeci",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "An eastern side view of the Mosque of Ataturk University in Erzurum, Turkey.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The forum follows a previous event held in Erzurum that focused on technological developments.",
+        "keyPlayers": [
+          {
+            "name": "Recep Tayyip Erdoğan",
+            "role": "President"
+          },
+          {
+            "name": "Çiftçi",
+            "role": "Minister"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "5 December 2026",
+            "label": "The 2nd Palandöken Economy Forum takes place."
+          }
+        ],
+        "simpler": "Leaders and experts gathered in Erzurum for an economic forum to talk about investments, security, and how to make the country's economy stronger during uncertain times."
+      }
+    },
+    {
       "id": "ev-9d8f293eada7",
       "headline": "US economy unexpectedly loses 6,000 jobs in November as hiring stalls",
       "summary": "The United States unexpectedly lost 6,000 jobs in November, marking the first job losses since July, while the unemployment rate dipped slightly to 4.0%. Economists had previously anticipated a gain of around 86,000 to 90,000 jobs for the month.",
@@ -2199,120 +3120,6 @@
             ],
             "label": "Washington",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-b3335cdede7c",
-      "headline": "Billionaire investor Warren Buffett buried in Omaha",
-      "summary": "Billionaire investor Warren Buffett was laid to rest in a small ceremony in his hometown of Omaha, Nebraska, following his death at age 96. The private burial was attended by his three children and surviving sister at Forest Lawn Cemetery.",
-      "whyItMatters": "The ceremony marks the passing of a legendary figure in global investing and the longtime head of Berkshire Hathaway.",
-      "topic": "business",
-      "time": "2026-12-05T01:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Omaha",
-          "at": [
-            -95.9378,
-            41.2586
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Nebraska",
-          "at": [
-            -98.2883,
-            41.1289
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "sandiegouniontribune.com",
-          "title": "Warren Buffett has been buried in a small ceremony, his son says",
-          "url": "https://sandiegouniontribune.com/2026/12/04/warren-buffett-burial",
-          "publishedAt": "2026-12-04T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wgauradio.com",
-          "title": "Warren Buffett has been buried, his family says",
-          "url": "https://wgauradio.com/news/warren-buffett-has/E6RQSG4VFQ4JVH4ECEKJCLVPNQ",
-          "publishedAt": "2026-12-04T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "thegazette.com",
-          "title": "Warren Buffett has been buried in a small ceremony, his son tells the AP",
-          "url": "https://thegazette.com/news/national/warren-buffett-has-been-buried-in-a-small-ceremony-his-son-tells-the-ap/article_d1ebabb1-6366-55cb-96ee-f87e7b51043e.html",
-          "publishedAt": "2026-12-04T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "examiner.com.au",
-          "title": "Warren Buffett buried in a small ceremony, his son says",
-          "url": "https://examiner.com.au/story/9403652/warren-buffett-buried-in-a-small-ceremony-his-son-says",
-          "publishedAt": "2026-12-04T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "clickondetroit.com",
-          "title": "Warren Buffett was buried in a small ceremony, his son tells the AP",
-          "url": "https://clickondetroit.com/news/national/2026/12/04/warren-buffett-has-been-buried-in-a-small-ceremony-his-son-tells-the-ap",
-          "publishedAt": "2026-12-04T23:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 51.6,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -95.9378,
-          "lat": 41.2586,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -95.9378,
-              41.2586
-            ],
-            "label": "Omaha",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -98.2883,
-              41.1289
-            ],
-            "label": "Nebraska",
-            "emphasis": "secondary"
           }
         ]
       },
@@ -2467,118 +3274,173 @@
       }
     },
     {
-      "id": "ev-c7a85c961d78",
-      "headline": "ICE officer shoots and critically injures man in San Antonio",
-      "summary": "An immigration enforcement officer shot a man in the torso during an incident following a traffic stop in San Antonio, Texas, leaving him in critical condition. Police and immigration authorities gave conflicting accounts of the confrontation, which occurred amid a nationwide immigration crackdown.",
-      "whyItMatters": "The shooting adds to growing scrutiny over law enforcement tactics and injuries during federal immigration operations.",
-      "topic": "politics",
-      "time": "2026-12-05T03:24:00.000Z",
-      "developing": true,
+      "id": "ev-6dec7a9d5564",
+      "headline": "Kremlin Wants Europeans to Clarify Ukraine Talks Position",
+      "summary": "The Kremlin stated that Russia wants European nations to clarify their position on Ukraine war talks before any negotiation format changes can happen. Kremlin spokesman Dmitry Peskov called multilateral talks with Europeans potentially futile, citing allegations that Britain and France planned to prolong the conflict.",
+      "whyItMatters": "Uncertainty over European positions and disputes over alleged leaked transcripts complicate potential international peace negotiations regarding the war in Ukraine.",
+      "topic": "conflict",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
       "locations": [
         {
-          "name": "San Antonio",
+          "name": "Moscow",
           "at": [
-            -98.4936,
-            29.4241
+            37.6156,
+            55.7522
           ],
-          "country": "US"
+          "country": "RU"
         },
         {
-          "name": "Texas",
+          "name": "Kremlin",
           "at": [
-            -97.6475,
-            31.106
+            37.6156,
+            55.7522
           ],
-          "country": "US"
+          "country": "RU"
         },
         {
-          "name": "United States",
+          "name": "Russia",
           "at": [
-            -97.483,
-            39.538
+            44.686,
+            58.249
           ],
-          "country": "US"
+          "country": "RU"
         }
       ],
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "ICE officer shoots man in San Antonio; victim in critical condition, say police",
-          "url": "https://thehindu.com/news/international/ice-officer-shoots-man-in-san-antonio/article71778969.ece",
-          "publishedAt": "2026-12-04T23:51:13.000Z",
+          "title": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
+          "url": "https://thehindu.com/news/international/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report/article71781226.ece",
+          "publishedAt": "2026-12-05T14:34:53.000Z",
           "language": "en"
         },
         {
-          "outlet": "DW",
-          "title": "US immigration agent shoots, critically injures man in Texas",
-          "url": "https://dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-05T03:24:00.000Z",
+          "outlet": "english.news.cn",
+          "title": "Multilateral Ukraine talks with Europeans may prove futile: Kremlin-Xinhua",
+          "url": "https://english.news.cn/20261205/b7a1c9a9225c4b9fb0d0e325c5b2237e/c.html",
+          "publishedAt": "2026-12-05T14:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "kcra.com",
-          "title": "San Antonio police say an ICE officer shot someone",
-          "url": "https://kcra.com/article/san-antonio-texas-ice-shooting/74617000",
-          "publishedAt": "2026-12-05T01:15:00Z",
+          "outlet": "bignewsnetwork.com",
+          "title": "Multilateral Ukraine talks with Europeans may prove futile: Kremlin",
+          "url": "https://bignewsnetwork.com/news/279485375/multilateral-ukraine-talks-with-europeans-may-prove-futile-kremlin",
+          "publishedAt": "2026-12-05T14:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "abc7news.com",
-          "title": "ICE shooting: Man shot, critically injured by ICE officer, San Antonio, Texas police say",
-          "url": "https://abc7news.com/story/san-antonio-police-say-preliminary-information-indicates-ice-officer-shot-someone/20119147",
-          "publishedAt": "2026-12-05T00:15:00Z",
+          "outlet": "themoscowtimes.com",
+          "title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+          "url": "https://themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+          "publishedAt": "2026-12-05T15:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "12news.com",
-          "title": "ICE officer shoots and injures man in San Antonio, officials said",
-          "url": "https://12news.com/article/news/nation-world/ice-shooting-san-antonio-texas/507-04d7e528-5cd5-4a9d-96eb-41e16cad0c79",
-          "publishedAt": "2026-12-05T02:15:00Z",
+          "outlet": "freemalaysiatoday.com",
+          "title": "Kremlin wants Europe to clarify position on Ukraine talks",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/05/kremlin-wants-europe-to-clarify-position-on-ukraine-talks",
+          "publishedAt": "2026-12-05T15:45:00Z",
           "language": "en"
         }
       ],
       "aiGenerated": true,
-      "importance": 50,
+      "importance": 50.2,
       "countries": [
-        "US"
+        "RU",
+        "FR",
+        "UA",
+        "GB"
       ],
       "scene": {
         "camera": {
-          "lng": -98.4936,
-          "lat": 29.4241,
+          "lng": 37.6156,
+          "lat": 55.7522,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "US",
-            "tone": "focus"
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              -98.4936,
-              29.4241
+              37.6156,
+              55.7522
             ],
-            "label": "San Antonio",
+            "label": "Moscow",
             "emphasis": "primary"
           },
           {
             "type": "marker",
             "id": "place-1",
             "at": [
-              -97.6475,
-              31.106
+              37.6156,
+              55.7522
             ],
-            "label": "Texas",
+            "label": "Kremlin",
             "emphasis": "secondary"
           }
         ]
       },
-      "images": [],
-      "deeper": null
+      "images": [
+        {
+          "id": "commons-35852262",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Moscow_State_University_crop.jpg/500px-Moscow_State_University_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_crop.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Dmitry A. Mottl (cropped by King of Hearts )",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Main building of Moscow State University",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The demand follows a joint statement by the EU, Ukraine, and several nations calling for talks involving Ukraine, Russia, Europe, and the US, alongside a disputed online transcript involving British and French leaders.",
+        "keyPlayers": [
+          {
+            "name": "Dmitry Peskov",
+            "role": "Kremlin Spokesman"
+          },
+          {
+            "name": "Maria Zakharova",
+            "role": "Russian Foreign Ministry Spokesperson"
+          }
+        ],
+        "whatNext": "Russia wants European nations to clarify their stance before any new negotiation format is established.",
+        "timeline": [
+          {
+            "date": "4 December 2026",
+            "label": "Joint statement issued calling for multilateral talks"
+          },
+          {
+            "date": "5 December 2026",
+            "label": "Kremlin makes statements regarding European participation"
+          }
+        ],
+        "simpler": "Russia says European countries need to make their stance on Ukraine peace talks clear, adding that talks with Europe might be useless because Europe allegedly wants to keep the war going."
+      }
     },
     {
       "id": "ev-7b94dee203d3",
@@ -2843,6 +3705,443 @@
       }
     },
     {
+      "id": "ev-fa9b1a67b392",
+      "headline": "Manchester United Match Delayed After Fans Block Team Bus",
+      "summary": "Manchester United's Premier League home match against Coventry City was rescheduled from 3pm to 4.35pm after protesting fans blocked the team bus from leaving the Carrington training ground. Greater Manchester Police attended the facility to assist security with the demonstration organized by the fan group Match-Going United.",
+      "whyItMatters": "Ongoing fan frustration with club performance led to disruptions that delayed a high-profile football fixture.",
+      "topic": "sports",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Greater Manchester",
+          "at": [
+            -2.23333,
+            53.45
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Stretford",
+          "at": [
+            -2.31667,
+            53.45
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Manchester",
+          "at": [
+            -2.25,
+            53.502
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "northwaleschronicle.co.uk",
+          "title": "Manchester United game kick-off delayed as fans block team bus",
+          "url": "https://northwaleschronicle.co.uk/news/national/26791927.manchester-united-game-kick-off-delayed-fans-block-team-bus",
+          "publishedAt": "2026-12-05T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "leighjournal.co.uk",
+          "title": "Manchester United fans block team bus ahead of Coventry match",
+          "url": "https://leighjournal.co.uk/news/national/26791927.manchester-united-fans-block-team-bus-ahead-coventry-match",
+          "publishedAt": "2026-12-05T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Man United-Coventry match delayed as fans block team's departure from training ground",
+          "url": "https://aa.com.tr/en/sports/man-united-coventry-match-delayed-as-fans-block-teams-departure-from-training-ground/4149023",
+          "publishedAt": "2026-12-05T15:27:40.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "lancashiretelegraph.co.uk",
+          "title": "Manchester United fans block team coach at Carrington",
+          "url": "https://lancashiretelegraph.co.uk/news/26791846.manchester-united-fans-block-team-coach-carrington",
+          "publishedAt": "2026-12-05T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "metro.co.uk",
+          "title": "Man Utd vs Coventry DELAYED as protestors block team bus from leaving training ground",
+          "url": "https://metro.co.uk/2026/12/05/man-utd-protestors-block-team-bus-leaving-training-ground-try-postpone-game-29836948",
+          "publishedAt": "2026-12-05T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.1,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -2.23333,
+          "lat": 53.45,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -2.23333,
+              53.45
+            ],
+            "label": "Greater Manchester",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -2.31667,
+              53.45
+            ],
+            "label": "Stretford",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -2.25,
+              53.502
+            ],
+            "label": "Manchester",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Manchester United entered the match day in 19th place in the Premier League, adding to mounting fan unrest both on and off the pitch.",
+        "keyPlayers": [
+          {
+            "name": "Mauricio Pochettino",
+            "role": "Manchester United Head Coach"
+          }
+        ],
+        "whatNext": "The match was set to kick off at 4.35pm after the team bus reached Old Trafford.",
+        "timeline": [],
+        "simpler": "Manchester United's game against Coventry was delayed because angry fans blocked the team bus from leaving the training ground."
+      }
+    },
+    {
+      "id": "ev-d6d87e4c40da",
+      "headline": "Salman Khan appeals High Court order over Maatrubhumi song",
+      "summary": "Salman Khan Films has approached the Supreme Court to challenge a Punjab and Haryana High Court order. The High Court had directed the makers of the film 'Maatrubhumi' to remove the song 'Madirapan' due to its portrayal of uniformed soldiers drinking and dancing.",
+      "whyItMatters": "The legal dispute highlights sensitivities around the cinematic portrayal of military personnel and threatens the release of the film if the song is not removed.",
+      "topic": "culture",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Haryana",
+          "at": [
+            76.9806,
+            29.6161
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "cinaradio.com",
+          "title": "Salman Khan moves Supreme Court against High Court order directing removal of 'Madirapan' song from Maatrubhumi",
+          "url": "https://cinaradio.com/2026/12/05/salman-khan-moves-supreme-court-against-high-court-order-directing-removal-of-madirapan-song-from-maatrubhumi",
+          "publishedAt": "2026-12-05T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Salman Khan Films moves SC after Punjab and Haryana HC orders removal of Maatrubhumi song Madirapan",
+          "url": "https://moneycontrol.com/entertainment/salman-khan-films-moves-sc-after-punjab-and-haryana-hc-orders-removal-of-maatrubhumi-song-madirapan-article-14096618.html",
+          "publishedAt": "2026-12-05T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "siasat.com",
+          "title": "Maatrubhumi song ban row: Salman Khan takes battle to Supreme Court",
+          "url": "https://siasat.com/maatrubhumi-song-ban-row-salman-khan-takes-battle-to-supreme-court-3593881",
+          "publishedAt": "2026-12-05T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rozanaspokesman.com",
+          "title": "Punjab and Haryana High Court Bars \"Madirapan\" Song From Salman Khan's Maatrubhumi",
+          "url": "https://rozanaspokesman.com/entertainment/bollywood/051226/high-court-restrains-madirapan-song-from-salman-khans-maatrubhumi-o.html",
+          "publishedAt": "2026-12-05T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "punjabkesari.in",
+          "title": "'मदिरापान' गाने पर बवाल, हाई कोर्ट की रोक के खिलाफ सुप्रीम कोर्ट पहुंचे Salman Khan, 'मातृभूमि' पर बढ़ा विवाद",
+          "url": "https://punjabkesari.in/entertainment/news/salman-khan-matrubhumi-controversy-2406133",
+          "publishedAt": "2026-12-05T12:45:00Z",
+          "language": "hi"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 76.9806,
+          "lat": 29.6161,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              76.9806,
+              29.6161
+            ],
+            "label": "Haryana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A public interest litigation was filed by a sociology professor objecting to the depiction of armed forces personnel consuming alcohol in uniform.",
+        "keyPlayers": [
+          {
+            "name": "Salman Khan",
+            "role": "Actor / Film Producer"
+          },
+          {
+            "name": "Pandit Rao Dharennavar",
+            "role": "Petitioner"
+          }
+        ],
+        "whatNext": "The Supreme Court will consider the appeal, with a High Court hearing previously scheduled for December 11.",
+        "timeline": [
+          {
+            "date": "4 December",
+            "label": "Petition filed in Supreme Court"
+          },
+          {
+            "date": "5 December",
+            "label": "High Court directive issued and appeal moved"
+          },
+          {
+            "date": "11 December",
+            "label": "Next scheduled High Court hearing date"
+          }
+        ],
+        "simpler": "Makers of Salman Khan's new movie went to the Supreme Court after a lower court ordered them to remove a song showing soldiers drinking in uniform."
+      }
+    },
+    {
+      "id": "ev-4eabe855a2af",
+      "headline": "Russian missile attack on Kyiv kills two and wounds 17",
+      "summary": "A Russian ballistic missile strike hit Kyiv overnight from Friday into Saturday, killing two people and wounding at least 17 others. The attack partially destroyed residential buildings in several districts as Russia continues its long-range bombing campaign.",
+      "whyItMatters": "The strikes add to civilian casualties and infrastructure damage in Ukraine as winter approaches and air defenses remain in short supply.",
+      "topic": "conflict",
+      "time": "2026-12-05T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "countytimes.co.uk",
+          "title": "Two dead as Russia pummels Kyiv with ballistic missiles",
+          "url": "https://countytimes.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles",
+          "publishedAt": "2026-12-05T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "the-messenger.com",
+          "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
+          "url": "https://the-messenger.com/news/world/article_89d97251-f3f1-5ba8-9047-26c0922c123b.html",
+          "publishedAt": "2026-12-05T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "breitbart.com",
+          "title": "Russia Pummels Kyiv With Ballistic Missiles, Killing Two and Wounding 17",
+          "url": "https://breitbart.com/europe/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-two-and-wounding-17",
+          "publishedAt": "2026-12-05T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Russia pummels Kyiv with ballistic missiles, killing 2, wounding 17",
+          "url": "https://economictimes.indiatimes.com/news/defence/russia-pummels-kyiv-with-ballistic-missiles-killing-2-wounding-17/articleshow/136475684.cms",
+          "publishedAt": "2026-12-05T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aljazeera.com",
+          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "url": "https://aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+          "publishedAt": "2026-12-05T06:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.7,
+      "countries": [
+        "UA",
+        "RU",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        },
+        {
+          "id": "commons-62981305",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9C%D1%96%D1%81%D1%8F%D1%87%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D1%96%D1%80_%D0%BD%D0%B0_%D0%97%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2%D1%96%D0%B9_%D0%B3%D0%BE%D1%80%D1%96.jpg/500px-2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9C%D1%96%D1%81%D1%8F%D1%87%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D1%96%D1%80_%D0%BD%D0%B0_%D0%97%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2%D1%96%D0%B9_%D0%B3%D0%BE%D1%80%D1%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9C%D1%96%D1%81%D1%8F%D1%87%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D1%96%D1%80_%D0%BD%D0%B0_%D0%97%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2%D1%96%D0%B9_%D0%B3%D0%BE%D1%80%D1%96.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "St Andrew's Church and Andriyivskyy Descent in Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Russia has stepped up aerial attacks on Ukrainian population centers as its army struggles to break through front-line defenses.",
+        "keyPlayers": [
+          {
+            "name": "Vitali Klitschko",
+            "role": "Kyiv Mayor"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Russian missiles hit Kyiv, killing two people and hurting 17 others, as part of ongoing attacks on Ukraine."
+      }
+    },
+    {
       "id": "ev-e455b9202823",
       "headline": "Deadly riots in Indonesia's Papua region kill at least 62",
       "summary": "At least 62 people have been killed and thousands displaced during two days of unrest across Indonesia's Papua region. The protests were triggered by false rumors that student demonstrators had been killed on Sulawesi island.",
@@ -2973,122 +4272,6 @@
           }
         ],
         "simpler": "Violent protests and riots in Indonesia's Papua region, sparked by false rumors about students being attacked, have left at least 62 people dead and thousands displaced."
-      }
-    },
-    {
-      "id": "ev-4f56d678322d",
-      "headline": "Spain's Supreme Court rejects Vox complaint against Pedro Sánchez and Félix Bolaños",
-      "summary": "Spain's Supreme Court has refused to process a legal complaint brought by the Vox party against acting Prime Minister Pedro Sánchez and Minister Félix Bolaños. The complaint followed a Civil Guard report linking them to the Leire Díez case, but magistrates found it lacked a detailed account of facts.",
-      "whyItMatters": "The high court's decision means the specific complaint will not proceed there, though the court noted the party could present its claims to the judge already handling the investigation at the National Audience.",
-      "topic": "politics",
-      "time": "2026-12-04T22:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Madrid",
-          "at": [
-            -3.685,
-            40.402
-          ],
-          "country": "ES"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "elpais.com",
-          "title": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
-          "url": "https://elpais.com/espana/2026-12-04/el-supremo-rechaza-la-querella-de-vox-contra-sanchez-y-bolanos-por-el-informe-de-la-uco.html",
-          "publishedAt": "2026-12-04T16:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "diariodeburgos.es",
-          "title": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños",
-          "url": "https://diariodeburgos.es/noticia/zd71f7581-eb59-47a2-904d2988cca8dfc0/202612/el-supremo-rechaza-la-querella-de-vox-contra-sanchez-y-bolanos",
-          "publishedAt": "2026-12-04T15:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "elprogreso.es",
-          "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el caso Leire",
-          "url": "https://elprogreso.es/espana/supremo-rechaza-querella-vox-sanchez-bolanos-informe-uco-que-vincula-caso-leire/202612041420312018649.html",
-          "publishedAt": "2026-12-04T14:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "diaridetarragona.com",
-          "title": "El Supremo rechaza tramitar la querella de Vox contra Pedro Sánchez y Félix Bolaños",
-          "url": "https://diaridetarragona.com/espana/277451/supremo-rechaza-tramitar-querella-vox-pedro-sanchez-felix-bolanos.html",
-          "publishedAt": "2026-12-04T19:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "20minutos.es",
-          "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños tras el informe de la UCO que les vincula al 'caso Leire'",
-          "url": "https://20minutos.es/nacional/supremo-rechaza-tramitar-querella-vox-contra-sanchez-bolanos-tras-informe-uco_7069853_0.html",
-          "publishedAt": "2026-12-04T15:15:00Z",
-          "language": "es"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 45.9,
-      "countries": [
-        "ES"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -3.685,
-          "lat": 40.402,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "ES",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -3.685,
-              40.402
-            ],
-            "label": "Madrid",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "The political party Vox filed a complaint with the Supreme Court against Pedro Sánchez and Félix Bolaños after a Guardia Civil Unidad Central Operativa report mentioned them in connection with the Leire Díez case, alleging crimes including criminal organization and influence peddling.",
-        "keyPlayers": [
-          {
-            "name": "Pedro Sánchez",
-            "role": "Acting Prime Minister of Spain"
-          },
-          {
-            "name": "Félix Bolaños",
-            "role": "Government Minister"
-          },
-          {
-            "name": "Santiago Abascal",
-            "role": "Leader of Vox"
-          },
-          {
-            "name": "Santiago Pedraz",
-            "role": "Judge at the National Audience"
-          }
-        ],
-        "whatNext": "The sources don't say.",
-        "timeline": [
-          {
-            "date": "4 December 2026",
-            "label": "Supreme Court issues a resolution declining to process the Vox complaint."
-          }
-        ],
-        "simpler": "Spain's top court refused to look at a legal complaint filed by the political party Vox against the country's prime minister and a government minister because the paperwork did not list the facts properly."
       }
     },
     {
@@ -4985,135 +6168,6 @@
         ],
         "simpler": "A young television personality and technology entrepreneur has been arrested in Spain as part of a police investigation into drug trafficking and money laundering."
       }
-    },
-    {
-      "id": "ev-48a9991361af",
-      "headline": "Trump administration criticizes potential UK plan to charge BBC fee to streamers",
-      "summary": "The US State Department criticized proposals that could require users of streaming services like Netflix and Amazon Prime to pay the UK's BBC licence fee. The BBC director-general responded that he would expect the US government to object to the funding model changes.",
-      "whyItMatters": "The controversy highlights international tensions over domestic media policies that could impact major American streaming giants.",
-      "topic": "politics",
-      "time": "2026-12-04T22:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "London",
-          "at": [
-            -0.116667,
-            51.5
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "thurrockgazette.co.uk",
-          "title": "Trump administration 'concerned' streamers could be charged BBC licence fee",
-          "url": "https://thurrockgazette.co.uk/news/national/26788057.trump-administration-concerned-streamers-charged-bbc-licence-fee",
-          "publishedAt": "2026-12-04T08:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "stratford-herald.com",
-          "title": "US government's concerns about licence fee change to be expected, says BBC boss",
-          "url": "https://stratford-herald.com/national/us-government-s-concerns-about-licence-fee-change-to-be-expected-says-bbc-boss-175144",
-          "publishedAt": "2026-12-04T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "mirror.co.uk",
-          "title": "BBC boss hits back at Trump's licence fee criticism",
-          "url": "https://mirror.co.uk/news/politics/trump-bbc-licence-fee-netflix-37943906",
-          "publishedAt": "2026-12-04T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aol.co.uk",
-          "title": "No 10 defends BBC amid row over licence fee for streaming viewers",
-          "url": "https://aol.co.uk/articles/no-10-defends-bbc-amid-165748000.html",
-          "publishedAt": "2026-12-04T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aa.com.tr",
-          "title": "BBC cannot survive under current licence fee, director general warns",
-          "url": "https://aa.com.tr/en/europe/bbc-cannot-survive-under-current-licence-fee-director-general-warns/4147859",
-          "publishedAt": "2026-12-04T15:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 39.2,
-      "countries": [
-        "GB",
-        "US",
-        "CN",
-        "RU"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -0.116667,
-          "lat": 51.5,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "US",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "CN",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -0.116667,
-              51.5
-            ],
-            "label": "London",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-c2b4c813430a",
@@ -9900,102 +10954,6 @@
         ],
         "simpler": "An international peacekeeping force is preparing to enter Gaza in the next month or two to help oversee the ceasefire and pave the way for a new local administration."
       }
-    },
-    {
-      "id": "ev-3e68d0b067b2",
-      "headline": "Starlink says it has met security requirements for India launch",
-      "summary": "Satellite internet company Starlink announced it has fulfilled all security conditions set by the Indian government. The company is waiting for final approvals and spectrum allocation before starting commercial services.",
-      "whyItMatters": "Meeting these requirements brings Starlink closer to offering high-speed satellite internet to consumers in India, pending final government sign-off.",
-      "topic": "technology",
-      "time": "2026-12-04T20:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Starlink says it has cleared security requirements for India launch",
-          "url": "https://bbc.co.uk/news/articles/cklyewwqz4peo",
-          "publishedAt": "2026-12-04T06:38:31.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "fonearena.com",
-          "title": "Starlink says it has met all security requirements, awaits India launch approval",
-          "url": "https://fonearena.com/blog/498085/starlink-awaits-india-launch-approval.html",
-          "publishedAt": "2026-12-04T12:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aa.com.tr",
-          "title": "Starlink says it has met India's security requirements, is ready to launch service",
-          "url": "https://aa.com.tr/en/science-technology/starlink-says-it-has-met-india-s-security-requirements-is-ready-to-launch-service/4147861",
-          "publishedAt": "2026-12-04T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Starlink complied with security requirements in India, says no pending reply to authorities",
-          "url": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-complied-with-security-requirements-in-india-says-no-pending-reply-to-authorities/articleshow/136446968.cms",
-          "publishedAt": "2026-12-04T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "thehindu.com",
-          "title": "Starlink claims security norms met, but India launch awaits spectrum and approvals",
-          "url": "https://thehindu.com/business/starlink-claims-security-norms-met-but-india-launch-awaits-spectrum-and-approvals/article71776941.ece",
-          "publishedAt": "2026-12-04T13:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 31.5,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2,
-          "lat": 28.6,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-1ef8e0ccef07",
