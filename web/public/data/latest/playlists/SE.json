@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "SE",
   "title": "Sweden",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Sweden in the last 24 hours."
+  "eventIds": [
+    "ev-07646ab3f595",
+    "ev-0a3a02879c89"
+  ]
 }

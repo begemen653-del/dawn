@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "TR",
   "title": "Türkiye (Turkey)",
   "eventIds": [
-    "ev-d9857b660f2b",
-    "ev-d6bc92c63185",
-    "ev-c2eb8b2d2885",
-    "ev-22a20ffb7664",
-    "ev-259b38844328",
-    "ev-46ed2fac9629"
+    "ev-77c44d5b5563",
+    "ev-ccd5fef6463a",
+    "ev-e282575d10a1",
+    "ev-e72f15e13dff",
+    "ev-a3896e37f612",
+    "ev-74e6bbcc6bb4"
   ]
 }

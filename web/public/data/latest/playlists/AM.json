@@ -1,12 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "AM",
   "title": "Armenia",
   "eventIds": [
-    "ev-e1a2fe7f9424",
-    "ev-7339c3490e34",
-    "ev-8d7f7476b655",
-    "ev-3d41126f372a"
+    "ev-a8994332186c",
+    "ev-4523000d844d"
   ]
 }

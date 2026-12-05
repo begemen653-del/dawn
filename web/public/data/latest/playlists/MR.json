@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "MR",
   "title": "Mauritania",
   "eventIds": [
-    "ev-af1b42764d54",
-    "ev-300558773038",
-    "ev-0d4e4157365c"
+    "ev-eb32801db9fd"
   ]
 }

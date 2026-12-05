@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "AO",
   "title": "Angola",
   "eventIds": [
-    "ev-b8f3e4b8d89e"
+    "ev-56a4b21c7a25",
+    "ev-40ab9aeb1bd0"
   ]
 }

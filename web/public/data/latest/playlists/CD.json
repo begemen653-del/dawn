@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "CD",
   "title": "DR Congo",
-  "eventIds": [
-    "ev-00c68344d99b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about DR Congo in the last 24 hours."
 }

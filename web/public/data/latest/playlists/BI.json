@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "BI",
   "title": "Burundi",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Burundi in the last 24 hours."
+  "eventIds": [
+    "ev-10d448e3dd70"
+  ]
 }

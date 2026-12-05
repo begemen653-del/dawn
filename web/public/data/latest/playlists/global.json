@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "global",
   "title": "Global",
   "eventIds": [
-    "ev-4d809f38ce7e",
-    "ev-dde317d86a43",
-    "ev-be338cde19ad",
-    "ev-bd3dba58e76f",
-    "ev-25c5dd473b9d",
+    "ev-bb026e1cdec2",
     "ev-7719e3c0df66",
-    "ev-b432026b6b65",
-    "ev-43fb3a322870"
+    "ev-1c10da43af46",
+    "ev-f741d2c7cb48",
+    "ev-99a5e65bc5fa",
+    "ev-680d7f4cffd8",
+    "ev-0512df8606a1",
+    "ev-0b0b4547d734"
   ]
 }

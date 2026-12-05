@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "SN",
   "title": "Senegal",
-  "eventIds": [
-    "ev-af1b42764d54",
-    "ev-300558773038",
-    "ev-d5084780c719"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Senegal in the last 24 hours."
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "ML",
   "title": "Mali",
   "eventIds": [
-    "ev-84dca6127395",
-    "ev-e2f54d8d4cff"
+    "ev-053c1415e20b",
+    "ev-28be87aab6ed"
   ]
 }

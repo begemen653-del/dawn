@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "scope": "PY",
   "title": "Paraguay",
-  "eventIds": [
-    "ev-27203d8a8d4a",
-    "ev-3b38d981caee",
-    "ev-b448528732ff"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Paraguay in the last 24 hours."
 }
