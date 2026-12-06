@@ -1,8 +1,157 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T03:31:06.980Z",
+  "generatedAt": "2026-12-06T17:01:11.556Z",
   "events": [
+    {
+      "id": "ev-938dd7938faa",
+      "headline": "Israeli strike kills Hamas military chief Nafez Sabih in Gaza",
+      "summary": "An overnight Israeli airstrike in Gaza City killed Nafez Sabih, the leader of Hamas's military wing, along with five other people. The Israel Defense Forces stated the operation was conducted jointly with Shin Bet to eliminate the threat posed by Sabih.",
+      "whyItMatters": "The death of Sabih removes the fifth commander to lead Hamas's military wing since October 2023, as the Israeli government vows to continue its offensive until Hamas is no longer in Gaza.",
+      "topic": "conflict",
+      "time": "2026-12-06T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Gaza City",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Politico Europe",
+          "title": "Israel says it killed Hamas military chief in Gaza strike",
+          "url": "https://politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike",
+          "publishedAt": "2026-12-06T09:51:42.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "publishedAt": "2026-12-06T12:17:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Hamas confirms military wing chief, 3 other commanders killed in Israeli strike in Gaza City",
+          "url": "https://aa.com.tr/en/middle-east/hamas-confirms-military-wing-chief-3-other-commanders-killed-in-israeli-strike-in-gaza-city/4149614",
+          "publishedAt": "2026-12-06T14:11:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+          "url": "https://france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+          "publishedAt": "2026-12-06T16:37:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
+          "url": "https://thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+          "publishedAt": "2026-12-06T13:06:05.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "IL",
+        "PS",
+        "EG",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.3333,
+          "lat": 31.4167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "PS",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "EG",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza City",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The conflict began with the start of the Gaza war in October 2023.",
+        "keyPlayers": [
+          {
+            "name": "Nafez Sabih",
+            "role": "Leader of Hamas's military wing"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Prime Minister of Israel"
+          },
+          {
+            "name": "Israel Katz",
+            "role": "Defence Minister of Israel"
+          }
+        ],
+        "whatNext": "The Israeli government stated it will continue its offensive policy until Hamas is no longer in Gaza.",
+        "timeline": [
+          {
+            "date": "October 2023",
+            "label": "Start of the Gaza war"
+          },
+          {
+            "date": "December 6, 2026",
+            "label": "Israeli strike kills Nafez Sabih"
+          }
+        ],
+        "simpler": "Israel carried out an airstrike in Gaza that killed a top Hamas military leader and several other people."
+      }
+    },
     {
       "id": "ev-647b3b2a4144",
       "headline": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
@@ -537,6 +686,160 @@
       }
     },
     {
+      "id": "ev-1488e90a12e3",
+      "headline": "Democratic Senate leader Chuck Schumer to retire in 2028",
+      "summary": "US Senator Chuck Schumer announced he will not seek re-election in 2028, stating that his public service journey is drawing to a close. His decision means he will spend his final two years in Congress serving as the Senate majority leader.",
+      "whyItMatters": "His retirement will spark a contest for his open Senate seat in New York and a competition among Democrats to choose the next top leader in the chamber.",
+      "topic": "politics",
+      "time": "2026-12-06T16:49:47.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://bbc.co.uk/news/articles/c804w3w6el56o",
+          "publishedAt": "2026-12-06T16:08:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Chuck Schumer to retire from US Senate in 2029",
+          "url": "https://dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-06T15:55:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+          "url": "https://aa.com.tr/en/americas/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/4149639",
+          "publishedAt": "2026-12-06T14:47:07.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+          "url": "https://npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+          "publishedAt": "2026-12-06T12:25:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+          "url": "https://theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "publishedAt": "2026-12-06T15:34:04.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 86.2,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -73.982,
+          "lat": 40.752,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359031",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/500px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol , west side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Schumer has served as the top Democrat in the US Senate for nearly a decade and was recently re-elected to lead the party in the next Congress.",
+        "keyPlayers": [
+          {
+            "name": "Chuck Schumer",
+            "role": "US Senator and Senate Majority Leader"
+          },
+          {
+            "name": "Chris Van Hollen",
+            "role": "US Senator"
+          }
+        ],
+        "whatNext": "Schumer will return as Senate majority leader in January when Democrats take control of the chamber, and his term ends on January 3, 2029.",
+        "timeline": [
+          {
+            "date": "November 2026",
+            "label": "Midterm elections and Schumer re-elected as Senate leader"
+          },
+          {
+            "date": "January 2029",
+            "label": "End of Schumer's Senate term"
+          }
+        ],
+        "simpler": "US Senate Democratic leader Chuck Schumer announced he will retire from the Senate at the end of 2028."
+      }
+    },
+    {
       "id": "ev-f5d0c2518445",
       "headline": "US F-16 fighter jet goes down near Strait of Hormuz, pilot rescued",
       "summary": "A US Air Force F-16 fighter jet crashed near the Strait of Hormuz, prompting an emergency ejection near the coast of Oman. The pilot was safely rescued by a drone boat and is reported to be in good condition.",
@@ -1024,6 +1327,172 @@
       }
     },
     {
+      "id": "ev-c9391d7534ab",
+      "headline": "Search resumes for missing Malaysia Airlines flight MH370",
+      "summary": "The seabed exploration company Ocean Infinity has resumed the search for the wreckage of Malaysia Airlines flight MH370, 12 years after the plane vanished. Families of the victims confirmed the renewed effort in the southern Indian Ocean.",
+      "whyItMatters": "The renewed search offers fresh hope to the families of the 239 people on board who are still waiting for answers regarding one of aviation's greatest mysteries.",
+      "topic": "society",
+      "time": "2026-12-06T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kuala Lumpur",
+          "at": [
+            101.7,
+            3.16667
+          ],
+          "country": "MY"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Malaysia",
+          "at": [
+            113.837,
+            2.529
+          ],
+          "country": "MY"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Search resumes for missing MH370 plane, families say",
+          "url": "https://dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-06T09:40:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Search for missing MH370 plane resumes, families say",
+          "url": "https://thehindu.com/news/international/search-for-missing-mh370-plane-resumes-families-say/article71783266.ece",
+          "publishedAt": "2026-12-06T07:12:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thejakartapost.com",
+          "title": "Search for missing MH370 plane resumes, families say",
+          "url": "https://thejakartapost.com/world/2026/12/06/search-for-missing-mh370-plane-resumes-families-say",
+          "publishedAt": "2026-12-06T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newcastleherald.com.au",
+          "title": "Ocean search for missing MH370 plane to resume",
+          "url": "https://newcastleherald.com.au/story/9404054/ocean-search-for-missing-mh370-plane-to-resume",
+          "publishedAt": "2026-12-06T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Search for missing MH370 plane resumes, families say- Moneycontrol.com",
+          "url": "https://moneycontrol.com/world/search-for-missing-mh370-plane-resumes-families-say-article-14097039.html",
+          "publishedAt": "2026-12-06T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 75.1,
+      "countries": [
+        "MY",
+        "CN",
+        "AU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 109.04400000000001,
+          "lat": 21.547784999999998,
+          "zoom": 2.1623096267188724
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MY",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "AU",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              101.7,
+              3.16667
+            ],
+            "to": [
+              116.388,
+              39.9289
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              101.7,
+              3.16667
+            ],
+            "label": "Kuala Lumpur",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Malaysia Airlines flight MH370 disappeared from radar screens on March 8, 2014, while flying from Kuala Lumpur to Beijing with 239 people on board.",
+        "keyPlayers": [
+          {
+            "name": "Ocean Infinity",
+            "role": "Deep-sea exploration firm"
+          },
+          {
+            "name": "Kelvin Shim",
+            "role": "Family member of a victim"
+          }
+        ],
+        "whatNext": "Families will be notified of any significant findings or developments from the search.",
+        "timeline": [
+          {
+            "date": "March 8, 2014",
+            "label": "Flight MH370 disappears"
+          },
+          {
+            "date": "December 6, 2026",
+            "label": "Search resumes"
+          }
+        ],
+        "simpler": "The underwater search for Malaysia Airlines flight MH370 has started again, 12 years after the plane disappeared."
+      }
+    },
+    {
       "id": "ev-f39b2eddf526",
       "headline": "Truck fire in Chinese expressway tunnel leaves 26 dead",
       "summary": "A heavy-duty semi-trailer truck caught fire inside the Jikeng Tunnel along the Shenyang-Haikou Expressway in Fujian province, China. The blaze and resulting thick smoke trapped vehicles, including a passenger bus, killing 26 people.",
@@ -1352,6 +1821,238 @@
       }
     },
     {
+      "id": "ev-2fb0f1100785",
+      "headline": "Israeli Opposition Leader Faces Deadline to Form New Government",
+      "summary": "Israeli opposition leader Gadi Eisenkot faces a midnight deadline to build a coalition government and unseat Prime Minister Benjamin Netanyahu. Eisenkot has secured deals for 47 seats and is continuing talks with potential partners to reach the required 61-seat majority in parliament.",
+      "whyItMatters": "Success could end the tenure of Benjamin Netanyahu, the longest-serving prime minister in Israeli history, while failure could lead to an emergency minority government or new elections.",
+      "topic": "politics",
+      "time": "2026-12-06T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+          "url": "https://france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+          "publishedAt": "2026-12-06T14:29:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu",
+          "url": "https://thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+          "publishedAt": "2026-12-06T13:05:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+          "url": "https://theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+          "publishedAt": "2026-12-06T13:22:16.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sitkasentinel.com",
+          "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
+          "url": "https://sitkasentinel.com/stories/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu,191194",
+          "publishedAt": "2026-12-06T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "omanobserver.om",
+          "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+          "url": "https://omanobserver.om/article/1200713/world/region/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+          "publishedAt": "2026-12-06T05:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 64,
+      "countries": [
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.2333,
+          "lat": 31.7667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Following elections on October 27, Israel's President Isaac Herzog granted Gadi Eisenkot a four-week mandate to form a governing coalition after determining he had the best chance of succeeding.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Israeli opposition leader and prime ministerial hopeful"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Israeli caretaker Prime Minister"
+          },
+          {
+            "name": "Isaac Herzog",
+            "role": "President of Israel"
+          }
+        ],
+        "whatNext": "Eisenkot can ask for a two-week extension if he misses the midnight deadline, and if he forms a coalition, he will have a week to submit it to a vote of confidence in parliament.",
+        "timeline": [
+          {
+            "date": "October 27",
+            "label": "Israeli elections held"
+          },
+          {
+            "date": "December 6",
+            "label": "Deadline for Eisenkot to form a government"
+          }
+        ],
+        "simpler": "Israeli opposition politician Gadi Eisenkot has until midnight to try and form a new government and replace Prime Minister Benjamin Netanyahu."
+      }
+    },
+    {
+      "id": "ev-29a19ff5df33",
+      "headline": "Lebanese President Warns Against Escalation Amid Pro-Hezbollah Protests",
+      "summary": "Lebanese President Joseph Aoun urged restraint following days of protests and clashes between security forces and supporters of Hezbollah in Beirut. The demonstrations followed a government decision to refer an explosives case involving Hezbollah to the judiciary, which has resulted in more than 80 injuries among security personnel.",
+      "whyItMatters": "The escalating street protests and political tensions threaten the fragile security and stability of Lebanon as authorities crack down on the Iran-backed group.",
+      "topic": "conflict",
+      "time": "2026-12-06T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Beirut",
+          "at": [
+            35.5097,
+            33.8719
+          ],
+          "country": "LB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Lebanon's Aoun warns against escalation after pro-Hezbollah protests",
+          "url": "https://hurriyetdailynews.com/lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests-230197",
+          "publishedAt": "2026-12-06T08:53:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rte.ie",
+          "title": "Lebanon's Aoun warning after pro-Hezbollah protests",
+          "url": "https://rte.ie/news/2026/1206/1601851-lebanon",
+          "publishedAt": "2026-12-06T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+          "url": "https://aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+          "publishedAt": "2026-12-06T13:08:52.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thenationalnews.com",
+          "title": "Lebanon's Aoun urges restraint as Hezbollah supporters persist with protests",
+          "url": "https://thenationalnews.com/news/mena/2026/12/06/lebanons-aoun-urges-restraint-as-hezbollah-supporters-persist-with-protests",
+          "publishedAt": "2026-12-06T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news.az",
+          "title": "Why pro-Hezbollah protests are escalating tensions in Lebanon",
+          "url": "https://news.az/news/why-pro-hezbollah-protests-are-escalating-tensions-in-lebanon",
+          "publishedAt": "2026-12-06T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 61.4,
+      "countries": [
+        "LB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.5097,
+          "lat": 33.8719,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "LB",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.5097,
+              33.8719
+            ],
+            "label": "Beirut",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Protests erupted after the Lebanese government decided to send a case involving seized explosives belonging to Hezbollah to a top judicial body, prompting Hezbollah to announce indefinite demonstrations.",
+        "keyPlayers": [
+          {
+            "name": "Joseph Aoun",
+            "role": "President of Lebanon"
+          },
+          {
+            "name": "Naim Qassem",
+            "role": "Hezbollah chief"
+          },
+          {
+            "name": "Nawaf Salam",
+            "role": "Prime Minister of Lebanon"
+          }
+        ],
+        "whatNext": "Hezbollah chief Naim Qassem vowed that protests would continue indefinitely using peaceful, political, and popular means.",
+        "timeline": [
+          {
+            "date": "December 5",
+            "label": "Clashes in Beirut and speech by Hezbollah chief Naim Qassem"
+          },
+          {
+            "date": "December 6",
+            "label": "President Joseph Aoun issues warning against escalation"
+          }
+        ],
+        "simpler": "Lebanon's president has called for calm after days of protests by Hezbollah supporters led to violent clashes with security forces in Beirut."
+      }
+    },
+    {
       "id": "ev-0a970b137489",
       "headline": "Luigi Mangione apologizes for killing UnitedHealthcare CEO and rejects hero label",
       "summary": "In a court filing ahead of his federal sentencing later this month, Luigi Mangione apologized for shooting UnitedHealthcare CEO Brian Thompson in New York in 2024. Mangione also rejected online support portraying him as a hero, calling any admiration unwarranted and misplaced.",
@@ -1627,6 +2328,181 @@
       }
     },
     {
+      "id": "ev-5bd9442f4e90",
+      "headline": "France Says Europe Has 'No Intention' of Blockading Kaliningrad",
+      "summary": "French Foreign Minister Jean-Noël Barrot stated during a visit to Lithuania that European nations have no plans to blockade the Russian exclave of Kaliningrad. Barrot dismissed the claims as Kremlin propaganda intended to invert roles, following recent diplomatic tensions over a disputed call transcript.",
+      "whyItMatters": "The remarks aim to counter accusations and rhetoric between Russia and Western nations regarding security and brinkmanship in the Baltic region.",
+      "topic": "politics",
+      "time": "2026-12-06T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kaliningrad",
+          "at": [
+            20.511,
+            54.7065
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+          "url": "https://france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+          "publishedAt": "2026-12-06T12:45:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thelocal.it",
+          "title": "Europe has 'no intention' of blockading Russia exclave: France FM",
+          "url": "https://thelocal.it/20261206/europe-has-no-intention-of-blockading-russia-exclave-france-fm",
+          "publishedAt": "2026-12-06T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aol.co.uk",
+          "title": "Europe has 'no intention' of blockading Russia exclave, France FM says",
+          "url": "https://aol.co.uk/articles/europe-no-intention-blockading-russia-140103000.html",
+          "publishedAt": "2026-12-06T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "France says Europe has 'no intention' of blockading Russian exclave",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/06/france-says-europe-has-no-intention-of-blockading-russian-exclave",
+          "publishedAt": "2026-12-06T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "euronews.com",
+          "title": "Europe has 'no intention' of blockading Kaliningrad, French FM says",
+          "url": "https://euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
+          "publishedAt": "2026-12-06T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.8,
+      "countries": [
+        "FR",
+        "RU",
+        "LT",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 20.511,
+          "lat": 54.7065,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "FR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "LT",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              20.511,
+              54.7065
+            ],
+            "label": "Kaliningrad",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-152461108",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D0%A1%D0%B2%D0%BE%D0%B4_%D0%BA%D0%B8%D1%80%D1%85%D0%B8_%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%90%D0%B4%D0%B0%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%B0.jpg/500px-%D0%A1%D0%B2%D0%BE%D0%B4_%D0%BA%D0%B8%D1%80%D1%85%D0%B8_%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%90%D0%B4%D0%B0%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%BE%D0%B4_%D0%BA%D0%B8%D1%80%D1%85%D0%B8_%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%90%D0%B4%D0%B0%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%B0.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Ted.ns",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Кирха Святого Адальберта: Каштановая аллея, 13, Калининград, Калининградская область",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Tensions rose after Britain and France accused Russia of using stalling tactics to distract from peace efforts, following Moscow's summons of their ambassadors over a leaked transcript that London and Paris called fake.",
+        "keyPlayers": [
+          {
+            "name": "Jean-Noël Barrot",
+            "role": "French Foreign Minister"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "President of Russia"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "Friday",
+            "label": "Britain and France accused Russia of stalling tactics over a faked transcript"
+          }
+        ],
+        "simpler": "France's foreign minister says European countries do not plan to blockade the Russian territory of Kaliningrad, calling such ideas Kremlin propaganda."
+      }
+    },
+    {
       "id": "ev-5f2e4cdb0fda",
       "headline": "Hezbollah chief vows continued protests against Lebanese government",
       "summary": "Hezbollah leader Naim Qassem announced that his group will indefinitely continue peaceful and popular protests against the Lebanese government. The demonstrations follow the referral of a seized weapons shipment case to the country's Judicial Council, leading to recent clashes with security forces and road blockages in Beirut.",
@@ -1794,6 +2670,163 @@
           }
         ],
         "simpler": "The leader of Hezbollah said his group will keep protesting against the Lebanese government after authorities took legal action over a hidden weapons shipment."
+      }
+    },
+    {
+      "id": "ev-2bc53f10d4d9",
+      "headline": "Meloni and Le Pen meet in Rome to discuss political cooperation",
+      "summary": "French far-right leader Marine Le Pen and Italian Prime Minister Giorgia Meloni met in Rome for private talks on cooperation. Le Pen also addressed Atreju, the annual festival of Meloni's Brothers of Italy party, as both look ahead to upcoming elections.",
+      "whyItMatters": "Closer cooperation between right-wing and conservative parties could reshape Europe's political balance and steer the European Union's direction.",
+      "topic": "politics",
+      "time": "2026-12-06T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Rome",
+          "at": [
+            12.4833,
+            41.9
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Lampedusa",
+          "at": [
+            12.6,
+            35.5
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Italy",
+          "at": [
+            11.077,
+            44.732
+          ],
+          "country": "IT"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+          "url": "https://france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+          "publishedAt": "2026-12-06T10:35:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "internazionale.it",
+          "title": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains",
+          "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/06/meloni-and-le-pen-seek-to-mend-ties-as-europe-s-right-eyes-electoral-gains",
+          "publishedAt": "2026-12-06T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+          "url": "https://aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
+          "publishedAt": "2026-12-06T13:56:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailysabah.com",
+          "title": "Meloni, Le Pen eye reconciliation to ride Europe's right-wing wave",
+          "url": "https://dailysabah.com/world/europe/meloni-le-pen-eye-reconciliation-to-ride-europes-right-wing-wave",
+          "publishedAt": "2026-12-06T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arynews.tv",
+          "title": "Meloni and Le Pen Meet in Rome to Discuss Political Cooperation",
+          "url": "https://arynews.tv/meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains",
+          "publishedAt": "2026-12-06T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 57.2,
+      "countries": [
+        "IT",
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 12.4833,
+          "lat": 41.9,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IT",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              12.4833,
+              41.9
+            ],
+            "label": "Rome",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              12.6,
+              35.5
+            ],
+            "label": "Lampedusa",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-152009086",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/500px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Anil Öztas",
+          "license": {
+            "id": "cc-by",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "alt": "Colosseum in Rome, Italy at late blue hour",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The meeting comes after years of strained relations between the two leaders, with Le Pen seeking Italy's support on EU budget and immigration policies ahead of elections next year.",
+        "keyPlayers": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Italian Prime Minister"
+          },
+          {
+            "name": "Marine Le Pen",
+            "role": "French far-right leader"
+          }
+        ],
+        "whatNext": "The leaders plan to continue discussions on potential cooperation as European countries enter a new electoral cycle.",
+        "timeline": [
+          {
+            "date": "6 December 2026",
+            "label": "Le Pen meets Meloni in Rome"
+          }
+        ],
+        "simpler": "French politician Marine Le Pen and Italian Prime Minister Giorgia Meloni met in Rome to talk about working together politically before upcoming elections."
       }
     },
     {
@@ -2088,6 +3121,368 @@
           }
         ],
         "simpler": "Fans of Manchester United blocked their team's bus to protest against the club, delaying the start of their game by over an hour."
+      }
+    },
+    {
+      "id": "ev-e5d51cee7ae1",
+      "headline": "Rallies and traffic changes in Athens for the 18th anniversary",
+      "summary": "Athens sees student rallies, marches, and traffic changes today for the 18th anniversary of a high-profile killing. A downtown metro station is closed and trains are passing through without stopping.",
+      "whyItMatters": "Commuters and visitors in central Athens face temporary street closures and altered public transit routes during the demonstrations.",
+      "topic": "society",
+      "time": "2026-12-06T13:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Athens",
+          "at": [
+            23.7333,
+            37.9833
+          ],
+          "country": "GR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "naftemporiki.gr",
+          "title": "Επέτειος Γρηγορόπουλου: Συγκεντρώσεις και πορείες στην Αθήνα - Κλείνει σταθμός του μετρό",
+          "url": "https://naftemporiki.gr/society/2199054/epeteios-grigoropoyloy-sygkentroseis-kai-poreies-stin-athina-kleinei-stathmos-toy-metro",
+          "publishedAt": "2026-12-06T08:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "skai.gr",
+          "title": "Επέτειος δολοφονίας Γρηγορόπουλου: Συγκεντρώσεις και πορείες στην Αθήνα",
+          "url": "https://skai.gr/news/greece/epeteios-dolofonias-grigoropoulou-sygkentroseis-kai-poreies-stin-athina-ektaktes-kyklofori",
+          "publishedAt": "2026-12-06T08:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "newsbomb.gr",
+          "title": "Αλέξανδρος Γρηγορόπουλος: Συγκεντρώσεις και πορείες σήμερα στο κέντρο της Αθήνας",
+          "url": "https://newsbomb.gr/ellada/story/1781259/aleksandros-grigoropoulos-sygkentroseis-kai-poreies-simera-sto-kentro-tis-athinas",
+          "publishedAt": "2026-12-06T06:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "cedarnews.net",
+          "title": "Επέτειος δολοφονίας Γρηγορόπουλου: Σε εξέλιξη πορείες σε Αθήνα και Θεσσαλονίκη",
+          "url": "https://cedarnews.net/ellinika-nea/1244298/%CE%B5%CF%80%CE%AD%CF%84%CE%B5%CE%B9%CE%BF%CF%82-%CE%B4%CE%BF%CE%BB%CE%BF%CF%86%CE%BF%CE%BD%CE%AF%CE%B1%CF%82-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%80%CE%BF%CF%85%CE%BB%CE%BF%CF%85-%CE%B5",
+          "publishedAt": "2026-12-06T12:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "inewsgr.com",
+          "title": "Επέτειος δολοφονίας Γρηγορόπουλου: Σε εξέλιξη πορείες στο κέντρο της Αθήνας- Έκλεισαν Πανεπιστημίου και Σταδίου",
+          "url": "https://inewsgr.com/27/epeteios-dolofonias-grigoropoulou-se-exelixi-poreies-sto-kentro-tis-athinas--ekleisan-panepistimiou-kai-stadiou.htm",
+          "publishedAt": "2026-12-06T11:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 52.9,
+      "countries": [
+        "GR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 23.7333,
+          "lat": 37.9833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              23.7333,
+              37.9833
+            ],
+            "label": "Athens",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-27948211",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg/500px-Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
+          "provider": "wikimedia-commons",
+          "author": "A.Savin",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "View from Philopappos Hill in Athens (Attica, Greece) — Acropolis of Athens",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The demonstrations mark eighteen years since the killing.",
+        "keyPlayers": [
+          {
+            "name": "Epaminondas Korkoneas",
+            "role": "Special guard convicted of the killing"
+          }
+        ],
+        "whatNext": "Gradual traffic measures will remain in place during the afternoon and evening hours.",
+        "timeline": [
+          {
+            "date": "6 December",
+            "label": "Anniversary date and planned rallies"
+          }
+        ],
+        "simpler": "People in Athens are holding marches and memorial events today, exactly 18 years after a historical shooting. Police have put special traffic rules in place and closed a metro station."
+      }
+    },
+    {
+      "id": "ev-12aef4e89e2c",
+      "headline": "Minister rejects comparison of BBC streaming fee plans to poll tax",
+      "summary": "Business Secretary Jonathan Reynolds dismissed claims that expanding the BBC licence fee to streaming service users is similar to Margaret Thatcher's poll tax. The government is preparing to announce how it plans to fund the broadcaster.",
+      "whyItMatters": "The funding debate highlights tensions over how to support public service broadcasting as more people shift to streaming platforms.",
+      "topic": "politics",
+      "time": "2026-12-06T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Extending TV licence fee to streamers not comparable to poll tax, minister says",
+          "url": "https://theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+          "publishedAt": "2026-12-06T13:26:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bucksfreepress.co.uk",
+          "title": "Extending BBC licence fee to streamers is not comparable to poll tax",
+          "url": "https://bucksfreepress.co.uk/news/national/26792602.extending-bbc-licence-fee-streamers-not-comparable-poll-tax---reynolds",
+          "publishedAt": "2026-12-06T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mirror.co.uk",
+          "title": "Extending BBC licence fee to streamers is not comparable to poll tax, says Business Secretary",
+          "url": "https://mirror.co.uk/news/uk-news/extending-bbc-licence-fee-streamers-37949583",
+          "publishedAt": "2026-12-06T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyrecord.co.uk",
+          "title": "BBC licence fee change Sunday update as Minister gives 'poll tax' response",
+          "url": "https://dailyrecord.co.uk/lifestyle/bbc-licence-fee-change-sunday-37949599",
+          "publishedAt": "2026-12-06T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "belfastlive.co.uk",
+          "title": "Andy Burnham TV licence fee change Sunday BBC boss 'jeopardy' update",
+          "url": "https://belfastlive.co.uk/news/uk-world-news/andy-burnham-tv-licence-fee-35017229",
+          "publishedAt": "2026-12-06T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.2,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -2.116,
+          "lat": 54.403,
+          "zoom": 5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The BBC faces pressure to cut costs and secure its long-term funding as fewer people pay the traditional licence fee compared to those who use its services.",
+        "keyPlayers": [
+          {
+            "name": "Jonathan Reynolds",
+            "role": "UK Business Secretary"
+          },
+          {
+            "name": "Kemi Badenoch",
+            "role": "Conservative leader"
+          },
+          {
+            "name": "Robert Jenrick",
+            "role": "Reform UK figure"
+          }
+        ],
+        "whatNext": "The government is due to announce its plans for funding the BBC next week.",
+        "timeline": [
+          {
+            "date": "Next week",
+            "label": "Government funding announcement expected"
+          }
+        ],
+        "simpler": "A UK government minister rejected claims that making streaming users pay for the BBC is like an old, unpopular tax."
+      }
+    },
+    {
+      "id": "ev-31624e81f360",
+      "headline": "Feijóo aims for coalition with Vox and sees investidura after Epiphany",
+      "summary": "Spanish Popular Party leader Alberto Núñez Feijóo stated that a coalition agreement with Vox would bring stability to a future government. He admitted it will be very difficult to hold an investiture vote before the Epiphany holiday.",
+      "whyItMatters": "The ongoing political negotiations and calendar will determine the formation of Spain's next government following the general election.",
+      "topic": "politics",
+      "time": "2026-12-06T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Madrid",
+          "at": [
+            -3.68333,
+            40.4
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Spain",
+          "at": [
+            -3.465,
+            40.091
+          ],
+          "country": "ES"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "20minutos.es",
+          "title": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
+          "url": "https://20minutos.es/nacional/feijoo-apuesta-por-una-coalicion-con-vox-bien-acordada-que-estabilidad-ve-dificil-una-investidura-antes-reyes_7070353_0.html",
+          "publishedAt": "2026-12-06T13:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "lavozdegalicia.es",
+          "title": "Feijoo apuesta por un Gobierno de coalición con Vox pero ve «muy difícil» una investidura antes del 6 de enero",
+          "url": "https://lavozdegalicia.es/noticia/espana/2026/12/06/sanchez-dice-proximo-gobierno-encontrara-pais-mejor-recibi/00031796555629886441384.htm",
+          "publishedAt": "2026-12-06T13:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elcorreo.com",
+          "title": "Feijóo apuesta por gobernar en coalición con Vox con un acuerdo programático antes del 23",
+          "url": "https://elcorreo.com/politica/feijoo-apuesta-gobernar-coalicion-vox-acuerdo-programatico-20261206135335-ntrc.html",
+          "publishedAt": "2026-12-06T13:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "diariodeburgos.es",
+          "title": "Feijóo ve difícil que su investidura llegue antes de Reyes",
+          "url": "https://diariodeburgos.es/noticia/z04aa7f7b-0674-449d-934754d119c30daf/202612/feijoo-ve-dificil-que-su-investidura-llegue-antes-de-reyes",
+          "publishedAt": "2026-12-06T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "diariodenavarra.es",
+          "title": "Feijóo defiende una coalición \"bien fundada\" y ve difícil una investidura antes de Reyes",
+          "url": "https://diariodenavarra.es/noticias/actualidad/nacional/2026/12/06/feijoo-defiende-coalicion-fundada-ve-dificil-investidura-reyes-844951-28.html",
+          "publishedAt": "2026-12-06T14:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.9,
+      "countries": [
+        "ES"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -3.68333,
+          "lat": 40.4,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -3.68333,
+              40.4
+            ],
+            "label": "Madrid",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-33723175",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_de_Comunicaciones_-_47.jpg/500px-Palacio_de_Comunicaciones_-_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_47.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Carlos Delgado",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Palace of Communications, Madrid , Spain .",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Following general elections, the Popular Party entered negotiations with Vox to form a government coalition ahead of the new legislature starting on December 23.",
+        "keyPlayers": [
+          {
+            "name": "Alberto Núñez Feijóo",
+            "role": "Leader of the Popular Party"
+          },
+          {
+            "name": "Santiago Abascal",
+            "role": "Leader of Vox"
+          },
+          {
+            "name": "Pedro Sánchez",
+            "role": "Acting Prime Minister"
+          }
+        ],
+        "whatNext": "The new Cortes will constitute on December 23, with parliamentary consultations expected to begin around December 28.",
+        "timeline": [
+          {
+            "date": "23 December",
+            "label": "Constitution of the new Cortes"
+          },
+          {
+            "date": "28 December",
+            "label": "Start of monarch consultations"
+          }
+        ],
+        "simpler": "Spain's election winner Alberto Núñez Feijóo wants to form a government coalition with the Vox party, but expects the official swearing-in process to take place after the holidays."
       }
     },
     {
