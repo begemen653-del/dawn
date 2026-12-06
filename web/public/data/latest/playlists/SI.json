@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "SI",
   "title": "Slovenia",
   "eventIds": [
-    "ev-22af201e11cf",
-    "ev-5c32b956da7e"
+    "ev-d7359a4448e5",
+    "ev-ee786af7c5df",
+    "ev-add19093433f",
+    "ev-eac2f42e5a31"
   ]
 }

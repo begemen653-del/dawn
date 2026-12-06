@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "CL",
   "title": "Chile",
   "eventIds": [
-    "ev-c5c980b491de",
-    "ev-bc01c5b80af5",
-    "ev-c291a3dbf8c8",
-    "ev-f30d17f45e02"
+    "ev-47e513e4887c",
+    "ev-d9dd93025004",
+    "ev-3cb01ce284e2",
+    "ev-8611637c7435"
   ]
 }

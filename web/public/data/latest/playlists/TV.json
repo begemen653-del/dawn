@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "TV",
   "title": "Tuvalu",
-  "eventIds": [
-    "ev-d22797ff1343"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Tuvalu in the last 24 hours."
 }

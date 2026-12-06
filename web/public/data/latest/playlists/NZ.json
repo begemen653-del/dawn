@@ -1,9 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "NZ",
   "title": "New Zealand",
   "eventIds": [
-    "ev-c145d4630ed7"
+    "ev-39e4aa61b1dd",
+    "ev-ab50ec9ff3fb",
+    "ev-c11b11519cbf",
+    "ev-80dbd9d84042",
+    "ev-77c309f6e811"
   ]
 }

@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "MD",
   "title": "Moldova",
   "eventIds": [
-    "ev-49da0bfb25a5"
+    "ev-4101af7d1881",
+    "ev-dfeb5d2d8276"
   ]
 }

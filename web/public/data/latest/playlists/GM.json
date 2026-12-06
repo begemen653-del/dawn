@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "GM",
   "title": "Gambia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Gambia in the last 24 hours."
+  "eventIds": [
+    "ev-e71876df819d",
+    "ev-fc8e59ef7f39",
+    "ev-890f7298d2be",
+    "ev-5d3eb9c5a14a"
+  ]
 }

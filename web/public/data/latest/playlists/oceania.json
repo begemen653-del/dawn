@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "oceania",
   "title": "Oceania",
   "eventIds": [
-    "ev-f2dfbcc3f5c1",
-    "ev-64f19e48af09",
-    "ev-8e6bd7b4785e",
-    "ev-fe36105fee44"
+    "ev-fb7883a84b20",
+    "ev-89d15e22c6d8",
+    "ev-8076beff0f46",
+    "ev-ab50ec9ff3fb"
   ]
 }

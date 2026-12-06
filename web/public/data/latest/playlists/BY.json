@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "BY",
   "title": "Belarus",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Belarus in the last 24 hours."
+  "eventIds": [
+    "ev-8a91645e9b11",
+    "ev-bef105d63005"
+  ]
 }

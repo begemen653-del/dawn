@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "AO",
   "title": "Angola",
-  "eventIds": [
-    "ev-56a4b21c7a25",
-    "ev-40ab9aeb1bd0"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Angola in the last 24 hours."
 }

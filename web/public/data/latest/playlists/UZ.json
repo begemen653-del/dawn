@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "UZ",
   "title": "Uzbekistan",
   "eventIds": [
-    "ev-d445379c8782",
-    "ev-13bc218b43b9"
+    "ev-2c4130dc37ca",
+    "ev-7de621f516bb",
+    "ev-67bd60524936"
   ]
 }

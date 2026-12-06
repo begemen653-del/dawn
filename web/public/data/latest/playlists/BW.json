@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "BW",
   "title": "Botswana",
-  "eventIds": [
-    "ev-181ac02d0554",
-    "ev-e8a7fa49a3d0",
-    "ev-aca96a491e4b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Botswana in the last 24 hours."
 }

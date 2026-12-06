@@ -1,13 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "BS",
   "title": "Bahamas",
-  "eventIds": [
-    "ev-08d296505ed4",
-    "ev-66a499e45254",
-    "ev-d1c8553662e6",
-    "ev-1ed91545799d",
-    "ev-8f15974a56a6"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Bahamas in the last 24 hours."
 }

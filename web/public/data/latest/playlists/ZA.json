@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "scope": "ZA",
   "title": "South Africa",
   "eventIds": [
-    "ev-1b583af0ffd8",
-    "ev-fe36105fee44",
-    "ev-6609ed9297ee"
+    "ev-9402fc2a8e5c"
   ]
 }
