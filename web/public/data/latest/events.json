@@ -1,8 +1,106 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T03:31:08.119Z",
+  "generatedAt": "2026-12-07T17:01:32.348Z",
   "events": [
+    {
+      "id": "ev-49bb2606af49",
+      "headline": "Tesla and SpaceX call off merger talks over valuation deadlock",
+      "summary": "Elon Musk's Tesla and SpaceX have ended talks to combine into a single company. The firms announced they could not agree on key terms, including the valuation of the combined business. Following the news, Tesla's stock price fell sharply.",
+      "whyItMatters": "A combination of the electric carmaker and space company would have created one of the largest companies in history, valued at over $3 trillion. The decision keeps the two businesses operating separately.",
+      "topic": "business",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "publishedAt": "2026-12-07T14:50:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "url": "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "publishedAt": "2026-12-07T15:55:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth",
+          "publishedAt": "2026-12-07T13:20:40.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
+          "url": "https://thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+          "publishedAt": "2026-12-07T12:49:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Tesla and SpaceX call off a merger — at least for now",
+          "url": "https://npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "publishedAt": "2026-12-07T15:38:23.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Elon Musk raised the idea of merging Tesla and SpaceX in October 2026, setting up special committees to explore a deal. Musk is the largest shareholder in both firms.",
+        "keyPlayers": [
+          {
+            "name": "Elon Musk",
+            "role": "Chief executive of SpaceX, chair of Tesla, and primary shareholder in both companies"
+          }
+        ],
+        "whatNext": "Tesla dissolved its special committee and ended the work of its advisers, leaving the two companies as independent firms.",
+        "timeline": [
+          {
+            "date": "October 2026",
+            "label": "Musk announces that committees were formed to explore a merger between Tesla and SpaceX."
+          },
+          {
+            "date": "7 December 2026",
+            "label": "Tesla and SpaceX officially terminate merger negotiations."
+          }
+        ],
+        "simpler": "Elon Musk wanted to join his two huge companies, Tesla and SpaceX, into one massive business. But the teams reviewing the deal could not agree on how much each company was worth, so they stopped the plans."
+      }
+    },
     {
       "id": "ev-1b37446b500f",
       "headline": "CIA Chief Says Russia Won't End Ukraine War This Winter",
@@ -669,6 +767,151 @@
           }
         ],
         "simpler": "An Israeli airstrike in Gaza killed Nafez Sabih, the top military commander for Hamas."
+      }
+    },
+    {
+      "id": "ev-d508052411f2",
+      "headline": "Malaysia restarts search for missing MH370 aircraft",
+      "summary": "Malaysia confirmed that a new deep‑sea search for the missing Malaysia Airlines flight MH370 has begun. The search vessel Armada 86‑05 will sweep a high‑probability area of the southern Indian Ocean for up to 60 days. The plane vanished on 8 March 2014 while flying from Kuala Lumpur to Beijing, carrying 239 people.",
+      "whyItMatters": "Finding the aircraft could finally answer what happened to the flight and give closure to the families of the 239 passengers and crew.",
+      "topic": "disaster",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Kuala Lumpur",
+          "at": [
+            101.7,
+            3.16667
+          ],
+          "country": "MY"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Malaysia confirms MH370 search has resumed",
+          "url": "https://dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-07T09:35:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
+          "url": "https://euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
+          "publishedAt": "2026-12-07T07:28:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "url": "https://france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
+          "publishedAt": "2026-12-07T11:47:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newsday.com",
+          "title": "Malaysia resumes search for missing MH370 airliner",
+          "url": "https://newsday.com/news/nation/malaysia-mh370-airline-indian-ocean-m67357",
+          "publishedAt": "2026-12-07T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgal.com",
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "url": "https://wgal.com/article/malaysia-resumes-search-mh370-airliner-missing-12-years/74627783",
+          "publishedAt": "2026-12-07T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 81.3,
+      "countries": [
+        "MY",
+        "CN",
+        "AU",
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 101.7,
+          "lat": 3.16667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MY",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "AU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              101.7,
+              3.16667
+            ],
+            "label": "Kuala Lumpur",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "MH370 disappeared from radar on 8 March 2014 during a Kuala Lumpur‑Beijing flight. Earlier searches in the Indian Ocean found only scattered debris and no wreckage.",
+        "keyPlayers": [
+          {
+            "name": "Malaysia Transport Ministry",
+            "role": "announced the new search operation"
+          },
+          {
+            "name": "Ocean Infinity",
+            "role": "U.S.‑UK technology firm operating the search vessel"
+          }
+        ],
+        "whatNext": "The vessel will continue searching intermittently for a total of about 60 days, but the ministry did not give a firm end date.",
+        "timeline": [
+          {
+            "date": "8 March 2014",
+            "label": "MH370 disappears from radar"
+          },
+          {
+            "date": "7 December 2026",
+            "label": "Malaysia announces search has resumed"
+          }
+        ],
+        "simpler": "A plane that went missing in 2014 is being looked for again. A special ship will scan the ocean where experts think the plane might be, hoping to find it and tell families what happened."
       }
     },
     {
@@ -1359,6 +1602,230 @@
           }
         ],
         "simpler": "Yemen's Houthi rebels used a drone to strike a famous skyscraper in Saudi Arabia's capital after warning people to stay away."
+      }
+    },
+    {
+      "id": "ev-13cb063408e1",
+      "headline": "Macron unveils controversial new stained-glass windows at Notre-Dame",
+      "summary": "French President Emmanuel Macron attended the unveiling of six contemporary stained-glass windows at Notre-Dame Cathedral in Paris. The new artwork replaces 19th-century windows that survived the cathedral's 2019 fire undamaged. The move follows a long heritage dispute over changing historic parts of the monument.",
+      "whyItMatters": "The decision to replace undamaged historic glass with modern designs has divided conservationists and the public, marking one of the final major debates of the cathedral's rebuilding effort.",
+      "topic": "culture",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
+          "url": "https://france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+          "publishedAt": "2026-12-07T16:10:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Macron unveils 6 disputed stained-glass windows at Notre-Dame",
+          "url": "https://aa.com.tr/en/europe/macron-unveils-6-disputed-stained-glass-windows-at-notre-dame/4150646",
+          "publishedAt": "2026-12-07T14:25:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "url": "https://bbc.co.uk/news/articles/cmd71jr7p5qzo",
+          "publishedAt": "2026-12-07T13:43:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "times-series.co.uk",
+          "title": "Notre Dame unveils modern stained-glass windows after heritage fight",
+          "url": "https://times-series.co.uk/news/national/26795450.notre-dame-unveils-modern-stained-glass-windows-heritage-fight",
+          "publishedAt": "2026-12-07T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "Notre Dame unveils vivid, modern stained-glass windows after a heritage fight",
+          "url": "https://goskagit.com/news/world/notre-dame-unveils-vivid-modern-stained-glass-windows-after-a-heritage-fight/article_72067539-c1c6-5c8a-850f-26d599e31050.html",
+          "publishedAt": "2026-12-07T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.6,
+      "countries": [
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 2.33333,
+          "lat": 48.8667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "FR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "In April 2019, a fire destroyed Notre-Dame's roof and spire, but most of its 19th-century stained-glass windows, designed by architect Eugène Viollet-le-Duc, were coated in soot and survived intact.",
+        "keyPlayers": [
+          {
+            "name": "Emmanuel Macron",
+            "role": "President of France"
+          },
+          {
+            "name": "Eugène Viollet-le-Duc",
+            "role": "19th-century architect who designed the original windows"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "April 2019",
+            "label": "A fire destroys Notre-Dame's timber roof and spire."
+          },
+          {
+            "date": "7 December 2026",
+            "label": "President Macron attends the unveiling of six new modern stained-glass windows."
+          }
+        ],
+        "simpler": "A famous church in Paris called Notre-Dame had a big fire a few years ago. Most of its old colored glass windows were not broken. Now, the French president helped show six new modern windows that replaced the old ones, but many people are upset about taking down the historic glass."
+      }
+    },
+    {
+      "id": "ev-84626dfd851e",
+      "headline": "First Trailer Released for Spider-Man: Beyond the Spider-Verse",
+      "summary": "The first trailer for the animated movie Spider-Man: Beyond the Spider-Verse has been released online after initially appearing in theaters over the weekend. The film concludes the trilogy following Miles Morales as he navigates alternate universes and tries to save his father's life.",
+      "whyItMatters": "Fans of the franchise get their first official look at the upcoming conclusion to the animated trilogy, answering questions left by the previous film's cliffhangers.",
+      "topic": "culture",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+          "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer",
+          "publishedAt": "2026-12-07T12:18:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "comicbook.com",
+          "title": "First Spider-Man: Beyond the Spider-Verse Trailer Is Here",
+          "url": "https://comicbook.com/movies/news/first-spider-man-beyond-the-spider-verse-trailer-is-here-watch",
+          "publishedAt": "2026-12-07T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "digg.com",
+          "title": "Spider-Man accounts anticipate first trailer for Spider-Man: Beyond the Spider-Verse",
+          "url": "https://digg.com/entertainment/00ev2t4t",
+          "publishedAt": "2026-12-07T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "spotlightreport.net",
+          "title": "Watch the Official Trailer for SPIDER-MAN: BEYOND THE SPIDER-VERSE",
+          "url": "https://spotlightreport.net/movies/watch-the-official-trailer-for-spider-man-beyond-the-spider-verse",
+          "publishedAt": "2026-12-07T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "q985online.com",
+          "title": "Go 'Beyond the Spider-Verse' In New Spider-Man Trailer",
+          "url": "https://q985online.com/ixp/442/p/beyond-the-spider-verse-trailer",
+          "publishedAt": "2026-12-07T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 68.9,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -73.982,
+          "lat": 40.752,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The film follows up on 2023’s Spider-Man: Across the Spider-Verse, which left off on a cliffhanger with Miles Morales trapped in an alternate universe while hunted by the Spider Society.",
+        "keyPlayers": [
+          {
+            "name": "Miles Morales",
+            "role": "Protagonist"
+          },
+          {
+            "name": "Chris Miller",
+            "role": "Co-director"
+          }
+        ],
+        "whatNext": "The trilogy will come to an end when the movie addresses the unresolved storylines from the previous installment.",
+        "timeline": [
+          {
+            "date": "2023",
+            "label": "Release of Spider-Man: Across the Spider-Verse"
+          },
+          {
+            "date": "7 December 2026",
+            "label": "First trailer for Beyond the Spider-Verse released online"
+          }
+        ],
+        "simpler": "A new trailer is out for the final movie in the animated Spider-Man trilogy, showing the main character, Miles Morales, trying to get home and save his dad."
       }
     },
     {
@@ -2308,6 +2775,381 @@
           }
         ],
         "simpler": "Months after the election in Saxony-Anhalt, the CDU has decided it can put forward its own candidate, Tamara Zieschang, to run for minister president instead of letting the AfD take power easily."
+      }
+    },
+    {
+      "id": "ev-8ce71e06b721",
+      "headline": "Nigeria declared Ebola-free by WHO and government",
+      "summary": "Nigeria has been declared free of Ebola after completing a 42-day monitoring period with no new infections. The World Health Organization confirmed the milestone, praising the government and health workers for their swift response following an imported case in October.",
+      "whyItMatters": "Quick public health tracking and early detection stopped the spread of the Bundibugyo strain of Ebola, protecting the country from a wider outbreak.",
+      "topic": "health",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Abuja",
+          "at": [
+            7.53333,
+            9.08333
+          ],
+          "country": "NG"
+        },
+        {
+          "name": "Nigeria",
+          "at": [
+            7.503,
+            9.44
+          ],
+          "country": "NG"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+          "url": "https://bbc.co.uk/news/articles/c8e39dwndrelo",
+          "publishedAt": "2026-12-07T11:52:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Nigeria is declared free of Ebola virus, WHO confirms",
+          "url": "https://dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-07T12:50:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+          "url": "https://aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+          "publishedAt": "2026-12-07T16:22:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Nigeria Ebola outbreak: Nigerian government declares the country Ebola-free after 42 days with no new infections",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/nigerian-government-declares-the-country-ebola-free-after-42-days-with-no-new-infections/articleshow/136528741.cms",
+          "publishedAt": "2026-12-07T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "click2houston.com",
+          "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+          "url": "https://click2houston.com/health/2026/12/07/nigerian-government-declares-the-country-ebola-free-after-42-days-with-no-new-infections",
+          "publishedAt": "2026-12-07T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 57.6,
+      "countries": [
+        "NG"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 7.53333,
+          "lat": 9.08333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "NG",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              7.53333,
+              9.08333
+            ],
+            "label": "Abuja",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "An emergency public health response was triggered in October after Nigeria detected its first Ebola case in over a decade, involving a Swiss woman who traveled from Uganda.",
+        "keyPlayers": [
+          {
+            "name": "Dr Tedros Adhanom Ghebreyesus",
+            "role": "WHO Chief"
+          },
+          {
+            "name": "Muhammad Pate",
+            "role": "Health Minister of Nigeria"
+          }
+        ],
+        "whatNext": "The WHO has urged Nigeria to remain alert despite successfully containing the virus.",
+        "timeline": [
+          {
+            "date": "October",
+            "label": "Nigeria detected its first Ebola case in over a decade after a traveler arrived from Uganda."
+          },
+          {
+            "date": "December 7",
+            "label": "Nigeria was officially declared Ebola-free after 42 days without secondary transmissions."
+          }
+        ],
+        "simpler": "Nigeria was declared safe from Ebola after going 42 days without anyone else catching the virus."
+      }
+    },
+    {
+      "id": "ev-7d70023f9761",
+      "headline": "Malaysia deported 1,450 Myanmar nationals by sea from Lumut",
+      "summary": "On 7 December 2026, Malaysia sent 1,450 Myanmar nationals, including 33 children, from a detention centre to the Lumut naval base. Three Myanmar navy ships then took them back to Myanmar after health and consent checks.",
+      "whyItMatters": "The deportations reduce overcrowding in Malaysia’s immigration facilities but raise concerns about the safety of returnees amid Myanmar’s ongoing conflict.",
+      "topic": "society",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Lumut",
+          "at": [
+            115.567,
+            5.08333
+          ],
+          "country": "MY"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
+          "url": "https://thehindu.com/news/international/malaysia-sends-nearly-1500-myanmar-nationals-home-in-new-wave-of-return/article71785767.ece",
+          "publishedAt": "2026-12-07T05:21:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Malaysia begins deporting 1,450 Myanmar nationals",
+          "url": "https://dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-07T12:33:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "url": "https://npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "publishedAt": "2026-12-07T13:51:42.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "url": "https://goskagit.com/news/world/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears/article_b1a6288a-d904-57f2-b40a-cc400f4c64b8.html",
+          "publishedAt": "2026-12-07T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyadvertiser.com.au",
+          "title": "Malaysia sends more Myanmar nationals home",
+          "url": "https://dailyadvertiser.com.au/story/9404624/malaysia-sends-more-myanmar-nationals-home",
+          "publishedAt": "2026-12-07T03:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 56.6,
+      "countries": [
+        "MY"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 115.567,
+          "lat": 5.08333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MY",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              115.567,
+              5.08333
+            ],
+            "label": "Lumut",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Malaysia has been a destination for people fleeing violence in Myanmar. In September 2026 it returned 1,476 Myanmar nationals, and the governments of both countries agreed on a phased repatriation plan for thousands more.",
+        "keyPlayers": [
+          {
+            "name": "Anwar Ibrahim",
+            "role": "Prime Minister of Malaysia"
+          },
+          {
+            "name": "Malaysia Home Affairs Ministry",
+            "role": "Oversaw the deportation operation"
+          }
+        ],
+        "whatNext": "Malaysia plans to continue the repatriation programme, aiming for a total of about 5,000 returns this year.",
+        "timeline": [
+          {
+            "date": "29 September 2026",
+            "label": "First sea‑based return of 1,476 Myanmar nationals"
+          },
+          {
+            "date": "7 December 2026",
+            "label": "Second sea‑based return of 1,450 Myanmar nationals"
+          }
+        ],
+        "simpler": "Malaysia took 1,450 people from Myanmar who were staying in its detention centres and sent them back on ships. The move helps clear space in the detention centres, but groups worry the people might be in danger when they go back to Myanmar."
+      }
+    },
+    {
+      "id": "ev-37c0db7acc64",
+      "headline": "Bihar Political Alliance Breaks Over Delimitation Bill",
+      "summary": "Congress ended its coalition with the Rashtriya Janata Dal in Bihar after three RJD lawmakers voted for a central government bill. Opposition leader Tejashwi Yadav claimed the bill uses women's quotas as a front to alter voting boundaries. The move also sparked internal debate within RJD over its differing stances in Delhi and Patna.",
+      "whyItMatters": "The split ends a major political partnership in Bihar and deepens the debate over national voting boundary changes.",
+      "topic": "politics",
+      "time": "2026-12-07T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Bihar",
+          "at": [
+            85.5167,
+            25.1833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Patna",
+          "at": [
+            85.1167,
+            25.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Delhi",
+          "at": [
+            77.2167,
+            28.6667
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "openthemagazine.com",
+          "title": "Tejashwi Slams Delimitation Bill as Women's Quota Disguise Amid Congress-RJD Fallout in Bihar",
+          "url": "https://openthemagazine.com/politics/tejashwi-calls-delimitation-bill-a-disguise-for-womens-quota-as-congress-ends-bihar-alliance-with-rjd",
+          "publishedAt": "2026-12-07T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aninews.in",
+          "title": "\"Support in Delhi, opposition in Patna\": Rohini Acharya slams RJD over \"double standards\" on Delimitation Bill",
+          "url": "https://aninews.in/news/national/politics/support-in-delhi-opposition-in-patna-rohini-acharya-slams-rjd-over-double-standards-on-delimitation-bill20261207135847",
+          "publishedAt": "2026-12-07T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "\"Historic Day\": Bihar CM Samrat Choudhary hails Assembly's resolution backing 132nd Constitution Amendment Bill",
+          "url": "https://calcuttanews.net/news/279488522/historic-day-bihar-cm-samrat-choudhary-hails-assembly-resolution-backing-132nd-constitution-amendment-bill",
+          "publishedAt": "2026-12-07T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "Assam Assembly to Table Women's Reservation, Delimitation Bills Today",
+          "url": "https://deccanchronicle.com/nation/current-affairs/assam-assembly-to-table-womens-reservation-delimitation-bills-today-2011532",
+          "publishedAt": "2026-12-07T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "'Support in Delhi, oppn in Patna': Rohini Acharya calls out RJD's 'double standards' on delimitation Bill",
+          "url": "https://timesofindia.indiatimes.com/india/support-in-delhi-oppn-in-patna-rohini-acharya-calls-out-rjds-double-standards-on-delimitation-bill/articleshow/136520753.cms",
+          "publishedAt": "2026-12-07T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 56.6,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 85.5167,
+          "lat": 25.1833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              85.5167,
+              25.1833
+            ],
+            "label": "Bihar",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              85.1167,
+              25.6
+            ],
+            "label": "Patna",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              77.2167,
+              28.6667
+            ],
+            "label": "Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The friction began after three RJD members voted to support the 132nd Constitution Amendment Bill. RJD leadership argued the legislation was really meant for delimitation rather than increasing women's political representation.",
+        "keyPlayers": [
+          {
+            "name": "Tejashwi Yadav",
+            "role": "Bihar Leader of Opposition and RJD leader"
+          },
+          {
+            "name": "Rajesh Ram",
+            "role": "Bihar Congress state president"
+          },
+          {
+            "name": "Rohini Acharya",
+            "role": "RJD member and daughter of Lalu Prasad Yadav"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Two political parties in Bihar ended their partnership. They broke up because some lawmakers supported a new government bill about redrawing voting districts."
       }
     },
     {
@@ -3646,6 +4488,402 @@
           }
         ],
         "simpler": "Max Verstappen won the final Formula 1 race of the year in Abu Dhabi. Oscar Piastri came in second, and champion Kimi Antonelli finished third."
+      }
+    },
+    {
+      "id": "ev-a0fae9a0f9c0",
+      "headline": "Zelensky says he will meet Putin at G20 in Miami if invited",
+      "summary": "Ukrainian President Volodymyr Zelensky told the press he is ready to travel to the G20 summit in Miami and meet Russian President Vladimir Putin, but the United States has not invited him. President Donald Trump has invited Putin, while Russian Foreign Minister Sergei Lavrov is expected to attend instead.",
+      "whyItMatters": "A face‑to‑face meeting could affect diplomatic talks on the Ukraine‑Russia war and on security guarantees Ukraine seeks from the West.",
+      "topic": "politics",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Miami",
+          "at": [
+            -80.1937,
+            25.7743
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "interfax.com.ua",
+          "title": "Zelenskyy ready to meet Putin at G20 summit in Miami if invited",
+          "url": "https://en.interfax.com.ua/news/general/1248030.html",
+          "publishedAt": "2026-12-07T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nypost.com",
+          "title": "Volodymyr Zelensky dares Russian leader Vladimir Putin to meet him after G20 snub",
+          "url": "https://nypost.com/2026/12/07/world-news/volodymyr-zelensky-dares-russian-leader-vladimir-putin-to-meet-him-after-g20-snub",
+          "publishedAt": "2026-12-07T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newsweek.com",
+          "title": "Republican Rips Zelensky Over Trump-Putin Remarks: 'Insanely Disrespectful'",
+          "url": "https://newsweek.com/zelensky-g20-putin-disrespectful-donald-trump-boss-12798827",
+          "publishedAt": "2026-12-07T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kreschatic.kiev.ua",
+          "title": "У Трампа пояснили, чому Зеленського не запросили на G20",
+          "url": "https://kreschatic.kiev.ua/svit/2026/12/07/u-komandi-trampa-vidpovily-chomu-zelenskyj-ne-otrymav-zaproshennya-na-samit-g20.html",
+          "publishedAt": "2026-12-07T08:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "focus.ua",
+          "title": "«Вам краще послужити своєму народу»: у Трампа відповіли Зеленському, чому Україну не запросили на саміт G20",
+          "url": "https://focus.ua/uk/politics/777327-vam-krashche-posluzhiti-svoyemu-narodu-u-trampa-vidpovili-zelenskomu-chomu-ukrajinu-ne-zaprosili-na-samit-g20",
+          "publishedAt": "2026-12-07T04:45:00Z",
+          "language": "uk"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.4,
+      "countries": [
+        "UA",
+        "RU",
+        "US",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -80.1937,
+          "lat": 25.7743,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -80.1937,
+              25.7743
+            ],
+            "label": "Miami",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Zelensky said the G20 summit in Miami is the only venue where a bilateral meeting with Putin could happen because the war creates issues that only the two leaders can address.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "President of Ukraine"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "President of Russia"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          },
+          {
+            "name": "Sergei Lavrov",
+            "role": "Russian Foreign Minister"
+          }
+        ],
+        "whatNext": "Zelensky said he will travel to Miami if he receives an invitation; the United States has not confirmed such an invitation.",
+        "timeline": [
+          {
+            "date": "6 December 2026",
+            "label": "Zelensky posts remarks on X questioning Trump’s invitation of Putin"
+          },
+          {
+            "date": "7 December 2026",
+            "label": "Interview with The Telegraph reports Zelensky’s willingness to meet Putin"
+          }
+        ],
+        "simpler": "Zelensky wants to meet Putin at a big meeting in Miami, but the US didn’t ask him to come. He will go only if they invite him."
+      }
+    },
+    {
+      "id": "ev-b763bf46ca8c",
+      "headline": "India Supreme Court lets Bilkis Bano join bail appeals of two Gujarat riot convicts",
+      "summary": "The Supreme Court on 7 December 2026 allowed Bilkis Bano, a survivor of the 2002 Gujarat riots, to be added as a party to the appeal of two men whose life sentences were suspended and who were granted bail. The two convicts had been sentenced in 2008 for the gang‑rape of Bano and the murder of seven of her family members.",
+      "whyItMatters": "The decision gives the victim a formal voice in the ongoing legal process and may affect the outcome of the bail appeals.",
+      "topic": "society",
+      "time": "2026-12-07T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "India: Supreme Court allows Bilkis Bano to join convicts' appeals",
+          "url": "https://dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-07T08:42:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "barandbench.com",
+          "title": "Supreme Court allows Bilkis Bano to be added as party to the appeal by two convicts who got bail",
+          "url": "https://barandbench.com/news/supreme-court-allows-bilkis-bano-to-be-added-as-party-to-the-appeal-by-two-convicts-who-got-bail",
+          "publishedAt": "2026-12-07T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aninews.in",
+          "title": "Supreme Court permits Bilkis Bano to join proceedings in bail appeals of 2 convicts",
+          "url": "https://aninews.in/news/national/general-news/supreme-court-permits-bilkis-bano-to-join-proceedings-in-bail-appeals-of-2-convicts20261207121331",
+          "publishedAt": "2026-12-07T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "livelaw.in",
+          "title": "Supreme Court Allows Bilkis Bano To Join As Party In Convicts' Appeal",
+          "url": "https://livelaw.in/top-stories/supreme-court-allows-bilkis-bano-to-join-as-party-in-convicts-appeal-561424",
+          "publishedAt": "2026-12-07T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newsx.com",
+          "title": "2002 Gujarat Riots Case: Supreme Court Allows Bilkis Bano to Implead as Party Against Appeals by Two Convicts",
+          "url": "https://newsx.com/india/2002-gujarat-riots-case-supreme-court-allows-bilkis-bano-to-implead-as-party-against-appeals-by-two-convicts-297484",
+          "publishedAt": "2026-12-07T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.9,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Bilkis Bano was gang‑raped and her family killed during the 2002 Gujarat riots. A special CBI court in Mumbai sentenced eleven people to life imprisonment in 2008, including the two men now seeking bail.",
+        "keyPlayers": [
+          {
+            "name": "Bilkis Bano",
+            "role": "victim and applicant"
+          },
+          {
+            "name": "Justice MM Sundresh",
+            "role": "Supreme Court judge"
+          },
+          {
+            "name": "Justice N Kotiswar Singh",
+            "role": "Supreme Court judge"
+          },
+          {
+            "name": "Bipinchand Kanaiyalal Joshi (alias Lala Doctor)",
+            "role": "convict"
+          },
+          {
+            "name": "Pradip Ramanlal Modhiya",
+            "role": "convict"
+          }
+        ],
+        "whatNext": "The Supreme Court will hear the bail appeals with Bilkis Bano now a party to the case.",
+        "timeline": [
+          {
+            "date": "2008",
+            "label": "Special CBI court sentences eleven people to life imprisonment"
+          },
+          {
+            "date": "4 May 2017",
+            "label": "Bombay High Court upholds convictions"
+          },
+          {
+            "date": "28 October 2026",
+            "label": "Supreme Court grants bail to the two convicts"
+          },
+          {
+            "date": "7 December 2026",
+            "label": "Supreme Court allows Bilkis Bano to join the appeal"
+          }
+        ],
+        "simpler": "A woman hurt in the 2002 Gujarat riots can now speak in court as two men who were convicted for hurting her ask for bail."
+      }
+    },
+    {
+      "id": "ev-361a55fcb9f6",
+      "headline": "LG Energy Solution Restarts Factories After Global Cyberattack",
+      "summary": "South Korean battery maker LG Energy Solution halted worldwide operations after detecting a cyberattack early Sunday. The company, which supplies automakers including Tesla and General Motors, took its computer systems offline as a precaution. Production has since resumed at 10 of its 15 global facilities following safety inspections.",
+      "whyItMatters": "Facilities affected by the attack accounted for nearly a third of the company's revenue last year. The temporary shutdown highlights supply chain vulnerabilities for major electric vehicle manufacturers.",
+      "topic": "business",
+      "time": "2026-12-07T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "South Korea",
+          "at": [
+            128.13,
+            36.385
+          ],
+          "country": "KR"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Poland",
+          "at": [
+            19.49,
+            51.99
+          ],
+          "country": "PL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "thurrockgazette.co.uk",
+          "title": "Battery maker LG Energy Solution resumes production after cyber attack",
+          "url": "https://thurrockgazette.co.uk/news/national/26793424.battery-maker-lg-energy-solution-resumes-production-cyber-attack",
+          "publishedAt": "2026-12-07T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "2news.com",
+          "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+          "url": "https://2news.com/news/national/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/article_f51899fa-2b03-5bd7-bcc0-f22699fd70c4.html",
+          "publishedAt": "2026-12-07T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "vindy.com",
+          "title": "LG Energy Solution resumes production following cyberattack",
+          "url": "https://vindy.com/news/business-news/2026/12/lg-energy-solution-resumes-production-following-cyberattack",
+          "publishedAt": "2026-12-07T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mymotherlode.com",
+          "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
+          "url": "https://mymotherlode.com/news/world/11370386/south-korean-battery-maker-lg-energy-solution-shuts-down-global-production-following-a-cyberattack.html",
+          "publishedAt": "2026-12-07T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kcra.com",
+          "title": "LG Energy Solution halts global production after cyberattack",
+          "url": "https://kcra.com/article/south-korea-lg-energy-solution-cyberattack/74625966",
+          "publishedAt": "2026-12-07T05:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.4,
+      "countries": [
+        "KR",
+        "US",
+        "PL",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 128.13,
+          "lat": 36.385,
+          "zoom": 6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "PL",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "LG Energy Solution detected an external cyberattack early Sunday and proactively took its global computer networks offline, halting production across all operations.",
+        "keyPlayers": [
+          {
+            "name": "LG Energy Solution",
+            "role": "South Korean battery manufacturer supplying automakers including Tesla and General Motors"
+          }
+        ],
+        "whatNext": "The company plans to restart its remaining factories in phases after safety checks and is working with authorities to investigate the attack.",
+        "timeline": [
+          {
+            "date": "Sunday",
+            "label": "LG Energy Solution detects an external cyberattack and shuts down global operations."
+          },
+          {
+            "date": "Monday",
+            "label": "Production resumes at 10 of the company's 15 facilities."
+          }
+        ],
+        "simpler": "A major company that makes batteries for electric cars had to turn off its computers after a cyberattack. It stopped work at all its factories around the world, but most of them have now reopened after safety checks."
       }
     },
     {
@@ -7425,112 +8663,6 @@
       }
     },
     {
-      "id": "ev-120d43c9fdc1",
-      "headline": "TMC MP Kirti Azad files defamation cases against Mahua Moitra",
-      "summary": "Trinamool Congress MP Kirti Azad has initiated civil and criminal defamation proceedings against party colleague Mahua Moitra. The legal action follows remarks where Moitra allegedly called Azad a traitor after he voted in favour of the women's quota-linked delimitation bills.",
-      "whyItMatters": "The dispute highlights internal disagreements within the party regarding key legislative votes.",
-      "topic": "politics",
-      "time": "2026-12-06T18:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "tribuneindia.com",
-          "title": "TMC MP Kirti Azad files defamation cases against Mahua Moitra over 'traitor' remark",
-          "url": "https://tribuneindia.com/news/india/tmc-mp-kirti-azad-files-defamation-cases-against-mahua-moitra-over-traitor-remark",
-          "publishedAt": "2026-12-06T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "livelaw.in",
-          "title": "Kirti Azad Files Criminal Defamation Case Against Mahua Moitra Over 'Traitor' Remark",
-          "url": "https://livelaw.in/high-court/delhi-high-court/kirti-azad-files-criminal-defamation-case-against-mahua-moitra-over-traitor-remark-561381",
-          "publishedAt": "2026-12-06T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "asianage.com",
-          "title": "Kirti Azad Files Defamation Cases Against Mahua Moitra Over 'Traitor' Remark",
-          "url": "https://asianage.com/nation/politics/kirti-azad-files-defamation-cases-against-mahua-moitra-over-traitor-remark-2011371",
-          "publishedAt": "2026-12-06T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "prokerala.com",
-          "title": "Days after 'traitor' charge, Kirti Azad files defamation complaint against Mahua Moitra",
-          "url": "https://prokerala.com/news/articles/a1845390.html",
-          "publishedAt": "2026-12-06T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newindianexpress.com",
-          "title": "Kirti Azad sues Mahua Moitra over 'traitor' jibe after voting against TMC line on Delimitation Bill",
-          "url": "https://newindianexpress.com/states/west-bengal/2026/Dec/06/kirti-azad-sues-mahua-moitra-over-traitor-jibe-after-voting-against-tmc-line-on-delimitation-bill",
-          "publishedAt": "2026-12-06T12:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 39.8,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2,
-          "lat": 28.6,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-43114fc2b10a",
       "headline": "Pope Leo XIV calls for an end to the war in Ukraine",
       "summary": "Pope Leo XIV called for an end to the war in Ukraine following recent Russian bombardments that struck urban areas and civilian infrastructure. Speaking from the Apostolic Palace after the Angelus prayer, the pontiff condemned the violence against civilians and demanded respect for international law.",
@@ -9016,112 +10148,6 @@
         ],
         "simpler": "Union La Calera lost its place in Chile's top football league after another team won its match, meaning they must play in a lower division next year."
       }
-    },
-    {
-      "id": "ev-d38fd2b00a11",
-      "headline": "Invest Telangana Global Summit 2026 begins in Hyderabad",
-      "summary": "The Telangana government is hosting its three-day Invest Telangana Global Summit 2026 at Bharat Future City near Hyderabad. The event brings together industry leaders and experts to showcase the state's economic ambitions across various sectors.",
-      "whyItMatters": "The summit aims to attract new industries and unveil industrial policies to boost the state's economy.",
-      "topic": "business",
-      "time": "2026-12-06T21:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Hyderabad",
-          "at": [
-            78.4744,
-            17.3753
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Telangana",
-          "at": [
-            79.5,
-            18
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "siasat.com",
-          "title": "Invest Telangana Global Summit 2026 to begin on Monday",
-          "url": "https://siasat.com/invest-telangana-global-summit-2026-to-begin-on-monday-3594507",
-          "publishedAt": "2026-12-06T08:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aninews.in",
-          "title": "Rajnath Singh arrives in Hyderabad to inaugurate three-day 'Invest Telangana Global Summit' on December 7",
-          "url": "https://aninews.in/news/national/general-news/rajnath-singh-arrives-in-hyderabad-to-inaugurate-three-day-invest-telangana-global-summit-on-december-720261206195443",
-          "publishedAt": "2026-12-06T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "Over 5000 police offers deployed for security at Invest Telangana Global Summit 2026, confirms Future City comissioner",
-          "url": "https://bignewsnetwork.com/news/279486912/over-5000-police-offers-deployed-for-security-at-invest-telangana-global-summit-2026-confirms-future-city-comissioner",
-          "publishedAt": "2026-12-06T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "webindia123.com",
-          "title": "BJP's Prakash Reddy urges Telangana Govt to bring good proposals to the Invest Telangana Global Summit",
-          "url": "https://news.webindia123.com/news/Articles/India/20261206/4528966.html",
-          "publishedAt": "2026-12-06T05:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailypioneer.com",
-          "title": "Telangana Global Summit 2026: A Premier Destination for Global Investments",
-          "url": "https://dailypioneer.com/telangana/tg-aims-to-summit-global-investments",
-          "publishedAt": "2026-12-06T21:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 37.2,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 78.4744,
-          "lat": 17.3753,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              78.4744,
-              17.3753
-            ],
-            "label": "Hyderabad",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              79.5,
-              18
-            ],
-            "label": "Telangana",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-c0fac01ac8ad",
