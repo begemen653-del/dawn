@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "CG",
   "title": "Republic of the Congo",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Republic of the Congo in the last 24 hours."
+  "eventIds": [
+    "ev-01524dce41e0",
+    "ev-eed89e67b54d",
+    "ev-0eec2c2e5b39",
+    "ev-d5b6934564d6"
+  ]
 }

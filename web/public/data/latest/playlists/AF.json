@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "AF",
   "title": "Afghanistan",
   "eventIds": [
-    "ev-9402fc2a8e5c"
+    "ev-814ef89127a4",
+    "ev-cd9f6c9c89e1",
+    "ev-0acaa6dd7021"
   ]
 }

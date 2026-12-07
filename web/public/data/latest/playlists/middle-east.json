@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "middle-east",
   "title": "Middle East",
   "eventIds": [
-    "ev-938dd7938faa",
-    "ev-2fb0f1100785",
-    "ev-29a19ff5df33",
-    "ev-f5d0c2518445",
-    "ev-bc95fe8fbf65",
-    "ev-9f4f3e4bc3af",
-    "ev-5f2e4cdb0fda",
-    "ev-5761335379df"
+    "ev-e77ce4a25ad5",
+    "ev-f936f2f94cbd",
+    "ev-ae6c6b241551",
+    "ev-edf6c7dee5a6",
+    "ev-42b5bc5eef67",
+    "ev-6ba88eaa4a04",
+    "ev-eb333aa9e6a2"
   ]
 }

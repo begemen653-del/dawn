@@ -1,15 +1,16 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "MX",
   "title": "Mexico",
   "eventIds": [
-    "ev-2a00a5fe6077",
-    "ev-1e18b08d89ec",
-    "ev-9a4a0d1d520c",
-    "ev-6c12ebbb75aa",
-    "ev-83d5401c8ce9",
-    "ev-3cdbb05a9d3f",
-    "ev-d72dcbdbed99"
+    "ev-7b7cb3f38b49",
+    "ev-cc9a8cbce1d3",
+    "ev-c94397c3c0ad",
+    "ev-aacd8ca06fa2",
+    "ev-71b021cdad75",
+    "ev-3ac02c940006",
+    "ev-5864c7164a26",
+    "ev-4ac120f4bded"
   ]
 }

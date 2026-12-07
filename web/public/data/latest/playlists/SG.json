@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "SG",
   "title": "Singapore",
   "eventIds": [
-    "ev-a9df4b20d949",
-    "ev-9cd95cfb6fba"
+    "ev-fb60be3b3321",
+    "ev-df336cb6eeb5",
+    "ev-df67c643568c"
   ]
 }

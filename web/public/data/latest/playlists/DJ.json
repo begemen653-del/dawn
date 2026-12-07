@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "DJ",
   "title": "Djibouti",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Djibouti in the last 24 hours."
+  "eventIds": [
+    "ev-0e9b770ba704"
+  ]
 }

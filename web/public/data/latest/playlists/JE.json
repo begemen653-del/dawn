@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "JE",
   "title": "Jersey",
   "eventIds": [
-    "ev-1fc41edf3657",
-    "ev-d0da09bbf7f9"
+    "ev-25848c5dc1cf"
   ]
 }

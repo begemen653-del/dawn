@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "QA",
   "title": "Qatar",
   "eventIds": [
-    "ev-bc95fe8fbf65",
-    "ev-5761335379df",
-    "ev-8fabf8fc558a"
+    "ev-613ebc0c0e9f",
+    "ev-42a8d0107b78",
+    "ev-2b2a6db46c22"
   ]
 }

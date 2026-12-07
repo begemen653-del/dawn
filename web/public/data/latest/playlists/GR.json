@@ -1,12 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "scope": "GR",
   "title": "Greece",
   "eventIds": [
-    "ev-e5d51cee7ae1",
-    "ev-565b160122d1",
-    "ev-e3528cf2846e",
-    "ev-c0e955eacdad"
+    "ev-e6681acd9c3f",
+    "ev-a0989a2c8f8e"
   ]
 }
