@@ -1,8 +1,175 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T03:31:22.610Z",
+  "generatedAt": "2026-12-08T17:01:26.625Z",
   "events": [
+    {
+      "id": "ev-8487a5e74dc1",
+      "headline": "Ulrich Siegmund Elected State Premier of Saxony-Anhalt",
+      "summary": "Lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany party as state premier on Tuesday. Siegmund won on a second ballot after gaining support from lawmakers outside his party. This marks the first time a far-right politician will lead a German state government since World War II.",
+      "whyItMatters": "The outcome gives the anti-immigration party power over policing, education, and deportation enforcement in the state, marking a major shift in German politics.",
+      "topic": "politics",
+      "time": "2026-12-08T16:56:50.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Magdeburg",
+          "at": [
+            11.6667,
+            52.1667
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Far-right party will lead German State for first time since Nazi era",
+          "url": "https://thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece",
+          "publishedAt": "2026-12-08T15:15:43.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "First far-right politician elected as German state premier since Nazi era",
+          "url": "https://theguardian.com/world/video/2026/dec/08/first-far-right-politician-elected-as-german-state-premier-since-nazi-era-video",
+          "publishedAt": "2026-12-08T15:25:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://bbc.co.uk/news/articles/cj5y177legd0o",
+          "publishedAt": "2026-12-08T16:56:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+          "url": "https://dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-08T12:07:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "publishedAt": "2026-12-08T12:29:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Tagesschau",
+          "title": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
+          "url": "https://tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
+          "publishedAt": "2026-12-08T12:39:05.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "tlz.de",
+          "title": "Wahl in Sachsen-Anhalt live: Ulrich Siegmund als Ministerpräsident vereidigt",
+          "url": "https://tlz.de/politik/article413856381/wahl-sachsen-anhalt-ulrich-siegmund-neuer-ministerpraesident-liveticker.html",
+          "publishedAt": "2026-12-08T13:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "ksta.de",
+          "title": "Sachsen-Anhalt: AfD-Politiker Siegmund scheitert im ersten Wahlgang",
+          "url": "https://ksta.de/politik/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-1435151",
+          "publishedAt": "2026-12-08T09:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "radiodresden.de",
+          "title": "Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+          "url": "https://radiodresden.de/beitrag/ulrich-siegmund-zum-ministerpraesidenten-von-sachsen-anhalt-gewaehlt-896526",
+          "publishedAt": "2026-12-08T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "finanznachrichten.de",
+          "title": "Siegmund als Ministerpräsident von Sachsen-Anhalt vereidigt",
+          "url": "https://finanznachrichten.de/nachrichten-2026-12/70331728-siegmund-als-ministerpraesident-von-sachsen-anhalt-vereidigt-003.htm",
+          "publishedAt": "2026-12-08T12:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 11.6667,
+          "lat": 52.1667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              11.6667,
+              52.1667
+            ],
+            "label": "Magdeburg",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28674996",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Neues_Rathaus_%28Magdeburg-Altstadt%29.Eisenbartbrunnen.ajb.jpg/500px-Neues_Rathaus_%28Magdeburg-Altstadt%29.Eisenbartbrunnen.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_(Magdeburg-Altstadt).Eisenbartbrunnen.ajb.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Ajepbah",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0 de",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+          },
+          "alt": "Eisenbart fountain and building of former Mitteldeutsche Landesbank in Magdeburg.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The AfD achieved its strongest election result in its 13-year history during Saxony-Anhalt's regional vote in September. German intelligence has classified Siegmund's regional party branch as a proven right-wing extremist group, leading mainstream politicians to try to block the party from power.",
+        "keyPlayers": [
+          {
+            "name": "Ulrich Siegmund",
+            "role": "Newly elected state premier of Saxony-Anhalt"
+          },
+          {
+            "name": "Friedrich Merz",
+            "role": "Chancellor of Germany"
+          },
+          {
+            "name": "Alice Weidel",
+            "role": "AfD national leader"
+          }
+        ],
+        "whatNext": "The new state government will set priorities for schools, policing, and deportations in Saxony-Anhalt, while the AfD seeks to build momentum toward governing nationally.",
+        "timeline": [
+          {
+            "date": "September 2026",
+            "label": "AfD achieves record regional election results in Saxony-Anhalt"
+          },
+          {
+            "date": "8 December 2026",
+            "label": "Lawmakers elect Ulrich Siegmund as state premier on a second vote"
+          }
+        ],
+        "simpler": "For the first time since World War II, a far-right leader was chosen to run a German state. Ulrich Siegmund won a vote in Saxony-Anhalt after several lawmakers from rival parties voted for him in secret, prompting protests in the state capital."
+      }
+    },
     {
       "id": "ev-49bb2606af49",
       "headline": "Tesla and SpaceX Call Off Merger Talks",
@@ -540,6 +707,127 @@
       }
     },
     {
+      "id": "ev-e2f76415654e",
+      "headline": "Nvidia board sued over CEO rehiring and export control allegations",
+      "summary": "An Nvidia shareholder filed a lawsuit against the company's board for rehiring CEO Jensen Huang. The suit claims the board and Huang breached fiduciary duties following revelations about his relationship with a former executive linked to an investigation into diverted AI chips.",
+      "whyItMatters": "The legal challenge and ongoing scrutiny over chip exports to China threaten Nvidia's standing with the government, and the company's share price has dropped about 40% since reports of the relationship emerged.",
+      "topic": "business",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
+          "url": "https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+          "publishedAt": "2026-12-08T15:39:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
+          "url": "https://goskagit.com/news/world/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/article_7f921e32-7bd0-52d5-a2ee-5f0426c00ff1.html",
+          "publishedAt": "2026-12-08T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thegazette.com",
+          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+          "url": "https://thegazette.com/news/world/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/article_79687626-e131-53da-84db-6149a0dd3d21.html",
+          "publishedAt": "2026-12-08T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyadvance.com",
+          "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+          "url": "https://dailyadvance.com/news/world/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/article_2b9fc5bc-5b67-5282-8d9b-017ec2fc95df.html",
+          "publishedAt": "2026-12-08T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mercurynews.com",
+          "title": "Wall Street opens higher, ending two-day sell-off",
+          "url": "https://mercurynews.com/2026/12/08/wall-street-ai-stocks",
+          "publishedAt": "2026-12-08T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 85.9,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "In October, reports highlighted a relationship between Nvidia CEO Jensen Huang and Alice Huang, a former executive at Singapore-based Megaspeed. US authorities are investigating Megaspeed for allegedly diverting Nvidia AI chips to China in violation of export restrictions.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "Nvidia CEO"
+          },
+          {
+            "name": "Alice Huang",
+            "role": "Former Megaspeed executive"
+          }
+        ],
+        "whatNext": "Lawmakers are considering whether Nvidia's actions and the flow of its AI chips to China warrant tougher controls on the company.",
+        "timeline": [
+          {
+            "date": "October",
+            "label": "Reports put a spotlight on the relationship between Jensen Huang and Alice Huang"
+          },
+          {
+            "date": "last week",
+            "label": "Jensen Huang testified before Congress"
+          },
+          {
+            "date": "Friday",
+            "label": "A shareholder lawsuit was filed against the board"
+          }
+        ],
+        "simpler": "A shareholder is suing Nvidia's board for bringing back its CEO, Jensen Huang, after he admitted to a relationship with an executive whose company is accused of illegally sending Nvidia's AI computer chips to China."
+      }
+    },
+    {
       "id": "ev-610011061875",
       "headline": "Eisenkot Forms New Government to Replace Netanyahu in Israel",
       "summary": "Israeli opposition leader Gadi Eisenkot announced that he has formed an emergency minority government aimed at unseating Prime Minister Benjamin Netanyahu. The newly formed alliance currently controls 47 of the 120 seats in parliament and requires additional support.",
@@ -700,6 +988,592 @@
           }
         ],
         "simpler": "Israeli opposition leader Gadi Eisenkot has put together a new government group in an effort to replace Prime Minister Benjamin Netanyahu."
+      }
+    },
+    {
+      "id": "ev-a8f6448294ed",
+      "headline": "New York Times Sues Elon Musk's SpaceXSI Over Grok AI Training",
+      "summary": "The New York Times has filed a lawsuit against Elon Musk's artificial intelligence company, SpaceXSI, in a federal court in San Francisco. The newspaper accuses the company of using millions of its articles without permission to train the Grok chatbot, seeking billions of dollars in damages.",
+      "whyItMatters": "The lawsuit highlights ongoing tensions between media organizations and tech companies over copyright, as publishers warn that unauthorized use of their work threatens their financial survival and the future of original journalism.",
+      "topic": "ai",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "San Francisco",
+          "at": [
+            -122.419,
+            37.7749
+          ],
+          "country": "US"
+        },
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "url": "https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+          "publishedAt": "2026-12-08T14:52:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "New York Times: New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-sues-musks-spacexsi-for-copyright-infringement-over-ai-training/articleshow/136549664.cms",
+          "publishedAt": "2026-12-08T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "jpost.com",
+          "title": "New York Times sues Musk's SpaceXSI over Grok AI copyright infringement",
+          "url": "https://jpost.com/business-and-innovation/tech-and-start-ups/article-917464",
+          "publishedAt": "2026-12-08T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "juneesoutherncross.com.au",
+          "title": "New York Times sues SpaceXSI over Grok AI training",
+          "url": "https://juneesoutherncross.com.au/story/9405609/new-york-times-sues-spacexsi-over-grok-ai-training",
+          "publishedAt": "2026-12-08T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bworldonline.com",
+          "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+          "url": "https://bworldonline.com/technology/2026/12/08/799482/new-york-times-sues-musks-spacexsi-for-copyright-infringement-over-ai-training",
+          "publishedAt": "2026-12-08T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 84.6,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -122.419,
+          "lat": 37.7749,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -122.419,
+              37.7749
+            ],
+            "label": "San Francisco",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-29097835",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg/500px-Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "King of Hearts",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "A two-segment panorama of the Painted Ladies in the city of San Francisco with the skyline of the city in the background.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The New York Times filed a copyright infringement complaint alleging that SpaceXSI misused millions of news articles without compensation to train commercial AI products and services like the Grok chatbot.",
+        "keyPlayers": [
+          {
+            "name": "Elon Musk",
+            "role": "Founder, CEO, Chairman, and Chief Engineer of SpaceX"
+          },
+          {
+            "name": "Graham James",
+            "role": "Spokesperson for the New York Times"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "Monday",
+            "label": "Lawsuit filed in San Francisco's federal court"
+          }
+        ],
+        "simpler": "The New York Times is suing Elon Musk's AI company, SpaceXSI, for using millions of its news stories without permission to teach its AI chatbot, Grok. The newspaper wants billions of dollars in damages, saying it hurts their business."
+      }
+    },
+    {
+      "id": "ev-4298fa93b7fd",
+      "headline": "Zelensky Urges US Pressure on Russia During Visits to UK and Finland",
+      "summary": "Ukrainian President Volodymyr Zelensky called on the United States to pressure Moscow to end the war, stating Russia is at its weakest point on the battlefield in years. Speaking in London before traveling to Finland, Zelensky worked to secure European backing amid threats from US President Donald Trump to cut American aid. In Helsinki, European partners pledged over 100 million euros to support Ukraine's civil defense.",
+      "whyItMatters": "Uncertainty over future American aid is pushing Ukraine to strengthen security and military ties with European allies.",
+      "topic": "politics",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Helsinki",
+          "at": [
+            24.9342,
+            60.1756
+          ],
+          "country": "FI"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Zelensky urges US pressure on Russia",
+          "url": "https://hurriyetdailynews.com/zelensky-urges-us-pressure-on-russia-230312",
+          "publishedAt": "2026-12-08T10:30:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+          "url": "https://dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-08T09:14:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "oneindia.com",
+          "title": "Ukraine: Zelenskyy Says US 'Pressure' On Russia Can Stop The War",
+          "url": "https://oneindia.com/international/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war-8282805.html",
+          "publishedAt": "2026-12-08T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "merimbulanewsweekly.com.au",
+          "title": "Zelenskyy visits Finland to seek shelter funding",
+          "url": "https://merimbulanewsweekly.com.au/story/9405726/zelenskyy-visits-finland-to-seek-shelter-funding",
+          "publishedAt": "2026-12-08T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "Zelenskyy Urges Pressure on Russia After Trump Threatens to Cut US Aid",
+          "url": "https://deccanchronicle.com/world/europe/zelenskyy-urges-pressure-on-russia-after-trump-threatens-to-cut-us-aid-2012041",
+          "publishedAt": "2026-12-08T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 84.4,
+      "countries": [
+        "UA",
+        "GB",
+        "FI",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "FI",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              24.9342,
+              60.1756
+            ],
+            "label": "Helsinki",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-93060346",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg/500px-Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg",
+          "provider": "wikimedia-commons",
+          "author": "King of Hearts",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "HDR from three exposures (+2 to -2) of Canary Wharf , as seen from the Thames Path , Limehouse , London .",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Ukrainian President Volodymyr Zelensky visited London and Finland to bolster European support as US President Donald Trump threatened to cut aid to Kyiv.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "President of Ukraine"
+          },
+          {
+            "name": "Andy Burnham",
+            "role": "Prime Minister of the United Kingdom"
+          },
+          {
+            "name": "Petteri Orpo",
+            "role": "Prime Minister of Finland"
+          }
+        ],
+        "whatNext": "The United Kingdom plans to deliver a new shipment of Storm Shadow missiles to Ukraine starting in January.",
+        "timeline": [
+          {
+            "date": "7 December 2026",
+            "label": "Zelensky speaks at the Crimea Platform gathering in London."
+          },
+          {
+            "date": "8 December 2026",
+            "label": "European partners pledge over 100 million euros for civil defense at a Helsinki summit."
+          }
+        ],
+        "simpler": "Ukraine's leader visited Britain and Finland to ask European leaders for help after the US president threatened to stop sending money and weapons."
+      }
+    },
+    {
+      "id": "ev-222fe88a85ed",
+      "headline": "UK Unveils Plan to Ban Social Media for Children Under 16 Starting in May",
+      "summary": "The United Kingdom has detailed plans to ban children under 16 from major social media platforms starting May 26. Culture Secretary Lisa Nandy presented the regulations to Parliament, targeting around 200 sites with addictive features or infinite feeds. Nandy urged technology companies to develop safe, child-friendly alternatives that would fall outside the ban.",
+      "whyItMatters": "If passed, the law will force major tech platforms to restrict young teenagers in the UK or redesign their services.",
+      "topic": "society",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "newsandstar.co.uk",
+          "title": "Nandy: Social media firms could develop child-safe alternatives to avoid ban",
+          "url": "https://newsandstar.co.uk/news/national/26797276.nandy-social-media-firms-develop-child-safe-alternatives-avoid-ban",
+          "publishedAt": "2026-12-08T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ledburyreporter.co.uk",
+          "title": "UK social media ban for under-16s set to begin in May",
+          "url": "https://ledburyreporter.co.uk/news/26797090.uk-social-media-ban-under-16s-set-begin-may",
+          "publishedAt": "2026-12-08T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "watfordobserver.co.uk",
+          "title": "Nandy reveals fears about son's online experience as social media ban set out",
+          "url": "https://watfordobserver.co.uk/news/national/26796989.nandy-reveals-fears-sons-online-experience-social-media-ban-set",
+          "publishedAt": "2026-12-08T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "UK to ban social media for under-16s from May",
+          "url": "https://moneycontrol.com/world/uk-to-ban-social-media-for-under-16s-from-may-article-14098918.html",
+          "publishedAt": "2026-12-08T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kurv.com",
+          "title": "UK To Ban Social Media For Children Under 16 In 2027",
+          "url": "https://kurv.com/uk-to-ban-social-media-for-children-under-16-in-2027",
+          "publishedAt": "2026-12-08T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 80,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "UK officials expressed growing concern over excessive screen time, addictive algorithms, and online harms affecting children.",
+        "keyPlayers": [
+          {
+            "name": "Lisa Nandy",
+            "role": "UK Culture Secretary"
+          }
+        ],
+        "whatNext": "Members of Parliament and peers are expected to debate and vote on the proposals early next year before the ban takes effect on 26 May.",
+        "timeline": [
+          {
+            "date": "8 December 2026",
+            "label": "Culture Secretary Lisa Nandy lays social media ban regulations in Parliament."
+          },
+          {
+            "date": "26 May 2027",
+            "label": "The proposed under-16 social media ban is scheduled to come into force."
+          }
+        ],
+        "simpler": "The UK government wants to stop children under 16 from using apps like TikTok and Instagram unless tech companies make safer versions for kids."
+      }
+    },
+    {
+      "id": "ev-496bf5ac7647",
+      "headline": "Pakistan Strikes Afghanistan Following Deadly Attack on Mining Project",
+      "summary": "Pakistan conducted an overnight airstrike in southwestern Afghanistan's Nimroz province following a fatal assault on a Pakistani mining camp. Pakistani officials said the strike targeted a militant compound and killed over three dozen insurgents linked to the attack. However, an Afghan official stated the raid hit a security post, killing three Afghan officers and injuring four others.",
+      "whyItMatters": "The cross-border attack escalates tensions between Pakistan and Afghanistan following the deaths of foreign and local workers at a major mine.",
+      "topic": "conflict",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Nimroz",
+          "at": [
+            62.5,
+            31
+          ],
+          "country": "AF"
+        },
+        {
+          "name": "Reko Diq",
+          "at": [
+            62.4345,
+            28.9764
+          ],
+          "country": "PK"
+        },
+        {
+          "name": "Balochistan",
+          "at": [
+            65.6436,
+            28.4785
+          ],
+          "country": "PK"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Pakistan airstrike on Afghanistan security post kills 3, wounds 4",
+          "url": "https://thehindu.com/news/international/pakistan-airstrike-on-afghanistan-security-post-kills-3-wounds-4/article71791242.ece",
+          "publishedAt": "2026-12-08T12:41:19.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "koco.com",
+          "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, Afghan official says",
+          "url": "https://koco.com/article/pakistan-deadly-airstrike-afghanistan-security-post/74637792",
+          "publishedAt": "2026-12-08T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgauradio.com",
+          "title": "Pakistan strike Afghanistan killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://wgauradio.com/news/pakistan-airstrike/2TKHRPI5SA63JLHMO6A6FU5TRY",
+          "publishedAt": "2026-12-08T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theleader.com.au",
+          "title": "Albanese speaks to Pakistan PM after mine attack death",
+          "url": "https://theleader.com.au/story/9405573/albanese-speaks-to-pakistan-pm-after-mine-attack-death",
+          "publishedAt": "2026-12-08T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "advocate-news.com",
+          "title": "Pakistan says strike on Afghan militant site killed 3 dozen militants",
+          "url": "https://advocate-news.com/2026/12/08/pakistan-afghanistan-strike-militant-site",
+          "publishedAt": "2026-12-08T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 79,
+      "countries": [
+        "PK",
+        "AF",
+        "ZA",
+        "AU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 62.5,
+          "lat": 31,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "PK",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "AF",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "ZA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              62.5,
+              31
+            ],
+            "label": "Nimroz",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              62.4345,
+              28.9764
+            ],
+            "label": "Reko Diq",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              65.6436,
+              28.4785
+            ],
+            "label": "Balochistan",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "On Saturday, insurgents attacked the Reko Diq mining project in Pakistan's Balochistan province, killing eight people including foreign nationals. Pakistan blamed Afghanistan-based militants and announced retaliatory actions.",
+        "keyPlayers": [
+          {
+            "name": "Attaullah Tarar",
+            "role": "Information Minister of Pakistan"
+          },
+          {
+            "name": "Talal Chaudhry",
+            "role": "Deputy Interior Minister of Pakistan"
+          },
+          {
+            "name": "Molawi Gul Mohammad Qudrat",
+            "role": "Nimroz police spokesman"
+          }
+        ],
+        "whatNext": "Tensions remain high as both nations report conflicting casualty figures and details regarding the target of the strike.",
+        "timeline": [
+          {
+            "date": "5 December 2026",
+            "label": "Insurgents attack the Reko Diq mine in Pakistan, killing eight people."
+          },
+          {
+            "date": "7 December 2026",
+            "label": "Pakistani officials inform Parliament that the mine attack was planned in Afghanistan."
+          },
+          {
+            "date": "8 December 2026",
+            "label": "Pakistan carries out an overnight airstrike in Nimroz province."
+          }
+        ],
+        "simpler": "Pakistan launched air attacks in Afghanistan after a group attacked a mine in Pakistan. Both countries disagree on who was hit in the airstrike."
       }
     },
     {
@@ -993,6 +1867,163 @@
       }
     },
     {
+      "id": "ev-a05d7a503318",
+      "headline": "Pentagon prepares troop withdrawals and Ukraine aid halt over US shutdown threat",
+      "summary": "US Defense Secretary Pete Hegseth has drafted a memo to halt aid to Ukraine and withdraw troops from Europe if a government shutdown occurs. President Donald Trump warned that a Democrat-forced shutdown would require moving troops from global regions and cutting foreign assistance.",
+      "whyItMatters": "A federal government shutdown would leave federal employees without pay, disrupt airport travel, and abruptly end American military support and troop presence abroad.",
+      "topic": "politics",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://bbc.co.uk/news/articles/cmn503dlkgezo",
+          "publishedAt": "2026-12-08T12:18:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+          "url": "https://dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-08T04:53:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "krcgtv.com",
+          "title": "Hegseth prepares to halt aid to Ukraine amid potential government shutdown: report",
+          "url": "https://krcgtv.com/news/nation-world/hegseth-prepares-to-halt-aid-to-ukraine-amid-potential-government-shutdown-report-asia-nato-africa-congress-democrats-republicans-rrt",
+          "publishedAt": "2026-12-08T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cnbc.com",
+          "title": "Trump threatens to cut Ukraine military aid if government shuts down",
+          "url": "https://cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+          "publishedAt": "2026-12-08T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailymail.com",
+          "title": "Trump says he will scrap aid for Ukraine and pull US troops from Europe if the Democrats trigger government shutdown in budget row",
+          "url": "https://dailymail.com/news/article-16353163/Trump-says-scrap-aid-Ukraine-pull-US-troops-Europe-Democrats-trigger-government-shutdown-budget-row.html",
+          "publishedAt": "2026-12-08T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 74.5,
+      "countries": [
+        "US",
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Federal funding is set to expire at midnight on Friday, leading to a deadline for Congress to pass a funding bill and avoid a shutdown.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Pete Hegseth",
+            "role": "US Defense Secretary"
+          }
+        ],
+        "whatNext": "Lawmakers are racing to reach a spending deal before the funding deadline on Friday night to avert a shutdown.",
+        "timeline": [
+          {
+            "date": "Friday",
+            "label": "Government funding deadline and potential shutdown"
+          }
+        ],
+        "simpler": "The US government might run out of money soon. If lawmakers cannot agree on a funding bill, the defense department has prepared plans to stop helping Ukraine and pull American troops out of Europe."
+      }
+    },
+    {
       "id": "ev-48fa6d2ab686",
       "headline": "French billionaire Vincent Bollore slapped outside Paris court",
       "summary": "French media tycoon Vincent Bollore was slapped in the face by a bystander as he arrived at a Paris court on Monday for the start of his corruption trial. The attacker, identified as a railway expert who had worked with a former prime minister, was detained by police.",
@@ -1179,6 +2210,253 @@
           }
         ],
         "simpler": "A wealthy French businessman named Vincent Bollore arrived at a court in Paris for his corruption trial. Before he could go inside, a man walked up, slapped him in the face, and accused him of being a thief. Police arrested the man, and the trial continues."
+      }
+    },
+    {
+      "id": "ev-4f3201fd2dab",
+      "headline": "Samajwadi Party Chief Akhilesh Yadav Visits Ayodhya Ram Temple",
+      "summary": "Samajwadi Party chief Akhilesh Yadav and his wife Dimple Yadav visited the Ram Temple in Ayodhya on Tuesday to offer prayers. A local Muslim cleric stated that the Muslim community has no objection to the visit, while political reactions remained mixed ahead of upcoming state assembly elections.",
+      "whyItMatters": "Visits to religious sites by prominent political leaders carry significant weight for voter alignment and community relations ahead of regional elections.",
+      "topic": "politics",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Ayodhya",
+          "at": [
+            82.2,
+            26.8
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "at": [
+            80.75,
+            27.25
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "moneycontrol.com",
+          "title": "No objection to SP chief Akhilesh Yadav's Ayodhya Ram temple visit: Muslim cleric",
+          "url": "https://moneycontrol.com/news/india/no-objection-to-sp-chief-akhilesh-yadav-s-ayodhya-ram-temple-visit-muslim-cleric-14099093.html",
+          "publishedAt": "2026-12-08T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "Are you going to stop Ayodhya people? Sanjay Raut backs Akhilesh Yadav's visit",
+          "url": "https://news.webindia123.com/news/Articles/India/20261208/4529805.html",
+          "publishedAt": "2026-12-08T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newstodaynet.com",
+          "title": "​Akhilesh Yadav, Dimple visit Ram temple in Ayodhya after 'divine call' remark",
+          "url": "https://newstodaynet.com/2026/12/08/akhilesh-yadav-dimple-visit-ram-temple-in-ayodhya-after-divine-call-remark",
+          "publishedAt": "2026-12-08T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "Akhilesh Yadav Ayodhya Visit live updates: Samajwadi Party chief reaches Ayodhya with Dimple Yadav, to visit Ram Mandir",
+          "url": "https://hindustantimes.com/india-news/akhilesh-yadav-ayodhya-visit-live-updates-ram-temple-up-elections-dimple-yadav-samajwadi-party-101796717477525.html",
+          "publishedAt": "2026-12-08T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asianage.com",
+          "title": "Akhilesh, Dimple Yadav Reach Ayodhya to Offer Prayers at Ram Temple",
+          "url": "https://asianage.com/nation/politics/akhilesh-dimple-yadav-reach-ayodhya-to-offer-prayers-at-ram-temple-2011958",
+          "publishedAt": "2026-12-08T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.1,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 82.2,
+          "lat": 26.8,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              82.2,
+              26.8
+            ],
+            "label": "Ayodhya",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              80.75,
+              27.25
+            ],
+            "label": "Uttar Pradesh",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The visit comes ahead of the 2027 Uttar Pradesh Assembly elections, following earlier political debate and opposition from some seers regarding his proposed temple visit.",
+        "keyPlayers": [
+          {
+            "name": "Akhilesh Yadav",
+            "role": "Samajwadi Party chief"
+          },
+          {
+            "name": "Dimple Yadav",
+            "role": "Member of Parliament and wife of Akhilesh Yadav"
+          },
+          {
+            "name": "Maulana Khalid Rashid Farangi Mahali",
+            "role": "Lucknow-based Muslim cleric"
+          }
+        ],
+        "whatNext": "The sources do not specify further events regarding the visit.",
+        "timeline": [
+          {
+            "date": "December 8, 2026",
+            "label": "Akhilesh and Dimple Yadav visit the Ram Temple in Ayodhya."
+          }
+        ],
+        "simpler": "An Indian opposition politician visited a prominent Hindu temple in Ayodhya with his wife, drawing varied political reactions but no objection from local Muslim leaders."
+      }
+    },
+    {
+      "id": "ev-905618ed6213",
+      "headline": "India and Bangladesh dispute alleged drone incursion",
+      "summary": "Bangladesh accused India of sending nine unmanned aerial vehicles across their shared border into Bangladeshi airspace. India denied the claim, stating that radar pickups at that altitude and location were likely migratory birds.",
+      "whyItMatters": "The dispute highlights ongoing diplomatic tensions between the two neighboring countries following political shifts in Bangladesh.",
+      "topic": "politics",
+      "time": "2026-12-08T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Bangladesh",
+          "at": [
+            89.685,
+            24.215
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "India news: Bangladesh claims Indian drones violated its airspace",
+          "url": "https://dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-08T04:45:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "manilatimes.net",
+          "title": "India says birds, not drones flew into Bangladesh airspace",
+          "url": "https://manilatimes.net/2026/12/08/world/americas-emea/india-says-birds-not-drones-flew-into-bangladesh-airspace/2485865",
+          "publishedAt": "2026-12-08T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "India says birds, not drones, flew into Bangladesh airspace amid border row",
+          "url": "https://scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row",
+          "publishedAt": "2026-12-08T13:42:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pakistantoday.com.pk",
+          "title": "Bangladesh summons India diplomat over alleged drone",
+          "url": "https://pakistantoday.com.pk/2026/12/08/bangladesh-summons-india-diplomat-over-alleged-drone-incursion",
+          "publishedAt": "2026-12-08T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "Bangladesh Summons Top India Diplomat Over Alleged Drone Incursion",
+          "url": "https://deccanchronicle.com/world/asia/bangladesh-summons-top-india-diplomat-over-alleged-drone-incursion-2011987",
+          "publishedAt": "2026-12-08T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 68,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 89.685,
+          "lat": 24.215,
+          "zoom": 5.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Relations between Bangladesh and India have soured since former Bangladeshi leader Sheikh Hasina fled to India following a 2024 uprising.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Former leader of Bangladesh"
+          },
+          {
+            "name": "Randhir Jaiswal",
+            "role": "Indian foreign ministry spokesman"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "Monday",
+            "label": "Bangladesh military stated nine UAVs entered its airspace."
+          },
+          {
+            "date": "Tuesday",
+            "label": "India denied the accusation during a media briefing and summoned/advised talks."
+          }
+        ],
+        "simpler": "Bangladesh said India flew drones into its airspace. India said the objects were actually birds, not drones."
       }
     },
     {
@@ -2611,112 +3889,6 @@
         ],
         "simpler": "A Canadian pilot who flew over Cuba to drop political papers crashed his small plane into a big park in Florida. Rescue workers are looking for him, but messages online say he is okay and hiding from them."
       }
-    },
-    {
-      "id": "ev-a6dfeafd2a21",
-      "headline": "Wall Street stock exchanges launch 23-hour trading",
-      "summary": "Major U.S. stock exchanges, including the Nasdaq and NYSE's ARCA platform, have initiated near-round-the-clock trading. Investors can now buy and sell shares 23 hours a day, five days a week, with a one-hour maintenance break each evening.",
-      "whyItMatters": "The change aims to accommodate international investors and increase market liquidity, though some analysts warn it could introduce off-hours volatility.",
-      "topic": "business",
-      "time": "2026-12-08T00:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New York Stock Exchange",
-          "at": [
-            -74.0113,
-            40.7068
-          ],
-          "country": "US"
-        },
-        {
-          "name": "New York",
-          "at": [
-            -73.982,
-            40.752
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "New 23-hour-a-day Wall Street trading kicks off",
-          "url": "https://bbc.co.uk/news/articles/cm7025epy6n3o",
-          "publishedAt": "2026-12-07T11:56:44.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "firstcoastnews.com",
-          "title": "Wall Street was up all night as 1st day of 23-hour trading kicks off",
-          "url": "https://firstcoastnews.com/article/news/nation-world/wall-street-23-hour-trading-kicks-off/507-82cf903c-aab8-4bbd-b44d-6d5e83b0e187",
-          "publishedAt": "2026-12-07T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wthr.com",
-          "title": "US stock markets to launch overnight trading late Sunday",
-          "url": "https://wthr.com/article/money/markets/us-stock-markets-to-launch-overnight-trading-late-sunday/616-84a8e95c-5515-4bf0-b628-c74a62c9565b",
-          "publishedAt": "2026-12-07T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "abc7ny.com",
-          "title": "US stock markets launch overnight trading",
-          "url": "https://abc7ny.com/post/us-stock-markets-launch-overnight-trading-late-sunday/20126657",
-          "publishedAt": "2026-12-07T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "23-hour stock market trading schedule: Your trading app already offers 24-hour trading, but it's not the same as Wall Street's new 23-hour session. Here's the difference",
-          "url": "https://economictimes.indiatimes.com/world/business/your-trading-app-already-offers-24-hour-trading-but-its-not-the-same-as-wall-streets-new-23-hour-session-heres-the-difference/articleshow/136536396.cms",
-          "publishedAt": "2026-12-07T19:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 56.2,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -74.0113,
-          "lat": 40.7068,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -74.0113,
-              40.7068
-            ],
-            "label": "New York Stock Exchange",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -73.982,
-              40.752
-            ],
-            "label": "New York",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-d89c883e30a7",
@@ -5623,134 +6795,6 @@
       }
     },
     {
-      "id": "ev-d13c27fca365",
-      "headline": "Rahul and Priyanka Gandhi Visit Mata Kheer Bhawani Temple in Kashmir",
-      "summary": "Senior Congress leaders Rahul Gandhi and Priyanka Gandhi Vadra arrived in Kashmir for a private family visit. Accompanied by family members, they visited the Mata Kheer Bhawani temple in Ganderbal district to offer prayers ahead of an upcoming family wedding.",
-      "whyItMatters": "The journey is described as a personal family trip with no political meetings planned, connecting the Nehru-Gandhi family back to their Kashmiri Pandit roots at a revered shrine.",
-      "topic": "society",
-      "time": "2026-12-07T22:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Ganderbal",
-          "at": [
-            74.7833,
-            34.2333
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "prokerala.com",
-          "title": "Rahul, Priyanka Gandhi to visit Mata Kheer Bhawani temple in Kashmir today",
-          "url": "https://prokerala.com/news/articles/a1845654.html",
-          "publishedAt": "2026-12-07T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "orissapost.com",
-          "title": "Rahul, Priyanka Gandhi to offer prayers at Mata Kheer Bhawani temple in Kashmir",
-          "url": "https://orissapost.com/rahul-priyanka-gandhi-to-offer-prayers-at-mata-kheer-bhawani-temple-in-kashmir",
-          "publishedAt": "2026-12-07T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "openthemagazine.com",
-          "title": "Rahul and Priyanka Gandhi's Visit to Kheer Bhawani: A Family Tradition in Kashmir",
-          "url": "https://openthemagazine.com/india/rahul-gandhi-and-priyanka-gandhi-to-visit-kheer-bhawani-temple-a-family-tradition-rooted-in-kashmir",
-          "publishedAt": "2026-12-07T08:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "Rahul, Priyanka Gandhi to visit Kheer Bhawani Temple in J-K today",
-          "url": "https://bignewsnetwork.com/news/279487808/rahul-priyanka-gandhi-to-visit-kheer-bhawani-temple-in-j-k-today",
-          "publishedAt": "2026-12-07T04:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "divyabhaskar.co.in",
-          "title": "રાહુલ-પ્રિયંકા કાશ્મીર રવાના, ખીર ભવાની મંદિરે જશે: અહીં કાશ્મીરી પંડિતોના કુળદેવી; બંને પહેલીવાર ઇન્દિરા ગાંધી સાથે ગયા હતા - Rahul Priyanka Gandhi Visit Kheer Bhawani Temple Srinagar",
-          "url": "https://divyabhaskar.co.in/national/news/rahul-priyanka-gandhi-visit-kheer-bhawani-temple-srinagar-kashmir-139911795.html",
-          "publishedAt": "2026-12-07T05:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 43.3,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 75.99164999999999,
-          "lat": 31.41665,
-          "zoom": 4.866646101137242
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "arc",
-            "id": "route",
-            "from": [
-              77.2,
-              28.6
-            ],
-            "to": [
-              74.7833,
-              34.2333
-            ],
-            "kind": "flight",
-            "animated": true
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              74.7833,
-              34.2333
-            ],
-            "label": "Ganderbal",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-ced2911937e5",
       "headline": "Reports differ on status of police probe into Ruby Rose's Katy Perry claims",
       "summary": "Victoria Police in Australia announced they closed an investigation into historical sexual assault allegations made by actor Ruby Rose against singer Katy Perry because investigators have not received a formal statement. However, Rose disputed this, claiming the case is merely paused until she returns home to provide a statement.",
@@ -5925,112 +6969,6 @@
         ],
         "simpler": "Police in Australia said they closed an investigation into Ruby Rose's claims against Katy Perry because they lack a formal statement, but Ruby Rose says the case is just paused."
       }
-    },
-    {
-      "id": "ev-0dfbda776857",
-      "headline": "Supreme Court to Hear Challenge to Election Commissioners' Immunity in January",
-      "summary": "The Supreme Court of India has set a final hearing for January on petitions challenging a 2023 law that grants blanket immunity to the Chief Election Commissioner and other Election Commissioners. The bench gave the Union government two weeks to file its counter-affidavit after the Centre requested more time.",
-      "whyItMatters": "Critics argue that the immunity provision places key constitutional functionaries beyond ordinary legal processes and undermines public accountability.",
-      "topic": "politics",
-      "time": "2026-12-08T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Mohana",
-          "at": [
-            84.2667,
-            19.45
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "sentinelassam.com",
-          "title": "Supreme Court to Hear Pleas Challenging Immunity for Election Commissioners in January",
-          "url": "https://sentinelassam.com/topheadlines/supreme-court-to-hear-pleas-challenging-immunity-for-election-commissioners-in-january",
-          "publishedAt": "2026-12-08T03:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "theshillongtimes.com",
-          "title": "SC to hear plea challenging blanket immunity to CEC, ECs under 2023 law",
-          "url": "https://theshillongtimes.com/2026/12/07/sc-to-hear-plea-challenging-blanket-immunity-to-cec-ecs-under-2023-law",
-          "publishedAt": "2026-12-07T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailypioneer.com",
-          "title": "UGC Panel to Review 2026 Equity Rules, Report Expected in 8 Weeks",
-          "url": "https://dailypioneer.com/india/ugc-forms-panel-to-review-2026-equity-rules-report-due-in-8-weeks",
-          "publishedAt": "2026-12-07T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "University Grants Commission: Panel set up to review equity regulations, UGC tells Supreme Court",
-          "url": "https://timesofindia.indiatimes.com/india/panel-set-up-to-review-equity-regulations-ugc-tells-supreme-court/articleshow/136541433.cms",
-          "publishedAt": "2026-12-07T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "deccanchronicle.com",
-          "title": "Centre Forms Panel to Review UGC 2026 Regulations, Tells SC",
-          "url": "https://deccanchronicle.com/nation/education/centre-committee-review-ugc-2026-regulations-supreme-court-2011584",
-          "publishedAt": "2026-12-07T09:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 42,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2,
-          "lat": 28.6,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              84.2667,
-              19.45
-            ],
-            "label": "Mohana",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-ddc5a88c2a66",
