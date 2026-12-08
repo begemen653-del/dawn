@@ -1,12 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "RS",
   "title": "Serbia",
-  "eventIds": [
-    "ev-96a0be414bb5",
-    "ev-1b1f4ced35d5",
-    "ev-74990c8642fa",
-    "ev-ac5fb6ce20d3"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Serbia in the last 24 hours."
 }

@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "SY",
   "title": "Syria",
   "eventIds": [
-    "ev-f65cf7c0ec4b",
-    "ev-36d7a962a83e"
+    "ev-21dbac0a5ee6"
   ]
 }

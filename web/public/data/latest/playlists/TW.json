@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "TW",
   "title": "Taiwan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Taiwan in the last 24 hours."
+  "eventIds": [
+    "ev-fbde0ac03579",
+    "ev-688ba35b4469",
+    "ev-7cd1d7078cef",
+    "ev-b7492c716272"
+  ]
 }

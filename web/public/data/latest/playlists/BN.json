@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "BN",
   "title": "Brunei",
-  "eventIds": [
-    "ev-2a154d442f39"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Brunei in the last 24 hours."
 }

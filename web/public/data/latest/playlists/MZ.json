@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "MZ",
   "title": "Mozambique",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Mozambique in the last 24 hours."
+  "eventIds": [
+    "ev-fe83c1d52770"
+  ]
 }

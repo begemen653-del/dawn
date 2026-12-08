@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "QA",
   "title": "Qatar",
-  "eventIds": [
-    "ev-613ebc0c0e9f",
-    "ev-42a8d0107b78",
-    "ev-2b2a6db46c22"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Qatar in the last 24 hours."
 }

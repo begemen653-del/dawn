@@ -1,13 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scope": "ID",
   "title": "Indonesia",
   "eventIds": [
-    "ev-503e36978f72",
-    "ev-fb0865a7a570",
-    "ev-d44f48b3fe40",
-    "ev-3cb2ccca7b09",
-    "ev-19f530cbd902"
+    "ev-688084f884fb",
+    "ev-a6157002cfd7"
   ]
 }
