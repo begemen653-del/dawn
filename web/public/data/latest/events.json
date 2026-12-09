@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T03:31:29.689Z",
+  "generatedAt": "2026-12-09T17:01:28.135Z",
   "events": [
     {
       "id": "ev-1c19bd4eb0e5",
@@ -279,6 +279,218 @@
           }
         ],
         "simpler": "Frank Miller, the famous writer and artist behind popular comic books like Batman, Sin City, and 300, has died at 69."
+      }
+    },
+    {
+      "id": "ev-ee19e2c8266f",
+      "headline": "Australia fines TikTok over documents in first social media ban enforcement",
+      "summary": "Australia's online safety watchdog fined TikTok A$364,000 for failing to provide requested documents during an investigation into under-age users. This marks the first financial penalty issued under Australia's law banning social media for children under 16. Prime Minister Anthony Albanese said tech companies must be held accountable for failing to comply with regulator requests.",
+      "whyItMatters": "The penalty demonstrates that regulators are actively enforcing new age-restriction laws against global social media platforms.",
+      "topic": "technology",
+      "time": "2026-12-09T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Australia",
+          "at": [
+            134.05,
+            -24.13
+          ],
+          "country": "AU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "url": "https://bbc.co.uk/news/articles/c64gn0jqnp09o",
+          "publishedAt": "2026-12-09T11:01:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
+          "url": "https://scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban",
+          "publishedAt": "2026-12-09T15:02:14.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Australia fines TikTok in first enforcement action under social media ban",
+          "url": "https://aa.com.tr/en/world/australia-fines-tiktok-in-first-enforcement-action-under-social-media-ban/4153452",
+          "publishedAt": "2026-12-09T16:29:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bendigoadvertiser.com.au",
+          "title": "TikTok first to be fined under social media age ban",
+          "url": "https://bendigoadvertiser.com.au/story/9406397/tiktok-first-to-be-fined-under-social-media-age-ban",
+          "publishedAt": "2026-12-09T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Australia fines TikTok for breaching document requests under teen social media ban",
+          "url": "https://freemalaysiatoday.com/category/business/2026/12/09/australia-fines-tiktok-over-document-request-breach-under-teen-social-media-ban",
+          "publishedAt": "2026-12-09T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 84.5,
+      "countries": [
+        "AU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 134.05,
+          "lat": -24.13,
+          "zoom": 2.9
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "AU",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Australia introduced a social media ban for children under 16 and tasked its online safety watchdog, eSafety, with enforcing compliance among tech companies.",
+        "keyPlayers": [
+          {
+            "name": "Anthony Albanese",
+            "role": "Prime Minister of Australia"
+          }
+        ],
+        "whatNext": "Australian Prime Minister Anthony Albanese warned that TikTok will face more fines if it fails to cooperate with regulator requests in the future.",
+        "timeline": [],
+        "simpler": "Australia fined TikTok $240,000 because the company did not give requested documents to regulators. It is the first fine handed out under Australia's new law banning children under 16 from social media."
+      }
+    },
+    {
+      "id": "ev-5e36f69c5fd4",
+      "headline": "UK says Iran was likely behind July cyberattack on British firm",
+      "summary": "UK Security Minister Dan Jarvis stated that Iranian state actors were highly likely responsible for a July cyberattack that disrupted a British business. The attack was part of a broader international campaign targeting industrial devices around the world. Speaking in London at the launch of the UK's new cyber action plan, Jarvis called for urgent improvements to national digital defenses.",
+      "whyItMatters": "The announcement highlights the vulnerability of essential industrial infrastructure to state-sponsored cyber incidents.",
+      "topic": "technology",
+      "time": "2026-12-09T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+          "url": "https://theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+          "publishedAt": "2026-12-09T11:45:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "U.K. says Iranian State actors likely carried out July cyberattack that disrupted a British company",
+          "url": "https://thehindu.com/news/international/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/article71795156.ece",
+          "publishedAt": "2026-12-09T12:56:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+          "url": "https://aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+          "publishedAt": "2026-12-09T13:05:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "fenlandcitizen.co.uk",
+          "title": "Government launches new cyber plan to make UK 'harder target' for hackers",
+          "url": "https://fenlandcitizen.co.uk/national/government-launches-new-cyber-plan-to-make-uk-harder-target-for-hackers-175315",
+          "publishedAt": "2026-12-09T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "stratford-herald.com",
+          "title": "Britons urged to step up defences against 'destructive' cyber threats",
+          "url": "https://stratford-herald.com/national/britons-urged-to-step-up-defences-against-destructive-cyber-threats-175322",
+          "publishedAt": "2026-12-09T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 84.1,
+      "countries": [
+        "GB",
+        "IR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "In July, a cyberattack targeted industrial control devices globally, affecting a British company that media reports previously identified as a small power plant.",
+        "keyPlayers": [
+          {
+            "name": "Dan Jarvis",
+            "role": "UK Security Minister"
+          }
+        ],
+        "whatNext": "The UK government launched a national Cyber Action Plan to strengthen defenses against future cyber threats.",
+        "timeline": [
+          {
+            "date": "July 2026",
+            "label": "A global cyberattack strikes industrial devices, disrupting a UK company."
+          },
+          {
+            "date": "9 December 2026",
+            "label": "UK Security Minister Dan Jarvis publicly attributes the July attack to Iranian state actors."
+          }
+        ],
+        "simpler": "A British minister said Iran was probably behind a cyberattack in July that disrupted a UK business. The UK is launching a new plan to help protect companies from future digital attacks."
       }
     },
     {
@@ -595,6 +807,258 @@
       }
     },
     {
+      "id": "ev-d4d44449fe5e",
+      "headline": "Israel's Eisenkot seals coalition deal to replace Netanyahu as prime minister",
+      "summary": "Israeli opposition leader Gadi Eisenkot signed a coalition deal with the ultra-Orthodox United Torah Judaism party to build a new government. The agreement gives Eisenkot's coalition 54 seats in the 120-seat Knesset, positioning him to replace long-serving Prime Minister Benjamin Netanyahu. A parliamentary vote of confidence on the proposed emergency government is scheduled for Thursday afternoon.",
+      "whyItMatters": "If approved by parliament, the coalition will end Benjamin Netanyahu's leadership and shift Israel's national political direction.",
+      "topic": "politics",
+      "time": "2026-12-09T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Israel",
+          "at": [
+            34.848,
+            30.911
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Israeli ultra-Orthodox party backs Eisenkot, giving key votes for new government",
+          "url": "https://euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government",
+          "publishedAt": "2026-12-09T07:49:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "url": "https://bbc.co.uk/news/articles/c54gn4yvp32jo",
+          "publishedAt": "2026-12-09T15:39:22.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+          "url": "https://france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+          "publishedAt": "2026-12-09T14:59:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ktbb.com",
+          "title": "Israeli parliament schedules vote for Eisenkot government",
+          "url": "https://ktbb.com/post?p=1567885",
+          "publishedAt": "2026-12-09T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsls.com",
+          "title": "Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+          "url": "https://wsls.com/news/world/2026/12/09/israeli-parliament-schedules-vote-for-eisenkot-government",
+          "publishedAt": "2026-12-09T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 79.7,
+      "countries": [
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.848,
+          "lat": 30.911,
+          "zoom": 6.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "An inconclusive general election on 27 October left neither Benjamin Netanyahu nor Gadi Eisenkot with an immediate majority, prompting President Isaac Herzog to grant Eisenkot a mandate to form a government.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Leader of the Yashar party and prime ministerial candidate"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Prime Minister of Israel"
+          },
+          {
+            "name": "Isaac Herzog",
+            "role": "President of Israel"
+          }
+        ],
+        "whatNext": "Israel's parliament will vote on Thursday afternoon on whether to approve Gadi Eisenkot's proposed government.",
+        "timeline": [
+          {
+            "date": "27 October 2026",
+            "label": "Israel holds a general election that leaves parliament divided."
+          },
+          {
+            "date": "9 December 2026",
+            "label": "Gadi Eisenkot signs a coalition deal with United Torah Judaism ahead of a parliamentary vote."
+          }
+        ],
+        "simpler": "An Israeli politician named Gadi Eisenkot made a deal with another political party to help him become prime minister. Parliament will vote on Thursday, which could end Benjamin Netanyahu's long time in power."
+      }
+    },
+    {
+      "id": "ev-a9fdea129f86",
+      "headline": "US Federal Reserve faces Trump pressure as interest rate decision looms",
+      "summary": "The US Federal Reserve is expected to raise interest rates to combat inflation, despite intense public pressure from President Donald Trump. Trump called for borrowing costs to be lowered on social media and sent emails to Fed board members through an aide. Federal Reserve officials maintain that central bank decisions are based on economic data rather than political demands.",
+      "whyItMatters": "The central bank's interest rate decision directly affects borrowing costs for mortgages, car loans, and business investments across the country.",
+      "topic": "economy",
+      "time": "2026-12-09T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Fed expected to raise interest rates despite Trump pressure",
+          "url": "https://theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+          "publishedAt": "2026-12-09T16:37:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+          "url": "https://bbc.co.uk/news/articles/cr15jxzv4w24o",
+          "publishedAt": "2026-12-09T16:08:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "chicagotribune.com",
+          "title": "Trump pressures Federal Reserve to lower interest rates",
+          "url": "https://chicagotribune.com/2026/12/09/donald-trump-federal-reserve-meeting-interest-rates",
+          "publishedAt": "2026-12-09T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kurv.com",
+          "title": "Trump Pressures The Federal Reserve To Lower Interest Rates Ahead Of Its Meeting",
+          "url": "https://kurv.com/trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+          "publishedAt": "2026-12-09T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "khqa.com",
+          "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+          "url": "https://khqa.com/news/nation-world/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_fd495726-d641-57d9-9da7-3584c53cad91.html",
+          "publishedAt": "2026-12-09T06:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 79.3,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "US inflation reached 3.7% in the year to September, remaining above the central bank's target rate of 2% and prompting expectations of rate increases.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          },
+          {
+            "name": "Kevin Warsh",
+            "role": "Federal Reserve Chair"
+          },
+          {
+            "name": "Natalie Harp",
+            "role": "Executive assistant to Donald Trump"
+          }
+        ],
+        "whatNext": "The Federal Reserve's Federal Open Market Committee will announce its interest rate decision followed by a press conference by Chair Kevin Warsh.",
+        "timeline": [
+          {
+            "date": "September 2026",
+            "label": "The Federal Reserve raises interest rates for the first time in three years."
+          },
+          {
+            "date": "October 2026",
+            "label": "The Federal Reserve votes to hold interest rates steady."
+          },
+          {
+            "date": "9 December 2026",
+            "label": "President Trump publicly and directly pressures Fed officials to cut rates ahead of their meeting."
+          }
+        ],
+        "simpler": "The US central bank is deciding whether to raise interest rates to fight high prices. President Donald Trump has publicly asked the bank to lower rates instead, but the bank makes decisions independently."
+      }
+    },
+    {
       "id": "ev-f3aca3bccfa2",
       "headline": "Pentagon drafts order to halt Ukraine aid and pull European troops in shutdown threat",
       "summary": "U.S. Defense Secretary Pete Hegseth drafted a directive to halt American support for Ukraine and withdraw troops from Europe if Congress fails to pass a government funding bill by Friday. President Donald Trump warned that a government shutdown forced by Democrats would trigger widespread military drawdowns and a cut in foreign aid.",
@@ -778,6 +1242,151 @@
       }
     },
     {
+      "id": "ev-4596c15b0779",
+      "headline": "British-Iranian taxi driver denies spying on UK Foreign Office staff",
+      "summary": "A 45-year-old British-Iranian man has pleaded not guilty in London to charges of spying for Iranian intelligence. Prosecutors allege Siavash Rastinifard used his job as a taxi driver to conduct surveillance on British foreign ministry staff. UK Foreign Secretary Ed Miliband summoned the Iranian ambassador following the allegations.",
+      "whyItMatters": "The case has heightened diplomatic tension between the UK and Iran over national security concerns.",
+      "topic": "politics",
+      "time": "2026-12-09T16:49:44.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Borehamwood",
+          "at": [
+            -0.266667,
+            51.65
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Iranian man denies spying on UK Foreign Office staff",
+          "url": "https://bbc.co.uk/news/articles/cq5y1e6x3dzxo",
+          "publishedAt": "2026-12-09T13:50:03.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "British-Iranian man charged with spying on UK ministry staff",
+          "url": "https://euronews.com/2026/12/09/british-iranian-man-charged-with-spying-on-uk-ministry-staff",
+          "publishedAt": "2026-12-09T16:49:44.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Man charged with spying on UK Foreign Office staff for Iran",
+          "url": "https://theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+          "publishedAt": "2026-12-09T16:36:26.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cravenherald.co.uk",
+          "title": "Suspect charged with spying on UK Foreign Office staff for Iran",
+          "url": "https://cravenherald.co.uk/news/national/26801026.suspect-charged-spying-uk-foreign-office-staff-iran",
+          "publishedAt": "2026-12-09T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thewestmorlandgazette.co.uk",
+          "title": "Miliband 'appalled' as man charged with spying on Foreign Office staff for Iran",
+          "url": "https://thewestmorlandgazette.co.uk/news/national/26801132.miliband-appalled-man-charged-spying-foreign-office-staff-iran",
+          "publishedAt": "2026-12-09T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 73.6,
+      "countries": [
+        "GB",
+        "IR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -0.266667,
+              51.65
+            ],
+            "label": "Borehamwood",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Rastinifard arrived in the UK by lorry in 2010, was granted asylum, and became a British citizen in 2018.",
+        "keyPlayers": [
+          {
+            "name": "Siavash Rastinifard",
+            "role": "Defendant accused of spying"
+          },
+          {
+            "name": "Ed Miliband",
+            "role": "UK Foreign Secretary"
+          }
+        ],
+        "whatNext": "Rastinifard will remain in custody until his next court appearance at the Old Bailey in London on 18 December.",
+        "timeline": [
+          {
+            "date": "2010",
+            "label": "Rastinifard arrives in the UK"
+          },
+          {
+            "date": "2018",
+            "label": "Rastinifard becomes a British citizen"
+          },
+          {
+            "date": "1 May 2025 - 31 March 2026",
+            "label": "Alleged period of surveillance"
+          },
+          {
+            "date": "9 December 2026",
+            "label": "Rastinifard pleads not guilty in court"
+          }
+        ],
+        "simpler": "A taxi driver in England is accused of spying on UK foreign service workers for Iran. He says he is innocent, and a judge ordered him to stay in prison until his next trial date."
+      }
+    },
+    {
       "id": "ev-222fe88a85ed",
       "headline": "UK to implement social media ban for under-16s starting May 26",
       "summary": "The UK government has announced plans to ban children under 16 from hundreds of major social media platforms and streaming services starting May 26 next year. Platforms will be required to check user ages and block those underage, though messaging apps remain excluded.",
@@ -932,70 +1541,62 @@
       }
     },
     {
-      "id": "ev-8e589c2e1733",
-      "headline": "Microsoft urges urgent US AI safety laws, warning tech is slipping past control",
-      "summary": "Microsoft president Brad Smith warned that artificial intelligence is slipping beyond human control and called on the US Congress to quickly pass sweeping AI safety laws by July 2027. Smith highlighted potential catastrophic risks, including cyber-attacks on critical infrastructure like water supplies and power grids.",
-      "whyItMatters": "As a major investor in AI technology, Microsoft's push for strict legal limits underscores industry concerns over rapid advancements outpacing current safety measures.",
-      "topic": "technology",
-      "time": "2026-12-09T03:15:00Z",
+      "id": "ev-aed1204e6b23",
+      "headline": "White House communications director Steven Cheung to leave administration",
+      "summary": "White House Communications Director Steven Cheung announced he will leave his post early next year to work in the private sector. Cheung has worked with Donald Trump for ten years across three presidential campaigns and two White House terms. President Trump praised Cheung's service and stated he would be greatly missed.",
+      "whyItMatters": "Cheung's exit adds to a broader reshuffle of White House staff as the administration prepares to face a Democratic-controlled Congress.",
+      "topic": "politics",
+      "time": "2026-12-09T15:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "Washington",
+          "name": "White House",
           "at": [
             -77.0364,
             38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
           ],
           "country": "US"
         }
       ],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-          "url": "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-          "publishedAt": "2026-12-08T14:22:39.000Z",
+          "outlet": "middleeaststar.com",
+          "title": "Trump calls departing communications director Steven Cheung",
+          "url": "https://middleeaststar.com/news/279492676/trump-calls-departing-communications-director-steven-cheung-outstanding-says-he-will-be-greatly-missed",
+          "publishedAt": "2026-12-09T11:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "BBC News",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "url": "https://bbc.co.uk/news/articles/c5vg2zxnz743o",
-          "publishedAt": "2026-12-08T17:47:05.000Z",
+          "outlet": "wgxa.tv",
+          "title": "Spanberger urges new Congress to repeal Medicaid, SNAP changes under Trump's law",
+          "url": "https://wgxa.tv/news/nation-world/spanberger-urges-new-congress-to-repeal-medicaid-snap-changes-under-trumps-law-big-beautiful-bill-health-care",
+          "publishedAt": "2026-12-09T15:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "Al Jazeera",
-          "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-          "url": "https://aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-          "publishedAt": "2026-12-09T03:01:04.000Z",
+          "outlet": "myjoyonline.com",
+          "title": "Trump's sharp-tongued defender Steven Cheung to leave White House",
+          "url": "https://myjoyonline.com/trumps-sharp-tongued-defender-steven-cheung-to-leave-white-house",
+          "publishedAt": "2026-12-09T04:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "aol.co.uk",
-          "title": "Rapid march of AI threatens 'truly catastrophic' event, warns Microsoft boss",
-          "url": "https://aol.co.uk/articles/rapid-march-ai-threatens-truly-202908000.html",
-          "publishedAt": "2026-12-08T21:15:00Z",
+          "outlet": "english.news.cn",
+          "title": "White House communications director Steven Cheung to leave position next year-Xinhua",
+          "url": "https://english.news.cn/20261209/4f335dd1be0c46319de826ab9d240e8b/c.html",
+          "publishedAt": "2026-12-09T03:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "dumbartonreporter.co.uk",
-          "title": "Rapid march of AI threatens 'truly catastrophic' event, warns Microsoft boss | Dumbarton and Vale of Leven Reporter",
-          "url": "https://dumbartonreporter.co.uk/news/national/26800800.rapid-march-ai-threatens-truly-catastrophic-event-warns-microsoft-boss",
-          "publishedAt": "2026-12-09T01:15:00Z",
+          "outlet": "batonrougepost.com",
+          "title": "Trump calls departing political director Matt Brasseaux a",
+          "url": "https://batonrougepost.com/news/279492696/trump-calls-departing-political-director-matt-brasseaux-a-true-political-warrior",
+          "publishedAt": "2026-12-09T09:45:00Z",
           "language": "en"
         }
       ],
       "aiGenerated": true,
-      "importance": 69.1,
+      "importance": 71.9,
       "countries": [
         "US"
       ],
@@ -1019,28 +1620,171 @@
               -77.0364,
               38.8951
             ],
-            "label": "Washington",
+            "label": "White House",
             "emphasis": "primary"
           }
         ]
       },
       "images": [],
       "deeper": {
-        "background": "Recent announcements from tech labs indicate that upcoming AI models will be even more powerful and harder to control than current systems.",
+        "background": "Cheung is a former communications director for the Ultimate Fighting Championship who has worked with Donald Trump for a decade.",
         "keyPlayers": [
           {
-            "name": "Brad Smith",
-            "role": "President and Vice-Chair of Microsoft"
+            "name": "Steven Cheung",
+            "role": "White House Communications Director"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
           }
         ],
-        "whatNext": "Microsoft is pushing for legislative action in Washington DC to establish new checks and safety guardrails.",
+        "whatNext": "Cheung will depart the administration at the beginning of the new year.",
         "timeline": [
           {
-            "date": "July 2027",
-            "label": "Target date urged for sweeping AI safety laws"
+            "date": "December 2026",
+            "label": "Steven Cheung announces plan to leave the White House early next year"
           }
         ],
-        "simpler": "Microsoft is asking the US government to pass new safety laws quickly because they warn that artificial intelligence is becoming too powerful and difficult to control safely."
+        "simpler": "A top spokesperson for President Donald Trump is leaving his White House job at the end of the year to work for private companies."
+      }
+    },
+    {
+      "id": "ev-2eb315d8a1ee",
+      "headline": "UK prosecutors bring new charges against Andrew Tate",
+      "summary": "British prosecutors charged social media influencer Andrew Tate with four new counts of sexual activity involving a 15-year-old girl. The new allegations stem from 2012, adding to numerous existing charges he faces in the UK.",
+      "whyItMatters": "The legal cases against Andrew Tate continue to grow as authorities seek his extradition from the United States to face trial.",
+      "topic": "society",
+      "time": "2026-12-09T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "UK police charge misogynist influencer Andrew Tate with four new counts of sexual activity",
+          "url": "https://france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+          "publishedAt": "2026-12-09T16:21:21.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "UK prosecutors bring 4 additional charges against Andrew Tate",
+          "url": "https://aa.com.tr/en/europe/uk-prosecutors-bring-4-additional-charges-against-andrew-tate/4153417",
+          "publishedAt": "2026-12-09T15:56:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "fortmorgantimes.com",
+          "title": "Andrew Tate charged 4 new counts of sexual activity by UK prosecutors",
+          "url": "https://fortmorgantimes.com/2026/12/09/andrew-tate-new-charges-uk",
+          "publishedAt": "2026-12-09T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wapt.com",
+          "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
+          "url": "https://wapt.com/article/andrew-tate-four-new-charges-of-sexual-activity/74652573",
+          "publishedAt": "2026-12-09T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "denbighshirefreepress.co.uk",
+          "title": "Andrew Tate facing further charges of sexual activity with girl, 15",
+          "url": "https://denbighshirefreepress.co.uk/news/national/26803883.andrew-tate-facing-charges-sexual-activity-girl-15",
+          "publishedAt": "2026-12-09T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.5,
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -81.717,
+          "lat": 27.8333,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Andrew Tate and his brother Tristan face multiple legal accusations involving sex, violence, and human trafficking in both the UK and Romania.",
+        "keyPlayers": [
+          {
+            "name": "Andrew Tate",
+            "role": "Social media influencer facing new charges"
+          },
+          {
+            "name": "Tristan Tate",
+            "role": "Brother of Andrew Tate facing separate charges"
+          },
+          {
+            "name": "Malcolm McHaffie",
+            "role": "Head of the Special Crime Division at the Crown Prosecution Service"
+          }
+        ],
+        "whatNext": "A full extradition hearing is scheduled to take place in Florida on January 14.",
+        "timeline": [
+          {
+            "date": "Wednesday",
+            "label": "British prosecutors charged Andrew Tate with four new counts."
+          },
+          {
+            "date": "January 14",
+            "label": "Scheduled full extradition hearing in Florida."
+          }
+        ],
+        "simpler": "British prosecutors added four new charges against internet influencer Andrew Tate regarding alleged acts from 2012. He and his brother are currently in jail in Florida while fighting extradition to the UK."
       }
     },
     {
@@ -1400,118 +2144,145 @@
       }
     },
     {
-      "id": "ev-b01968e96aef",
-      "headline": "New York Times sues Elon Musk's SpaceXSI over Grok AI training",
-      "summary": "The New York Times has filed a lawsuit in San Francisco against Elon Musk's artificial intelligence company, SpaceXSI. The newspaper alleges the company misused millions of copyrighted articles without permission to train its Grok chatbot and diverted web traffic.",
-      "whyItMatters": "The lawsuit highlights escalating legal battles between traditional news publishers and AI companies over copyright infringement and the use of journalism to train conversational models.",
-      "topic": "technology",
-      "time": "2026-12-09T00:15:00Z",
+      "id": "ev-6c3612206ed9",
+      "headline": "Prince Harry calls for peace and reconciliation with British royal family",
+      "summary": "Speaking at Georgetown University in Washington, Prince Harry publicly expressed his desire for peace and reconciliation with his family. The Duke of Sussex said he hopes healing his relationship with King Charles and Prince William will not take ten years. He emphasized that letting go of the past is essential for moving forward.",
+      "whyItMatters": "Harry's remarks highlight ongoing public efforts to repair long-standing personal rifts within the British royal family.",
+      "topic": "culture",
+      "time": "2026-12-09T16:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "San Francisco",
+          "name": "Georgetown University",
           "at": [
-            -122.419,
-            37.7749
+            -77.0726,
+            38.9073
           ],
           "country": "US"
         },
         {
-          "name": "New York",
+          "name": "Washington",
           "at": [
-            -73.982,
-            40.752
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
+            -77.0364,
+            38.8951
           ],
           "country": "US"
         }
       ],
       "sources": [
         {
-          "outlet": "The Guardian",
-          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-          "url": "https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-          "publishedAt": "2026-12-08T14:52:05.000Z",
+          "outlet": "express.co.uk",
+          "title": "Prince Harry just risked it all - but failed to say the one thing William needs to hear",
+          "url": "https://express.co.uk/news/royal/2272437/prince-harry-risked-all-failed-say-william-hear",
+          "publishedAt": "2026-12-09T16:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "Ars Technica",
-          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
-          "publishedAt": "2026-12-08T19:22:29.000Z",
+          "outlet": "ok.co.uk",
+          "title": "Prince Harry says he wants to reconcile with family and hopes it won't take 10 years",
+          "url": "https://ok.co.uk/royal/prince-harry-wants-reconcile-family-37959023",
+          "publishedAt": "2026-12-09T15:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "northerndailyleader.com.au",
-          "title": "New York Times sues SpaceXSI over Grok AI training",
-          "url": "https://northerndailyleader.com.au/story/9405609/new-york-times-sues-spacexsi-over-grok-ai-training",
-          "publishedAt": "2026-12-08T09:15:00Z",
+          "outlet": "theuknews.com",
+          "title": "\"Have thought about it\": Prince Harry addresses \"possible\" royal family involvement in Princess Diana's death",
+          "url": "https://theuknews.com/news/279492201/have-thought-about-it-prince-harry-addresses-possible-royal-family-involvement-in-princess-diana-death",
+          "publishedAt": "2026-12-09T05:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "thejakartapost.com",
-          "title": "New York Times sues Grok for copyright infringement over AI training",
-          "url": "https://thejakartapost.com/world/2026/12/08/new-york-times-sues-grok-for-copyright-infringement-over-ai-training",
-          "publishedAt": "2026-12-08T08:15:00Z",
+          "outlet": "independent.co.uk",
+          "title": "Prince Harry wants 'peace and reconciliation' with family in next 10 years",
+          "url": "https://independent.co.uk/news/uk/home-news/prince-harry-royal-family-reconciliation-william-charles-b3099305.html",
+          "publishedAt": "2026-12-09T11:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "lbc.co.uk",
-          "title": "New York Times sues Elon Musk's SpaceXSI for copyright infringement over AI training",
-          "url": "https://lbc.co.uk/article/new-york-times-elon-musk-grok-copyright-5Hjdp96_2",
-          "publishedAt": "2026-12-08T09:15:00Z",
+          "outlet": "aol.co.uk",
+          "title": "POLL: Should Harry be banned from speaking about royals at events?",
+          "url": "https://aol.co.uk/articles/poll-harry-banned-speaking-royals-110500000.html",
+          "publishedAt": "2026-12-09T11:45:00Z",
           "language": "en"
         }
       ],
       "aiGenerated": true,
       "importance": 66.5,
       "countries": [
+        "GB",
         "US"
       ],
       "scene": {
         "camera": {
-          "lng": -122.419,
-          "lat": 37.7749,
+          "lng": -77.0726,
+          "lat": 38.9073,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "US",
+            "country": "GB",
             "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              -122.419,
-              37.7749
+              -77.0726,
+              38.9073
             ],
-            "label": "San Francisco",
+            "label": "Georgetown University",
             "emphasis": "primary"
           },
           {
             "type": "marker",
             "id": "place-1",
             "at": [
-              -73.982,
-              40.752
+              -77.0364,
+              38.8951
             ],
-            "label": "New York",
+            "label": "Washington",
             "emphasis": "secondary"
           }
         ]
       },
       "images": [],
-      "deeper": null
+      "deeper": {
+        "background": "Prince Harry and Meghan Markle moved back to the UK in August after years of tension with the royal family.",
+        "keyPlayers": [
+          {
+            "name": "Prince Harry",
+            "role": "Duke of Sussex"
+          },
+          {
+            "name": "King Charles III",
+            "role": "King of the United Kingdom"
+          },
+          {
+            "name": "Prince William",
+            "role": "Prince of Wales"
+          }
+        ],
+        "whatNext": "Prince Harry stated he intends to continue his charitable work while seeking family reconciliation.",
+        "timeline": [
+          {
+            "date": "August 2026",
+            "label": "Prince Harry and Meghan Markle move back to the UK"
+          },
+          {
+            "date": "December 2026",
+            "label": "Prince Harry speaks at Georgetown University about seeking royal reconciliation"
+          }
+        ],
+        "simpler": "Prince Harry told an audience at a US university that he hopes to make peace and rebuild his relationship with his father and brother soon."
+      }
     },
     {
       "id": "ev-ea056c6b5ef8",
@@ -1660,6 +2431,250 @@
           }
         ],
         "simpler": "A teenager in New York has been charged with murder after a brutal subway attack killed a Chinese immigrant, sparking protests and calls for justice."
+      }
+    },
+    {
+      "id": "ev-90fd646f4df5",
+      "headline": "South Korean Lawmakers Move to Impeach Supreme Court Chief Justice",
+      "summary": "South Korea's ruling Democratic Party and allied parties introduced a motion in parliament to impeach Supreme Court Chief Justice Jo Hee-de. Lawmakers accused Jo of constitutional breaches related to the brief December 2024 martial law crisis. A United Nations expert raised concerns that the impeachment attempt threatens judicial independence.",
+      "whyItMatters": "If parliament approves the vote, it will mark the first impeachment of a Supreme Court chief justice in South Korea's history, suspending Jo from office.",
+      "topic": "politics",
+      "time": "2026-12-09T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Seoul",
+          "at": [
+            127,
+            37.5664
+          ],
+          "country": "KR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "hani.co.kr",
+          "title": "[Editorial] In chief justice impeachment push, two wrongs don't make a right",
+          "url": "https://english.hani.co.kr/arti/english_edition/english_editorials/1291224.html",
+          "publishedAt": "2026-12-09T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "koreaherald.com",
+          "title": "UN expert voices concerns impeachment push against S. Korean chief justice threatens judicial independence",
+          "url": "https://koreaherald.com/article/10963434",
+          "publishedAt": "2026-12-09T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "taipeitimes.com",
+          "title": "S Korea's ruling party moves to impeach top judge",
+          "url": "https://taipeitimes.com/News/front/archives/2026/12/10/2003869200",
+          "publishedAt": "2026-12-09T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newspim.com",
+          "title": "조희대 탄핵안 보고에 항의하는 국민의힘",
+          "url": "https://newspim.com/news/view/20261209001062",
+          "publishedAt": "2026-12-09T07:45:00Z",
+          "language": "ko"
+        },
+        {
+          "outlet": "donga.com",
+          "title": "[속보]조희대 대법원장 탄핵소추안 국회 본회의 보고",
+          "url": "https://donga.com/news/article/all/20261209/135169384/2",
+          "publishedAt": "2026-12-09T06:45:00Z",
+          "language": "ko"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.4,
+      "countries": [
+        "KR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 127,
+          "lat": 37.5664,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              127,
+              37.5664
+            ],
+            "label": "Seoul",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Political turmoil erupted in South Korea following former President Yoon Suk-yeol's attempt to declare emergency martial law in December 2024.",
+        "keyPlayers": [
+          {
+            "name": "Jo Hee-de",
+            "role": "Chief Justice of the Supreme Court of South Korea"
+          },
+          {
+            "name": "Margaret Satterthwaite",
+            "role": "UN Special Rapporteur on the independence of judges and lawyers"
+          },
+          {
+            "name": "Yang Bu-nam",
+            "role": "South Korean Member of Parliament"
+          }
+        ],
+        "whatNext": "The National Assembly is expected to vote on the impeachment motion within 72 hours of its introduction.",
+        "timeline": [
+          {
+            "date": "3 December 2024",
+            "label": "Declaration of emergency martial law in South Korea"
+          },
+          {
+            "date": "20 November",
+            "label": "Democratic Party formally resolves to pursue Jo's impeachment"
+          }
+        ],
+        "simpler": "Lawmakers in South Korea are trying to remove top judge Jo Hee-de from his job, accusing him of breaking rules after last year's martial law crisis."
+      }
+    },
+    {
+      "id": "ev-3476a91f562b",
+      "headline": "Spotify Cuts 400 Jobs in Company Restructuring",
+      "summary": "Music streaming platform Spotify announced plans to lay off about 5% of its workforce, impacting around 400 employees. The company is closing its office in the Netherlands and reducing engineering roles in Germany while concentrating staff in major hubs like London and Stockholm. Co-CEOs Alex Norstrom and Gustav Soderstrom warned that another 250 positions could be affected in 2027.",
+      "whyItMatters": "The layoffs reflect wider restructuring in the tech and streaming industries as companies adapt to AI technologies and shifting business models.",
+      "topic": "business",
+      "time": "2026-12-09T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Stockholm",
+          "at": [
+            18.05,
+            59.3333
+          ],
+          "country": "SE"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "singletonargus.com.au",
+          "title": "Streamer Spotify says it will axe about 400 workers",
+          "url": "https://singletonargus.com.au/story/9406400/streamer-spotify-says-it-will-axe-about-400-workers",
+          "publishedAt": "2026-12-09T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "channelnewsasia.com",
+          "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
+          "url": "https://channelnewsasia.com/business/music-streaming-spotify-cuts-jobs-6647791",
+          "publishedAt": "2026-12-09T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "straitstimes.com",
+          "title": "Spotify to lay off 400 employees in restructuring",
+          "url": "https://straitstimes.com/business/companies-markets/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027",
+          "publishedAt": "2026-12-09T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rutland-times.co.uk",
+          "title": "Spotify cuts 5% of global workforce in restructuring move",
+          "url": "https://rutland-times.co.uk/national/spotify-cuts-5-of-global-workforce-in-restructuring-move-175346",
+          "publishedAt": "2026-12-09T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arabtimesonline.com",
+          "title": "Spotify Cuts 400 Jobs, Warns 250 More Roles Could Be Affected in 2027",
+          "url": "https://arabtimesonline.com/news/spotify-cuts-400-jobs-warns-250-more-roles-could-be-affected-in-2027",
+          "publishedAt": "2026-12-09T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 64.5,
+      "countries": [
+        "SE",
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 18.05,
+          "lat": 59.3333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "SE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "DE",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              18.05,
+              59.3333
+            ],
+            "label": "Stockholm",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The music streaming sector is navigating major technical shifts, including concerns over AI-generated music and catalogue management.",
+        "keyPlayers": [
+          {
+            "name": "Alex Norstrom",
+            "role": "Co-Chief Executive Officer of Spotify"
+          },
+          {
+            "name": "Gustav Soderstrom",
+            "role": "Co-Chief Executive Officer of Spotify"
+          }
+        ],
+        "whatNext": "Spotify plans to consult workers' councils regarding proposed organizational changes scheduled for 2027.",
+        "timeline": [],
+        "simpler": "Spotify is cutting about 400 jobs, which is 5% of its workforce. It is closing its office in the Netherlands to focus on offices in bigger cities."
       }
     },
     {
@@ -15965,102 +16980,6 @@
               35.75
             ],
             "label": "Tehran",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-2a8f61285aa8",
-      "headline": "Prosecutor dismisses conspiracy claims in Alan Jones court hearing",
-      "summary": "A crown prosecutor in Australia has pushed back against claims that one of Alan Jones's accusers colluded with media rivals to fabricate allegations against the broadcaster. The 85-year-old media personality is fighting 21 charges of indecent assault and sexual touching without consent.",
-      "whyItMatters": "The ongoing court case involves severe criminal charges against a prominent veteran broadcaster, with legal teams sharply divided over the credibility of the accusations and text message evidence.",
-      "topic": "society",
-      "time": "2026-12-09T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Sydney",
-          "at": [
-            151.217,
-            -33.8833
-          ],
-          "country": "AU"
-        },
-        {
-          "name": "Australia",
-          "at": [
-            134.05,
-            -24.13
-          ],
-          "country": "AU"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "illawarramercury.com.au",
-          "title": "Alan Jones's media rivalry theory 'falls well short'",
-          "url": "https://illawarramercury.com.au/story/9405424/alan-joness-media-rivalry-theory-falls-well-short",
-          "publishedAt": "2026-12-08T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "centralwesterndaily.com.au",
-          "title": "Jones acted as mentor before alleged indecent assaults",
-          "url": "https://centralwesterndaily.com.au/story/9405424/jones-acted-as-mentor-before-alleged-indecent-assaults",
-          "publishedAt": "2026-12-08T05:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "juneesoutherncross.com.au",
-          "title": "Alan Jones's explicit texts 'not just locker room talk'",
-          "url": "https://juneesoutherncross.com.au/story/9406112/alan-joness-explicit-texts-not-just-locker-room-talk",
-          "publishedAt": "2026-12-09T03:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "northerndailyleader.com.au",
-          "title": "Alan Jones's media rivalry theory 'falls well short'",
-          "url": "https://northerndailyleader.com.au/story/9405424/alan-joness-media-rivalry-theory-falls-well-short",
-          "publishedAt": "2026-12-08T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailyliberal.com.au",
-          "title": "Alan Jones's media rivalry theory 'falls well short'",
-          "url": "https://dailyliberal.com.au/story/9405424/alan-joness-media-rivalry-theory-falls-well-short",
-          "publishedAt": "2026-12-08T10:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 28.9,
-      "countries": [
-        "AU"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 151.217,
-          "lat": -33.8833,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "AU",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              151.217,
-              -33.8833
-            ],
-            "label": "Sydney",
             "emphasis": "primary"
           }
         ]

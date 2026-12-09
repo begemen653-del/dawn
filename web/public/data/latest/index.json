@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T03:31:29.689Z",
+  "generatedAt": "2026-12-09T17:01:28.135Z",
   "sample": false,
   "scopes": [
     {
       "scope": "global",
       "file": "playlists/global.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "europe",
       "file": "playlists/europe.json",
-      "count": 4
+      "count": 8
     },
     {
       "scope": "asia",
       "file": "playlists/asia.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "north-america",
       "file": "playlists/north-america.json",
-      "count": 6
+      "count": 8
     },
     {
       "scope": "south-america",
@@ -32,7 +32,7 @@
     {
       "scope": "middle-east",
       "file": "playlists/middle-east.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "africa",
@@ -42,7 +42,7 @@
     {
       "scope": "oceania",
       "file": "playlists/oceania.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "AF",
@@ -427,7 +427,7 @@
     {
       "scope": "DE",
       "file": "playlists/DE.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "GH",
@@ -517,7 +517,7 @@
     {
       "scope": "IR",
       "file": "playlists/IR.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "IQ",
@@ -537,7 +537,7 @@
     {
       "scope": "IL",
       "file": "playlists/IL.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "IT",
@@ -1017,7 +1017,7 @@
     {
       "scope": "KR",
       "file": "playlists/KR.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "SS",
@@ -1047,7 +1047,7 @@
     {
       "scope": "SE",
       "file": "playlists/SE.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "CH",
@@ -1137,12 +1137,12 @@
     {
       "scope": "GB",
       "file": "playlists/GB.json",
-      "count": 3
+      "count": 6
     },
     {
       "scope": "US",
       "file": "playlists/US.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "VI",

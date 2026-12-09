@@ -3,6 +3,7 @@
   "date": "2026-12-09",
   "scope": "SE",
   "title": "Sweden",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Sweden in the last 24 hours."
+  "eventIds": [
+    "ev-3476a91f562b"
+  ]
 }
