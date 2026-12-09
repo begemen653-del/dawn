@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "EC",
   "title": "Ecuador",
   "eventIds": [
-    "ev-33424d910e57",
-    "ev-fc0c68e26150",
-    "ev-48ecc93f7ce1"
+    "ev-c952c729af9d",
+    "ev-809752e9e0e1",
+    "ev-eea34738e0b5",
+    "ev-c0916d7dcd32"
   ]
 }

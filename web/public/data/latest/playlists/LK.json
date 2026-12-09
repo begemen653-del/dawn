@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "LK",
   "title": "Sri Lanka",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Sri Lanka in the last 24 hours."
+  "eventIds": [
+    "ev-4a8dff4afc93",
+    "ev-647836518fbc",
+    "ev-63366d701682"
+  ]
 }

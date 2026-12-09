@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "BZ",
   "title": "Belize",
-  "eventIds": [
-    "ev-7c616b5006f6"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Belize in the last 24 hours."
 }

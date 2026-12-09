@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "VE",
   "title": "Venezuela",
   "eventIds": [
-    "ev-91dc44858e2e",
-    "ev-258f486d4b5f"
+    "ev-4fab0bc9ca9f",
+    "ev-d3b8c8633e5a",
+    "ev-75964f395048",
+    "ev-e5bd4f42fec2"
   ]
 }

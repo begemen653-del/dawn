@@ -1,9 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "IL",
   "title": "Israel",
   "eventIds": [
-    "ev-610011061875"
+    "ev-2ea7233bd5b9",
+    "ev-87a377b75d40",
+    "ev-5a8466573791",
+    "ev-dba1e6f409bf",
+    "ev-0cf4c78d4f23"
   ]
 }

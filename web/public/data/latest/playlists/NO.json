@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "NO",
   "title": "Norway",
   "eventIds": [
-    "ev-6e2b9a7675d2"
+    "ev-90f0e263954c",
+    "ev-1584469910ff",
+    "ev-7bbf0a6f674e"
   ]
 }

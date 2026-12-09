@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "GL",
   "title": "Greenland",
   "eventIds": [
-    "ev-fc7701fb8d35",
-    "ev-a8ea5729f31d"
+    "ev-5ebfe95af11c"
   ]
 }

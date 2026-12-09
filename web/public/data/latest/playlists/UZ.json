@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "UZ",
   "title": "Uzbekistan",
-  "eventIds": [
-    "ev-4613b817a489"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Uzbekistan in the last 24 hours."
 }

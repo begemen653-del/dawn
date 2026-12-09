@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "HT",
   "title": "Haiti",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Haiti in the last 24 hours."
+  "eventIds": [
+    "ev-b2849fd689dc",
+    "ev-c18ecb739462",
+    "ev-dc7f8dd49a2b"
+  ]
 }

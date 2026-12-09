@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "HR",
   "title": "Croatia",
   "eventIds": [
-    "ev-ebbdb2027fcd",
-    "ev-b1a3a074f75e"
+    "ev-0df8b4151c46",
+    "ev-fb6c050c4e5e",
+    "ev-c840bfde3942",
+    "ev-33f6dfe1d650"
   ]
 }

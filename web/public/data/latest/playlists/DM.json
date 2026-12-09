@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "DM",
   "title": "Dominica",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Dominica in the last 24 hours."
+  "eventIds": [
+    "ev-6b6b09d01558"
+  ]
 }
