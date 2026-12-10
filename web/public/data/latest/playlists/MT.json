@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "MT",
   "title": "Malta",
   "eventIds": [
-    "ev-b00a001d857e",
-    "ev-547f2dda47db"
+    "ev-b478513e4ea0",
+    "ev-fc06ce25d7b0"
   ]
 }

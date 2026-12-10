@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "CU",
   "title": "Cuba",
   "eventIds": [
-    "ev-d3b8c8633e5a",
-    "ev-60fb4e4f30ca",
-    "ev-71f292e28431"
+    "ev-cf0633293653",
+    "ev-96ad64bbfbc8",
+    "ev-dda23c29657a",
+    "ev-33e5cf5ab1c0"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "KP",
   "title": "North Korea",
-  "eventIds": [],
-  "emptyReason": "Almost no news about North Korea in the last 24 hours."
+  "eventIds": [
+    "ev-83edba87c174",
+    "ev-0180f58f2a91"
+  ]
 }

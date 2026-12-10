@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "UY",
   "title": "Uruguay",
-  "eventIds": [
-    "ev-1506eb9521ec"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Uruguay in the last 24 hours."
 }

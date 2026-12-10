@@ -1,12 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "ME",
   "title": "Montenegro",
   "eventIds": [
-    "ev-fb6c050c4e5e",
-    "ev-9047e10ce59e",
-    "ev-97b1a9c1deb8",
-    "ev-8bfbd5ec1803"
+    "ev-ceeeb6202ab2",
+    "ev-f73d3f06317d"
   ]
 }

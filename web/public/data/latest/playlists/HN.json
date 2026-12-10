@@ -1,9 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "HN",
   "title": "Honduras",
   "eventIds": [
-    "ev-9ec3b369f637"
+    "ev-20de882f0cfc",
+    "ev-07b7d54ed8ab",
+    "ev-e3890947c515",
+    "ev-d1d3ef3fc2fa"
   ]
 }

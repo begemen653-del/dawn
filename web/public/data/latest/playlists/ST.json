@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "ST",
   "title": "São Tomé and Príncipe",
-  "eventIds": [],
-  "emptyReason": "Almost no news about São Tomé and Príncipe in the last 24 hours."
+  "eventIds": [
+    "ev-26ef4170871c"
+  ]
 }

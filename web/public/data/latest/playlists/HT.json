@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "HT",
   "title": "Haiti",
   "eventIds": [
-    "ev-b2849fd689dc",
-    "ev-c18ecb739462",
-    "ev-dc7f8dd49a2b"
+    "ev-1b252d0a10de",
+    "ev-a12c2155760a"
   ]
 }

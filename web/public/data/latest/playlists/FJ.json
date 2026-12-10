@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "FJ",
   "title": "Fiji",
   "eventIds": [
-    "ev-a853862078fc"
+    "ev-7cc39a18f581",
+    "ev-00e53329762b"
   ]
 }

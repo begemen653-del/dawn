@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "PW",
   "title": "Palau",
-  "eventIds": [
-    "ev-deef536bf230"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Palau in the last 24 hours."
 }

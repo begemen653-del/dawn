@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "KG",
   "title": "Kyrgyzstan",
-  "eventIds": [
-    "ev-bcf4873a330b",
-    "ev-bef549afdb3a",
-    "ev-220da812a775"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Kyrgyzstan in the last 24 hours."
 }

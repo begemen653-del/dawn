@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "GM",
   "title": "Gambia",
   "eventIds": [
-    "ev-3d8dc64253d4",
-    "ev-d592b84a6980"
+    "ev-a7b7b0a71d23"
   ]
 }
