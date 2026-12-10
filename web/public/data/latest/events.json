@@ -1,8 +1,186 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T03:31:14.873Z",
+  "generatedAt": "2026-12-10T17:01:34.040Z",
   "events": [
+    {
+      "id": "ev-bce41e317c98",
+      "headline": "Putin declines to set a timeline for ending the Ukraine war",
+      "summary": "During his annual end-of-year news conference in Moscow, Russian President Vladimir Putin refused to give a timeline for when the conflict in Ukraine will conclude. He stated that Russia intends to seize the entire Donetsk region and highlighted the strength of Russia's nuclear arsenal compared to NATO.",
+      "whyItMatters": "The remarks signal that Russia's military offensive will continue without a clear end in sight, as US-led talks on ending the conflict have stalled.",
+      "topic": "politics",
+      "time": "2026-12-10T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Kaliningrad",
+          "at": [
+            20.511,
+            54.7065
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+          "url": "https://france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+          "publishedAt": "2026-12-10T16:11:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Putin hails Russia’s nuclear arsenal as superior to NATO’s",
+          "url": "https://hurriyetdailynews.com/putin-hails-russias-nuclear-arsenal-as-superior-to-natos-230412",
+          "publishedAt": "2026-12-10T12:48:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Russia's Putin responds to questions in annual press conference",
+          "url": "https://dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-10T09:25:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "url": "https://bbc.co.uk/news/articles/cxvg2mq375leo",
+          "publishedAt": "2026-12-10T13:44:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Putin refuses to give timeline for ending Ukraine war",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
+          "publishedAt": "2026-12-10T14:15:32.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "RU",
+        "UA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              20.511,
+              54.7065
+            ],
+            "label": "Kaliningrad",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-204599715",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D0%98%D1%82%D0%BE%D0%B3%D0%B8_%D0%B3%D0%BE%D0%B4%D0%B0_%D1%81_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%BC_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D1%8B%D0%BC_-_02_%282026-12-10%29.jpg/500px-%D0%98%D1%82%D0%BE%D0%B3%D0%B8_%D0%B3%D0%BE%D0%B4%D0%B0_%D1%81_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%BC_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D1%8B%D0%BC_-_02_%282026-12-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%82%D0%BE%D0%B3%D0%B8_%D0%B3%D0%BE%D0%B4%D0%B0_%D1%81_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%BC_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D1%8B%D0%BC_-_02_(2026-12-10).jpg",
+          "provider": "wikimedia-commons",
+          "author": "kremlin.ru",
+          "license": {
+            "id": "cc-by",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "alt": "Перед началом программы «Итоги года с Владимиром Путиным».",
+          "illustrative": false
+        }
+      ],
+      "deeper": {
+        "background": "The conflict began with Russia's full-scale invasion of Ukraine in 2022, and the war is now approaching its five-year mark.",
+        "keyPlayers": [
+          {
+            "name": "Vladimir Putin",
+            "role": "President of Russia"
+          },
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "President of Ukraine"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "2022",
+            "label": "War started"
+          },
+          {
+            "date": "10 December 2026",
+            "label": "Putin holds annual end-of-year news conference"
+          }
+        ],
+        "simpler": "Russian President Vladimir Putin held his yearly news conference and said he will not give a date for when the war in Ukraine will end. He also talked about Russia's nuclear weapons and said his forces are making gains on the battlefield."
+      }
+    },
     {
       "id": "ev-f9daaaaeb5ff",
       "headline": "Rubio Calls Zelenskyy 'Ungrateful' Over Trump War Comments",
@@ -316,6 +494,165 @@
           }
         ],
         "simpler": "The US central bank raised interest rates to try to lower high prices, ignoring demands from President Donald Trump to lower borrowing costs instead."
+      }
+    },
+    {
+      "id": "ev-c52509a04dbe",
+      "headline": "EU reaches political agreement on legal framework for a digital euro",
+      "summary": "European Union negotiators have agreed on a legal framework to create a digital euro, designed as a public payment option for online and offline use across the euro area. The initiative aims to reduce Europe's dependence on US-based payment systems like Visa and Mastercard while offering free basic services for consumers.",
+      "whyItMatters": "The new digital currency will provide Europeans with an alternative payment method for shops, online purchases, and peer-to-peer transactions. Holding limits will be put in place to prevent savers from draining deposits out of commercial banks.",
+      "topic": "economy",
+      "time": "2026-12-10T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "connexionfrance.com",
+          "title": "EU digital euro: how France payments could work by 2029",
+          "url": "https://connexionfrance.com/money/eu-approves-plan-to-launch-digital-euro-by-2029-what-is-this/834641",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ghanamma.com",
+          "title": "EU institutions agree on legal framework for digital euro",
+          "url": "https://ghanamma.com/2026/12/10/eu-institutions-agree-on-legal-framework-for-digital-euro",
+          "publishedAt": "2026-12-10T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thenextweb.com",
+          "title": "EU agrees digital euro law with holding caps and free basic payments",
+          "url": "https://thenextweb.com/news/eu-digital-euro-legal-framework-agreement",
+          "publishedAt": "2026-12-10T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "franceinfo.fr",
+          "title": "Feu vert à la création de l'euro numérique en 2029, une alternative européenne à Visa et Mastercard",
+          "url": "https://franceinfo.fr/monde/europe/union-europeenne/feu-vert-a-la-creation-de-l-euro-numerique-en-2029-une-alternative-europeenne-a-visa-et-mastercard_8323017.html",
+          "publishedAt": "2026-12-10T08:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "lanouvellerepublique.fr",
+          "title": "Feu vert à la création de l'euro numérique, alternative à Visa et Mastercard",
+          "url": "https://lanouvellerepublique.fr/a-la-une/feu-vert-a-la-creation-de-l-euro-numerique-alternative-a-visa-et-mastercard-1796885164",
+          "publishedAt": "2026-12-10T07:45:00Z",
+          "language": "fr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 93.9,
+      "countries": [
+        "BE",
+        "FR",
+        "IE",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "IE",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The project has been planned since 2023 to transform the euro, increase the continent's sovereignty, and decrease reliance on foreign banking technology and non-European card schemes.",
+        "keyPlayers": [
+          {
+            "name": "Christine Lagarde",
+            "role": "European Central Bank President"
+          },
+          {
+            "name": "Simon Harris",
+            "role": "Irish Finance Minister"
+          }
+        ],
+        "whatNext": "Legal texts still need to be formally adopted by both the EU and MEPs, with exact regulations to be announced in due course.",
+        "timeline": [
+          {
+            "date": "9 December 2026",
+            "label": "Agreement on legislation reached by MEPs and member states"
+          }
+        ],
+        "simpler": "The European Union has agreed on the rules to create a digital version of the euro. It will let people pay for things online and in shops without using US companies like Visa or Mastercard, and basic use will be free."
       }
     },
     {
@@ -648,6 +985,108 @@
       }
     },
     {
+      "id": "ev-400557f5c9c1",
+      "headline": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+      "summary": "TIME magazine has chosen Dario Amodei, the co-founder and CEO of artificial intelligence company Anthropic, as its 2026 Person of the Year. The magazine highlighted his role in driving artificial intelligence advancements while also warning of the technology's potential risks.",
+      "whyItMatters": "The recognition highlights the massive influence and growing debate surrounding artificial intelligence technology and its leaders in modern society.",
+      "topic": "ai",
+      "time": "2026-12-10T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "en.apa.az",
+          "title": "TIME names Anthropic CEO Dario Amodei 2026 Person of the Year",
+          "url": "https://en.apa.az/america/time-names-anthropic-ceo-dario-amodei-2026-person-of-the-year-541457",
+          "publishedAt": "2026-12-10T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailymail.com",
+          "title": "Anthropic founder Dario Amodei named Time's Person of the Year 2026",
+          "url": "https://dailymail.com/news/article-16359869/Anthropic-Dario-Amodei-Times-Person-Year.html",
+          "publishedAt": "2026-12-10T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "fax.al",
+          "title": "Dario Amodei, Anthropic co-founder, named TIME's Person of the Year 2026",
+          "url": "https://fax.al/news/49193637/dario-amodei-anthropic-co-founder-named-time-s-person-of-the-year-2026",
+          "publishedAt": "2026-12-10T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tribune.com.pk",
+          "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+          "url": "https://tribune.com.pk/story/2644942/anthropic-ceo-dario-amodei-named-times-person-of-the-year",
+          "publishedAt": "2026-12-10T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wsoctv.com",
+          "title": "Dario Amodei named Time's 2026 Person of the Year",
+          "url": "https://wsoctv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE",
+          "publishedAt": "2026-12-10T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 75.8,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Dario Amodei co-founded Anthropic in 2021 with his sister Daniela, after previously working at OpenAI from 2016 to 2020. The company produces the Claude family of artificial intelligence models.",
+        "keyPlayers": [
+          {
+            "name": "Dario Amodei",
+            "role": "Co-founder and CEO of Anthropic"
+          },
+          {
+            "name": "Sam Jacobs",
+            "role": "TIME Editor-in-Chief"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "2021",
+            "label": "Dario Amodei co-founded Anthropic"
+          },
+          {
+            "date": "10 December 2026",
+            "label": "Named TIME Person of the Year"
+          }
+        ],
+        "simpler": "The head of an artificial intelligence company called Anthropic was named Person of the Year for his work on new technology and for talking about both its good and bad sides."
+      }
+    },
+    {
       "id": "ev-d4d44449fe5e",
       "headline": "Israeli Opposition Leader Eisenkot Reaches Coalition Deal With Ultra-Orthodox Party",
       "summary": "Israeli opposition politician Gadi Eisenkot secured a coalition agreement with the ultra-Orthodox United Torah Judaism party ahead of a parliamentary confidence vote. The deal boosts his bid to form a minority government and unseat Prime Minister Benjamin Netanyahu.",
@@ -964,6 +1403,164 @@
           }
         ],
         "simpler": "A famous black dress worn by Princess Diana decades ago was sold at a New York auction for a record-breaking $7.2 million."
+      }
+    },
+    {
+      "id": "ev-233b1b787b50",
+      "headline": "AI-driven attacks disrupt unemployment portals in at least 17 U.S. states",
+      "summary": "Artificial‑intelligence attacks have targeted unemployment insurance systems in at least 17 states over six days, forcing seven states to shut down their online portals. The attacks caused spikes in claims from deceased individuals and unusual changes to claimants’ contact and banking details.",
+      "whyItMatters": "Disruptions hinder people from receiving benefits and may allow fraudsters to steal government funds, affecting state revenues and claimants who rely on unemployment aid.",
+      "topic": "technology",
+      "time": "2026-12-10T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Texas",
+          "at": [
+            -97.6475,
+            31.106
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Wisconsin",
+          "at": [
+            -89.6385,
+            44.2563
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Pennsylvania",
+          "at": [
+            -77.264,
+            40.5773
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "hngnews.com",
+          "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://hngnews.com/nation_world/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap/article_2e1d62d4-ce0a-5b7c-8954-c5707f108868.html",
+          "publishedAt": "2026-12-10T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wfmj.com",
+          "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline, AP source says",
+          "url": "https://wfmj.com/news/consumer/ai-attacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source/article_6cfae2e9-0529-525d-9609-0077a9ed0e3c.html",
+          "publishedAt": "2026-12-10T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abc13.com",
+          "title": "Artificial intelligence attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://abc13.com/post/artificial-intelligence-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/20140259",
+          "publishedAt": "2026-12-10T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wafb.com",
+          "title": "AI attacks hit at least 17 states' unemployment systems, source says",
+          "url": "https://wafb.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says",
+          "publishedAt": "2026-12-10T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "10news.com",
+          "title": "AI attacks hit at least 17 states' unemployment systems, AP source says",
+          "url": "https://10news.com/news/national-news/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.9,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.6475,
+          "lat": 31.106,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "area",
+            "id": "area",
+            "center": [
+              -97.6475,
+              31.106
+            ],
+            "radiusKm": 150,
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -97.6475,
+              31.106
+            ],
+            "label": "Texas",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -89.6385,
+              44.2563
+            ],
+            "label": "Wisconsin",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -77.264,
+              40.5773
+            ],
+            "label": "Pennsylvania",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The attacks began on a Friday and were reported to the U.S. Labor Department in a meeting with state officials on Wednesday.",
+        "keyPlayers": [
+          {
+            "name": "Haywood Talcove",
+            "role": "CEO, LexisNexis Risk Solutions Government"
+          },
+          {
+            "name": "Britt Cudaback",
+            "role": "Spokesperson for the Wisconsin Governor"
+          }
+        ],
+        "whatNext": "State officials are considering blocking AI agents from accessing government systems while they assess the scope of the attacks.",
+        "timeline": [
+          {
+            "date": "Friday (6 days before Dec…",
+            "label": "Attacks began"
+          },
+          {
+            "date": "Wednesday, 10 Dec 2026",
+            "label": "Labor Department briefed; several portals taken offline"
+          }
+        ],
+        "simpler": "Computer programs that act like AI were used to hack unemployment websites in many U.S. states. Some sites were shut down, and fake claims were filed using dead people's names."
       }
     },
     {
@@ -1677,6 +2274,134 @@
       }
     },
     {
+      "id": "ev-b94d08babaa1",
+      "headline": "Met Office predicts 2027 will be the world's hottest year on record",
+      "summary": "Britain's Met Office forecasts that next year will likely be the warmest since records began in 1850. The high temperatures are driven by ongoing climate change combined with a strong El Niño weather pattern.",
+      "whyItMatters": "Global temperatures are expected to reach around 1.7 degrees Celsius above pre-industrial levels, temporarily pushing past the 1.5C warming limit set to avoid the worst impacts of climate change.",
+      "topic": "climate",
+      "time": "2026-12-10T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "wharfedaleobserver.co.uk",
+          "title": "Met Office predicts 2027 could be world's hottest on record",
+          "url": "https://wharfedaleobserver.co.uk/news/national/uk-today/26803375.met-office-predicts-2027-worlds-hottest-record",
+          "publishedAt": "2026-12-10T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clydebankpost.co.uk",
+          "title": "2027 forecast to be the world's hottest year on record",
+          "url": "https://clydebankpost.co.uk/news/26805654.met-office-predicts-2027-worlds-hottest-record",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "2027 to be Earth's hottest yet as El Niño intensifies climate change: UK weather office",
+          "url": "https://hindustantimes.com/world-news/2027-to-be-earth-s-hottest-yet-as-el-ni-o-intensifies-climate-change-uk-weather-office-101796893236376.html",
+          "publishedAt": "2026-12-10T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sana.sy",
+          "title": "UK Met Office forecasts 2027 could be hottest year on record",
+          "url": "https://sana.sy/en/international/2367077",
+          "publishedAt": "2026-12-10T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bworldonline.com",
+          "title": "This year could be the hottest yet as November warming exceeds 2 degrees, EU climate service finds",
+          "url": "https://bworldonline.com/world/2026/12/10/800028/this-year-could-be-the-hottest-yet-as-november-warming-exceeds-2-degrees-eu-climate-service-finds",
+          "publishedAt": "2026-12-10T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62.4,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Global temperatures have risen due to increased greenhouse gases in the atmosphere. This warming is further amplified by El Niño, a naturally occurring phenomenon in the Pacific Ocean that raises sea surface temperatures and affects weather worldwide.",
+        "keyPlayers": [
+          {
+            "name": "Manuel Pulgar-Vidal",
+            "role": "WWF representative"
+          }
+        ],
+        "whatNext": "The current El Niño is expected to peak between December and January and continue until at least March 2027, with ongoing impacts on temperatures, rainfall, and marine systems.",
+        "timeline": [
+          {
+            "date": "1850",
+            "label": "Start of global temperature records"
+          },
+          {
+            "date": "2024",
+            "label": "Reached 1.55C above pre-industrial levels"
+          },
+          {
+            "date": "December to January",
+            "label": "Current El Niño expected to peak"
+          },
+          {
+            "date": "March 2027",
+            "label": "El Niño expected to continue until at least this month"
+          },
+          {
+            "date": "2027",
+            "label": "Forecasted to be the world's hottest year on record"
+          }
+        ],
+        "simpler": "Scientists predict that next year will be the hottest year ever recorded on Earth because of human-caused climate change and a natural weather pattern called El Niño."
+      }
+    },
+    {
       "id": "ev-7a501df2bece",
       "headline": "Farmers plan large protest with thousands of tractors in Brussels",
       "summary": "Farmers and ranchers from across Europe protested in Brussels against proposed budget cuts to agricultural funding. Organizers announced that an even larger demonstration involving over 10,000 producers and around 2,000 tractors is scheduled for December 17.",
@@ -2381,6 +3106,156 @@
       }
     },
     {
+      "id": "ev-da3b56e96e90",
+      "headline": "Former Punjab Minister Laljit Singh Bhullar Dies in Jail",
+      "summary": "Former Punjab minister and AAP MLA Laljit Singh Bhullar died inside Amritsar Central Jail while in judicial custody. The Punjab government declared a half-day mourning following his death.",
+      "whyItMatters": "The death of a sitting lawmaker in custody has sparked political fallout, with opposition leaders and family members demanding a judicial or CBI inquiry into the prison administration.",
+      "topic": "politics",
+      "time": "2026-12-10T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Amritsar",
+          "at": [
+            74.8656,
+            31.6331
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Haryana",
+          "at": [
+            76.9806,
+            29.6161
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "webindia123.com",
+          "title": "Haryana CM Saini calls AAP rule in Punjab \"Mahajungle Raj\" after MLA Laljit Singh Bhullar's death, seeks judicial probe",
+          "url": "https://news.webindia123.com/news/Articles/India/20261210/4530862.html",
+          "publishedAt": "2026-12-10T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thehindu.com",
+          "title": "Former Punjab Minister Laljit Bhullar's dies; State declares half-day mourning",
+          "url": "https://thehindu.com/news/national/punjab/former-punjab-aap-minister-laljit-bhullar-death/article71798779.ece",
+          "publishedAt": "2026-12-10T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "Laljit Singh Bhullar death news updates: Ex-minister ends life in Punjab jail, state govt declares half-day mourning",
+          "url": "https://hindustantimes.com/india-news/laljit-singh-bhullar-death-news-live-updates-punjab-half-day-state-mourning-amritsar-jail-cm-bhagwant-mann-aap-101796882881872.html",
+          "publishedAt": "2026-12-10T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "Haryana CM Saini calls AAP rule in Punjab",
+          "url": "https://calcuttanews.net/news/279495235/haryana-cm-saini-calls-aap-rule-in-punjab-mahajungle-raj-after-mla-laljit-singh-bhullar-death-seeks-judicial-probe",
+          "publishedAt": "2026-12-10T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deshbandhu.co.in",
+          "title": "पंजाब के पूर्व मंत्री लालजीत भुल्लर ने की खुदकुशी, जेल में फंदा लगाकर की आत्महत्या | punjab-aap-mla-laljit-singh-bhullar-dies-in-jail",
+          "url": "https://deshbandhu.co.in/punjab/punjab-aap-mla-laljit-singh-bhullar-dies-in-jail-335494",
+          "publishedAt": "2026-12-10T05:45:00Z",
+          "language": "hi"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 59.3,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 74.8656,
+          "lat": 31.6331,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              74.8656,
+              31.6331
+            ],
+            "label": "Amritsar",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              76.9806,
+              29.6161
+            ],
+            "label": "Haryana",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Laljit Singh Bhullar had been lodged in Amritsar Central Jail since his arrest on March 23, 2026, in connection with an abetment-to-suicide case following the death of Gagandeep Singh Randhawa.",
+        "keyPlayers": [
+          {
+            "name": "Laljit Singh Bhullar",
+            "role": "Former Punjab Minister and AAP MLA"
+          },
+          {
+            "name": "Nayab Singh Saini",
+            "role": "Haryana Chief Minister"
+          },
+          {
+            "name": "Surinder Kaur Bhullar",
+            "role": "Wife of Laljit Singh Bhullar"
+          },
+          {
+            "name": "Bhagwant Mann",
+            "role": "Punjab Chief Minister"
+          },
+          {
+            "name": "Arvind Kejriwal",
+            "role": "AAP National Convenor"
+          }
+        ],
+        "whatNext": "An investigation into the incident will be conducted as demanded by political leaders and family members.",
+        "timeline": [
+          {
+            "date": "23 March 2026",
+            "label": "Laljit Singh Bhullar arrested in connection with a suicide abetment case"
+          },
+          {
+            "date": "10 December 2026",
+            "label": "Bhullar found dead in Amritsar Central Jail"
+          }
+        ],
+        "simpler": "A politician in India died while in prison, leading political figures to call for an official investigation into what happened."
+      }
+    },
+    {
       "id": "ev-b9bf3cdfe6ac",
       "headline": "Afghanistan claims retaliatory strikes on Pakistan amid border escalation",
       "summary": "Afghanistan's defense ministry said its forces carried out overnight strikes in southwestern Pakistan's Balochistan province, claiming 24 military and intelligence personnel were killed or wounded. Pakistani officials and the provincial government rejected the casualty claims, stating a drone was intercepted with no injuries or damage reported.",
@@ -2653,6 +3528,130 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-a88c95917f04",
+      "headline": "Prosecutors seek 13-year prison term for former Wirecard CEO Markus Braun",
+      "summary": "In the long-running Wirecard fraud trial at the Munich I Regional Court, prosecutors asked for a 13-year prison sentence for former CEO Markus Braun. Two co-defendants also face multi-year prison demands, with a verdict expected in January.",
+      "whyItMatters": "The case addresses one of modern corporate history's largest financial scandals, involving billions in fake transactions at a former DAX-listed company.",
+      "topic": "business",
+      "time": "2026-12-10T16:29:28.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Munich",
+          "at": [
+            11.5833,
+            48.15
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+          "url": "https://tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+          "publishedAt": "2026-12-10T16:29:28.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "finanznachrichten.de",
+          "title": "ROUNDUP 2/Wirecard-Prozess: Anklage fordert 13 Jahre für Braun",
+          "url": "https://finanznachrichten.de/nachrichten-2026-12/70356993-roundup-2-wirecard-prozess-anklage-fordert-13-jahre-fuer-braun-016.htm",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "weser-kurier.de",
+          "title": "Wirecard-Prozess: Anklage fordert 13 Jahre für Braun",
+          "url": "https://weser-kurier.de/deutschland-welt/wirecard-prozess-anklage-fordert-13-jahre-fuer-braun-doc88uag7nvuna3yrfb9dy",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "handelsblatt.com",
+          "title": "Mammutverfahren: Wirecard-Prozess: Anklage fordert 13 Jahre für Braun",
+          "url": "https://handelsblatt.com/politik/deutschland/mammutverfahren-wirecard-prozess-anklage-fordert-13-jahre-fuer-braun/100276823.html",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "op-online.de",
+          "title": "Wirecard-Prozess: Strafanträge der Staatsanwaltschaft",
+          "url": "https://op-online.de/wirtschaft/wirecard-prozess-strafantraege-der-staatsanwaltschaft-zr-94631653.html",
+          "publishedAt": "2026-12-10T03:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 56.4,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 11.5833,
+          "lat": 48.15,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              11.5833,
+              48.15
+            ],
+            "label": "Munich",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The financial services firm Wirecard used false transactions to secure billions in loans and artificially boost its sales numbers to stay attractive for the stock market under Braun's leadership.",
+        "keyPlayers": [
+          {
+            "name": "Markus Braun",
+            "role": "Former CEO of Wirecard"
+          },
+          {
+            "name": "Sophie Neumann",
+            "role": "Prosecutor"
+          },
+          {
+            "name": "Stephan Freiherr von E.",
+            "role": "Former Chief Accountant"
+          },
+          {
+            "name": "Oliver B. (Oliver Bellenhaus)",
+            "role": "Manager and co-defendant"
+          }
+        ],
+        "whatNext": "A verdict in the trial is expected on January 14.",
+        "timeline": [
+          {
+            "date": "14 January",
+            "label": "Expected verdict"
+          }
+        ],
+        "simpler": "Prosecutors in Germany have asked for a 13-year prison sentence for the former head of a big financial company called Wirecard, which collapsed after a massive fraud scheme was uncovered."
+      }
     },
     {
       "id": "ev-90ac0225baed",
@@ -3259,6 +4258,158 @@
           }
         ],
         "simpler": "Real Madrid won a football match against Arsenal in London with a score of 4 to 2 in the Champions League."
+      }
+    },
+    {
+      "id": "ev-80149a52703b",
+      "headline": "Congress defends Rahul Gandhi's upcoming Mathura visit",
+      "summary": "Congress leader Salman Khurshid stated that Rahul Gandhi's planned visit to Mathura on December 11 should not be tied to any specific religion or politics. Gandhi is scheduled to hold public rallies in western Uttar Pradesh, beginning in Mathura and followed by Saharanpur on December 17.",
+      "whyItMatters": "The visit highlights political campaigning in Uttar Pradesh, while opposition leaders debate how religious sites and public outreach are viewed.",
+      "topic": "politics",
+      "time": "2026-12-10T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Uttar Pradesh",
+          "at": [
+            80.75,
+            27.25
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Saharanpur",
+          "at": [
+            77.55,
+            29.9667
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Lucknow",
+          "at": [
+            80.9167,
+            26.85
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "webindia123.com",
+          "title": "\"There is no need to link such visits to any one religion\": Salman Khurshid on Rahul Gandhi's upcoming Mathura visit",
+          "url": "https://news.webindia123.com/news/Articles/India/20261210/4530726.html",
+          "publishedAt": "2026-12-10T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pardaphash.com",
+          "title": "चुनाव आयोग को करीब 80 लाख डुप्लीकेट वोटों की सूची सौंपी गयी लेकिन अभी तक नाम नहीं हटे….अखिलेश यादव का बड़ा आरोप",
+          "url": "https://hindi.pardaphash.com/a-list-of-nearly-8-million-duplicate-votes-was-submitted-to-the-election-commission-yet-the-names-have-not-been-removed-a-major-allegation-by-akhilesh-yadav",
+          "publishedAt": "2026-12-10T12:45:00Z",
+          "language": "hi"
+        },
+        {
+          "outlet": "indiagazette.com",
+          "title": "\"We will reopen all 26,000 primary schools\": Akhilesh Yadav",
+          "url": "https://indiagazette.com/news/279495187/we-will-reopen-all-26000-primary-schools-akhilesh-yadav",
+          "publishedAt": "2026-12-10T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "\"No temple anyone's private property\": Opposition leaders back Rahul Gandhi's upcoming Mathura visit, slam BJP",
+          "url": "https://calcuttanews.net/news/279495145/no-temple-anyone-private-property-opposition-leaders-back-rahul-gandhi-upcoming-mathura-visit-slam-bjp",
+          "publishedAt": "2026-12-10T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "outlookindia.com",
+          "title": "Why Akhilesh Yadav Is Threatening Statewide Agitation Over UP Voter Rolls",
+          "url": "https://outlookindia.com/elections/up-elections-2027-akhilesh-yadav-up-voter-rolls-form-9-bjp-eci",
+          "publishedAt": "2026-12-10T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.3,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 80.75,
+          "lat": 27.25,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              80.75,
+              27.25
+            ],
+            "label": "Uttar Pradesh",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.55,
+              29.9667
+            ],
+            "label": "Saharanpur",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              80.9167,
+              26.85
+            ],
+            "label": "Lucknow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Rahul Gandhi, the Leader of the Opposition in the Lok Sabha and a Congress MP, has scheduled public rallies in western Uttar Pradesh. Ahead of the events, party figures have defended the trip against political and religious interpretations.",
+        "keyPlayers": [
+          {
+            "name": "Salman Khurshid",
+            "role": "Congress leader"
+          },
+          {
+            "name": "Rahul Gandhi",
+            "role": "Leader of the Opposition in the Lok Sabha and Congress MP"
+          },
+          {
+            "name": "Akhilesh Yadav",
+            "role": "Samajwadi Party chief"
+          }
+        ],
+        "whatNext": "Rahul Gandhi is set to address a public rally in Mathura on December 11, followed by another rally in Saharanpur on December 17.",
+        "timeline": [
+          {
+            "date": "11 December",
+            "label": "Rahul Gandhi's scheduled visit and rally in Mathura"
+          },
+          {
+            "date": "17 December",
+            "label": "Rahul Gandhi's scheduled rally in Saharanpur"
+          }
+        ],
+        "simpler": "Congress leaders say that Rahul Gandhi's upcoming visit to Mathura for public rallies should not be mixed up with religion or politics."
       }
     },
     {
@@ -9988,112 +11139,6 @@
             ],
             "label": "Baghdad",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-8116d683122f",
-      "headline": "Supreme Court Upholds MP MLA Disqualification Over Omitted Criminal Cases",
-      "summary": "The Supreme Court dismissed an appeal by Congress leader Mukesh Malhotra and upheld the Madhya Pradesh High Court's ruling voiding his 2024 by-election victory in Vijaypur. The apex court affirmed that voters have a fundamental right to know a candidate's criminal antecedents, declaring BJP candidate Ramniwas Rawat as the duly elected MLA.",
-      "whyItMatters": "The ruling reinforces electoral transparency by establishing that concealing criminal background details in nomination affidavits violates voters' constitutional rights.",
-      "topic": "politics",
-      "time": "2026-12-10T00:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Madhya Pradesh",
-          "at": [
-            78.5,
-            23.5
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Sheopur",
-          "at": [
-            76.7,
-            25.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "newindianexpress.com",
-          "title": "Candidates must disclose all convictions, voter has fundamental right to know: SC",
-          "url": "https://newindianexpress.com/india/2026/Dec/09/candidates-must-disclose-all-convictions-voter-has-fundamental-right-to-know-sc",
-          "publishedAt": "2026-12-09T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "livelaw.in",
-          "title": "Supreme Court Sets Aside Election Of MP Congress MLA; BJP Candidate Declared Elected",
-          "url": "https://livelaw.in/supreme-court/supreme-court-upholds-setting-aside-election-of-mp-congress-mla-over-non-disclosure-of-criminal-case-bjp-candidate-declared-elected-561768",
-          "publishedAt": "2026-12-09T08:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "navabharat.com",
-          "title": "सुप्रीम कोर्ट की मुहर, फिर विधायक बने रामनिवास रावत!",
-          "url": "https://navabharat.com/?p=644132",
-          "publishedAt": "2026-12-09T09:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "newsx.com",
-          "title": "'Concealed Criminal Cases From Voters': Supreme Court Cancels Congress Leader Mukesh Malhotra's Vijaypur Victory, BJP's Rawat Wins",
-          "url": "https://newsx.com/india/concealed-criminal-cases-from-voters-supreme-court-cancels-congress-leader-mukesh-malhotras-vijaypur-victory-bjps-rawat-wins-297948",
-          "publishedAt": "2026-12-09T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Setback for Cong as SC upholds MP MLA disqualification",
-          "url": "https://timesofindia.indiatimes.com/india/setback-for-cong-as-sc-upholds-mp-mla-disqualification/articleshow/136607430.cms",
-          "publishedAt": "2026-12-10T00:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 37.3,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 78.5,
-          "lat": 23.5,
-          "zoom": 5.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              78.5,
-              23.5
-            ],
-            "label": "Madhya Pradesh",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              76.7,
-              25.6667
-            ],
-            "label": "Sheopur",
-            "emphasis": "secondary"
           }
         ]
       },
