@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "SI",
   "title": "Slovenia",
-  "eventIds": [
-    "ev-edf2ef622d9c"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Slovenia in the last 24 hours."
 }

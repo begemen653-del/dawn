@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "ZW",
   "title": "Zimbabwe",
   "eventIds": [
-    "ev-fa1a521fae3e"
+    "ev-85a572ea1998",
+    "ev-91eb82e63802",
+    "ev-24e4a0d8c28e"
   ]
 }

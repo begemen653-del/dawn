@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "VI",
   "title": "United States Virgin Islands",
-  "eventIds": [
-    "ev-dcd51dd9e4f1"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about United States Virgin Islands in the last 24 hours."
 }

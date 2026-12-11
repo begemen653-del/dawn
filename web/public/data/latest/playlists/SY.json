@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "SY",
   "title": "Syria",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Syria in the last 24 hours."
+  "eventIds": [
+    "ev-e0046c72afda",
+    "ev-efd7b7764900"
+  ]
 }

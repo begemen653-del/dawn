@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "PR",
   "title": "Puerto Rico",
   "eventIds": [
-    "ev-5df9b5757ffc",
-    "ev-dee220373c6f",
-    "ev-78c59d2b88c2"
+    "ev-dfb1d0fbb12b",
+    "ev-e8bb719cd2d0"
   ]
 }

@@ -1,13 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "MG",
   "title": "Madagascar",
   "eventIds": [
-    "ev-14e96abce14b",
-    "ev-4f3e42d34525",
-    "ev-920f7e82633e",
-    "ev-ce5d0f6172e7",
-    "ev-f8e0d1f6d6d3"
+    "ev-a03fcbba7d26",
+    "ev-e759b8e48ebd"
   ]
 }

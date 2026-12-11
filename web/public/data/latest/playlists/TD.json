@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "TD",
   "title": "Chad",
-  "eventIds": [
-    "ev-4ea84fb69387"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Chad in the last 24 hours."
 }

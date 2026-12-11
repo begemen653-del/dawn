@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "MW",
   "title": "Malawi",
   "eventIds": [
-    "ev-43ca15274820",
-    "ev-8e48fe490d88",
-    "ev-26ef4170871c"
+    "ev-728a450dab9e",
+    "ev-e86af4a713bd"
   ]
 }

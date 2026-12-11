@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "HK",
   "title": "Hong Kong",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Hong Kong in the last 24 hours."
+  "eventIds": [
+    "ev-bd3ce77aad68",
+    "ev-0bc22647a18b",
+    "ev-d7a82e0c7d55"
+  ]
 }

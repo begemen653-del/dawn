@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "TL",
   "title": "East Timor",
-  "eventIds": [
-    "ev-920f7e82633e",
-    "ev-89742f3cf291"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about East Timor in the last 24 hours."
 }
