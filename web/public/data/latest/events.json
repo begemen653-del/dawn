@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T03:31:27.087Z",
+  "generatedAt": "2026-12-11T17:01:33.326Z",
   "events": [
     {
       "id": "ev-9ac33b935abb",
@@ -346,6 +346,254 @@
           }
         ],
         "simpler": "Israel has a new prime minister, Gadi Eisenkot, after parliament voted in favor of his new government and unseated Benjamin Netanyahu."
+      }
+    },
+    {
+      "id": "ev-7255b89ccb4d",
+      "headline": "Punch, the internet-famous baby monkey, dies in Japan at age one",
+      "summary": "Punch, a Japanese macaque that became a global online sensation after being abandoned by its mother and cuddling a toy orangutan, has died at a zoo near Tokyo. Officials said the one-year-old monkey suffered from an intestinal infection called balantidiasis.",
+      "whyItMatters": "The young monkey's journey from an abandoned infant to a global social media icon touched millions of supporters worldwide, drawing an outpouring of grief following his death.",
+      "topic": "society",
+      "time": "2026-12-11T16:54:32.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tokyo",
+          "at": [
+            139.751,
+            35.685
+          ],
+          "country": "JP"
+        },
+        {
+          "name": "Japan",
+          "at": [
+            138.442,
+            36.143
+          ],
+          "country": "JP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+          "url": "https://dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-11T09:23:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+          "url": "https://thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+          "publishedAt": "2026-12-11T10:59:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Japan’s viral baby monkey Punch dies",
+          "url": "https://scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+          "publishedAt": "2026-12-11T09:40:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "url": "https://bbc.co.uk/news/articles/c3y0x4zqzrplo",
+          "publishedAt": "2026-12-11T12:32:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "url": "https://theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "publishedAt": "2026-12-11T10:32:12.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 87.6,
+      "countries": [
+        "JP"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 139.751,
+          "lat": 35.685,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JP",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              139.751,
+              35.685
+            ],
+            "label": "Tokyo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Punch was cast aside by his mother after his birth in the summer of 2025 and left isolated in an enclosure at Ichikawa City Zoo. Zookeepers intervened after a visitor alerted them, giving the infant a stuffed IKEA orangutan to cling to for comfort and strength.",
+        "keyPlayers": [
+          {
+            "name": "Punch",
+            "role": "One-year-old Japanese macaque and global online sensation"
+          },
+          {
+            "name": "Ko Tanaka",
+            "role": "Ichikawa city mayor"
+          }
+        ],
+        "whatNext": "The zoo stated it will provide further details regarding the incident at a later date, while the mayor noted the cause of death is still under review.",
+        "timeline": [
+          {
+            "date": "Summer 2025",
+            "label": "Punch is born and abandoned by his mother."
+          },
+          {
+            "date": "February 2026",
+            "label": "The zoo shares videos of Punch with his plush toy, sparking viral fame."
+          },
+          {
+            "date": "December 9, 2026",
+            "label": "Punch becomes weak and loses his appetite."
+          },
+          {
+            "date": "December 11, 2026",
+            "label": "Punch passes away at the zoo's animal hospital."
+          }
+        ],
+        "simpler": "A famous baby monkey in Japan named Punch has died at one year old after falling sick with an intestinal infection. He had won the hearts of millions around the world earlier this year by carrying around a stuffed toy for comfort after his mother abandoned him."
+      }
+    },
+    {
+      "id": "ev-fc20249332c6",
+      "headline": "GTA VI dominates Game Awards 2026 with eight wins",
+      "summary": "Grand Theft Auto VI swept the Game Awards in Los Angeles, securing eight prizes including game of the year. The ceremony also featured major gaming announcements, including Lady Gaga joining the cast of The Witcher 4.",
+      "whyItMatters": "The ceremony serves as a major indicator of the year's top commercial and artistic achievements in the video game industry while occasionally serving as a platform for political commentary by creators.",
+      "topic": "culture",
+      "time": "2026-12-11T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Los Angeles",
+          "at": [
+            -118.244,
+            34.0522
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
+          "url": "https://theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+          "publishedAt": "2026-12-11T11:14:40.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tribune.com.pk",
+          "title": "Lady Gaga joins 'The Witcher' 4 as game confirms 2028 release",
+          "url": "https://tribune.com.pk/story/2645059/lady-gaga-joins-the-witcher-4-as-game-confirms-2028-release",
+          "publishedAt": "2026-12-11T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bbc.com",
+          "title": "Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed",
+          "url": "https://bbc.com/news/articles/cwz0k2rrz3g3o",
+          "publishedAt": "2026-12-11T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "glamsham.com",
+          "title": "Lady Gaga Joins The Witcher 4, Trailer Reveals Her Dark Character Aurelia At The Game Awards",
+          "url": "https://glamsham.com/ott/web-news/lady-gaga-villain-the-witcher-4",
+          "publishedAt": "2026-12-11T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pagesix.com",
+          "title": "Lady Gaga makes first public appearance since welcoming baby — as she joins 'The Witcher 4' at Game Awards",
+          "url": "https://pagesix.com/2026/12/11/celebrity-news/lady-gaga-makes-first-public-appearance-since-welcoming-baby-as-she-joins-the-witcher-4-at-game-awards",
+          "publishedAt": "2026-12-11T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.3,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -118.244,
+          "lat": 34.0522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -118.244,
+              34.0522
+            ],
+            "label": "Los Angeles",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Game Awards brought together industry figures and digital audiences to celebrate the year's most prominent video game releases and reveal upcoming titles.",
+        "keyPlayers": [
+          {
+            "name": "Manni L Perez",
+            "role": "Actress who won best performance for portraying Lucia in GTA 6"
+          },
+          {
+            "name": "Lady Gaga",
+            "role": "Voice and motion-capture performer for Aurelia in The Witcher 4"
+          }
+        ],
+        "whatNext": "The Witcher 4 is scheduled for release in 2028.",
+        "timeline": [
+          {
+            "date": "December 11, 2026",
+            "label": "The Game Awards ceremony takes place in Los Angeles."
+          },
+          {
+            "date": "2028",
+            "label": "Target release window for The Witcher 4."
+          }
+        ],
+        "simpler": "Grand Theft Auto VI won big at the annual Game Awards by taking home eight prizes, including game of the year. The event also revealed that Lady Gaga will play a character in the upcoming game The Witcher 4."
       }
     },
     {
@@ -1004,6 +1252,325 @@
       }
     },
     {
+      "id": "ev-df312a76bd62",
+      "headline": "Indian Prime Minister Narendra Modi travels to Canada after Czech Republic visit",
+      "summary": "Indian Prime Minister Narendra Modi departed Prague after concluding an official visit to the Czech Republic. The two nations upgraded their relationship to a strategic partnership and signed several agreements across multiple sectors. Modi has now arrived in Canada for high-level bilateral talks.",
+      "whyItMatters": "The diplomatic visits aim to boost trade, defense, clean energy, and talent mobility between India and both nations.",
+      "topic": "politics",
+      "time": "2026-12-11T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Prague",
+          "at": [
+            14.4667,
+            50.0833
+          ],
+          "country": "CZ"
+        },
+        {
+          "name": "Toronto",
+          "at": [
+            -79.4167,
+            43.6667
+          ],
+          "country": "CA"
+        },
+        {
+          "name": "Ottawa",
+          "at": [
+            -75.7,
+            45.4167
+          ],
+          "country": "CA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "PM Modi four-nation tour LIVE: India, Canada sign series of agreements ahead of PM Modi's visit",
+          "url": "https://thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece",
+          "publishedAt": "2026-12-11T16:13:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "batonrougepost.com",
+          "title": "\"Decided to elevate India-Czech relationship to strategic partnership\": MEA on conclusion of PM Modi's Czech Republic visit",
+          "url": "https://batonrougepost.com/news/279497529/decided-to-elevate-india-czech-relationship-to-strategic-partnership-mea-on-conclusion-of-pm-modi-czech-republic-visit",
+          "publishedAt": "2026-12-11T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "middleeaststar.com",
+          "title": "\"Ties elevated to Strategic Partnership\": PM Modi highlights outcome of successful talks with Czech PM",
+          "url": "https://middleeaststar.com/news/279497021/ties-elevated-to-strategic-partnership-pm-modi-highlights-outcome-of-successful-talks-with-czech-pm",
+          "publishedAt": "2026-12-11T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ibtimes.co.in",
+          "title": "PM Modi arrives in Canada after Czech Republic visit; Niagara Falls illuminated in Indian Tricolour",
+          "url": "https://ibtimes.co.in/pm-modi-arrives-canada-after-czech-republic-visit-niagara-falls-illuminated-indian-tricolour-909073",
+          "publishedAt": "2026-12-11T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cedarnews.net",
+          "title": "What's at stake as Modi visits Canada",
+          "url": "https://cedarnews.net/newstasks/1268498/whats-stake-modi-visits-canada-economy-versus",
+          "publishedAt": "2026-12-11T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 70.7,
+      "countries": [
+        "IN",
+        "CZ",
+        "CA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -32.475,
+          "lat": 46.875,
+          "zoom": 1.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CZ",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "CA",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              14.4667,
+              50.0833
+            ],
+            "to": [
+              -79.4167,
+              43.6667
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              14.4667,
+              50.0833
+            ],
+            "label": "Prague",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -79.4167,
+              43.6667
+            ],
+            "label": "Toronto",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -75.7,
+              45.4167
+            ],
+            "label": "Ottawa",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "India and the Czech Republic sought to strengthen bilateral ties through economic and technology cooperation before Modi's planned trip to Canada.",
+        "keyPlayers": [
+          {
+            "name": "Narendra Modi",
+            "role": "Prime Minister of India"
+          },
+          {
+            "name": "Andrej Babis",
+            "role": "Prime Minister of the Czech Republic"
+          },
+          {
+            "name": "Petr Pavel",
+            "role": "President of the Czech Republic"
+          },
+          {
+            "name": "Mark Carney",
+            "role": "Prime Minister of Canada"
+          }
+        ],
+        "whatNext": "Modi and Canadian Prime Minister Mark Carney are expected to meet in Ottawa to announce the conclusion of free trade negotiations.",
+        "timeline": [
+          {
+            "date": "11 December 2026",
+            "label": "Modi concludes Czech Republic visit and departs for Canada."
+          }
+        ],
+        "simpler": "India's leader visited the Czech Republic to make deals on tech and trade, and then flew to Canada for talks about free trade."
+      }
+    },
+    {
+      "id": "ev-57294e27da73",
+      "headline": "Nvidia CEO Jensen Huang faces sharp criticism from US lawmakers",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from US lawmakers during a closed-door Capitol Hill hearing regarding high-end AI chips that were diverted to China. Huang apologized for poor judgment, admitting to mistakes involving his personal devices and a relationship with a Chinese businesswoman.",
+      "whyItMatters": "The chip smuggling controversy raises serious national security questions about export controls, technology security, and oversight of critical American technology exports.",
+      "topic": "politics",
+      "time": "2026-12-11T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "newcastleherald.com.au",
+          "title": "Nvidia chip smuggling moves fail to quell Congress fury",
+          "url": "https://newcastleherald.com.au/story/9407166/nvidia-chip-smuggling-moves-fail-to-quell-congress-fury",
+          "publishedAt": "2026-12-11T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+          "url": "https://france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
+          "publishedAt": "2026-12-11T15:30:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kawc.org",
+          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+          "url": "https://kawc.org/npr-news/2026-12-10/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
+          "publishedAt": "2026-12-11T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill",
+          "url": "https://asiaone.com/world/nvidia-ceo-jensen-huangs-apology-does-little-calm-roiling-anger-capitol-hill",
+          "publishedAt": "2026-12-11T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ibtimes.com.au",
+          "title": "Nvidia Stock Steadies Near $126 After Wiping Out Nearly $1 Trillion in Gains Since Jensen Huang Comeback",
+          "url": "https://ibtimes.com.au/nvidia-shares-erase-jensen-huang-return-gains-1880298",
+          "publishedAt": "2026-12-11T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.9,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28253642",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/500px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol at dusk as seen from the eastern side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "US officials investigated how Nvidia's high-end artificial intelligence chips bypassed existing export restrictions and made their way into China, prompting widespread congressional scrutiny.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "CEO of Nvidia"
+          },
+          {
+            "name": "Jim Himes",
+            "role": "Representative and top Democrat on the House Intelligence Committee"
+          }
+        ],
+        "whatNext": "Huang unveiled a new security framework for sales of the company's Vera Rubin chips to address smuggling concerns, though lawmakers continue to scrutinize the company.",
+        "timeline": [
+          {
+            "date": "December 11, 2026",
+            "label": "Jensen Huang testifies before a closed-door congressional hearing."
+          }
+        ],
+        "simpler": "The boss of Nvidia apologized to US lawmakers after advanced AI computer chips his company makes ended up in China despite trade rules. Lawmakers sharply criticized the security failures, calling them a major counterintelligence issue."
+      }
+    },
+    {
       "id": "ev-4c7cb226ce66",
       "headline": "U.S. Education Department strips ABA of law school accreditation authority",
       "summary": "The U.S. Department of Education revoked the American Bar Association's 74-year authority to accredit law schools, stating the organization failed to comply with federal laws and lacked independence. Meanwhile, in a separate event, President Donald Trump was named an honorary FBI Special Agent during a graduation ceremony in Virginia.",
@@ -1139,6 +1706,414 @@
           }
         ],
         "simpler": "The U.S. government took away the American Bar Association's power to accredit law schools, arguing the group broke federal rules."
+      }
+    },
+    {
+      "id": "ev-ecbc38509ecc",
+      "headline": "US Senate takes up funding bill as government shutdown deadline looms",
+      "summary": "Lawmakers in the US Senate are working to approve a stopgap federal funding bill to prevent a government shutdown before the midnight deadline. A shutdown would halt discretionary spending and suspend pay for federal employees and contractors.",
+      "whyItMatters": "A government shutdown disrupts nonessential federal agencies and programs, potentially causing widespread delays and impacts for travelers and public workers.",
+      "topic": "politics",
+      "time": "2026-12-11T16:53:27.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "What is a US government shutdown?",
+          "url": "https://dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-11T10:09:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "US Senate takes up funding bill as government shutdown deadline looms",
+          "url": "https://aa.com.tr/en/americas/us-senate-takes-up-funding-bill-as-government-shutdown-deadline-looms/4156128",
+          "publishedAt": "2026-12-11T16:53:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ualrpublicradio.org",
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "url": "https://ualrpublicradio.org/npr-news/2026-12-11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
+          "publishedAt": "2026-12-11T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news4jax.com",
+          "title": "House tees up farm bill vote with rare buy-in from both parties",
+          "url": "https://news4jax.com/news/politics/2026/12/11/house-tees-up-farm-bill-vote-with-rare-buy-in-from-both-parties",
+          "publishedAt": "2026-12-11T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abc30.com",
+          "title": "Senate tees up Friday test vote on funding bill to avoid government shutdown",
+          "url": "https://abc30.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078",
+          "publishedAt": "2026-12-11T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.5,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359031",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/500px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol , west side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Government shutdowns occur when the US Congress fails to agree on an annual budget or a temporary funding measure, leaving federal agencies without the discretionary spending authority needed to operate normally.",
+        "keyPlayers": [],
+        "whatNext": "The Senate is scheduled to hold a test vote on the funding bill ahead of the midnight deadline to keep government operations running through mid-March 2027.",
+        "timeline": [
+          {
+            "date": "December 11, 2026",
+            "label": "Senate prepares for a test vote on the funding bill as a midnight deadline approaches."
+          }
+        ],
+        "simpler": "US senators are working urgently to pass a temporary spending bill to keep the federal government open and avoid a shutdown that would stop pay for government workers."
+      }
+    },
+    {
+      "id": "ev-b13fd3712d1e",
+      "headline": "India searches for escaped tiger with drones and elephants",
+      "summary": "A massive search operation in India's Tamil Nadu state entered its seventh day for an escaped 12-year-old Bengal tiger named T37. Authorities deployed drones, commandos, and trained elephants after the big cat was hit by a tranquilizer dart but managed to slip away into dense brush.",
+      "whyItMatters": "The escape of a dangerous animal from a rescue center has caused local anxiety, prompting school closures and requiring extensive security and rescue deployments.",
+      "topic": "disaster",
+      "time": "2026-12-11T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Chennai",
+          "at": [
+            80.2833,
+            13.0833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Vandalur",
+          "at": [
+            80.0808,
+            12.8928
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "India searches for escaped tiger with drones, elephants and commandos",
+          "url": "https://dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-11T07:54:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+          "url": "https://theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+          "publishedAt": "2026-12-11T08:36:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
+          "url": "https://aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
+          "publishedAt": "2026-12-11T13:52:16.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wiky.com",
+          "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+          "url": "https://wiky.com/2026/12/10/india-deploys-drones-elephants-and-special-forces-in-the-hunt-for-an-escaped-tiger",
+          "publishedAt": "2026-12-11T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "khaama.com",
+          "title": "India Deploys Drones and Elephants to Find Escaped Tiger",
+          "url": "https://khaama.com/india-search-escaped-tiger-chennai",
+          "publishedAt": "2026-12-11T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62.9,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 80.2833,
+          "lat": 13.0833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              80.2833,
+              13.0833
+            ],
+            "label": "Chennai",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              80.0808,
+              12.8928
+            ],
+            "label": "Vandalur",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The 12-year-old male Bengal tiger broke out of its enclosure at a rescue center run by the Arignar Anna Zoological Park near Chennai. The animal had originally been captured in September after reportedly killing two people.",
+        "keyPlayers": [
+          {
+            "name": "T37",
+            "role": "12-year-old male Bengal tiger"
+          },
+          {
+            "name": "K Rajkumar",
+            "role": "Tamil Nadu's chief conservator of forests"
+          }
+        ],
+        "whatNext": "Forest department teams continue tracking the tiger within the forested area despite losing sight of it after it was hit by a tranquilizer dart.",
+        "timeline": [
+          {
+            "date": "September 2026",
+            "label": "Tiger T37 is captured after a 29-day operation."
+          },
+          {
+            "date": "December 11, 2026",
+            "label": "The search operation enters its seventh day, and the tiger is hit with a tranquilizer dart but escapes into thickets."
+          }
+        ],
+        "simpler": "Forest teams in India are using drones, elephants, and special equipment to track down a 12-year-old tiger that escaped from a zoo. Even though officials managed to hit the animal with a sleep dart, it disappeared into the thick bushes."
+      }
+    },
+    {
+      "id": "ev-98dc104e81b9",
+      "headline": "Japan deploys long-range missile system near disputed northern islands",
+      "summary": "Japan has operationalized long-range missile systems at Camp Kamifurano on the northern island of Hokkaido. The deployment is intended to strengthen Japan's counterstrike capabilities near the Kuril Islands. Russia protested the move, calling it a direct threat to its national security.",
+      "whyItMatters": "The missile deployment elevates military tensions between Japan and Russia in northeast Asia.",
+      "topic": "conflict",
+      "time": "2026-12-11T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kamifurano",
+          "at": [
+            142.469,
+            43.4556
+          ],
+          "country": "JP"
+        },
+        {
+          "name": "Kuril Islands",
+          "at": [
+            152,
+            46.1667
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+          "url": "https://euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+          "publishedAt": "2026-12-11T09:58:26.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Japan deploys long-range missile system at base in Hokkaido",
+          "url": "https://aa.com.tr/en/asia-pacific/japan-deploys-long-range-missile-system-at-base-in-hokkaido/4156018",
+          "publishedAt": "2026-12-11T14:52:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+          "url": "https://scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+          "publishedAt": "2026-12-11T09:14:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "chinatechnews.com",
+          "title": "Japan deploys long-range missiles near Russia",
+          "url": "https://chinatechnews.com/2026/12/11/134781-japan-deploys-long-range-missiles-near-russia",
+          "publishedAt": "2026-12-11T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theguardian.com",
+          "title": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
+          "url": "https://theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow",
+          "publishedAt": "2026-12-11T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62,
+      "countries": [
+        "JP",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 142.469,
+          "lat": 43.4556,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JP",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              142.469,
+              43.4556
+            ],
+            "label": "Kamifurano",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              152,
+              46.1667
+            ],
+            "label": "Kuril Islands",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Tensions between Japan and Russia have risen over territorial disputes regarding the Kuril Islands, which Russia has controlled since World War II.",
+        "keyPlayers": [
+          {
+            "name": "Junichi Nakano",
+            "role": "Japanese Defense Ministry spokesperson"
+          }
+        ],
+        "whatNext": "Russia stated it would take compensatory countermeasures to ensure its national defense capability.",
+        "timeline": [
+          {
+            "date": "11 December 2026",
+            "label": "Japan begins operations of the missile system at Camp Kamifurano."
+          }
+        ],
+        "simpler": "Japan put long-range missiles on a northern island near Russia, and Russia said it will respond with its own defense measures."
       }
     },
     {
@@ -1307,6 +2282,144 @@
           }
         ],
         "simpler": "South African human rights lawyer Navi Pillay was awarded the Nobel Peace Prize in Norway for her lifelong work supporting international law and justice."
+      }
+    },
+    {
+      "id": "ev-b8d4105a0d54",
+      "headline": "Cyclone Kaani Makes Rare Landfall in the Maldives",
+      "summary": "Cyclone Kaani struck the Maldives, marking the first time a cyclone has made landfall in the island nation since 1878. The archipelago declared a national state of disaster, with winds reaching up to 128 kmph, prompting evacuations and travel disruptions.",
+      "whyItMatters": "The rare storm has triggered widespread disruptions, including international flight diversions and shelter evacuations across low-lying atolls.",
+      "topic": "disaster",
+      "time": "2026-12-11T11:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Maldives",
+          "at": [
+            73.508,
+            4.174
+          ],
+          "country": "MV"
+        },
+        {
+          "name": "Sri Lanka",
+          "at": [
+            80.705,
+            7.581
+          ],
+          "country": "LK"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Maldives hit by cyclone for first time in 150 years",
+          "url": "https://thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+          "publishedAt": "2026-12-11T10:13:16.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "url": "https://bbc.co.uk/news/articles/cw8082m5ydx7o",
+          "publishedAt": "2026-12-11T04:17:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "juneesoutherncross.com.au",
+          "title": "Cyclone makes rare direct hit on Maldives",
+          "url": "https://juneesoutherncross.com.au/story/9407777/cyclone-makes-rare-direct-hit-on-maldives",
+          "publishedAt": "2026-12-11T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "idahopress.com",
+          "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
+          "url": "https://idahopress.com/news/world/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported/article_cebb4d6b-2a9c-5002-b500-f399476a7dfe.html",
+          "publishedAt": "2026-12-11T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cravenherald.co.uk",
+          "title": "UK issues Maldives travel warning due to Cyclone Kaani",
+          "url": "https://cravenherald.co.uk/news/national/uk-today/26809126.uk-issues-maldives-travel-warning-due-cyclone-kaani",
+          "publishedAt": "2026-12-11T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 59.1,
+      "countries": [
+        "MV",
+        "LK",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 73.508,
+          "lat": 4.174,
+          "zoom": 7.5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MV",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "LK",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "area",
+            "id": "area",
+            "center": [
+              73.508,
+              4.174
+            ],
+            "radiusKm": 100,
+            "tone": "alert"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Before hitting the Maldives, Cyclone Kaani brought torrential rains and floods to Sri Lanka as part of a rare twin-storm system interacting with Cyclone Bertrand across the equator.",
+        "keyPlayers": [
+          {
+            "name": "Mohamed Muizzu",
+            "role": "President of the Maldives"
+          }
+        ],
+        "whatNext": "The cyclone was expected to move away from the country around noon local time.",
+        "timeline": [
+          {
+            "date": "10 December 2026",
+            "label": "Maldives declares a national state of disaster"
+          },
+          {
+            "date": "11 December 2026",
+            "label": "Cyclone Kaani makes landfall"
+          }
+        ],
+        "simpler": "A powerful cyclone hit the Maldives for the first time in nearly 150 years, forcing emergency preparations and shelter evacuations."
       }
     },
     {
@@ -1620,6 +2733,138 @@
       }
     },
     {
+      "id": "ev-44c86de84d92",
+      "headline": "CDU-Bundesvorstand stimmt für Parteiausschluss von Mike Mohring",
+      "summary": "The federal executive board of the CDU has unanimously voted in favor of expelling former state party leader Mike Mohring. The move comes after Mohring took up a state secretary position in the AfD-led minority government in Saxony-Anhalt.",
+      "whyItMatters": "The party leadership is drawing a clear line against cooperation with the AfD, stating that anyone joining an AfD-led government cannot remain a member of the CDU.",
+      "topic": "politics",
+      "time": "2026-12-11T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Saxony",
+          "at": [
+            13,
+            51
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
+          "url": "https://tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
+          "publishedAt": "2026-12-11T09:53:53.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "infranken.de",
+          "title": "CDU-Vorstand einstimmig für Parteiausschluss Mohrings",
+          "url": "https://infranken.de/deutschland/cdu-vorstand-einstimmig-fuer-parteiausschluss-mohrings-art-6417812",
+          "publishedAt": "2026-12-11T09:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "express.de",
+          "title": "Mike Mohring: CDU will Parteiausschluss",
+          "url": "https://express.de/politik-und-wirtschaft/mike-mohring-cdu-will-parteiausschluss-1437830",
+          "publishedAt": "2026-12-11T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "rhein-zeitung.de",
+          "title": "Nach Siegmund-Wahl: CDU-Vorstand einstimmig für Parteiausschluss Mohrings",
+          "url": "https://rhein-zeitung.de/deutschland-welt/politik/cdu-vorstand-einstimmig-fuer-parteiausschluss-mohrings_arid-4176939.html",
+          "publishedAt": "2026-12-11T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "n-tv.de",
+          "title": "Amt in AfD-Regierung: CDU-Bundesvorstand stimmt für Parteiausschluss von Mike Mohring",
+          "url": "https://n-tv.de/politik/CDU-Bundesvorstand-stimmt-fuer-Parteiausschluss-von-Mike-Mohring-id31634708.html",
+          "publishedAt": "2026-12-11T09:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.5,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 13,
+          "lat": 51,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              13,
+              51
+            ],
+            "label": "Saxony",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The process began after Mohring became a state secretary for efficiency and restructuring in the finance and economic ministry of Saxony-Anhalt under an AfD-led government. He declined a prior request from the party to step down voluntarily.",
+        "keyPlayers": [
+          {
+            "name": "Mike Mohring",
+            "role": "Former regional party leader facing expulsion and new state secretary in Saxony-Anhalt"
+          },
+          {
+            "name": "Friedrich Merz",
+            "role": "CDU leader"
+          },
+          {
+            "name": "Niklas Waßmann",
+            "role": "General secretary of the CDU in Thuringia"
+          },
+          {
+            "name": "Franziska Hoppermann",
+            "role": "CDU general secretary"
+          }
+        ],
+        "whatNext": "A party court will decide on the expulsion. Mohring has the option to appeal the decision through higher party court instances, which could draw out the process over a longer period.",
+        "timeline": [
+          {
+            "date": "8 December 2026",
+            "label": "Party initiated the exclusion procedure"
+          },
+          {
+            "date": "10 December 2026",
+            "label": "Mohring stated in an interview that he works for the state of Saxony-Anhalt rather than a political opponent"
+          },
+          {
+            "date": "11 December 2026",
+            "label": "CDU federal executive board unanimously voted for the expulsion"
+          }
+        ],
+        "simpler": "A former German regional politician joined a government led by the AfD party. Because of this, his party, the CDU, has voted to throw him out of the party, though he can appeal the decision in court."
+      }
+    },
+    {
       "id": "ev-92c26cdb3fdd",
       "headline": "Broadcaster Eamonn Holmes Dies Aged 67",
       "summary": "Veteran television presenter Eamonn Holmes has died at the age of 67. His family confirmed his passing following a career spanning more than four decades across major UK broadcasters.",
@@ -1857,6 +3102,133 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-8d98405428da",
+      "headline": "Car Bombing in Central Kyiv Kills Four, Including Senior Military Commander",
+      "summary": "A car bomb exploded in central Kyiv, killing four people, including Brigadier General Serhii Sirchenko, the deputy commander of Operational Command North. According to a law enforcement official, the blast also killed Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Borysovych Romaniuk, and former National Guard member Serhii Volodymyrovych Ohii.",
+      "whyItMatters": "The attack marks a high-profile assassination targeting senior military leadership in the Ukrainian capital amid ongoing conflict.",
+      "topic": "conflict",
+      "time": "2026-12-11T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "impartialreporter.com",
+          "title": "Car bombing in central Kyiv kills four including senior military commander",
+          "url": "https://impartialreporter.com/news/national/26810732.car-bombing-central-kyiv-kills-four-including-senior-military-commander",
+          "publishedAt": "2026-12-11T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander",
+          "url": "https://goskagit.com/news/world/car-bomb-in-central-kyiv-kills-4-including-a-senior-ukrainian-military-commander/article_79654bf9-b28f-508e-8367-a000a9de4d2a.html",
+          "publishedAt": "2026-12-11T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyadvertiser.com.au",
+          "title": "Senior commander among four killed in Kyiv car bomb",
+          "url": "https://dailyadvertiser.com.au/story/9407815/senior-commander-among-four-killed-in-kyiv-car-bomb",
+          "publishedAt": "2026-12-11T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ksat.com",
+          "title": "20 killed in Russian strike on a bus in southeastern Ukraine",
+          "url": "https://ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say",
+          "publishedAt": "2026-12-11T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news-gazette.com",
+          "title": "More than a dozen killed in Russian strikes on Ukraine overnight and into Friday",
+          "url": "https://news-gazette.com/news/nation-world/more-than-a-dozen-killed-in-russian-strikes-on-ukraine-overnight-and-into-friday/article_81de6133-cb0f-59c7-aedf-b94a1601edd6.html",
+          "publishedAt": "2026-12-11T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.3,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The blast occurred as Russian forces continued nationwide missile and drone strikes targeting infrastructure and urban centers.",
+        "keyPlayers": [
+          {
+            "name": "Serhii Sirchenko",
+            "role": "Brigadier General and Deputy Commander of Operational Command North"
+          }
+        ],
+        "whatNext": "Ukraine's Prosecutor General's Office has opened a terrorism investigation into the car bombing.",
+        "timeline": [
+          {
+            "date": "11 December 2026",
+            "label": "Car bomb explosion in central Kyiv"
+          }
+        ],
+        "simpler": "A car bomb in Kyiv killed four people, including a high-ranking military commander, during a wave of attacks."
+      }
     },
     {
       "id": "ev-bd18efebd6f6",
@@ -6327,127 +7699,6 @@
       "deeper": null
     },
     {
-      "id": "ev-f5c24ac552ce",
-      "headline": "Akhilesh Yadav visits Ayodhya's Ram Mandir ahead of assembly elections",
-      "summary": "Samajwadi Party chief Akhilesh Yadav visited Ayodhya's Ram Mandir to offer prayers, nearly three years after the temple's consecration ceremony. His visit drew protests and demonstrations rooted in political history, prompting Yadav to demand public identification of those who damaged party vehicles during the trip.",
-      "whyItMatters": "The high-profile temple visit carries significant political symbolism in Uttar Pradesh ahead of the upcoming assembly election.",
-      "topic": "politics",
-      "time": "2026-12-10T17:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Ayodhya",
-          "at": [
-            82.2,
-            26.8
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Uttar Pradesh",
-          "at": [
-            80.75,
-            27.25
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "prokerala.com",
-          "title": "Akhilesh Yadav's Ayodhya visit: Faith, optics, and the road to 2027 Assembly election",
-          "url": "https://prokerala.com/news/articles/a1847251.html",
-          "publishedAt": "2026-12-10T13:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "nyoooz.com",
-          "title": "Akhilesh Yadav says posters will identify those accused of Ayodhya vandalism",
-          "url": "https://nyoooz.com/lucknow/akhilesh-yadav-says-posters-will-identify-those-accused-of-2026-12-10",
-          "publishedAt": "2026-12-10T04:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "calcuttanews.net",
-          "title": "\"Lord Ram, Krishna not BJP's private property\": Sanjay Raut defends Rahul Gandhi, Akhilesh Yadav's temple visits",
-          "url": "https://calcuttanews.net/news/279494996/lord-ram-krishna-not-bjp-private-property-sanjay-raut-defends-rahul-gandhi-akhilesh-yadav-temple-visits",
-          "publishedAt": "2026-12-10T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "\"We will reopen all 26,000 primary schools\": Akhilesh Yadav",
-          "url": "https://bignewsnetwork.com/news/279495187/we-will-reopen-all-26000-primary-schools-akhilesh-yadav",
-          "publishedAt": "2026-12-10T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "mexicostar.com",
-          "title": "UP CEO assured action on SP's voter list demands within 24 hours, says Akhilesh Yadav",
-          "url": "https://mexicostar.com/news/279494684/up-ceo-assured-action-on-sp-voter-list-demands-within-24-hours-says-akhilesh-yadav",
-          "publishedAt": "2026-12-10T07:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 38.3,
-      "countries": [
-        "IN",
-        "CA"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 82.2,
-          "lat": 26.8,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "CA",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              82.2,
-              26.8
-            ],
-            "label": "Ayodhya",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              80.75,
-              27.25
-            ],
-            "label": "Uttar Pradesh",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-ba89e62816d8",
       "headline": "Woman killed and former husband dies in Zakynthos",
       "summary": "A 53-year-old woman was shot and killed outside her family home in Zakynthos by her 58-year-old former husband, who then took his own life. The couple's 23-year-old daughter heard the shots, found her parents, and called emergency services via 112.",
@@ -6647,102 +7898,6 @@
               31.2222
             ],
             "label": "Shanghai",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-02450f319305",
-      "headline": "BJP Appoints Election In-Charges for Five States Ahead of 2027 Polls",
-      "summary": "The Bharatiya Janata Party (BJP) named senior leaders and Union ministers as election in-charges and co-in-charges for five states holding assembly elections in 2027. The assignments cover Uttar Pradesh, Punjab, Uttarakhand, Goa, and Manipur.",
-      "whyItMatters": "These appointments set up the party's leadership structure and strategies to prepare for crucial upcoming state assembly elections.",
-      "topic": "politics",
-      "time": "2026-12-11T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "oneindia.com",
-          "title": "BJP Announces Election In-Charges For 5 States Ahead Of 2027 Assembly Polls: Check Full List",
-          "url": "https://oneindia.com/india/bjp-announces-election-in-charges-for-5-states-ahead-of-2027-assembly-polls-check-full-list-8284925.html",
-          "publishedAt": "2026-12-10T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "BJP makes Bhupender Yadav UP poll in-charge, C R Patil to look after Punjab",
-          "url": "https://timesofindia.indiatimes.com/india/bjp-makes-bhupender-yadav-up-poll-in-charge-c-r-patil-to-look-after-punjab/articleshow/136639050.cms",
-          "publishedAt": "2026-12-11T00:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "tarunmitra.in",
-          "title": "पांच राज्यों में चुनावी तैयारी तेज, BJP ने घोषित किए प्रभारी और सह-प्रभारी",
-          "url": "https://tarunmitra.in/state/fire-broke-out-in-charbagh-house-unconscious-person-found-inside/article-175953",
-          "publishedAt": "2026-12-10T13:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "dainiktribuneonline.com",
-          "title": "BJP ने पंजाब में सीआर पाटिल को बनाया चुनाव प्रभारी, डॉ. जितेंद्र सिंह सह-प्रभारी नियुक्त",
-          "url": "https://dainiktribuneonline.com/news/nation/bjp-election-incharges-punjab-cr-patil-jitendra-singh",
-          "publishedAt": "2026-12-10T10:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "sanjeevnitoday.com",
-          "title": "भूपेंद्र यादव बने यूपी में BJP के चुनाव प्रभारी: 5 राज्यों में जीत का रिकॉर्ड, अब उत्तर प्रदेश की कमान",
-          "url": "https://sanjeevnitoday.com/82680",
-          "publishedAt": "2026-12-10T10:15:00Z",
-          "language": "hi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 37.4,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2,
-          "lat": 28.6,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
             "emphasis": "primary"
           }
         ]
@@ -7397,99 +8552,6 @@
         ],
         "simpler": "Mexican security forces arrested a man in Culiacán accused of managing money and supplies for a local criminal organization, seizing weapons and drugs during the raid."
       }
-    },
-    {
-      "id": "ev-02c2c96901db",
-      "headline": "Gold and Silver Prices React to US Federal Reserve Rate Hike",
-      "summary": "Following a 25 basis point interest rate increase by the US Federal Reserve, global gold and silver prices experienced volatility before finishing positive on the day. Meanwhile, retail gold rates varied across different cities in India.",
-      "whyItMatters": "Higher benchmark interest rates raise the opportunity cost of holding precious metals, influencing market trends and retail buyer decisions.",
-      "topic": "economy",
-      "time": "2026-12-10T18:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "punjabijagran.com",
-          "title": "Gold Silver Price : ਉੱਧਰ ਫੈੱਡ ਨੇ ਵਧਾਈਆਂ ਵਿਆਜ ਦਰਾਂ, ਇੱਧਰ ਸੋਨਾ-ਚਾਂਦੀ ਦੀਆਂ ਕੀਮਤਾਂ ਡਿੱਗੀਆਂ; ਜਾਣੋ ਅੱਜ ਦੇ ਭਾਅ - Gold Silver Price While the Fed increased interest rates gold and silver prices fell Know todays prices",
-          "url": "https://punjabijagran.com/business/general-gold-silver-price-while-the-fed-increased-interest-rates-gold-and-silver-prices-fell-know-todays-prices-9726616.html",
-          "publishedAt": "2026-12-10T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "kitco.com",
-          "title": "Gold and silver rally despite rate hike",
-          "url": "https://kitco.com/opinion/2026-12-09/gold-and-silver-rally-despite-rate-hike",
-          "publishedAt": "2026-12-10T04:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "el-balad.com",
-          "title": "Gold Price Today: ₹12,090 per gram for 22-carat gold in India",
-          "url": "https://el-balad.com/17074215",
-          "publishedAt": "2026-12-10T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Gold prices in 2027 to hinge on interest rates, dollar and global economic risks: World Gold Council",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-prices-in-2027-to-hinge-on-interest-rates-dollar-and-global-economic-risks-world-gold-council/articleshow/136619279.cms",
-          "publishedAt": "2026-12-10T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "patrika.com",
-          "title": "Gold Rate Today: अमेरिकी फेड के फैसले से सोने-चांदी में गिरावट: सोना 3,742 डॉलर और चांदी 44.40 डॉलर तक फिसली | Gold Silver Rate Today Us Fed Rate Hike Mcx Forecast",
-          "url": "https://patrika.com/business-news/gold-silver-rate-today-us-fed-rate-hike-mcx-forecast-21174824",
-          "publishedAt": "2026-12-10T07:15:00Z",
-          "language": "hi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 36.2,
-      "countries": [
-        "US",
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 79.358,
-          "lat": 22.687,
-          "zoom": 3.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "IN",
-            "tone": "neutral"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-084ca8625dca",

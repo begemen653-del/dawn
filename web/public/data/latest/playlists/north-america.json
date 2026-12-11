@@ -4,12 +4,13 @@
   "scope": "north-america",
   "title": "North America",
   "eventIds": [
+    "ev-df312a76bd62",
+    "ev-57294e27da73",
+    "ev-ecbc38509ecc",
     "ev-f97abc97bd21",
     "ev-7f4789b75f67",
     "ev-4c7cb226ce66",
     "ev-01e920d282ba",
-    "ev-f6469d2b3217",
-    "ev-156f5ff91736",
-    "ev-8c6549bf2085"
+    "ev-f6469d2b3217"
   ]
 }
