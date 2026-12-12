@@ -1,8 +1,124 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T03:31:24.490Z",
+  "generatedAt": "2026-12-12T17:01:14.697Z",
   "events": [
+    {
+      "id": "ev-8f322cd7a6a7",
+      "headline": "Deadly Explosions at Serbian Explosives Factory Leave 11 Dead",
+      "summary": "A series of powerful blasts at the Prva Iskra Baric explosives factory near Belgrade on Saturday killed at least 11 people and injured over 1,600 others. The explosions forced evacuations and heavily damaged houses throughout the town.",
+      "whyItMatters": "The disaster has caused widespread destruction and massive civilian injuries, while prompting authorities to launch a high-level investigation that includes looking into the possibility of sabotage.",
+      "topic": "disaster",
+      "time": "2026-12-12T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Obrenovac",
+          "at": [
+            20.2,
+            44.6539
+          ],
+          "country": "RS"
+        },
+        {
+          "name": "Serbia",
+          "at": [
+            20.788,
+            44.19
+          ],
+          "country": "RS"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+          "url": "https://france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "publishedAt": "2026-12-12T08:36:07.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "11 killed, over 1,600 injured in huge blast at Serbian explosives factory",
+          "url": "https://thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
+          "publishedAt": "2026-12-12T14:04:43.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Politico Europe",
+          "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+          "url": "https://politico.eu/article/explosion-factory-serbia-prva-iskra",
+          "publishedAt": "2026-12-12T10:48:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory",
+          "url": "https://theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+          "publishedAt": "2026-12-12T16:30:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Blast at Serbian explosives factory kills 11, injures 1,600",
+          "url": "https://dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-12T12:41:00.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "RS"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 20.2,
+          "lat": 44.6539,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RS",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              20.2,
+              44.6539
+            ],
+            "label": "Obrenovac",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Prva Iskra plant produces explosives for major Serbian ammunition manufacturers that export products globally, including through third countries to Ukraine.",
+        "keyPlayers": [
+          {
+            "name": "Luka Causic",
+            "role": "Head of the Interior Ministry's emergency sector"
+          },
+          {
+            "name": "Bratislav Gasic",
+            "role": "Defense Minister"
+          }
+        ],
+        "whatNext": "Relevant authorities, including the prosecutor for organized crime, the police, and the army, will thoroughly investigate the circumstances and establish responsibility.",
+        "timeline": [
+          {
+            "date": "December 12, 2026",
+            "label": "Series of explosions occur at the Prva Iskra Baric factory"
+          }
+        ],
+        "simpler": "A huge explosion at a factory near Belgrade in Serbia killed 11 people and hurt more than 1,600 others, leading to an official investigation."
+      }
+    },
     {
       "id": "ev-10249c43eff4",
       "headline": "Putin and Zelenskyy Back Holiday Ceasefires and Prisoner Exchange",
@@ -189,6 +305,200 @@
           }
         ],
         "simpler": "Leaders from Russia, Ukraine, and the United States agreed to temporary ceasefires for the holidays and planned a large prisoner exchange."
+      }
+    },
+    {
+      "id": "ev-9f2a7cb36971",
+      "headline": "Catalan Separatist Leader Carles Puigdemont Returns to Spain",
+      "summary": "Carles Puigdemont, the leader of Catalonia's 2017 independence push, returned to Spain after nine years in exile following an amnesty. He was greeted by thousands of supporters in Barcelona and reiterated his call for an independent Catalonia.",
+      "whyItMatters": "His return marks a symbolic moment for the Catalan independence movement, though it comes at a time when separatist support has notably ebbed compared to peak years.",
+      "topic": "politics",
+      "time": "2026-12-12T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Barcelona",
+          "at": [
+            2.18333,
+            41.3833
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Spain",
+          "at": [
+            -3.465,
+            40.091
+          ],
+          "country": "ES"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+          "url": "https://france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+          "publishedAt": "2026-12-12T09:27:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Catalan separatist leader returns to Spain after nine years in exile",
+          "url": "https://theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+          "publishedAt": "2026-12-12T14:52:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+          "url": "https://aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+          "publishedAt": "2026-12-12T11:40:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "url": "https://npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "publishedAt": "2026-12-12T14:05:15.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+          "url": "https://euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+          "publishedAt": "2026-12-12T08:31:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Tagesschau",
+          "title": "Katalanischer Separatistenführer Puigdemont zurück in Spanien",
+          "url": "https://tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html",
+          "publishedAt": "2026-12-12T10:31:56.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "nordkurier.de",
+          "title": "Separatistenführer Puigdemont nach Spanien zurückgekehrt",
+          "url": "https://nordkurier.de/politik/separatistenfuehrer-puigdemont-nach-spanien-zurueckgekehrt-5080671",
+          "publishedAt": "2026-12-12T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "news.de",
+          "title": "Katalonien-Konflikt: Separatistenführer Puigdemont nach Spanien zurückgekehrt",
+          "url": "https://news.de/politik/860265979/separatistenfuehrer-puigdemont-nach-spanien-zurueckgekehrt-katalonien-konflikt-news-der-dpa-aktuell-zu-konflikten-justiz-und-katalonien/1",
+          "publishedAt": "2026-12-12T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "tagesspiegel.de",
+          "title": "Nach Amnestiegesetz: Separatistenführer Puigdemont nach Spanien zurückgekehrt",
+          "url": "https://tagesspiegel.de/internationales/dpa-katalonien-konflikt-separatistenfuhrer-puigdemont-nach-spanien-zuruckgekehrt-16400588.html",
+          "publishedAt": "2026-12-12T11:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "spiegel.de",
+          "title": "Katalonien: Separatistenführer Carles Puigdemont ist zurück in Spanien",
+          "url": "https://spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5",
+          "publishedAt": "2026-12-12T11:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 93.2,
+      "countries": [
+        "ES",
+        "BE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 3.25833,
+          "lat": 46.1083,
+          "zoom": 4.19333896477267
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "BE",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              4.33333,
+              50.8333
+            ],
+            "to": [
+              2.18333,
+              41.3833
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              2.18333,
+              41.3833
+            ],
+            "label": "Barcelona",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Puigdemont fled to Belgium in 2017 following a unilaterally declared independence vote that led to a police crackdown and charges of rebellion and misuse of public funds, which were cleared by the Spanish Supreme Court in November under an amnesty law.",
+        "keyPlayers": [
+          {
+            "name": "Carles Puigdemont",
+            "role": "Catalan separatist leader"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "2017",
+            "label": "Catalonia independence attempt and Puigdemont flees to Belgium"
+          },
+          {
+            "date": "November",
+            "label": "Spanish supreme court clears criminal case under an amnesty law"
+          },
+          {
+            "date": "December 12, 2026",
+            "label": "Puigdemont returns to Spain"
+          }
+        ],
+        "simpler": "Catalan leader Carles Puigdemont came back to Spain after living abroad for nine years, after his legal charges were dropped."
       }
     },
     {
@@ -491,6 +801,146 @@
           }
         ],
         "simpler": "A gunman attacked a mosque in Milwaukee, killing one person before an armed bystander stopped him."
+      }
+    },
+    {
+      "id": "ev-b58e4d928026",
+      "headline": "Belgian Prime Minister Bart de Wever Resigns Over Budget Impasse",
+      "summary": "Belgian Prime Minister Bart de Wever resigned after months of unsuccessful negotiations with his coalition government over a stringent austerity budget. King Philippe accepted the resignation and asked the government to handle day-to-day business.",
+      "whyItMatters": "The collapse of the government leaves Belgium facing political uncertainty, with potential outcomes including efforts to form a new coalition or the triggering of snap parliamentary elections.",
+      "topic": "politics",
+      "time": "2026-12-12T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Belgium",
+          "at": [
+            4.8,
+            50.785
+          ],
+          "country": "BE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+          "url": "https://dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-12T16:41:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "publishedAt": "2026-12-12T16:41:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Belgian prime minister resigns after failing to break budget deadlock",
+          "url": "https://aa.com.tr/en/europe/belgian-prime-minister-resigns-after-failing-to-break-budget-deadlock/4156901",
+          "publishedAt": "2026-12-12T14:50:59.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Belgian government collapses as king accepts prime minister’s resignation",
+          "url": "https://aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
+          "publishedAt": "2026-12-12T12:57:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Belgium’s Prime Minister resigns after failing to break budget deadlock",
+          "url": "https://thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece",
+          "publishedAt": "2026-12-12T14:34:43.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.3,
+      "countries": [
+        "BE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-26104048",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Royal_Palace_in_Brussels.JPG/500px-Royal_Palace_in_Brussels.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "The Royal Palace of Brussels .",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The resignation follows a persistent deadlock over finding 10 billion euros in savings by 2029, which sparked mass protests and national strikes after disagreements arose over healthcare cuts and VAT increases.",
+        "keyPlayers": [
+          {
+            "name": "Bart de Wever",
+            "role": "Belgian Prime Minister"
+          },
+          {
+            "name": "King Philippe",
+            "role": "King of Belgium"
+          }
+        ],
+        "whatNext": "Efforts could be made to form a new coalition government, or Belgium could face fresh parliamentary elections.",
+        "timeline": [
+          {
+            "date": "February 2025",
+            "label": "Bart de Wever takes office as prime minister"
+          },
+          {
+            "date": "Early November",
+            "label": "De Wever first offers to step down, but the king asks him to stay"
+          },
+          {
+            "date": "December 12, 2026",
+            "label": "King Philippe accepts De Wever's resignation"
+          }
+        ],
+        "simpler": "Belgium's Prime Minister Bart de Wever stepped down after his government failed to agree on a budget plan to save money."
       }
     },
     {
@@ -1654,6 +2104,118 @@
       "deeper": null
     },
     {
+      "id": "ev-a6b1ace47bba",
+      "headline": "West Bengal political tensions rise following attack on Abhishek Banerjee's convoy",
+      "summary": "West Bengal Chief Minister Mamata Banerjee lashed out at the police and state administration after a convoy carrying TMC MP Abhishek Banerjee was attacked near Joka in Kolkata. Accusing authorities of acting on behalf of the BJP, Mamata staged a sit-in protest after her own convoy was stopped by police, while opposition leaders condemned the violence.",
+      "whyItMatters": "The incident has heightened political friction and street-level tensions between rival parties in West Bengal.",
+      "topic": "politics",
+      "time": "2026-12-12T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kolkata",
+          "at": [
+            88.3697,
+            22.5697
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Mamata Banerjee after attack on Abhishek's convoy: 'You can murder me, but...'",
+          "url": "https://moneycontrol.com/news/india/mamata-banerjee-after-attack-on-abhishek-s-convoy-you-can-murder-me-but-14102274.html",
+          "publishedAt": "2026-12-12T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "Kejriwal condemns attack on Abhishek Banerjee, accuses BJP of resorting to street-level hooliganism",
+          "url": "https://news.webindia123.com/news/Articles/India/20261212/4531819.html",
+          "publishedAt": "2026-12-12T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "\"This is misrule; do not provoke us\": Mamata Banerjee amid tensions following attack on Abhishek Banerjee's convoy",
+          "url": "https://calcuttanews.net/news/279499360/this-is-misrule-do-not-provoke-us-mamata-banerjee-amid-tensions-following-attack-on-abhishek-banerjee-convoy",
+          "publishedAt": "2026-12-12T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freepressjournal.in",
+          "title": "'It Is An Illegal Detention, I Will Go To The Court': Mamata Banerjee After Police Stop Her Convoy Following Attack On Abhishek Banerjee",
+          "url": "https://freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee",
+          "publishedAt": "2026-12-12T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deshbandhu.co.in",
+          "title": "कोलकाता में अभिषेक बनर्जी के काफिले पर हमला, कार के शीशे तोड़े; ईंट-अंडे फेंके | Abhishek Banerjee convoy attacked in Kolkata car windows smashed",
+          "url": "https://deshbandhu.co.in/westbangal/abhishek-banerjee-convoy-attacked-in-kolkata-car-windows-smashed-335853",
+          "publishedAt": "2026-12-12T08:45:00Z",
+          "language": "hi"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 55.2,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 88.3697,
+          "lat": 22.5697,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              88.3697,
+              22.5697
+            ],
+            "label": "Kolkata",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Tensions escalated after TMC MP Abhishek Banerjee's vehicle was targeted by crowds throwing bricks, stones, and eggs near Joka, leading to accusations of severe security failures and subsequent police restrictions on TMC leaders.",
+        "keyPlayers": [
+          {
+            "name": "Mamata Banerjee",
+            "role": "Chief Minister of West Bengal and TMC Chief"
+          },
+          {
+            "name": "Abhishek Banerjee",
+            "role": "TMC MP"
+          },
+          {
+            "name": "Arvind Kejriwal",
+            "role": "AAP National Convenor"
+          }
+        ],
+        "whatNext": "Mamata Banerjee stated she would take legal action and go to court regarding her detention by police.",
+        "timeline": [
+          {
+            "date": "12 December 2026",
+            "label": "Convoy attacked and Mamata Banerjee confronts police in Kolkata"
+          }
+        ],
+        "simpler": "Political tensions are running high in West Bengal after a convoy carrying politician Abhishek Banerjee was attacked in Kolkata. Chief Minister Mamata Banerjee blamed the police and the BJP for the violence and protested her own detention."
+      }
+    },
+    {
       "id": "ev-4c6ff8b4d029",
       "headline": "Spain requests postponement of EU vote on lifting sanctions on Delcy Rodríguez",
       "summary": "Spain's acting government has asked the European Union to delay a planned vote on lifting sanctions against Venezuelan interim president Delcy Rodríguez. The request has caused surprise and discomfort among several EU member states, who had previously reached a technical consensus on the matter.",
@@ -2117,6 +2679,235 @@
           }
         ],
         "simpler": "China's president will travel to the United States for the G20 summit to discuss global economy and development, though details about a trade truce remain unconfirmed."
+      }
+    },
+    {
+      "id": "ev-d3722e61c78c",
+      "headline": "Malaysia opens Beijing-backed East Coast Rail Link",
+      "summary": "Malaysia officially launched commercial operations for the first phase of its 18 billion US dollar East Coast Rail Link, a major infrastructure project backed by China. Prime Minister Anwar Ibrahim marked the occasion by praising the initiative and highlighting fairer trade relations.",
+      "whyItMatters": "The major rail link connects regions across the country, boosting transportation and strengthening trade ties supported by international investment.",
+      "topic": "business",
+      "time": "2026-12-12T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Malaysia",
+          "at": [
+            113.837,
+            2.529
+          ],
+          "country": "MY"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "title": "Malaysia’s China-backed US$18 billion East Coast Rail Link takes maiden trip",
+          "url": "https://scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
+          "publishedAt": "2026-12-12T13:21:47.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Malaysia officially launches commercial operations of $18B East Coast Rail Link",
+          "url": "https://aa.com.tr/en/asia-pacific/malaysia-officially-launches-commercial-operations-of-18b-east-coast-rail-link/4156702",
+          "publishedAt": "2026-12-12T10:50:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "stcatharinesstandard.ca",
+          "title": "Anwar hails China's 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
+          "url": "https://stcatharinesstandard.ca/business/anwar-hails-china-s-fairer-trade-as-malaysia-opens-a-major-beijing-backed-rail-link/article_877254d3-3494-5b29-b3d7-8f577a1581a6.html",
+          "publishedAt": "2026-12-12T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiabulletin.com",
+          "title": "1st phase of Malaysia's East Coast Rail Link officially begins operations",
+          "url": "https://asiabulletin.com/news/279499500/1st-phase-of-malaysia-east-coast-rail-link-officially-begins-operations",
+          "publishedAt": "2026-12-12T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "malaysiasun.com",
+          "title": "Roundup: 1st phase of Malaysia's East Coast Rail Link officially begins operations",
+          "url": "https://malaysiasun.com/news/279499498/roundup-1st-phase-of-malaysia-east-coast-rail-link-officially-begins-operations",
+          "publishedAt": "2026-12-12T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 52.6,
+      "countries": [
+        "MY",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 113.837,
+          "lat": 2.529,
+          "zoom": 4.8
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MY",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The East Coast Rail Link is an ambitious 18 billion US dollar project backed by China that previously faced cancellation before being revived and completing its maiden trip.",
+        "keyPlayers": [
+          {
+            "name": "Anwar Ibrahim",
+            "role": "Prime Minister of Malaysia"
+          }
+        ],
+        "whatNext": "The sources do not mention specific future project phases or operational schedules.",
+        "timeline": [
+          {
+            "date": "12 December 2026",
+            "label": "First phase of the East Coast Rail Link begins commercial operations"
+          }
+        ],
+        "simpler": "Malaysia has officially opened the first part of a massive 18 billion dollar railway line built with China's backing. The country's Prime Minister praised the project as a step toward fairer international trade."
+      }
+    },
+    {
+      "id": "ev-81f17a0f5152",
+      "headline": "Indian political spat erupts over remarks on Muhammad Ali Jinnah",
+      "summary": "Political friction has intensified in India after Samajwadi Party MLA Tufani Saroj defended Congress leader Rajendra Pal Gautam's remarks about Muhammad Ali Jinnah. Saroj argued that Jinnah contributed to India's freedom struggle and compared the stance to the BJP's view of veteran leader LK Advani, drawing sharp criticism from the BJP.",
+      "whyItMatters": "The remarks have sparked protests and fierce political exchanges between regional parties and the ruling party over historical figures and national identity.",
+      "topic": "politics",
+      "time": "2026-12-12T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Delhi",
+          "at": [
+            77.2167,
+            28.6667
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "moneycontrol.com",
+          "title": "'I also respect Jinnah': SP MLA Tufani Saroj backs Congress leader Rajendra Pal Gautam, questions BJP's stand",
+          "url": "https://moneycontrol.com/news/india/i-also-respect-jinnah-sp-mla-tufani-saroj-backs-congress-leader-rajendra-pal-gautam-questions-bjp-s-stand-14102347.html",
+          "publishedAt": "2026-12-12T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiagazette.com",
+          "title": "Delhi: BJYM workers protest outside Congress office ove Rajendra Gautam's Jinnah remark",
+          "url": "https://indiagazette.com/news/279499627/delhi-bjym-workers-protest-outside-congress-office-ove-rajendra-gautam-jinnah-remark",
+          "publishedAt": "2026-12-12T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiabulletin.com",
+          "title": "\"Pursuing same brand of politics as Muslim League\": Ashwini Vaishnaw slams Congress over 'Jinnah' remark",
+          "url": "https://asiabulletin.com/news/279499062/pursuing-same-brand-of-politics-as-muslim-league-ashwini-vaishnaw-slams-congress-over-jinnah-remark",
+          "publishedAt": "2026-12-12T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ianslive.in",
+          "title": "No harm in saying 'Jinnah ji': SP MP Patel backs Cong's UP in-charge",
+          "url": "https://ianslive.in/no-harm-in-saying-jinnah-ji-samajwadi-party-mp-sp-singh-patel-backs-congs-up-in-charge--20261212134201",
+          "publishedAt": "2026-12-12T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "prokerala.com",
+          "title": "'Jinnah in Congress' mind, its culture': Ashwini Vaishnaw slams party over controversial remark",
+          "url": "https://prokerala.com/news/articles/a1847962.html",
+          "publishedAt": "2026-12-12T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 52.2,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 79.358,
+          "lat": 22.687,
+          "zoom": 3.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2167,
+              28.6667
+            ],
+            "label": "Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The controversy began when Congress Uttar Pradesh in-charge Rajendra Pal Gautam made a reference honoring Muhammad Ali Jinnah, prompting swift pushback from the BJP and subsequent defense from opposition lawmakers.",
+        "keyPlayers": [
+          {
+            "name": "Tufani Saroj",
+            "role": "Samajwadi Party MLA"
+          },
+          {
+            "name": "Rajendra Pal Gautam",
+            "role": "Congress Uttar Pradesh In-charge"
+          },
+          {
+            "name": "Ashwini Vaishnaw",
+            "role": "Union Minister / BJP Leader"
+          }
+        ],
+        "whatNext": "Local protests have emerged, including demonstrations by youth wing workers outside the Congress office, while seat-sharing talks for upcoming polls remain a point of discussion.",
+        "timeline": [
+          {
+            "date": "12 December 2026",
+            "label": "SP MLA defends Jinnah remarks amidst ongoing political backlash"
+          }
+        ],
+        "simpler": "A political argument started in India after an opposition politician defended comments praising Muhammad Ali Jinnah. The ruling party strongly criticized the remarks, accusing the opposition of poor judgment regarding historical figures."
       }
     },
     {
@@ -2759,6 +3550,140 @@
           }
         ],
         "simpler": "Records show that Andy Burnham, while serving as mayor, had 54 meetings and events connected to Manchester City, which have now been published following public pressure."
+      }
+    },
+    {
+      "id": "ev-391c72fb684c",
+      "headline": "IMF Approves $1.2 Billion in Financing for Pakistan",
+      "summary": "The International Monetary Fund approved about $1.2 billion in disbursements for Pakistan after completing reviews of two lending programs. The lender noted that Pakistan's policy performance helped maintain macroeconomic stability despite disruptions from the war in the Middle East.",
+      "whyItMatters": "The funding provides vital financial support as Pakistan seeks to maintain stability, though the IMF warned that geopolitical tensions and volatile energy prices still pose risks to the country's economic outlook.",
+      "topic": "economy",
+      "time": "2026-12-12T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Islamabad",
+          "at": [
+            73.1667,
+            33.7
+          ],
+          "country": "PK"
+        },
+        {
+          "name": "Balochistan",
+          "at": [
+            65.6436,
+            28.4785
+          ],
+          "country": "PK"
+        },
+        {
+          "name": "Pakistan",
+          "at": [
+            68.546,
+            29.328
+          ],
+          "country": "PK"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "aol.com",
+          "title": "IMF clears $1.2 billion for Pakistan",
+          "url": "https://aol.com/articles/imf-clears-1-2-billion-012440000.html",
+          "publishedAt": "2026-12-12T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "geo.tv",
+          "title": "Pakistan secures $1.2bn in IMF funding as Executive Board clears two loan reviews",
+          "url": "https://geo.tv/latest/694775-pakistan-secures-12bn-imf-funding-as-executive-board-clears-two-loan-reviews",
+          "publishedAt": "2026-12-12T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "IMF clears $1.5b for Pakistan",
+          "url": "https://asiaone.com/money/imf-clears-15b-pakistan",
+          "publishedAt": "2026-12-12T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "business-standard.com",
+          "title": "IMF clears $1.2 bn for Pakistan, flags risks to country's economic outlook",
+          "url": "https://business-standard.com/world-news/imf-clears-1-2-bn-for-pakistan-flags-risks-to-country-s-economic-outlook-126121200210_1.html",
+          "publishedAt": "2026-12-12T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "IMF approves $1.2 billion in loans to bolster Pakistan finances",
+          "url": "https://moneycontrol.com/world/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances-article-14102116.html",
+          "publishedAt": "2026-12-12T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.3,
+      "countries": [
+        "PK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 73.1667,
+          "lat": 33.7,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "PK",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              73.1667,
+              33.7
+            ],
+            "label": "Islamabad",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              65.6436,
+              28.4785
+            ],
+            "label": "Balochistan",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Pakistan secured a $7 billion bailout program from the International Monetary Fund in 2024 to support its economy and strengthen public finances.",
+        "keyPlayers": [
+          {
+            "name": "Nigel Clarke",
+            "role": "IMF Deputy Managing Director"
+          }
+        ],
+        "whatNext": "The IMF suggested that Pakistan's central bank should be ready to tighten monetary policy further if necessary to keep inflation expectations anchored.",
+        "timeline": [
+          {
+            "date": "2024",
+            "label": "Pakistan secured a $7 billion bailout program from the IMF."
+          },
+          {
+            "date": "December 11, 2026",
+            "label": "IMF Executive Board completed program reviews and approved $1.2 billion."
+          }
+        ],
+        "simpler": "The International Monetary Fund agreed to give Pakistan about $1.2 billion to help with its economy, but warned that economic risks remain."
       }
     },
     {
@@ -11291,112 +12216,6 @@
             ],
             "label": "Athens",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-9565fe80e93f",
-      "headline": "Wrestler Vinesh Phogat challenges WFI suspension in Delhi High Court",
-      "summary": "Olympian wrestler Vinesh Phogat filed a petition in the Delhi High Court to challenge her six-month suspension by the Wrestling Federation of India. Phogat argued she was never served an official order and learned of the disciplinary ban through media reports.",
-      "whyItMatters": "The legal challenge brings further attention to ongoing governance disputes and disciplinary actions within Indian wrestling.",
-      "topic": "sports",
-      "time": "2026-12-11T21:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "mangalorean.com",
-          "title": "Wrestler Vinesh Phogat challenges WFI suspension in Delhi High Court",
-          "url": "https://mangalorean.com/wrestler-vinesh-phogat-challenges-wfi-suspension-in-delhi-high-court",
-          "publishedAt": "2026-12-11T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "barandbench.com",
-          "title": "Vinesh Phogat moves Delhi High Court for stay on WFI's 6-month suspension",
-          "url": "https://barandbench.com/news/vinesh-phogat-moves-delhi-high-court-for-stay-on-wfis-6-month-suspension",
-          "publishedAt": "2026-12-11T17:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "Vinesh Phogat moves Delhi High Court against WFI's six-month suspension, seeks stay on order",
-          "url": "https://bignewsnetwork.com/news/279497991/vinesh-phogat-moves-delhi-high-court-against-wfi-six-month-suspension-seeks-stay-on-order",
-          "publishedAt": "2026-12-11T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiagazette.com",
-          "title": "\"Driven by spirit of revenge\": Congress MP Deepender Singh Hooda accuses WFI of vendetta over Vinesh Phogat's six-month suspension",
-          "url": "https://indiagazette.com/news/279497060/driven-by-spirit-of-revenge-congress-mp-deepender-singh-hooda-accuses-wfi-of-vendetta-over-vinesh-phogat-six-month-suspension",
-          "publishedAt": "2026-12-11T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ianslive.in",
-          "title": "Vinesh Phogat flags 'serious concern' over delay in Haryana wrestling trials",
-          "url": "https://ianslive.in/vinesh-phogat-flags-serious-concern-over-delay-in-haryana-wrestling-trials--20261211120834",
-          "publishedAt": "2026-12-11T07:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 30.7,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2,
-          "lat": 28.6,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "secondary"
           }
         ]
       },

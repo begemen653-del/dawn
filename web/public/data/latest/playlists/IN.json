@@ -4,12 +4,13 @@
   "scope": "IN",
   "title": "India",
   "eventIds": [
+    "ev-a6b1ace47bba",
+    "ev-81f17a0f5152",
     "ev-a630a5eb2949",
     "ev-afd722ffa912",
     "ev-4e46ffa61474",
     "ev-d322f878530f",
     "ev-ecf3951372b2",
-    "ev-0868e19c21ee",
-    "ev-9565fe80e93f"
+    "ev-0868e19c21ee"
   ]
 }
