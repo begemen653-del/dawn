@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "TZ",
   "title": "Tanzania",
   "eventIds": [
-    "ev-7753782b8a08",
-    "ev-c5122ef87ed7"
+    "ev-b1cd451311e0"
   ]
 }

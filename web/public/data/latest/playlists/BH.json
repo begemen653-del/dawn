@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "BH",
   "title": "Bahrain",
   "eventIds": [
-    "ev-68a1ead19995",
-    "ev-ee964edb2a7a"
+    "ev-8bdb55d58b53"
   ]
 }

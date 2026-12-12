@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "SM",
   "title": "San Marino",
-  "eventIds": [
-    "ev-4918187103da"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about San Marino in the last 24 hours."
 }

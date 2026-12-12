@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "LK",
   "title": "Sri Lanka",
   "eventIds": [
-    "ev-d213213a4a41",
-    "ev-484674d97490",
-    "ev-5275ec34ea90"
+    "ev-469a7d414e2e",
+    "ev-2c51aec83ff0"
   ]
 }

@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "BD",
   "title": "Bangladesh",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Bangladesh in the last 24 hours."
+  "eventIds": [
+    "ev-d322f878530f",
+    "ev-c2cfa252c792",
+    "ev-f3351e687d11",
+    "ev-3e5471b52f59"
+  ]
 }

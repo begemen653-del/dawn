@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "ER",
   "title": "Eritrea",
   "eventIds": [
-    "ev-9157a4312c48",
-    "ev-980dde8663f6"
+    "ev-d3a1a5d5aa75",
+    "ev-daf813a6283d",
+    "ev-092f8103b62c"
   ]
 }

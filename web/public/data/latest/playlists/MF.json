@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "MF",
   "title": "Saint Martin",
-  "eventIds": [
-    "ev-810d98dcc361"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Saint Martin in the last 24 hours."
 }

@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "AG",
   "title": "Antigua and Barbuda",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Antigua and Barbuda in the last 24 hours."
+  "eventIds": [
+    "ev-c94129995580"
+  ]
 }

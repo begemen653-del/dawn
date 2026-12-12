@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "LA",
   "title": "Laos",
-  "eventIds": [
-    "ev-4507187d8271"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Laos in the last 24 hours."
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T17:01:33.326Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T03:31:24.490Z",
   "sample": false,
   "scopes": [
     {
@@ -12,27 +12,27 @@
     {
       "scope": "europe",
       "file": "playlists/europe.json",
-      "count": 8
+      "count": 7
     },
     {
       "scope": "asia",
       "file": "playlists/asia.json",
-      "count": 8
+      "count": 6
     },
     {
       "scope": "north-america",
       "file": "playlists/north-america.json",
-      "count": 8
+      "count": 5
     },
     {
       "scope": "south-america",
       "file": "playlists/south-america.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "middle-east",
       "file": "playlists/middle-east.json",
-      "count": 6
+      "count": 5
     },
     {
       "scope": "africa",
@@ -42,12 +42,12 @@
     {
       "scope": "oceania",
       "file": "playlists/oceania.json",
-      "count": 5
+      "count": 4
     },
     {
       "scope": "AF",
       "file": "playlists/AF.json",
-      "count": 4
+      "count": 3
     },
     {
       "scope": "AX",
@@ -57,12 +57,12 @@
     {
       "scope": "AL",
       "file": "playlists/AL.json",
-      "count": 5
+      "count": 4
     },
     {
       "scope": "DZ",
       "file": "playlists/DZ.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "AS",
@@ -72,12 +72,12 @@
     {
       "scope": "AD",
       "file": "playlists/AD.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "AO",
       "file": "playlists/AO.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "AI",
@@ -87,7 +87,7 @@
     {
       "scope": "AG",
       "file": "playlists/AG.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "AR",
@@ -107,17 +107,17 @@
     {
       "scope": "AU",
       "file": "playlists/AU.json",
-      "count": 7
+      "count": 5
     },
     {
       "scope": "AT",
       "file": "playlists/AT.json",
-      "count": 5
+      "count": 3
     },
     {
       "scope": "AZ",
       "file": "playlists/AZ.json",
-      "count": 5
+      "count": 4
     },
     {
       "scope": "BS",
@@ -127,17 +127,17 @@
     {
       "scope": "BH",
       "file": "playlists/BH.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "BD",
       "file": "playlists/BD.json",
-      "count": 0
+      "count": 4
     },
     {
       "scope": "BB",
       "file": "playlists/BB.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "BY",
@@ -147,7 +147,7 @@
     {
       "scope": "BE",
       "file": "playlists/BE.json",
-      "count": 4
+      "count": 6
     },
     {
       "scope": "BZ",
@@ -157,12 +157,12 @@
     {
       "scope": "BJ",
       "file": "playlists/BJ.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "BM",
       "file": "playlists/BM.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "BT",
@@ -172,12 +172,12 @@
     {
       "scope": "BO",
       "file": "playlists/BO.json",
-      "count": 3
+      "count": 1
     },
     {
       "scope": "BA",
       "file": "playlists/BA.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "BW",
@@ -187,7 +187,7 @@
     {
       "scope": "BR",
       "file": "playlists/BR.json",
-      "count": 7
+      "count": 5
     },
     {
       "scope": "IO",
@@ -202,17 +202,17 @@
     {
       "scope": "BN",
       "file": "playlists/BN.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "BG",
       "file": "playlists/BG.json",
-      "count": 5
+      "count": 3
     },
     {
       "scope": "BF",
       "file": "playlists/BF.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "BI",
@@ -222,17 +222,17 @@
     {
       "scope": "KH",
       "file": "playlists/KH.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "CM",
       "file": "playlists/CM.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "CA",
       "file": "playlists/CA.json",
-      "count": 7
+      "count": 6
     },
     {
       "scope": "CV",
@@ -252,12 +252,12 @@
     {
       "scope": "TD",
       "file": "playlists/TD.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "CL",
       "file": "playlists/CL.json",
-      "count": 4
+      "count": 3
     },
     {
       "scope": "CN",
@@ -267,7 +267,7 @@
     {
       "scope": "CO",
       "file": "playlists/CO.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "KM",
@@ -282,12 +282,12 @@
     {
       "scope": "CR",
       "file": "playlists/CR.json",
-      "count": 1
+      "count": 4
     },
     {
       "scope": "HR",
       "file": "playlists/HR.json",
-      "count": 4
+      "count": 3
     },
     {
       "scope": "CU",
@@ -302,22 +302,22 @@
     {
       "scope": "CY",
       "file": "playlists/CY.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "CZ",
       "file": "playlists/CZ.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "DK",
       "file": "playlists/DK.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "DJ",
       "file": "playlists/DJ.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "DM",
@@ -327,12 +327,12 @@
     {
       "scope": "DO",
       "file": "playlists/DO.json",
-      "count": 2
+      "count": 3
     },
     {
       "scope": "CD",
       "file": "playlists/CD.json",
-      "count": 2
+      "count": 0
     },
     {
       "scope": "TL",
@@ -342,17 +342,17 @@
     {
       "scope": "EC",
       "file": "playlists/EC.json",
-      "count": 2
+      "count": 5
     },
     {
       "scope": "EG",
       "file": "playlists/EG.json",
-      "count": 2
+      "count": 3
     },
     {
       "scope": "SV",
       "file": "playlists/SV.json",
-      "count": 4
+      "count": 2
     },
     {
       "scope": "GQ",
@@ -362,12 +362,12 @@
     {
       "scope": "ER",
       "file": "playlists/ER.json",
-      "count": 2
+      "count": 3
     },
     {
       "scope": "EE",
       "file": "playlists/EE.json",
-      "count": 2
+      "count": 3
     },
     {
       "scope": "SZ",
@@ -392,7 +392,7 @@
     {
       "scope": "FJ",
       "file": "playlists/FJ.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "FI",
@@ -402,17 +402,17 @@
     {
       "scope": "FR",
       "file": "playlists/FR.json",
-      "count": 4
+      "count": 2
     },
     {
       "scope": "PF",
       "file": "playlists/PF.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "GA",
       "file": "playlists/GA.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "GM",
@@ -422,17 +422,17 @@
     {
       "scope": "GE",
       "file": "playlists/GE.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "DE",
       "file": "playlists/DE.json",
-      "count": 6
+      "count": 4
     },
     {
       "scope": "GH",
       "file": "playlists/GH.json",
-      "count": 5
+      "count": 2
     },
     {
       "scope": "GR",
@@ -442,7 +442,7 @@
     {
       "scope": "GL",
       "file": "playlists/GL.json",
-      "count": 2
+      "count": 0
     },
     {
       "scope": "GD",
@@ -472,7 +472,7 @@
     {
       "scope": "GW",
       "file": "playlists/GW.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "GY",
@@ -482,12 +482,12 @@
     {
       "scope": "HT",
       "file": "playlists/HT.json",
-      "count": 4
+      "count": 1
     },
     {
       "scope": "HN",
       "file": "playlists/HN.json",
-      "count": 4
+      "count": 1
     },
     {
       "scope": "HK",
@@ -497,37 +497,37 @@
     {
       "scope": "HU",
       "file": "playlists/HU.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "IS",
       "file": "playlists/IS.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "IN",
       "file": "playlists/IN.json",
-      "count": 8
+      "count": 7
     },
     {
       "scope": "ID",
       "file": "playlists/ID.json",
-      "count": 6
+      "count": 4
     },
     {
       "scope": "IR",
       "file": "playlists/IR.json",
-      "count": 4
+      "count": 2
     },
     {
       "scope": "IQ",
       "file": "playlists/IQ.json",
-      "count": 4
+      "count": 2
     },
     {
       "scope": "IE",
       "file": "playlists/IE.json",
-      "count": 4
+      "count": 2
     },
     {
       "scope": "IM",
@@ -542,22 +542,22 @@
     {
       "scope": "IT",
       "file": "playlists/IT.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "CI",
       "file": "playlists/CI.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "JM",
       "file": "playlists/JM.json",
-      "count": 2
+      "count": 0
     },
     {
       "scope": "JP",
       "file": "playlists/JP.json",
-      "count": 6
+      "count": 4
     },
     {
       "scope": "JE",
@@ -567,7 +567,7 @@
     {
       "scope": "JO",
       "file": "playlists/JO.json",
-      "count": 1
+      "count": 2
     },
     {
       "scope": "KZ",
@@ -577,7 +577,7 @@
     {
       "scope": "KE",
       "file": "playlists/KE.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "KI",
@@ -587,22 +587,22 @@
     {
       "scope": "XK",
       "file": "playlists/XK.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "KW",
       "file": "playlists/KW.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "KG",
       "file": "playlists/KG.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "LA",
       "file": "playlists/LA.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "LV",
@@ -612,7 +612,7 @@
     {
       "scope": "LB",
       "file": "playlists/LB.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "LS",
@@ -622,7 +622,7 @@
     {
       "scope": "LR",
       "file": "playlists/LR.json",
-      "count": 1
+      "count": 5
     },
     {
       "scope": "LY",
@@ -642,37 +642,37 @@
     {
       "scope": "LU",
       "file": "playlists/LU.json",
-      "count": 3
+      "count": 1
     },
     {
       "scope": "MO",
       "file": "playlists/MO.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "MG",
       "file": "playlists/MG.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "MW",
       "file": "playlists/MW.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "MY",
       "file": "playlists/MY.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "MV",
       "file": "playlists/MV.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "ML",
       "file": "playlists/ML.json",
-      "count": 3
+      "count": 0
     },
     {
       "scope": "MT",
@@ -682,12 +682,12 @@
     {
       "scope": "MH",
       "file": "playlists/MH.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "MR",
       "file": "playlists/MR.json",
-      "count": 2
+      "count": 0
     },
     {
       "scope": "MU",
@@ -697,7 +697,7 @@
     {
       "scope": "MX",
       "file": "playlists/MX.json",
-      "count": 7
+      "count": 4
     },
     {
       "scope": "FM",
@@ -717,12 +717,12 @@
     {
       "scope": "MN",
       "file": "playlists/MN.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "ME",
       "file": "playlists/ME.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "MS",
@@ -732,12 +732,12 @@
     {
       "scope": "MA",
       "file": "playlists/MA.json",
-      "count": 1
+      "count": 2
     },
     {
       "scope": "MZ",
       "file": "playlists/MZ.json",
-      "count": 3
+      "count": 0
     },
     {
       "scope": "MM",
@@ -747,7 +747,7 @@
     {
       "scope": "NA",
       "file": "playlists/NA.json",
-      "count": 2
+      "count": 0
     },
     {
       "scope": "NR",
@@ -757,12 +757,12 @@
     {
       "scope": "NP",
       "file": "playlists/NP.json",
-      "count": 1
+      "count": 3
     },
     {
       "scope": "NL",
       "file": "playlists/NL.json",
-      "count": 2
+      "count": 6
     },
     {
       "scope": "NC",
@@ -772,22 +772,22 @@
     {
       "scope": "NZ",
       "file": "playlists/NZ.json",
-      "count": 4
+      "count": 1
     },
     {
       "scope": "NI",
       "file": "playlists/NI.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "NE",
       "file": "playlists/NE.json",
-      "count": 4
+      "count": 0
     },
     {
       "scope": "NG",
       "file": "playlists/NG.json",
-      "count": 5
+      "count": 3
     },
     {
       "scope": "NU",
@@ -802,7 +802,7 @@
     {
       "scope": "KP",
       "file": "playlists/KP.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "MK",
@@ -817,17 +817,17 @@
     {
       "scope": "NO",
       "file": "playlists/NO.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "OM",
       "file": "playlists/OM.json",
-      "count": 1
+      "count": 2
     },
     {
       "scope": "PK",
       "file": "playlists/PK.json",
-      "count": 7
+      "count": 5
     },
     {
       "scope": "PW",
@@ -837,22 +837,22 @@
     {
       "scope": "PS",
       "file": "playlists/PS.json",
-      "count": 1
+      "count": 3
     },
     {
       "scope": "PA",
       "file": "playlists/PA.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "PG",
       "file": "playlists/PG.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "PY",
       "file": "playlists/PY.json",
-      "count": 4
+      "count": 2
     },
     {
       "scope": "PE",
@@ -862,22 +862,22 @@
     {
       "scope": "PH",
       "file": "playlists/PH.json",
-      "count": 1
+      "count": 3
     },
     {
       "scope": "PL",
       "file": "playlists/PL.json",
-      "count": 3
+      "count": 6
     },
     {
       "scope": "PT",
       "file": "playlists/PT.json",
-      "count": 0
+      "count": 4
     },
     {
       "scope": "PR",
       "file": "playlists/PR.json",
-      "count": 2
+      "count": 0
     },
     {
       "scope": "QA",
@@ -902,7 +902,7 @@
     {
       "scope": "RW",
       "file": "playlists/RW.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "BL",
@@ -927,7 +927,7 @@
     {
       "scope": "MF",
       "file": "playlists/MF.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "PM",
@@ -937,7 +937,7 @@
     {
       "scope": "VC",
       "file": "playlists/VC.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "WS",
@@ -947,7 +947,7 @@
     {
       "scope": "SM",
       "file": "playlists/SM.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "ST",
@@ -962,17 +962,17 @@
     {
       "scope": "SN",
       "file": "playlists/SN.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "RS",
       "file": "playlists/RS.json",
-      "count": 2
+      "count": 4
     },
     {
       "scope": "SC",
       "file": "playlists/SC.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "SL",
@@ -992,12 +992,12 @@
     {
       "scope": "SK",
       "file": "playlists/SK.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "SI",
       "file": "playlists/SI.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "SB",
@@ -1007,12 +1007,12 @@
     {
       "scope": "SO",
       "file": "playlists/SO.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "ZA",
       "file": "playlists/ZA.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "KR",
@@ -1022,7 +1022,7 @@
     {
       "scope": "SS",
       "file": "playlists/SS.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "ES",
@@ -1032,7 +1032,7 @@
     {
       "scope": "LK",
       "file": "playlists/LK.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "SD",
@@ -1047,22 +1047,22 @@
     {
       "scope": "SE",
       "file": "playlists/SE.json",
-      "count": 0
+      "count": 3
     },
     {
       "scope": "CH",
       "file": "playlists/CH.json",
-      "count": 4
+      "count": 5
     },
     {
       "scope": "SY",
       "file": "playlists/SY.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "TW",
       "file": "playlists/TW.json",
-      "count": 5
+      "count": 2
     },
     {
       "scope": "TJ",
@@ -1072,17 +1072,17 @@
     {
       "scope": "TZ",
       "file": "playlists/TZ.json",
-      "count": 2
+      "count": 1
     },
     {
       "scope": "TH",
       "file": "playlists/TH.json",
-      "count": 2
+      "count": 5
     },
     {
       "scope": "TG",
       "file": "playlists/TG.json",
-      "count": 1
+      "count": 0
     },
     {
       "scope": "TO",
@@ -1097,12 +1097,12 @@
     {
       "scope": "TN",
       "file": "playlists/TN.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "TR",
       "file": "playlists/TR.json",
-      "count": 4
+      "count": 3
     },
     {
       "scope": "TM",
@@ -1127,17 +1127,17 @@
     {
       "scope": "UA",
       "file": "playlists/UA.json",
-      "count": 5
+      "count": 4
     },
     {
       "scope": "AE",
       "file": "playlists/AE.json",
-      "count": 3
+      "count": 7
     },
     {
       "scope": "GB",
       "file": "playlists/GB.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "US",
@@ -1152,32 +1152,32 @@
     {
       "scope": "UY",
       "file": "playlists/UY.json",
-      "count": 3
+      "count": 2
     },
     {
       "scope": "UZ",
       "file": "playlists/UZ.json",
-      "count": 1
+      "count": 2
     },
     {
       "scope": "VU",
       "file": "playlists/VU.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "VA",
       "file": "playlists/VA.json",
-      "count": 0
+      "count": 1
     },
     {
       "scope": "VE",
       "file": "playlists/VE.json",
-      "count": 5
+      "count": 3
     },
     {
       "scope": "VN",
       "file": "playlists/VN.json",
-      "count": 3
+      "count": 1
     },
     {
       "scope": "WF",
@@ -1192,22 +1192,22 @@
     {
       "scope": "YE",
       "file": "playlists/YE.json",
-      "count": 3
+      "count": 1
     },
     {
       "scope": "ZM",
       "file": "playlists/ZM.json",
-      "count": 0
+      "count": 2
     },
     {
       "scope": "ZW",
       "file": "playlists/ZW.json",
-      "count": 3
+      "count": 1
     }
   ],
   "learn": {
-    "title": "How a Coalition Government Works",
-    "body": "In parliamentary systems, a single political party often fails to win a majority of seats in the legislature. To form a government, multiple parties must negotiate and combine their seats to reach a majority threshold. This coalition agreement outlines shared policy goals and divides ministerial posts among the allied parties.",
-    "relatedEventId": "ev-cb830fda7926"
+    "title": "How a Government Shutdown is Avoided",
+    "body": "When the US Congress cannot agree on a full annual budget before funding expires, lawmakers often pass a stopgap spending bill. This temporary measure extends current funding levels for a short period to keep federal agencies open. It gives politicians more time to negotiate a permanent budget without halting essential government services.",
+    "relatedEventId": "ev-ecbc38509ecc"
   }
 }

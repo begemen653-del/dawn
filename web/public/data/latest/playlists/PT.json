@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "PT",
   "title": "Portugal",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Portugal in the last 24 hours."
+  "eventIds": [
+    "ev-5c48e619b417",
+    "ev-6227191e4461",
+    "ev-0d619cd7d7cd",
+    "ev-4037fa77d910"
+  ]
 }

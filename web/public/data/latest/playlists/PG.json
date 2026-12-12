@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "PG",
   "title": "Papua New Guinea",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Papua New Guinea in the last 24 hours."
+  "eventIds": [
+    "ev-a4a1d3bca9ea"
+  ]
 }

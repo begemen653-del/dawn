@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scope": "MH",
   "title": "Marshall Islands",
-  "eventIds": [
-    "ev-ef3c7bf5835b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Marshall Islands in the last 24 hours."
 }
