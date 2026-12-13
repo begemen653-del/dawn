@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "SE",
   "title": "Sweden",
-  "eventIds": [
-    "ev-35836f0a3172",
-    "ev-43d86212e5ef",
-    "ev-8d5f6f56071b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Sweden in the last 24 hours."
 }

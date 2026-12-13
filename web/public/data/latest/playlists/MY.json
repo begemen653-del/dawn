@@ -1,14 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "MY",
   "title": "Malaysia",
   "eventIds": [
-    "ev-d3722e61c78c",
-    "ev-d31a9593186b",
-    "ev-de669d516485",
-    "ev-9d4befb7cdf4",
-    "ev-930bfb5fe9db",
-    "ev-bd9a208ed320"
+    "ev-e225aa53224f",
+    "ev-62c54caf868a",
+    "ev-cc8b88dee46b"
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "AU",
   "title": "Australia",
   "eventIds": [
-    "ev-908d49bfa31d",
-    "ev-a5f49c6de1c7",
-    "ev-a5a25247e6ec",
-    "ev-6b3e5e1c91a5",
-    "ev-48e600fe7da1"
+    "ev-e721dc3e6a56",
+    "ev-3a7a98c81a1e",
+    "ev-5491971d1371",
+    "ev-be4d21f95041",
+    "ev-bb9ec1d5f75b"
   ]
 }

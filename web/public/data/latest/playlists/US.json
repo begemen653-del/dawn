@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "US",
   "title": "United States",
   "eventIds": [
-    "ev-a63ca2c42687",
-    "ev-ecbc38509ecc",
-    "ev-a2554b092321",
-    "ev-0f6ad0371051",
-    "ev-9cda3e8878fe",
-    "ev-24d3ba7cff54",
-    "ev-9e1cea4a69d6",
-    "ev-348087609912"
+    "ev-5fc0cab65de3",
+    "ev-39d577d0daaf",
+    "ev-807a0e1fbae1",
+    "ev-eaa4b5fb441e",
+    "ev-11f82d6d0c57",
+    "ev-7ac39f9f9dd2"
   ]
 }

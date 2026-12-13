@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "ER",
   "title": "Eritrea",
-  "eventIds": [
-    "ev-d3a1a5d5aa75",
-    "ev-daf813a6283d",
-    "ev-092f8103b62c"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Eritrea in the last 24 hours."
 }

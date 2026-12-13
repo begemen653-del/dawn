@@ -1,12 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "CR",
   "title": "Costa Rica",
   "eventIds": [
-    "ev-e9d7f3d7c4f9",
-    "ev-64af75b68df3",
-    "ev-8cf617441e87",
-    "ev-3dfbab762cec"
+    "ev-e09cddd3e47a"
   ]
 }

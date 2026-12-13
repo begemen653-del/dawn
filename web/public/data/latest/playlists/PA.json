@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "PA",
   "title": "Panama",
   "eventIds": [
-    "ev-c6c4cfdf37b7"
+    "ev-4bf05af63c77",
+    "ev-6af7844626ca"
   ]
 }

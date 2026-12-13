@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "JP",
   "title": "Japan",
   "eventIds": [
-    "ev-7255b89ccb4d",
-    "ev-f74b0cd5bc31",
-    "ev-0af6378f585b",
-    "ev-494ccadf8375"
+    "ev-a77bb06734b2",
+    "ev-d1c1d3fc6a85",
+    "ev-8cdcdd72c5c8",
+    "ev-a2e1746a0447",
+    "ev-7f3456fa069f",
+    "ev-d60276ca13e8"
   ]
 }

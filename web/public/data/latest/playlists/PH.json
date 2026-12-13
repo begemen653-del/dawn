@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "PH",
   "title": "Philippines",
   "eventIds": [
-    "ev-348087609912",
-    "ev-43d86212e5ef",
-    "ev-6d3c8d99049d"
+    "ev-0a9a52d6865c"
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "MC",
   "title": "Monaco",
   "eventIds": [
-    "ev-bd9a208ed320",
-    "ev-8e037a1e20b5"
+    "ev-7c022fef6d20",
+    "ev-670f8a254ca9"
   ]
 }

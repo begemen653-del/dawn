@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "KR",
   "title": "South Korea",
   "eventIds": [
-    "ev-5f7d65941be7",
-    "ev-ffbbf0bbf952",
-    "ev-176df793461f",
-    "ev-eac6d501d78d"
+    "ev-2b1f1798db80",
+    "ev-2a993c83eb33",
+    "ev-c79d59679d4e",
+    "ev-55fe082d7b23",
+    "ev-f589eb93efce",
+    "ev-0e9b2eba6f83"
   ]
 }

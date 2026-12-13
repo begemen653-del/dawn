@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "PF",
   "title": "French Polynesia",
-  "eventIds": [
-    "ev-0a49c644bf8f"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about French Polynesia in the last 24 hours."
 }

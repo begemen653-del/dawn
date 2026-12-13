@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "scope": "SN",
   "title": "Senegal",
   "eventIds": [
-    "ev-4e35cca579ed",
-    "ev-71d1edfdd032",
-    "ev-b2362a18dcd9",
-    "ev-3e14cb8e88d1",
-    "ev-9e8d129b88cf"
+    "ev-7ec430f6349e",
+    "ev-459f9027dc3a",
+    "ev-6c3fd01c6840",
+    "ev-388a06fdcc10",
+    "ev-397bf44268fb"
   ]
 }
