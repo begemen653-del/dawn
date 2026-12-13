@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T03:31:09.242Z",
+  "generatedAt": "2026-12-13T17:01:18.567Z",
   "events": [
     {
       "id": "ev-5fc0cab65de3",
@@ -607,6 +607,134 @@
           }
         ],
         "simpler": "A gunman wearing neo-Nazi symbols attacked a mosque in Milwaukee, killing one person before someone at the scene shot the attacker."
+      }
+    },
+    {
+      "id": "ev-5eb5a7e433ec",
+      "headline": "Israeli Prime Minister Eisenkot to launch inquiry into October 7 attacks",
+      "summary": "Israeli Prime Minister Gadi Eisenkot is moving to establish a state commission of inquiry into the failures surrounding the October 7, 2023, attacks. Meanwhile, the new Foreign Minister Yair Lapid has pledged to address the humanitarian crisis in Gaza.",
+      "whyItMatters": "The inquiry aims to investigate security failures, while the new government seeks to shift its international standing and address domestic and regional tensions.",
+      "topic": "politics",
+      "time": "2026-12-13T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tel Aviv",
+          "at": [
+            34.7667,
+            32.0667
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Israel to probe October 7 failures",
+          "url": "https://france24.com/en/israel-to-probe-october-7-failures",
+          "publishedAt": "2026-12-13T13:46:15.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "New Israel FM vows to address Palestinian suffering; PM Eisenkot launches probe on October 7 attacks",
+          "url": "https://thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
+          "publishedAt": "2026-12-13T13:22:48.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+          "url": "https://aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "publishedAt": "2026-12-13T14:13:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Israel's Eisenkot to seek Cabinet approval for state inquiry into October 2023 events",
+          "url": "https://aa.com.tr/en/middle-east/israels-eisenkot-to-seek-cabinet-approval-for-state-inquiry-into-october-2023-events/4157394",
+          "publishedAt": "2026-12-13T11:38:06.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks",
+          "url": "https://euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
+          "publishedAt": "2026-12-13T12:10:03.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 89.4,
+      "countries": [
+        "IL",
+        "PS"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.7667,
+          "lat": 32.0667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "PS",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34.7667,
+              32.0667
+            ],
+            "label": "Tel Aviv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The new government led by Gadi Eisenkot follows the ouster of Benjamin Netanyahu, whose administration faced criticism for its conduct during the war in Gaza.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Israeli Prime Minister"
+          },
+          {
+            "name": "Yair Lapid",
+            "role": "Israeli Foreign Minister"
+          }
+        ],
+        "whatNext": "The Prime Minister will seek Cabinet approval for the state inquiry.",
+        "timeline": [],
+        "simpler": "Israel's new government is starting an investigation into the security failures that happened during the October 7 attacks."
       }
     },
     {
@@ -1436,6 +1564,295 @@
       }
     },
     {
+      "id": "ev-9d301a41751f",
+      "headline": "Actor Lee Majors dies at 87",
+      "summary": "Lee Majors, the actor best known for his roles in the television series 'The Six Million Dollar Man' and 'The Fall Guy,' has died at age 87. His wife confirmed he passed away peacefully on Saturday.",
+      "whyItMatters": "Majors was a prominent television star in the 1970s and 80s, remembered by fans and colleagues for his long career in entertainment.",
+      "topic": "culture",
+      "time": "2026-12-13T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Hollywood",
+          "at": [
+            -118.327,
+            34.0983
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+          "url": "https://npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+          "publishedAt": "2026-12-13T16:15:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "TV actor Lee Majors dies aged 87",
+          "url": "https://bbc.co.uk/news/articles/cqx2wzne0v47o",
+          "publishedAt": "2026-12-13T16:43:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wtov9.com",
+          "title": "'Six Million Dollar Man' Lee Majors dies at 87",
+          "url": "https://wtov9.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
+          "publishedAt": "2026-12-13T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theage.com.au",
+          "title": "Lee Majors star of The Six Million Dollar Man and The Fall Guy dies at 87",
+          "url": "https://theage.com.au/culture/tv-and-radio/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87-20261214-p61m4d.html",
+          "publishedAt": "2026-12-13T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dallassun.com",
+          "title": "Lee Majors, 'The Six Million Dollar Man' and 'The Fall Guy' star, dies at 87",
+          "url": "https://dallassun.com/news/279501263/lee-majors-the-six-million-dollar-man-and-the-fall-guy-star-dies-at-87",
+          "publishedAt": "2026-12-13T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.9,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -118.327,
+          "lat": 34.0983,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -118.327,
+              34.0983
+            ],
+            "label": "Hollywood",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Born Harvey Lee Yeary, Majors was raised in Kentucky and later moved to Los Angeles to pursue acting after a football career was sidelined by injury.",
+        "keyPlayers": [
+          {
+            "name": "Lee Majors",
+            "role": "Actor"
+          },
+          {
+            "name": "Faith Majors",
+            "role": "Wife of Lee Majors"
+          }
+        ],
+        "whatNext": "The family plans to announce a celebration of his life in the new year.",
+        "timeline": [],
+        "simpler": "Lee Majors, a famous actor who starred in popular TV shows like 'The Six Million Dollar Man,' has died at 87."
+      }
+    },
+    {
+      "id": "ev-0ae9219baa03",
+      "headline": "Trump Downplays Reports of Imminent US Action Against Cuba",
+      "summary": "U.S. President Donald Trump has played down media reports suggesting an imminent decision by his administration to overthrow Cuba's communist government. Meanwhile, Cuban President Miguel Diaz-Canel stated that Havana is strengthening its defenses against a growing threat.",
+      "whyItMatters": "Heightened tensions between Washington and Havana raise concerns over potential political and military shifts in the Caribbean nation.",
+      "topic": "politics",
+      "time": "2026-12-13T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Trump plays down reports of possible US military action against Cuba",
+          "url": "https://dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-13T09:19:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Trump downplays reports of Cuba attack planning as Havana bolsters defences",
+          "url": "https://thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece",
+          "publishedAt": "2026-12-13T06:22:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "batonrougepost.com",
+          "title": "Trump hints at possible US action against Cuba, says",
+          "url": "https://batonrougepost.com/news/279500971/trump-hints-at-possible-us-action-against-cuba-says-something-will-probably-happen",
+          "publishedAt": "2026-12-13T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "naharnet.com",
+          "title": "Trump downplays reports of Cuba attack planning as Havana bolsters defenses",
+          "url": "https://naharnet.com/stories/en/324396-trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defenses",
+          "publishedAt": "2026-12-13T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thestar.com.my",
+          "title": "Trump says US administration has not yet considered military action in Cuba",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-says-us-administration-has-not-yet-considered-military-action-in-cuba",
+          "publishedAt": "2026-12-13T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.3,
+      "countries": [
+        "US",
+        "CU",
+        "TR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "TR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-55609929",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/FaroCastillodelMoro-Cuba-ene2017.jpg/500px-FaroCastillodelMoro-Cuba-ene2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FaroCastillodelMoro-Cuba-ene2017.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Ezarate",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Lighthouse Castillo del Morro, Cuba",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Media outlets reported that Washington offered exile in Turkey to several Cuban officials and that military incursion plans were awaiting approval, amid a de facto U.S. fuel embargo causing a deep energy crisis in Cuba.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Miguel Diaz-Canel",
+            "role": "Cuban President"
+          },
+          {
+            "name": "Marco Rubio",
+            "role": "US Secretary of State"
+          },
+          {
+            "name": "Raul Castro",
+            "role": "Former Cuban President"
+          }
+        ],
+        "whatNext": "Trump noted that something will probably happen with Cuba over the not too distant future, though details remain unspecified.",
+        "timeline": [
+          {
+            "date": "11 December 2026",
+            "label": "US media reports allege plans for exile offers and potential military action."
+          },
+          {
+            "date": "12 December 2026",
+            "label": "Trump addresses reporters in Florida, stating his administration is not thinking about military action quite yet."
+          }
+        ],
+        "simpler": "U.S. President Donald Trump said he is not currently planning to overthrow the Cuban government, even though reports suggested military action could happen soon. Cuba's leader says the country is boosting its defenses."
+      }
+    },
+    {
       "id": "ev-eaa4b5fb441e",
       "headline": "Russian President Vladimir Putin skips G20 summit in Florida",
       "summary": "Russian President Vladimir Putin has decided not to attend the G20 summit in Florida. According to reports, he wanted to avoid a potential encounter with Ukrainian President Volodymyr Zelensky, and Russia will instead be represented by Foreign Minister Sergei Lavrov.",
@@ -1797,6 +2214,260 @@
           }
         ],
         "simpler": "Media reports say the United States has warned Cuba's leaders to step down and leave the country or face a possible military move, though Cuban officials have dismissed the pressure."
+      }
+    },
+    {
+      "id": "ev-35b61428618b",
+      "headline": "India and Canada Conclude Negotiations on Comprehensive Economic Partnership",
+      "summary": "India and Canada have finalized negotiations for the India-Canada Comprehensive Economic Partnership Agreement in Ottawa. Union Commerce and Industry Minister Piyush Goyal stated the pact will create new opportunities for farmers, startups, and small businesses while safeguarding sensitive domestic sectors.",
+      "whyItMatters": "The trade agreement opens new avenues for bilateral trade and economic cooperation while protecting vulnerable local industries from foreign competition.",
+      "topic": "business",
+      "time": "2026-12-13T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Ottawa",
+          "at": [
+            -75.7,
+            45.4167
+          ],
+          "country": "CA"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "webindia123.com",
+          "title": "India-Canada CEPA to open doors for farmers, MSMEs, startups; protect sensitive sectors: Piyush Goyal",
+          "url": "https://news.webindia123.com/news/Articles/World/20261213/4532063.html",
+          "publishedAt": "2026-12-13T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "floridastatesman.com",
+          "title": "\"India has emerged from the shadows and is well poised to take the benefit of global trade\": Piyush Goyal hails India-Canada CEPA",
+          "url": "https://floridastatesman.com/news/279500833/india-has-emerged-from-the-shadows-and-is-well-poised-to-take-the-benefit-of-global-trade-piyush-goyal-hails-india-canada-cepa",
+          "publishedAt": "2026-12-13T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cambodiantimes.com",
+          "title": "Piyush Goyal says India's diversified energy sources helped avert fuel crisis",
+          "url": "https://cambodiantimes.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+          "publishedAt": "2026-12-13T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "utahindependent.com",
+          "title": "\"Trade deal is fantastic\": Foreign Affairs expert Robinder Sachdev on India-Canada CEPA, $ 50 bn trade target",
+          "url": "https://utahindependent.com/news/279500996/trade-deal-is-fantastic-foreign-affairs-expert-robinder-sachdev-on-india-canada-cepa-50-bn-trade-target",
+          "publishedAt": "2026-12-13T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theindianawaaz.com",
+          "title": "India and Canada conclude negotiations on CEPA",
+          "url": "https://theindianawaaz.com/india-and-canada-conclude-negotiations-on-cepa",
+          "publishedAt": "2026-12-13T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.6,
+      "countries": [
+        "IN",
+        "CA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -75.7,
+          "lat": 45.4167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -75.7,
+              45.4167
+            ],
+            "label": "Ottawa",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Negotiations for the comprehensive trade agreement concluded following efforts led by Prime Minister Narendra Modi's administration.",
+        "keyPlayers": [
+          {
+            "name": "Piyush Goyal",
+            "role": "Union Commerce and Industry Minister of India"
+          },
+          {
+            "name": "Narendra Modi",
+            "role": "Prime Minister of India"
+          }
+        ],
+        "whatNext": "The agreement is expected to open doors for Indian farmers, micro, small and medium enterprises, startups, and young workers.",
+        "timeline": [],
+        "simpler": "India and Canada have finished talking about a major new trade deal. Officials say it will help small businesses and farmers in India while keeping sensitive local industries safe."
+      }
+    },
+    {
+      "id": "ev-135f7c1ab267",
+      "headline": "Escaped Tiger Captured in Southern India After Eight-Day Search",
+      "summary": "Wildlife rescuers in southern India successfully captured an aging and injured tiger that had escaped from a rescue center in Chennai. The 12-year-old male tiger was tranquilized and placed under veterinary observation following an eight-day search operation.",
+      "whyItMatters": "The safe capture ends a high-profile search that involved drones, elephants, and hundreds of personnel, prompting authorities to investigate the security breach.",
+      "topic": "society",
+      "time": "2026-12-13T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Chennai",
+          "at": [
+            80.2833,
+            13.0833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Mudumalai",
+          "at": [
+            76.5667,
+            11.6167
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Indian officials capture elusive tiger after frustrating eight-day search",
+          "url": "https://france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+          "publishedAt": "2026-12-13T10:55:14.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "euronews.com",
+          "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+          "url": "https://euronews.com/2026/12/13/rescuers-capture-an-elusive-tiger-after-frustrating-8-day-search-in-southern-india",
+          "publishedAt": "2026-12-13T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thegazette.com",
+          "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
+          "url": "https://thegazette.com/news/world/rescuers-capture-an-elusive-tiger-after-a-frustrating-8-day-search-in-southern-india/article_23f4014f-7e40-5a97-a0a6-c5f917981295.html",
+          "publishedAt": "2026-12-13T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "Officials capture aging and injured tiger after frustrating 8-day search in southern India",
+          "url": "https://goskagit.com/news/world/officials-capture-aging-and-injured-tiger-after-frustrating-8-day-search-in-southern-india/article_cd946978-7f10-540d-b45b-1d14b700f0a8.html",
+          "publishedAt": "2026-12-13T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailytimes.com.pk",
+          "title": "Escaped tiger recaptured safely after search operation in India",
+          "url": "https://dailytimes.com.pk/1595470/escaped-tiger-recaptured-safely-after-search-operation-in-india",
+          "publishedAt": "2026-12-13T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.2,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 80.2833,
+          "lat": 13.0833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              80.2833,
+              13.0833
+            ],
+            "label": "Chennai",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              76.5667,
+              11.6167
+            ],
+            "label": "Mudumalai",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The tiger, tagged as T37, escaped from a wildlife rescue center at Arignar Anna Zoological Park on December 5 after previously being captured in September following human deaths in the Nilgiri Hills.",
+        "keyPlayers": [
+          {
+            "name": "R.V. Ranjithkumar",
+            "role": "Tamil Nadu Forest Minister"
+          }
+        ],
+        "whatNext": "Authorities will conduct a detailed investigation into how the animal escaped, and security at the rescue center will be strengthened.",
+        "timeline": [
+          {
+            "date": "5 December 2026",
+            "label": "Tiger T37 escapes from the wildlife rescue center in Chennai."
+          },
+          {
+            "date": "13 December 2026",
+            "label": "Tiger is recaptured alive following an eight-day search."
+          }
+        ],
+        "simpler": "A tiger that escaped from a zoo in southern India has been caught safely after a week-long search involving drones and trained elephants."
       }
     },
     {
@@ -3359,6 +4030,104 @@
       "deeper": null
     },
     {
+      "id": "ev-22ec0d7c5bce",
+      "headline": "BBC Director-General questions council tax levy for funding the broadcaster",
+      "summary": "BBC director-general Matt Brittin has stated that collecting a BBC funding levy through council tax is not a great mechanic, while ministers weigh new financing models as the broadcaster's charter comes up for renewal. Brittin voiced support for a universal model where everyone contributes, though local authorities have warned that a council tax collection method could increase tax evasion.",
+      "whyItMatters": "Changes to how the BBC is funded could alter how every household in the UK contributes financially to the public broadcaster and affect its future stability.",
+      "topic": "politics",
+      "time": "2026-12-13T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "BBC chief suggests he does not support household levy through council tax",
+          "url": "https://theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
+          "publishedAt": "2026-12-13T16:35:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bromsgroveadvertiser.co.uk",
+          "title": "UK media industry facing 'massive jeopardy', BBC director-general says",
+          "url": "https://bromsgroveadvertiser.co.uk/news/national/26813904.uk-media-industry-facing-massive-jeopardy-bbc-director-general-says",
+          "publishedAt": "2026-12-13T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wiltsglosstandard.co.uk",
+          "title": "UK media industry facing 'massive jeopardy', BBC director-general says | Wilts and Gloucestershire Standard",
+          "url": "https://wiltsglosstandard.co.uk/news/national/26813904.uk-media-industry-facing-massive-jeopardy-bbc-director-general-says",
+          "publishedAt": "2026-12-13T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aol.co.uk",
+          "title": "BBC chief signals he does not support household levy through council tax",
+          "url": "https://aol.co.uk/articles/bbc-chief-signals-does-not-151421000.html",
+          "publishedAt": "2026-12-13T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "birminghammail.co.uk",
+          "title": "BBC boss says 'funded by everyone' as he speaks out on council tax levy plans for UK households",
+          "url": "https://birminghammail.co.uk/news/uk-news/bbc-boss-says-funded-everyone-35049674",
+          "publishedAt": "2026-12-13T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.9,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -2.116,
+          "lat": 54.403,
+          "zoom": 5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Ministers are considering new funding models because the traditional licence fee is widely considered to be unsustainable as viewing habits change and licence numbers decline.",
+        "keyPlayers": [
+          {
+            "name": "Matt Brittin",
+            "role": "Director general of the BBC"
+          },
+          {
+            "name": "Andy Burnham",
+            "role": "Involved in reviewing options regarding TV licence fee plans"
+          }
+        ],
+        "whatNext": "Ministers are preparing to reveal a new model for financing the public broadcaster as its charter is up for renewal.",
+        "timeline": [
+          {
+            "date": "2026-12-13",
+            "label": "BBC director-general discusses funding options and council tax levy on Sunday With Laura Kuenssberg."
+          }
+        ],
+        "simpler": "The head of the BBC says he does not like the idea of collecting money for the broadcaster through council tax, even though the UK government is looking at new ways to pay for the BBC because the old licence fee system is struggling."
+      }
+    },
+    {
       "id": "ev-174eb90a4603",
       "headline": "SPD leadership search: Manuela Schwesig nominated for co-lead",
       "summary": "Following the withdrawal of Lars Klingbeil, the SPD leadership has unanimously nominated Mecklenburg-Vorpommern's Minister President Manuela Schwesig as part of a dual leadership team. The party is still searching for a co-chair to run alongside her at the upcoming party congress in January.",
@@ -3461,6 +4230,134 @@
       }
     },
     {
+      "id": "ev-d4efe2ef0bfc",
+      "headline": "Mitchell Marsh retires from IPL to join Pakistan Super League",
+      "summary": "Australia T20I and Test captain Mitchell Marsh has decided to retire from the Indian Premier League ahead of the 2027 season and will instead play in the Pakistan Super League. Australian Test captain Pat Cummins expressed support for the decision, noting that Marsh weighed his options carefully in consideration of family commitments and the demanding cricket schedules.",
+      "whyItMatters": "Marsh's choice highlights the growing debate among players and fans regarding the heavy workloads and lengthy durations of major franchise cricket tournaments like the IPL versus shorter alternatives.",
+      "topic": "sports",
+      "time": "2026-12-13T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Australia",
+          "at": [
+            134.05,
+            -24.13
+          ],
+          "country": "AU"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Pakistan",
+          "at": [
+            68.546,
+            29.328
+          ],
+          "country": "PK"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "geosuper.tv",
+          "title": "Pat Cummins reacts to Mitchell Marsh's decision to choose PSL over IPL - International - phpstack-1649576-6553255.cloudwaysapps.com",
+          "url": "https://geosuper.tv/latest/62039-pat-cummins-reacts-to-mitchell-marshs-decision-to-choose-psl-over-ipl",
+          "publishedAt": "2026-12-13T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "samaa.tv",
+          "title": "Mitchell Marsh retires from IPL, set to join PSL",
+          "url": "https://samaa.tv/2087362094-mitchell-marsh-retires-from-ipl-set-to-join-psl-pakistan-news",
+          "publishedAt": "2026-12-13T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pakistantelegraph.com",
+          "title": "Mitchell Marsh to retire from IPL, opts for shorter PSL stint",
+          "url": "https://pakistantelegraph.com/news/279500960/mitchell-marsh-to-retire-from-ipl-opts-for-shorter-psl-stint",
+          "publishedAt": "2026-12-13T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tribune.com.pk",
+          "title": "Marsh calls time on IPL career",
+          "url": "https://tribune.com.pk/story/2645354/marsh-calls-time-on-ipl-career",
+          "publishedAt": "2026-12-13T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "prokerala.com",
+          "title": "'At this present moment, that's the plan,' says Cummins on IPL despite nine Tests",
+          "url": "https://prokerala.com/news/articles/a1848404.html",
+          "publishedAt": "2026-12-13T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.1,
+      "countries": [
+        "AU",
+        "IN",
+        "PK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 134.05,
+          "lat": -24.13,
+          "zoom": 2.9
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "AU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "PK",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Mitchell Marsh is the T20I and Test captain for Australia, and his decision follows careful evaluation of his schedule and family needs.",
+        "keyPlayers": [
+          {
+            "name": "Mitchell Marsh",
+            "role": "Australia T20I and Test Captain"
+          },
+          {
+            "name": "Pat Cummins",
+            "role": "Australia Test Captain"
+          }
+        ],
+        "whatNext": "Mitchell Marsh is scheduled to feature in the 12th edition of the Pakistan Super League, which takes place from March 18 to May 2.",
+        "timeline": [
+          {
+            "date": "18 March - 2 May",
+            "label": "Pakistan Super League 12th edition"
+          }
+        ],
+        "simpler": "Australian cricket captain Mitchell Marsh has left the Indian Premier League to spend more time with his family and play in the Pakistan Super League instead."
+      }
+    },
+    {
       "id": "ev-d8e829ffd548",
       "headline": "Cino Ricci, skipper of the 1983 Azzurra America's Cup team, dies at 92",
       "summary": "Cino Ricci, the skipper who led Azzurra in the 1983 America's Cup and introduced the sport to Italy, has passed away at the age of 92. The Luna Rossa team paid tribute to his passion and ability to inspire generations of sailors.",
@@ -3552,6 +4449,131 @@
           }
         ],
         "simpler": "Cino Ricci, a famous Italian sailing captain who started Italy's love for the America's Cup in 1983, has died at 92."
+      }
+    },
+    {
+      "id": "ev-944797909beb",
+      "headline": "Germany starts new train schedule amid technical problems",
+      "summary": "A new train schedule begins in Germany, offering more international connections and faster Sprinter lines. However, the change is overshadowed by major computer problems at the rail infrastructure subsidiary, which is shifting its planning systems to a European standard.",
+      "whyItMatters": "Passengers and freight transport face a risk of chaos and missing travel information on platforms, while ticket prices for the state-owned company will stay stable until May.",
+      "topic": "business",
+      "time": "2026-12-13T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Munich",
+          "at": [
+            11.5833,
+            48.15
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Hanover",
+          "at": [
+            9.71667,
+            52.3667
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "rnz.de",
+          "title": "Mit dem Zug unterwegs: Neuer Bahn-Fahrplan gilt ab heute - Große IT-Probleme",
+          "url": "https://rnz.de/politik/wirtschaft-regional_artikel,-Mit-dem-Zug-unterwegs-Neuer-Bahn-Fahrplan-gilt-ab-heute-Grosse-IT-Probleme-_arid,2509886.html",
+          "publishedAt": "2026-12-13T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "mz.de",
+          "title": "Mit dem Zug unterwegs: Neuer Bahn-Fahrplan gilt ab heute",
+          "url": "https://mz.de/deutschland-und-welt/wirtschaft/neuer-bahn-fahrplan-gilt-ab-heute-grosse-it-probleme-4373122",
+          "publishedAt": "2026-12-13T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "az-online.de",
+          "title": "Neuer Bahn-Fahrplan gilt ab heute - Große IT-Probleme",
+          "url": "https://az-online.de/wirtschaft/neuer-bahn-fahrplan-gilt-ab-heute-grosse-it-probleme-zr-94635978.html",
+          "publishedAt": "2026-12-13T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "gmx.at",
+          "title": "Ab heute gilt ein neuer Bahn-Fahrplan – doch es droht Chaos",
+          "url": "https://gmx.at/magazine/wirtschaft/gilt-bahn-fahrplan-droht-chaos-43046278",
+          "publishedAt": "2026-12-13T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "thueringer-allgemeine.de",
+          "title": "Deutsche Bahn mit neuem Fahrplan: Die Baustellen sind nicht das einzige Problem",
+          "url": "https://thueringer-allgemeine.de/politik/article413934883/deutsche-bahn-mit-neuem-fahrplan-die-baustellen-sind-nicht-das-einzige-problem.html",
+          "publishedAt": "2026-12-13T15:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 45.7,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 11.5833,
+          "lat": 48.15,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              11.5833,
+              48.15
+            ],
+            "label": "Munich",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              9.71667,
+              52.3667
+            ],
+            "label": "Hanover",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The rail infrastructure subsidiary is updating its systems to meet a European standard, leading to severe disruptions during the schedule change.",
+        "keyPlayers": [],
+        "whatNext": "Ticket prices are scheduled to remain stable until May, and competitor Flixtrain plans to expand its services.",
+        "timeline": [
+          {
+            "date": "13 December 2026",
+            "label": "New train schedule takes effect"
+          }
+        ],
+        "simpler": "Germany's trains have a new schedule with faster trips and more foreign routes, but computer problems at the rail company are causing big worries and potential chaos for travelers."
       }
     },
     {
@@ -5494,112 +6516,6 @@
         ],
         "simpler": "President Trump says Saudi Arabia can only get U.S. nuclear power technology if they agree to normalize relations with Israel."
       }
-    },
-    {
-      "id": "ev-7c6bdb2e196d",
-      "headline": "Amit Shah Calls Sharad Pawar on 86th Birthday",
-      "summary": "Union Home Minister Amit Shah called Nationalist Congress Party chief Sharad Pawar to wish him a happy birthday and inquire about his health. The conversation included plans for a potential meeting during an upcoming visit to Mumbai.",
-      "whyItMatters": "The interaction between the two senior political leaders has drawn attention amid political developments and speculation surrounding different factions of the NCP in Maharashtra.",
-      "topic": "politics",
-      "time": "2026-12-12T20:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "webindia123.com",
-          "title": "Amit Shah dials Sharad Pawar, extends wishes on 86th birthday",
-          "url": "https://news.webindia123.com/news/Articles/India/20261212/4531760.html",
-          "publishedAt": "2026-12-12T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ibtimes.co.in",
-          "title": "'Will meet you soon': Amit Shah calls Sharad Pawar on 86th birthday, discusses meeting during Mumbai visit",
-          "url": "https://ibtimes.co.in/amit-shah-calls-sharad-pawar-86th-birthday-discusses-meeting-during-mumbai-visit-909100",
-          "publishedAt": "2026-12-12T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "Supriya Sule extends heartfelt birthday wishes as father Sharad Pawar turns 86",
-          "url": "https://bignewsnetwork.com/news/279499523/supriya-sule-extends-heartfelt-birthday-wishes-as-father-sharad-pawar-turns-86",
-          "publishedAt": "2026-12-12T12:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Amit Shah calls Sharad Pawar on birthday amid merger buzz; Mumbai meeting likely",
-          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/amit-shah-calls-sharad-pawar-on-birthday-amid-merger-buzz-mumbai-meeting-likely/articleshow/136688575.cms",
-          "publishedAt": "2026-12-12T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "moneycontrol.com",
-          "title": "Sharad Pawar turns 86: PM Modi, Kharge and leaders across party lines extend birthday wishes",
-          "url": "https://moneycontrol.com/news/india/sharad-pawar-turns-86-pm-modi-kharge-and-leaders-across-party-lines-extend-birthday-wishes-14102255.html",
-          "publishedAt": "2026-12-12T09:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 39.9,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 72.8258,
-          "lat": 18.975,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-441809c81715",
