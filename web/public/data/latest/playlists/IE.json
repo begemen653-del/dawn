@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "IE",
   "title": "Ireland",
   "eventIds": [
-    "ev-3c72ecc48ca4",
-    "ev-87e8c5c9c68d",
-    "ev-7af9a8f781d7"
+    "ev-96f4ab71b123",
+    "ev-39b806001c6f"
   ]
 }

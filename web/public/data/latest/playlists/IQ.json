@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "IQ",
   "title": "Iraq",
   "eventIds": [
-    "ev-b8bfc70aa2f7",
-    "ev-703076987be5"
+    "ev-88f8d773091b",
+    "ev-f077b42ef991",
+    "ev-8b46a182bad0"
   ]
 }

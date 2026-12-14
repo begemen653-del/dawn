@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "KH",
   "title": "Cambodia",
-  "eventIds": [
-    "ev-f4897264be5e",
-    "ev-9b151d865463"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Cambodia in the last 24 hours."
 }

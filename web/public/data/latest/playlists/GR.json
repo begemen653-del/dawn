@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "GR",
   "title": "Greece",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Greece in the last 24 hours."
+  "eventIds": [
+    "ev-b156aaf84e6e",
+    "ev-76dedd0c3274",
+    "ev-35e98989572b",
+    "ev-9b213db2c101"
+  ]
 }

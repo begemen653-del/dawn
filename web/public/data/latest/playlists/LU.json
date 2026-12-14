@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "LU",
   "title": "Luxembourg",
   "eventIds": [
-    "ev-7c022fef6d20"
+    "ev-5fc60ad30780",
+    "ev-201e5faf74fc"
   ]
 }

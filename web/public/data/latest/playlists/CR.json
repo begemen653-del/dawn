@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "CR",
   "title": "Costa Rica",
-  "eventIds": [
-    "ev-e09cddd3e47a"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Costa Rica in the last 24 hours."
 }

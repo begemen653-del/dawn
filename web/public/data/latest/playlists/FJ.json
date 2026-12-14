@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "FJ",
   "title": "Fiji",
-  "eventIds": [
-    "ev-4e7b3a10827e"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Fiji in the last 24 hours."
 }

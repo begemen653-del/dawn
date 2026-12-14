@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "NC",
   "title": "New Caledonia",
-  "eventIds": [
-    "ev-c0e924970931"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about New Caledonia in the last 24 hours."
 }

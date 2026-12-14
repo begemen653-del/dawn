@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "MG",
   "title": "Madagascar",
-  "eventIds": [
-    "ev-462940932d6a"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Madagascar in the last 24 hours."
 }

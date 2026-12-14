@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "KM",
   "title": "Comoros",
   "eventIds": [
-    "ev-43ea01e1a8fa",
-    "ev-a9985f8d6172"
+    "ev-03eaa46bbb8e"
   ]
 }

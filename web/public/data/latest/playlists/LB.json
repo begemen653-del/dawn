@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "scope": "LB",
   "title": "Lebanon",
-  "eventIds": [
-    "ev-5b33bc8289d1",
-    "ev-9d3931412251"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Lebanon in the last 24 hours."
 }
