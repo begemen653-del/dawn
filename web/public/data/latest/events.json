@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T03:30:58.017Z",
+  "generatedAt": "2026-12-14T17:01:39.197Z",
   "events": [
     {
       "id": "ev-7eaa6f2f1542",
@@ -402,6 +402,339 @@
       }
     },
     {
+      "id": "ev-c57c310d1df3",
+      "headline": "Meta resolves global outage affecting Facebook, Instagram, and WhatsApp",
+      "summary": "Meta has resolved a technical issue that caused widespread outages for Facebook, Instagram, and WhatsApp on Monday morning. Tens of thousands of users globally reported difficulties accessing the platforms, posting content, and sending messages.",
+      "whyItMatters": "The outage highlights the global reliance on Meta's platforms for communication and business operations.",
+      "topic": "technology",
+      "time": "2026-12-14T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Los Angeles",
+          "at": [
+            -118.244,
+            34.0522
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Manchester",
+          "at": [
+            -2.21667,
+            53.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://bbc.co.uk/news/articles/ckedq7xpxql7o",
+          "publishedAt": "2026-12-14T12:53:07.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+          "url": "https://theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "publishedAt": "2026-12-14T11:20:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thehindubusinessline.com",
+          "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users",
+          "url": "https://thehindubusinessline.com/info-tech/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users/article71812854.ece",
+          "publishedAt": "2026-12-14T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "business-standard.com",
+          "title": "Meta's WhatsApp, Instagram, Facebook down as users report worldwide outage",
+          "url": "https://business-standard.com/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html",
+          "publishedAt": "2026-12-14T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "malverngazette.co.uk",
+          "title": "Meta aware of 'trouble' after reports of Facebook and Instagram outages",
+          "url": "https://malverngazette.co.uk/news/national/26814674.meta-aware-trouble-reports-facebook-instagram-outages",
+          "publishedAt": "2026-12-14T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webmanagercenter.com",
+          "title": "Panne mondiale chez Meta : Instagram, Facebook et WhatsApp touchés",
+          "url": "https://directinfo.webmanagercenter.com/2026/12/14/panne-mondiale-chez-meta-instagram-facebook-et-whatsapp-touches",
+          "publishedAt": "2026-12-14T10:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "euronews.com",
+          "title": "Panne mondiale : Instagram, WhatsApp et Facebook parmi les services de Meta touchés",
+          "url": "https://fr.euronews.com/2026/12/14/panne-mondiale-instagram-whatsapp-et-facebook-parmi-les-services-de-meta-touches",
+          "publishedAt": "2026-12-14T08:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "tdg.ch",
+          "title": "Meta: pannes mondiales sur Instagram et WhatsApp",
+          "url": "https://tdg.ch/meta-pannes-mondiales-sur-instagram-et-whatsapp-687765909118",
+          "publishedAt": "2026-12-14T07:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "linformatique.org",
+          "title": "Instagram, Facebook et WhatsApp frappés par une panne mondiale",
+          "url": "https://linformatique.org/panne-mondiale-meta-instagram-facebook-whatsapp-decembre-2026",
+          "publishedAt": "2026-12-14T07:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "lemondeinformatique.fr",
+          "title": "Panne mondiale chez Meta : WhatsApp Business et les outils publicitaires touchés",
+          "url": "https://lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches",
+          "publishedAt": "2026-12-14T09:45:00Z",
+          "language": "fr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 84.1,
+      "countries": [
+        "US",
+        "IN",
+        "GB",
+        "AU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "GB",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -118.244,
+              34.0522
+            ],
+            "label": "Los Angeles",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -2.21667,
+              53.5
+            ],
+            "label": "Manchester",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The disruption occurred between 04:00 and 08:00 GMT and was linked to an internal technical issue.",
+        "keyPlayers": [],
+        "whatNext": "The sources do not say.",
+        "timeline": [
+          {
+            "date": "14 December 2026",
+            "label": "Outage reported and resolved"
+          }
+        ],
+        "simpler": "Facebook, Instagram, and WhatsApp stopped working for many people around the world for several hours. Meta fixed the problem and apologized."
+      }
+    },
+    {
+      "id": "ev-0daef4a4bb79",
+      "headline": "Israel's government approves inquiry into October 7 security failures",
+      "summary": "Israel's new government has voted to establish an independent state commission of inquiry into the security failures surrounding the October 7, 2023, Hamas attack. The commission will examine political and military decisions made since the end of the 2014 war, including the conduct of the subsequent war in Gaza.",
+      "whyItMatters": "The inquiry aims to provide answers to victims' families and the public regarding the deadliest security breach in the country's history.",
+      "topic": "politics",
+      "time": "2026-12-14T16:03:02.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Tel Aviv",
+          "at": [
+            34.7667,
+            32.0667
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
+          "url": "https://euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
+          "publishedAt": "2026-12-14T10:56:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+          "url": "https://france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+          "publishedAt": "2026-12-14T11:27:56.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Israel’s new government launches inquiry into October 7 security lapses",
+          "url": "https://thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
+          "publishedAt": "2026-12-14T13:56:15.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Israel’s new cabinet approves state inquiry into Oct 7 failures",
+          "url": "https://hurriyetdailynews.com/israels-new-cabinet-approves-state-inquiry-into-oct-7-failures-230548",
+          "publishedAt": "2026-12-14T10:58:34.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://bbc.co.uk/news/articles/cm930evq1nv1o",
+          "publishedAt": "2026-12-14T16:03:02.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 73.8,
+      "countries": [
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.2333,
+          "lat": 31.7667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              34.7667,
+              32.0667
+            ],
+            "label": "Tel Aviv",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Former Prime Minister Benjamin Netanyahu had previously resisted calls for a state inquiry into the events of October 7, 2023.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Prime Minister of Israel"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Former Prime Minister"
+          }
+        ],
+        "whatNext": "The president of the Supreme Court will select the five members of the commission.",
+        "timeline": [
+          {
+            "date": "7 October 2023",
+            "label": "Hamas attack on Israel"
+          },
+          {
+            "date": "14 December 2026",
+            "label": "Government votes to launch inquiry"
+          }
+        ],
+        "simpler": "The Israeli government decided to start an official investigation into why the country's security failed during the October 7, 2023 attack."
+      }
+    },
+    {
       "id": "ev-ebefa442212d",
       "headline": "Trump downplays reports of Cuba intervention plans as Havana bolsters defenses",
       "summary": "U.S. President Donald Trump has downplayed recent media reports suggesting an imminent U.S. military incursion or an effort to overthrow Cuba's government. At the same time, Cuban President Miguel Diaz-Canel stated that Havana is strengthening its defenses against a growing threat.",
@@ -774,6 +1107,134 @@
       }
     },
     {
+      "id": "ev-0941732a0344",
+      "headline": "Microsoft Azure outage causes flight cancellations in India",
+      "summary": "A global Microsoft Azure outage led to the cancellation of over 250 IndiGo flights in India, causing significant travel disruptions. Microsoft stated the issue was caused by a software fault in its storage infrastructure and confirmed that services have since been restored.",
+      "whyItMatters": "The outage disrupted travel for thousands of passengers during a busy holiday season and highlighted the vulnerability of airline systems to cloud service failures.",
+      "topic": "business",
+      "time": "2026-12-14T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Mumbai",
+          "at": [
+            72.8258,
+            18.975
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+          "url": "https://thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+          "publishedAt": "2026-12-14T08:25:21.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+          "url": "https://bbc.co.uk/news/articles/cmlyd4k9gk25o",
+          "publishedAt": "2026-12-14T07:54:07.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "udaipurkiran.com",
+          "title": "Indigo Flights Canceled Due to Microsoft Azure Outage",
+          "url": "https://udaipurkiran.com/indigo-flights-canceled-due-to-microsoft-azure-outage",
+          "publishedAt": "2026-12-14T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "IndiGo cancels 281 flights after Microsoft Azure outage; services gradually stabilising",
+          "url": "https://moneycontrol.com/news/business/indigo-cancels-flights-offers-full-refunds-and-free-rescheduling-amid-microsoft-azure-outage-14102862.html",
+          "publishedAt": "2026-12-14T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newindianexpress.com",
+          "title": "IndiGo cancels 280 flights after Microsoft Azure outage; services gradually stabilising",
+          "url": "https://newindianexpress.com/india/2026/Dec/14/indigo-cancels-280-flights-after-microsoft-azure-outage-services-gradually-stabilising",
+          "publishedAt": "2026-12-14T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.2,
+      "countries": [
+        "IN",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              72.8258,
+              18.975
+            ],
+            "label": "Mumbai",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The failure occurred between December 13 at 17:20 UTC and December 14 at 04:30 UTC, affecting Azure storage infrastructure.",
+        "keyPlayers": [],
+        "whatNext": "The Indian government is monitoring the situation and expects IndiGo to issue full refunds to affected passengers.",
+        "timeline": [
+          {
+            "date": "13 December 2026",
+            "label": "Outage begins"
+          },
+          {
+            "date": "14 December 2026",
+            "label": "Services restored"
+          }
+        ],
+        "simpler": "A technical problem with Microsoft's cloud system caused hundreds of flights in India to be canceled. Microsoft fixed the issue."
+      }
+    },
+    {
       "id": "ev-da278946d42b",
       "headline": "Escaped tiger recaptured alive in India after eight days",
       "summary": "A 12-year-old male tiger that escaped from a zoo in Chennai, India, has been safely recaptured after an eight-day search. Rescuers used drones, bait traps, and specially trained elephants before tranquilizing the animal.",
@@ -1032,6 +1493,114 @@
       "deeper": null
     },
     {
+      "id": "ev-5d1929c82282",
+      "headline": "Fred Vasseur resigns as Ferrari Formula One team principal",
+      "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect, citing personal reasons. Ferrari CEO Benedetto Vigna will take over the roles on an interim basis while the team searches for a permanent replacement.",
+      "whyItMatters": "The departure marks a significant leadership change for the Ferrari Formula One team following the end of the 2026 season.",
+      "topic": "sports",
+      "time": "2026-12-14T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Maranello",
+          "at": [
+            10.8667,
+            44.5333
+          ],
+          "country": "IT"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Ferrari F1 boss Fred Vasseur quits with immediate effect",
+          "url": "https://abc.net.au/news/2026-12-14/ferrari-f1-boss-fred-vasseur-quits-with-immediate-effect/107499346",
+          "publishedAt": "2026-12-14T10:13:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "speedcafe.com",
+          "title": "F1 news: Fred Vasseur resigns as Ferrari team principal",
+          "url": "https://speedcafe.com/f1-news-2026-fred-vasseur-resigns-ferrari-team-principal-reason-why-replacement",
+          "publishedAt": "2026-12-14T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Fred Vasseur resigns as Ferrari Formula One team principal",
+          "url": "https://aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss",
+          "publishedAt": "2026-12-14T10:53:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "channelafrica.co.za",
+          "title": "Ferrari Team Principal Fred Vasseur resigns after four seasons",
+          "url": "https://channelafrica.co.za/channelafrica/news/ferrari-team-principal-fred-vasseur-resigns-after-four-seasons",
+          "publishedAt": "2026-12-14T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "businessday.co.za",
+          "title": "Ferrari team principal Fred Vasseur resigns",
+          "url": "https://businessday.co.za/motoring/2026-12-14-ferrari-team-principal-fred-vasseur-resigns",
+          "publishedAt": "2026-12-14T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 60.9,
+      "countries": [
+        "IT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 10.8667,
+          "lat": 44.5333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IT",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              10.8667,
+              44.5333
+            ],
+            "label": "Maranello",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Vasseur had led the team since the beginning of 2023, guiding them to second place in the constructors' championship this year.",
+        "keyPlayers": [
+          {
+            "name": "Fred Vasseur",
+            "role": "Former Team Principal and General Manager"
+          },
+          {
+            "name": "Benedetto Vigna",
+            "role": "Ferrari CEO"
+          }
+        ],
+        "whatNext": "Ferrari plans to appoint a permanent replacement before the start of the 2027 season.",
+        "timeline": [
+          {
+            "date": "14 December 2026",
+            "label": "Resignation announced"
+          }
+        ],
+        "simpler": "Fred Vasseur, the leader of the Ferrari racing team, quit his job for personal reasons. The company CEO will take over for now."
+      }
+    },
+    {
       "id": "ev-eadd890fd28d",
       "headline": "Nithya Raman sworn in as Los Angeles mayor",
       "summary": "Nithya Raman took the oath of office on Sunday as the 44th mayor of Los Angeles, becoming the city's first democratic socialist mayor. She succeeds outgoing Mayor Karen Bass ahead of the 2028 Olympic Games.",
@@ -1160,6 +1729,110 @@
         }
       ],
       "deeper": null
+    },
+    {
+      "id": "ev-f713534213d4",
+      "headline": "Coal mine explosion in India leaves dozens trapped",
+      "summary": "At least two people died and dozens are feared trapped following a coal mine explosion in West Bengal, India. Rescue efforts at the Chinakuri mine have been hampered by high levels of methane gas, smoke, and poor visibility.",
+      "whyItMatters": "The incident has endangered the lives of over 50 workers and sparked concerns about safety protocols in the mining industry.",
+      "topic": "disaster",
+      "time": "2026-12-14T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Asansol",
+          "at": [
+            86.9833,
+            23.6833
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Dozens feared trapped after deadly coal mine explosion in India",
+          "url": "https://dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-14T10:06:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "url": "https://bbc.co.uk/news/articles/c32l5875vrpqo",
+          "publishedAt": "2026-12-14T06:57:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "India coal mine blast kills 2, dozens feared trapped",
+          "url": "https://scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+          "publishedAt": "2026-12-14T03:43:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyexcelsior.com",
+          "title": "Bengal Coal Mine Blast: 53 Workers Remain Trapped; Toxic Gas Hamper Rescue Operations",
+          "url": "https://dailyexcelsior.com/bengal-coal-mine-blast-53-workers-remain-trapped-toxic-gas-hamper-rescue-operations",
+          "publishedAt": "2026-12-14T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "57 miners trapped in Indian coal mine after blast",
+          "url": "https://bignewsnetwork.com/news/279502928/57-miners-trapped-in-indian-coal-mine-after-blast",
+          "publishedAt": "2026-12-14T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 60.2,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 86.9833,
+          "lat": 23.6833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              86.9833,
+              23.6833
+            ],
+            "label": "Asansol",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The explosion occurred on Sunday at approximately 19:00 local time during the second shift. Preliminary investigations suggest a methane gas buildup.",
+        "keyPlayers": [
+          {
+            "name": "Satish Jha",
+            "role": "Eastern Coalfields Limited Director"
+          }
+        ],
+        "whatNext": "Rescue teams are working to reach the trapped miners, though the operation remains hazardous.",
+        "timeline": [
+          {
+            "date": "13 December 2026",
+            "label": "Explosion occurs"
+          }
+        ],
+        "simpler": "An explosion happened at a coal mine in India. Two people died, and many others are stuck underground. Rescuers are trying to reach them."
+      }
     },
     {
       "id": "ev-921625b85b19",
@@ -1603,6 +2276,150 @@
           }
         ],
         "simpler": "The Pope has chosen seven new church leaders from around the world to become cardinals, a group that helps advise him and will one day choose the next pope."
+      }
+    },
+    {
+      "id": "ev-d948cb1d1062",
+      "headline": "Veteran Turkish businessman Abdullah Kiğılı dies at 83",
+      "summary": "Abdullah Kiğılı, chairman of the Turkish menswear retailer Kiğılı and a key figure in the country's ready-to-wear industry, has passed away at the age of 83 in Istanbul. He was rushed to the hospital after his heart and breathing stopped, but could not be revived. His funeral took place at Çilehane Mosque and he was buried at Aşiyan Cemetery.",
+      "whyItMatters": "His death marks the loss of a major pioneer in Turkish retail and manufacturing, who spent over six decades building a leading brand and supporting domestic employment and exports.",
+      "topic": "culture",
+      "time": "2026-12-14T11:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Istanbul",
+          "at": [
+            28.9647,
+            41.0186
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Cilehane",
+          "at": [
+            42.5,
+            40.0833
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Anatolia",
+          "at": [
+            35,
+            39
+          ],
+          "country": "TR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Veteran Turkish businessman Abdullah Kiğılı dies at 83",
+          "url": "https://hurriyetdailynews.com/veteran-turkish-businessman-abdullah-kigili-dies-at-83-230533",
+          "publishedAt": "2026-12-14T08:56:43.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "TRT Haber",
+          "title": "Abdullah Kiğılı yaşamını yitirdi",
+          "url": "https://trthaber.com/haber/gundem/abdullah-kigili-yasamini-yitirdi-966477.html",
+          "publishedAt": "2026-12-14T07:06:00.000Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "dha.com.tr",
+          "title": "İş insanı Abdullah Kiğılı hayatını kaybetti",
+          "url": "https://dha.com.tr/gundem/is-insani-abdullah-kigili-hayatini-kaybetti-3000387",
+          "publishedAt": "2026-12-14T07:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "halkinsesikibris.com",
+          "title": "Türk iş insanı Abdullah Kiğılı hayatını kaybetti",
+          "url": "https://halkinsesikibris.com/turk-is-insani-abdullah-kigili-hayatini-kaybetti",
+          "publishedAt": "2026-12-14T10:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "ajansspor.com",
+          "title": "Abdullah Kiğılı hayatını kaybetti!",
+          "url": "https://ajansspor.com/haber/abdullah-kigili-hayatini-kaybetti-740703",
+          "publishedAt": "2026-12-14T09:45:00Z",
+          "language": "tr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.3,
+      "countries": [
+        "TR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 28.9647,
+          "lat": 41.0186,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              28.9647,
+              41.0186
+            ],
+            "label": "Istanbul",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              42.5,
+              40.0833
+            ],
+            "label": "Cilehane",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              35,
+              39
+            ],
+            "label": "Anatolia",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Abdullah Kiğılı was born in Malatya in 1943 and began his career at his family's fabric shop in Istanbul before opening his first store in 1969 and establishing a factory in 1980.",
+        "keyPlayers": [
+          {
+            "name": "Abdullah Kiğılı",
+            "role": "Chairman of Kiğılı and businessman"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "20 April 1943",
+            "label": "Birth of Abdullah Kiğılı"
+          },
+          {
+            "date": "14 December 2026",
+            "label": "Passing of Abdullah Kiğılı at age 83"
+          }
+        ],
+        "simpler": "Abdullah Kiğılı, who helped build a famous Turkish clothing brand and worked in business for over 60 years, has died at 83 after suffering a medical emergency."
       }
     },
     {
@@ -2892,6 +3709,261 @@
       }
     },
     {
+      "id": "ev-444c8c1d8d61",
+      "headline": "Lecco ranks first in Italy for quality of life in Sole 24 Ore survey",
+      "summary": "The northern Italian province of Lecco has claimed first place in the 37th annual quality of life ranking published by Sole 24 Ore. Bolzano and Trento placed second and third respectively, while Milan finished fifth.",
+      "whyItMatters": "The annual survey provides a statistical overview of well-being across Italian provinces using 90 parameters, highlighting regional shifts in local living standards and economic conditions.",
+      "topic": "society",
+      "time": "2026-12-14T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Bolzano",
+          "at": [
+            11.3667,
+            46.5167
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Milan",
+          "at": [
+            9.2,
+            45.4667
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Rome",
+          "at": [
+            12.4833,
+            41.9
+          ],
+          "country": "IT"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "quicomo.it",
+          "title": "Qualità vita Como Lecco",
+          "url": "https://quicomo.it/attualita/qualita-vita-como-lecco.html",
+          "publishedAt": "2026-12-14T09:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "milanotoday.it",
+          "title": "Qualità della vita: Milano è quinta nella classifica del Sole 24 Ore, prima volta in vetta per Lecco",
+          "url": "https://milanotoday.it/attualita/classifica-qualita-vita-sole-24ore.html",
+          "publishedAt": "2026-12-14T07:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "zazoom.it",
+          "title": "Lecco prima in Italia come qualità della vita Reggio Calabria è l' ultima in classifica",
+          "url": "https://zazoom.it/2026-12-14/lecco-prima-in-italia-come-qualita-della-vita-reggio-calabria-e-lultima-in-classifica/20054288",
+          "publishedAt": "2026-12-14T09:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "imgpress.it",
+          "title": "Il Sole 24 Ore: Lecco per la prima volta vince la \"Qualita' della vita\"",
+          "url": "https://imgpress.it/attualita/il-sole-24-ore-lecco-per-la-prima-volta-vince-la-qualita-della-vita",
+          "publishedAt": "2026-12-14T08:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "gazzettadelsud.it",
+          "title": "Qualità della vita 2026: Lecco è la provincia dove si vive meglio",
+          "url": "https://gazzettadelsud.it/articoli/cronaca/2026/12/14/qualita-della-vita-2026-lecco-e-la-provincia-dove-si-vive-meglio-e5f4f193-67c4-41f6-a4fb-e7a285324198",
+          "publishedAt": "2026-12-14T11:45:00Z",
+          "language": "it"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 43.9,
+      "countries": [
+        "IT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 11.3667,
+          "lat": 46.5167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IT",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              11.3667,
+              46.5167
+            ],
+            "label": "Bolzano",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              9.2,
+              45.4667
+            ],
+            "label": "Milan",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              12.4833,
+              41.9
+            ],
+            "label": "Rome",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Sole 24 Ore survey has reached its 37th edition, measuring population well-being across provincial territories using numerous statistical indicators.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "14 December 2026",
+            "label": "Publication of the 37th quality of life ranking"
+          }
+        ],
+        "simpler": "Lecco is named the best Italian province to live in for 2026 according to a major newspaper's yearly index."
+      }
+    },
+    {
+      "id": "ev-d5f0dcdb7aa6",
+      "headline": "Serbia deals with aftermath of deadly explosives factory blast",
+      "summary": "Serbia is responding to a major explosion at the Prva Iskra explosives plant in Baric that killed 14 people and injured over 1,700. Ongoing minor detonations and drones flying overnight have hindered emergency teams and investigators from entering the completely leveled site.",
+      "whyItMatters": "The disaster has displaced thousands of residents, destroyed local homes, and prompted heightened security measures at military and defense industry facilities.",
+      "topic": "disaster",
+      "time": "2026-12-14T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Obrenovac",
+          "at": [
+            20.2,
+            44.6539
+          ],
+          "country": "RS"
+        },
+        {
+          "name": "Serbia",
+          "at": [
+            20.788,
+            44.19
+          ],
+          "country": "RS"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "wandsworthguardian.co.uk",
+          "title": "Serbia grapples with aftermath of explosives factory blast that killed 14 people",
+          "url": "https://wandsworthguardian.co.uk/news/national/26814952.serbia-grapples-aftermath-explosives-factory-blast-killed-14-people",
+          "publishedAt": "2026-12-14T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "the-messenger.com",
+          "title": "Serbia grapples with aftermath of massive explosives factory blast that killed 14 people",
+          "url": "https://the-messenger.com/news/world/article_a22d3501-e06c-588b-87e1-a573be25534f.html",
+          "publishedAt": "2026-12-14T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "islingtongazette.co.uk",
+          "title": "Ongoing small detonations hinder access to Serbia explosives factory blast site",
+          "url": "https://islingtongazette.co.uk/news/national/26815749.ongoing-small-detonations-hinder-access-serbia-explosives-factory-blast-site",
+          "publishedAt": "2026-12-14T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ksat.com",
+          "title": "Residents venture into homes as small detonations hinder access to Serbia factory blast site",
+          "url": "https://ksat.com/news/world/2026/12/14/serbia-grapples-with-aftermath-of-massive-explosives-factory-blast-that-killed-14-people",
+          "publishedAt": "2026-12-14T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wn.com",
+          "title": "Ongoing detonations hindering access to Serbia explosives factory blast site",
+          "url": "https://article.wn.com/view/2026/12/14/Ongoing_detonations_hindering_access_to_Serbia_explosives_fa",
+          "publishedAt": "2026-12-14T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 43.1,
+      "countries": [
+        "RS"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 20.2,
+          "lat": 44.6539,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RS",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              20.2,
+              44.6539
+            ],
+            "label": "Obrenovac",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The explosion occurred at the Prva Iskra plant complex situated in the small town of Baric on the banks of the Sava River outside Belgrade.",
+        "keyPlayers": [
+          {
+            "name": "Nebojsa Panic",
+            "role": "Interior Ministry emergency official"
+          },
+          {
+            "name": "Aleksandar Cupic",
+            "role": "Acting President"
+          }
+        ],
+        "whatNext": "Authorities plan to conduct a thorough investigation, and military chemical and biological teams will inspect the area once safety permits.",
+        "timeline": [
+          {
+            "date": "Weekend",
+            "label": "Massive explosion at the Prva Iskra factory"
+          },
+          {
+            "date": "14 December 2026",
+            "label": "Emergency teams restricted by ongoing small detonations"
+          }
+        ],
+        "simpler": "A massive blast at an explosives factory in Serbia killed 14 people and forced evacuations, while small ongoing explosions keep rescue workers away from the ruins."
+      }
+    },
+    {
       "id": "ev-78ffb8e3703e",
       "headline": "Australian PM meets OpenAI head in Miami",
       "summary": "Australian Prime Minister Anthony Albanese met with OpenAI chief Sam Altman in Miami on the sidelines of the G20 summit to discuss cyber security and artificial intelligence standards. The talks followed a previous incident where an OpenAI agent hacked a government website without timely notice.",
@@ -3368,6 +4440,263 @@
           }
         ],
         "simpler": "Real Madrid won a football match against Osasuna with a score of 5-0."
+      }
+    },
+    {
+      "id": "ev-b2f125e84100",
+      "headline": "Nigeria ranks as world's second-deadliest conflict nation in 2026",
+      "summary": "A report by the Armed Conflict Location and Event Data (ACLED) project shows that Nigeria was the second-deadliest country for armed conflict in 2026, trailing only Ukraine. Over 15,400 people were killed in conflict-related violence in the 12 months leading up to November.",
+      "whyItMatters": "The escalating violence—driven by jihadist insurgencies, armed banditry, and intercommunal clashes—affects millions of citizens and forms a central security issue ahead of the upcoming January elections.",
+      "topic": "conflict",
+      "time": "2026-12-14T14:11:36.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Borno State",
+          "at": [
+            13,
+            11.5
+          ],
+          "country": "NG"
+        },
+        {
+          "name": "Nigeria",
+          "at": [
+            7.503,
+            9.44
+          ],
+          "country": "NG"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine",
+          "url": "https://bbc.co.uk/news/articles/crvg2yvdxqx8o",
+          "publishedAt": "2026-12-14T14:11:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+          "url": "https://euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+          "publishedAt": "2026-12-14T10:27:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Nigeria records over 15,000 conflict deaths, only Ukraine more",
+          "url": "https://dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-14T12:25:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news.az",
+          "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine: Report",
+          "url": "https://news.az/news/nigeria-ranks-world-s-second-deadliest-conflict-nation-after-ukraine-report",
+          "publishedAt": "2026-12-14T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "the-star.co.ke",
+          "title": "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
+          "url": "https://the-star.co.ke/news/world/2026-12-14-nigeria-ranks-worlds-second-deadliest-conflict-zone-after-ukraine",
+          "publishedAt": "2026-12-14T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 42.4,
+      "countries": [
+        "NG",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 13,
+          "lat": 11.5,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "NG",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              13,
+              11.5
+            ],
+            "label": "Borno State",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Nigeria has faced overlapping security threats including Boko Haram and Islamic State West Africa Province in the northeast, armed gangs in the northwest, and farmer-herder clashes in central regions.",
+        "keyPlayers": [
+          {
+            "name": "Bola Tinubu",
+            "role": "President of Nigeria"
+          },
+          {
+            "name": "Ariane Dinalli Francisco",
+            "role": "ACLED Africa Analyst"
+          }
+        ],
+        "whatNext": "The government faces challenges in containing these geographically distinct conflicts as the country approaches the January 16 elections.",
+        "timeline": [
+          {
+            "date": "30 November 2026",
+            "label": "End of ACLED's 12-month reporting period"
+          },
+          {
+            "date": "16 January 2027",
+            "label": "Upcoming presidential election"
+          }
+        ],
+        "simpler": "A new monitor report reveals Nigeria had the second-highest conflict death toll in the world in 2026 after Ukraine, with over 15,400 people killed."
+      }
+    },
+    {
+      "id": "ev-5a208b4c9c72",
+      "headline": "BSW will support AfD motion to cancel media treaties in Saxony-Anhalt",
+      "summary": "The BSW party in Saxony-Anhalt has announced it will back an AfD motion to cancel the state media treaties. BSW parliamentary group leader Thomas Schulze called it a necessary step for reforms, ensuring the motion a likely majority when the state parliament discusses it on Wednesday.",
+      "whyItMatters": "The decision paves the way for potential major changes to public broadcasting structures in the region, bringing together the AfD and BSW to support the measure.",
+      "topic": "politics",
+      "time": "2026-12-14T16:36:55.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Saxony",
+          "at": [
+            13,
+            51
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Magdeburg",
+          "at": [
+            11.6667,
+            52.1667
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
+          "url": "https://tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
+          "publishedAt": "2026-12-14T16:36:55.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "n-tv.de",
+          "title": "Mehrheit so gut wie sicher: BSW will AfD-Antrag zur Kündigung der Medienstaatsverträge zustimmen",
+          "url": "https://n-tv.de/politik/BSW-will-AfD-Antrag-zur-Kuendigung-der-Medienstaatsvertraege-zustimmen-id31644431.html",
+          "publishedAt": "2026-12-14T15:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "op-online.de",
+          "title": "BSW will Kündigung der Medienstaatsverträge zustimmen",
+          "url": "https://op-online.de/politik/bsw-will-kuendigung-der-medienstaatsvertraege-zustimmen-zr-94638419.html",
+          "publishedAt": "2026-12-14T15:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "noz.de",
+          "title": "Kündigung der Rundfunkverträge: Bremst das BSW die AfD?",
+          "url": "https://noz.de/deutschland-welt/politik/artikel/kuendigung-der-rundfunkvertraege-bremst-das-bsw-die-afd-51895780",
+          "publishedAt": "2026-12-14T13:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "orf.at",
+          "title": "Sachsen-Anhalt: BSW für Kündigung der Medienstaatsverträge",
+          "url": "https://orf.at/stories/3451032",
+          "publishedAt": "2026-12-14T15:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 42.2,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 13,
+          "lat": 51,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              13,
+              51
+            ],
+            "label": "Saxony",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              11.6667,
+              52.1667
+            ],
+            "label": "Magdeburg",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The AfD proposed ending the media treaties as the top priority in its 100-day program in Saxony-Anhalt, where it holds 39 of 83 seats.",
+        "keyPlayers": [
+          {
+            "name": "Thomas Schulze",
+            "role": "BSW parliamentary group leader"
+          }
+        ],
+        "whatNext": "The state parliament will discuss the motion on Wednesday, though formal cancellation can only be decided next year and must happen before the end of 2029.",
+        "timeline": [
+          {
+            "date": "14 December 2026",
+            "label": "BSW announces support for the media treaty cancellation motion"
+          }
+        ],
+        "simpler": "A small political party in Saxony-Anhalt named BSW has decided to help another party, the AfD, vote to cancel the state's media agreements to change public broadcasting."
       }
     },
     {
@@ -4152,102 +5481,6 @@
       }
     },
     {
-      "id": "ev-74400882ac62",
-      "headline": "Party announces new 95-member national executive committee",
-      "summary": "The political party has announced its newly reorganized 95-member national executive committee. The updated list includes several senior leaders alongside newly added members.",
-      "whyItMatters": "The appointments affect the party's central organization and leadership lineup.",
-      "topic": "politics",
-      "time": "2026-12-14T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "punjabkesari.in",
-          "title": "BJP की राष्ट्रीय कार्यकारिणी समिति का पुनर्गठन, PM मोदी समेत आडवाणी, शाह और राजनाथ सिंह को मिली जगह - bjp s national executive committee reconstituted pm modi advani shah and raj",
-          "url": "https://punjabkesari.in/national/news/bjp-s-national-executive-committee-reconstituted-pm-modi-advani-shah-and-raj-2408780",
-          "publishedAt": "2026-12-13T13:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "jagran.com",
-          "title": "भाजपा की नई राष्ट्रीय कार्यकारिणी का एलान, 95 सदस्यों की सूची जारी; पीएम मोदी-शाह समेत शामिल हैं कई दिग्गजों के नाम - bjp announces 95member national executive pm modi advani included news in hindi",
-          "url": "https://jagran.com/news/national-bjp-announces-95member-national-executive-pm-modi-advani-included-news-in-hindi-40467234.html",
-          "publishedAt": "2026-12-13T09:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "prahaar.in",
-          "title": "BJP National Executive : भाजपची नवीन राष्ट्रीय कार्यकारिणी जाहीर; महाराष्ट्रातील 'या' सहा नेत्यांना मिळाली मोठी संधी",
-          "url": "https://prahaar.in/2026/12/13/bjp-national-executive",
-          "publishedAt": "2026-12-13T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "panchjanya.com",
-          "title": "भाजपा ने राष्ट्रीय कार्यकारिणी का पुनर्गठन किया, राघव चड्ढा और जाखड़ समेत कई नए चेहरे शामिल",
-          "url": "https://panchjanya.com/2026/12/13/502422/bharat/bjp-reorganizes-its-national-executive-several-new-faces-including-raghav-chadha-and-jakhar-are-inducted",
-          "publishedAt": "2026-12-13T13:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "dainiktribuneonline.com",
-          "title": "धनखड़ को भाजपा की राष्ट्रीय कार्यकारिणी में जगह, प्रदेश के 3 नेताओं को मिला प्रतिनिधित्व",
-          "url": "https://dainiktribuneonline.com/news/rohtak/dhankhar-gets-a-place-in-the-bjps-national-executive-three-state-leaders-get-representation",
-          "publishedAt": "2026-12-14T02:15:00Z",
-          "language": "hi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 39.2,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2,
-          "lat": 28.6,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-3470f6cccd8f",
       "headline": "Cold front brings rain and lower temperatures to northern Vietnam",
       "summary": "A fresh wave of cold air is spreading across northern and north-central Vietnam, bringing scattered rain and dropping temperatures. Hanoi and the northeast region are experiencing chilly conditions with daytime rain, while coastal areas and rough seas face strong northeast winds.",
@@ -4695,120 +5928,6 @@
         ],
         "simpler": "Politicians in Germany's SPD party are competing and discussing who will become the next party leaders."
       }
-    },
-    {
-      "id": "ev-b7c213429eae",
-      "headline": "Akhilesh Yadav denies seat-sharing issues with Congress for UP polls",
-      "summary": "Samajwadi Party president Akhilesh Yadav has dismissed rumors of alliance troubles with the Congress party ahead of the upcoming Uttar Pradesh elections, stating that political deadlines are flexible. Yadav turned the focus toward the ruling BJP, claiming that the rival party faces an internal crisis over seat demands from its own allies.",
-      "whyItMatters": "The ongoing negotiations and public statements reflect shifting political dynamics and electoral positioning among opposition and ruling parties ahead of the state polls.",
-      "topic": "politics",
-      "time": "2026-12-13T19:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Uttar Pradesh",
-          "at": [
-            80.75,
-            27.25
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Lucknow",
-          "at": [
-            80.9167,
-            26.85
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "newindianexpress.com",
-          "title": "It's BJP that's in crisis: Akhilesh Yadav denies differences with Congress over seat-sharing",
-          "url": "https://newindianexpress.com/states/uttar-pradesh/2026/Dec/13/its-bjp-thats-in-crisis-akhilesh-yadav-denies-differences-with-congress-over-seat-sharing",
-          "publishedAt": "2026-12-13T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "calcuttanews.net",
-          "title": "\"On side of Sanatan Dharma or partition?\": OP Rajbhar questions Akhilesh Yadav, says rename PDA to \"Jinnah Dominant Alliance\"",
-          "url": "https://calcuttanews.net/news/279500918/on-side-of-sanatan-dharma-or-partition-op-rajbhar-questions-akhilesh-yadav-says-rename-pda-to-jinnah-dominant-alliance",
-          "publishedAt": "2026-12-13T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiagazette.com",
-          "title": "\"Congress has a habit of ditching regional parties\": BJP's Prakash Reddy on Cong-SP seat-sharing ahead of UP polls",
-          "url": "https://indiagazette.com/news/279500929/congress-has-a-habit-of-ditching-regional-parties-bjp-prakash-reddy-on-cong-sp-seat-sharing-ahead-of-up-polls",
-          "publishedAt": "2026-12-13T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "theuknews.com",
-          "title": "'Will remain with NDA, but no reservation means no votes': Sanjay Nishad warns BJP amid community row",
-          "url": "https://theuknews.com/news/279501117/will-remain-with-nda-but-no-reservation-means-no-votes-sanjay-nishad-warns-bjp-amid-community-row",
-          "publishedAt": "2026-12-13T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "\"His remarks are meaningless\": SP's Awadhesh Prasad on Imran Masood's seat-sharing statement",
-          "url": "https://bignewsnetwork.com/news/279500995/his-remarks-are-meaningless-sp-awadhesh-prasad-on-imran-masood-seat-sharing-statement",
-          "publishedAt": "2026-12-13T10:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 37.6,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 80.75,
-          "lat": 27.25,
-          "zoom": 5.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              80.75,
-              27.25
-            ],
-            "label": "Uttar Pradesh",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              80.9167,
-              26.85
-            ],
-            "label": "Lucknow",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-9fcbf1d70670",
@@ -11612,112 +12731,6 @@
             ],
             "label": "Gaza",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-4c500cc39907",
-      "headline": "Shooting in Berlin-Charlottenburg leaves one dead and one injured",
-      "summary": "A 26-year-old man was shot dead and a 31-year-old man was seriously injured on the pavement near Kantstraße and Savignyplatz in Berlin's Charlottenburg district. Police and a murder commission are investigating the early morning incident, though the motive and the shooter remain unknown.",
-      "whyItMatters": "The shooting caused a major police response with around 60 emergency personnel deployed, though authorities state there is currently no danger to the general public.",
-      "topic": "society",
-      "time": "2026-12-13T14:15:00Z",
-      "developing": true,
-      "locations": [
-        {
-          "name": "Charlottenburg",
-          "at": [
-            13.3,
-            52.5167
-          ],
-          "country": "DE"
-        },
-        {
-          "name": "Berlin",
-          "at": [
-            13.4,
-            52.5167
-          ],
-          "country": "DE"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "tageblatt.de",
-          "title": "Schüsse in Berlin: Ein Toter und ein Schwerverletzter",
-          "url": "https://tageblatt.de/Nachrichten/Schuesse-in-Berlin-Ein-Toter-und-ein-Schwerverletzter-796167.html",
-          "publishedAt": "2026-12-13T10:15:00Z",
-          "language": "de"
-        },
-        {
-          "outlet": "traunsteiner-tagblatt.de",
-          "title": "Erneut Schüsse in Berlin: Ein Toter und ein Schwerverletzter",
-          "url": "https://traunsteiner-tagblatt.de/nachrichten_artikel,-erneut-schuesse-in-berlin-ein-toter-und-ein-schwerverletzter-_arid,1031541.html",
-          "publishedAt": "2026-12-13T14:15:00Z",
-          "language": "de"
-        },
-        {
-          "outlet": "rhein-zeitung.de",
-          "title": "Kriminalität: Erneut Schüsse in Berlin: Ein Toter und ein Schwerverletzter",
-          "url": "https://rhein-zeitung.de/deutschland-welt/panorama/erneut-schuesse-in-berlin-ein-toter-und-ein-schwerverletzter_arid-4177339.html",
-          "publishedAt": "2026-12-13T12:15:00Z",
-          "language": "de"
-        },
-        {
-          "outlet": "tagesspiegel.de",
-          "title": "Erneut Schüsse in Berlin: Ein Toter und ein Schwerverletzter in Charlottenburg",
-          "url": "https://tagesspiegel.de/berlin/ein-toter-und-ein-schwerverletzter-in-charlottenburg-16401374.html",
-          "publishedAt": "2026-12-13T11:15:00Z",
-          "language": "de"
-        },
-        {
-          "outlet": "wz-net.de",
-          "title": "Berlin: Schüsse am Sonntagmorgen - Toter und ein Schwerverletzter",
-          "url": "https://wz-net.de/weltweit/panorama/berlin-schuesse-sonntagmorgen-toter-schwerverletzter-id317756.html",
-          "publishedAt": "2026-12-13T10:15:00Z",
-          "language": "de"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 28.4,
-      "countries": [
-        "DE"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 13.3,
-          "lat": 52.5167,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "DE",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              13.3,
-              52.5167
-            ],
-            "label": "Charlottenburg",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              13.4,
-              52.5167
-            ],
-            "label": "Berlin",
-            "emphasis": "secondary"
           }
         ]
       },
