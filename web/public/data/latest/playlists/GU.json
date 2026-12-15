@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "GU",
   "title": "Guam",
-  "eventIds": [
-    "ev-9d813b176075"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Guam in the last 24 hours."
 }

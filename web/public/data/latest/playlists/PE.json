@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "PE",
   "title": "Peru",
-  "eventIds": [
-    "ev-13993ab16539",
-    "ev-9838c350b7d3"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Peru in the last 24 hours."
 }

@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "BO",
   "title": "Bolivia",
-  "eventIds": [
-    "ev-0070289f47c8",
-    "ev-5f74909db463"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Bolivia in the last 24 hours."
 }

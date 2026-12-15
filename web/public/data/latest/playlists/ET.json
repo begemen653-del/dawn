@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "ET",
   "title": "Ethiopia",
   "eventIds": [
-    "ev-e4e8a5c3872f",
-    "ev-95ae62cb15f4"
+    "ev-78238b31b48a"
   ]
 }

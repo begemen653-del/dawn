@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "MA",
   "title": "Morocco",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Morocco in the last 24 hours."
+  "eventIds": [
+    "ev-1c21bd218030",
+    "ev-d76e8b269aae",
+    "ev-6d015e58dbd9",
+    "ev-2336c852115e"
+  ]
 }

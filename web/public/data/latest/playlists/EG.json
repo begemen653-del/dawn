@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "EG",
   "title": "Egypt",
   "eventIds": [
-    "ev-0895995dd0e6",
-    "ev-372cefbe6fd6"
+    "ev-930401821087"
   ]
 }

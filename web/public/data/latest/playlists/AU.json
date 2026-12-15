@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "AU",
   "title": "Australia",
   "eventIds": [
-    "ev-c57c310d1df3",
-    "ev-78ffb8e3703e",
-    "ev-9fcbf1d70670",
-    "ev-5e80aabea12c",
-    "ev-b0cecc823d12",
-    "ev-ebe84befad85",
-    "ev-5cd5ae29567e",
-    "ev-e9dafb8b566a"
+    "ev-c8b972e44bd9",
+    "ev-db507620b5bd",
+    "ev-d0feeda32d59",
+    "ev-48303259f395",
+    "ev-b91bebc3f062",
+    "ev-4bbfaebf13ad"
   ]
 }

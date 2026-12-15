@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "LT",
   "title": "Lithuania",
-  "eventIds": [
-    "ev-9b213db2c101",
-    "ev-d4b7d724d1c0",
-    "ev-f7b44acd094b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Lithuania in the last 24 hours."
 }
