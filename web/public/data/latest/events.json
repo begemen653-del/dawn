@@ -1,8 +1,191 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T03:31:30.049Z",
+  "generatedAt": "2026-12-15T17:01:25.957Z",
   "events": [
+    {
+      "id": "ev-1aecf1a2a311",
+      "headline": "Russia and Ukraine Begin Major 3,400-Prisoner Exchange",
+      "summary": "Russia and Ukraine have started their largest prisoner exchange since the war began, releasing more than 3,400 prisoners over two days. The deal was negotiated with mediation from the United States. Meanwhile, Russian President Vladimir Putin addressed world leaders at the G20 summit in Florida via video, stating Russia is open to peace.",
+      "whyItMatters": "The agreement allows 1,702 prisoners from each side to return home. It is the first concrete result from recent negotiations involving the US, Russia, and Ukraine.",
+      "topic": "conflict",
+      "time": "2026-12-15T16:18:17.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Miami",
+          "at": [
+            -80.1937,
+            25.7743
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "url": "https://bbc.co.uk/news/videos/crjwjed5jn2vo",
+          "publishedAt": "2026-12-15T07:42:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "url": "https://npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "publishedAt": "2026-12-15T10:16:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
+          "url": "https://theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+          "publishedAt": "2026-12-15T13:55:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Russia and Ukraine stage largest prisoner exchange",
+          "url": "https://dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-15T09:32:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia and Ukraine conduct largest prisoner swap of war",
+          "url": "https://aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+          "publishedAt": "2026-12-15T16:18:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "elespectador.com",
+          "title": "Rusia y Ucrania realizan el mayor canje de prisioneros desde el inicio de la guerra en 2022",
+          "url": "https://elespectador.com/mundo/europa/rusia-y-ucrania-realizan-el-mayor-canje-de-prisioneros-desde-el-inicio-de-la-guerra-en-2022",
+          "publishedAt": "2026-12-15T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "correiodopovo.com.br",
+          "title": "Putin enfrenta críticas por guerra na Ucrânia, no primeiro dia do G20",
+          "url": "https://correiodopovo.com.br/not%c3%adcias/mundo/putin-enfrenta-criticas-por-guerra-na-ucrania-no-primeiro-dia-do-g20-1.1773068",
+          "publishedAt": "2026-12-15T11:45:00Z",
+          "language": "pt"
+        },
+        {
+          "outlet": "globalmedia.mx",
+          "title": "Rusia y Ucrania llevan a cabo histórico canje de prisioneros de guerra",
+          "url": "https://globalmedia.mx/articles/rusia_y_ucrania_llevan_a_cabo_historico_canje_de_prisioneros_de_guerra",
+          "publishedAt": "2026-12-15T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "canalantigua.tv",
+          "title": "Rusia y Ucrania llevarán a cabo el mayor intercambio de prisioneros de la guerra",
+          "url": "https://canalantigua.tv/2026/12/15/rusia-y-ucrania-llevaran-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra",
+          "publishedAt": "2026-12-15T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "mdzol.com",
+          "title": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en",
+          "url": "https://mdzol.com/mundo/2026/12/14/putin-asegura-que-la-guerra-de-ucrania-no-es-una-invasion-ilegal-en-2002198.html",
+          "publishedAt": "2026-12-15T03:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "RU",
+        "UA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -80.1937,
+          "lat": 25.7743,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -80.1937,
+              25.7743
+            ],
+            "label": "Miami",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Russia launched a full-scale invasion of Ukraine in 2022. Recent talks held in the United Arab Emirates between the US, Russia, and Ukraine led to the prisoner exchange agreement.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Russian President"
+          },
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "Ukrainian President"
+          }
+        ],
+        "whatNext": "The two sides expect to complete the full swap of 3,400 prisoners across the two-day period.",
+        "timeline": [
+          {
+            "date": "14 December 2026",
+            "label": "Putin addresses the G20 summit in Florida remotely via video."
+          },
+          {
+            "date": "15 December 2026",
+            "label": "Russia and Ukraine begin swapping the first 500 prisoners each."
+          }
+        ],
+        "simpler": "Russia and Ukraine agreed to swap over 3,400 captured soldiers so they could go home to their families. The United States helped set up the deal while leaders met in Florida."
+      }
+    },
     {
       "id": "ev-63186b00da90",
       "headline": "European leaders confront Putin over Ukraine war at G20 summit",
@@ -808,189 +991,109 @@
       }
     },
     {
-      "id": "ev-aaaaf638d125",
-      "headline": "European Central Bank reveals new euro banknote designs",
-      "summary": "The European Central Bank has unveiled the winning design for a major overhaul of euro banknotes, featuring birds and rivers on the front and European institution headquarters on the back. Nearly 10 million people voted in an online consultation, with the winning series created by Germany-based designers Gisela Goppel and Florian Toperngpong. The ECB hopes to circulate the new bills by the early 2030s.",
-      "whyItMatters": "The redesign aims to make the currency more relatable to Europeans of all ages and incorporates new technology to make the bills harder to counterfeit.",
-      "topic": "business",
-      "time": "2026-12-15T02:21:05.000Z",
+      "id": "ev-c02ffc0bef92",
+      "headline": "Two Planes Collide on Tarmac at JFK Airport in New York",
+      "summary": "Two commercial passenger planes clipped tails while moving on the ground at John F. Kennedy International Airport in New York. The incident involved an El Al Boeing 787 and a Delta Connection regional jet carrying a total of 310 passengers. Three people suffered minor injuries, but normal airport operations were not interrupted.",
+      "whyItMatters": "Ground collisions highlight airport safety as US lawmakers consider new aviation safety legislation requiring anti-collision technology on planes.",
+      "topic": "disaster",
+      "time": "2026-12-15T16:06:23.000Z",
       "developing": false,
       "locations": [
         {
-          "name": "Brussels",
+          "name": "New York",
           "at": [
-            4.33333,
-            50.8333
+            -73.982,
+            40.752
           ],
-          "country": "BE"
-        },
-        {
-          "name": "Germany",
-          "at": [
-            9.678,
-            50.962
-          ],
-          "country": "DE"
-        },
-        {
-          "name": "Greece",
-          "at": [
-            21.726,
-            39.493
-          ],
-          "country": "GR"
+          "country": "US"
         }
       ],
       "sources": [
         {
-          "outlet": "DW",
-          "title": "ECB presents new euro banknotes",
-          "url": "https://dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-14T19:24:00.000Z",
-          "language": "en"
-        },
-        {
           "outlet": "BBC News",
-          "title": "First major redesign of Euro banknotes revealed",
-          "url": "https://bbc.co.uk/news/articles/cxdd1v8p9844o",
-          "publishedAt": "2026-12-15T02:21:05.000Z",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "url": "https://bbc.co.uk/news/articles/cqvg20m52zm1o",
+          "publishedAt": "2026-12-15T12:51:18.000Z",
           "language": "en"
         },
         {
-          "outlet": "aawsat.com",
-          "title": "New Euro Banknotes to Feature Bird, River Designs in Major Revamp",
-          "url": "https://english.aawsat.com/business/5352673-new-euro-banknotes-feature-bird-river-designs-major-revamp",
-          "publishedAt": "2026-12-14T19:15:00Z",
+          "outlet": "The Hindu",
+          "title": "Tails of two planes collide on ground at New York’s JFK airport; three people slightly hurt",
+          "url": "https://thehindu.com/news/international/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-report/article71817061.ece",
+          "publishedAt": "2026-12-15T09:06:11.000Z",
           "language": "en"
         },
         {
-          "outlet": "badische-zeitung.de",
-          "title": "EZB: Eisvogel statt Beethoven auf neuen Euro-Banknoten",
-          "url": "https://badische-zeitung.de/ezb-eisvogel-statt-beethoven-auf-neuen-euro-banknoten",
-          "publishedAt": "2026-12-14T18:15:00Z",
-          "language": "de"
+          "outlet": "Al Jazeera",
+          "title": "Planes collide at JFK Airport, injuring three",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+          "publishedAt": "2026-12-15T16:06:23.000Z",
+          "language": "en"
         },
         {
-          "outlet": "sueddeutsche.de",
-          "title": "Gemeinschaftswährung - EZB: Eisvogel statt Beethoven auf neuen Euro-Banknoten",
-          "url": "https://sueddeutsche.de/bayern/gemeinschaftswaehrung-ezb-eisvogel-statt-beethoven-auf-neuen-euro-banknoten-dpa.urn-newsml-dpa-com-20090101-261214-930-147827",
-          "publishedAt": "2026-12-14T19:15:00Z",
-          "language": "de"
+          "outlet": "The Guardian",
+          "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
+          "url": "https://theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+          "publishedAt": "2026-12-15T13:55:23.000Z",
+          "language": "en"
         },
         {
-          "outlet": "index.hr",
-          "title": "FOTO Ovako će izgledati novi euri",
-          "url": "https://index.hr/vijesti/clanak/foto-ovako-ce-izgledati-novi-euri/2868596.aspx?index_ref=homepage_comment_box_d&commentId=12719744",
-          "publishedAt": "2026-12-14T19:15:00Z",
-          "language": "hr"
-        },
-        {
-          "outlet": "naslovi.net",
-          "title": "FOTO Ovako će izgledati nove novčanice evra",
-          "url": "https://naslovi.net/2026-12-14/nova/foto-ovako-ce-izgledati-nove-novcanice-evra/42741841",
-          "publishedAt": "2026-12-14T23:15:00Z",
-          "language": "sr"
-        },
-        {
-          "outlet": "telegram.hr",
-          "title": "Ovako će izgledati nove euronovčanice",
-          "url": "https://telegram.hr/vijesti/ovako-ce-za-par-godina-izgledati-nove-novcanice-eura-simboli-slobode-i-povezanosti-s-prirodom",
-          "publishedAt": "2026-12-14T21:15:00Z",
-          "language": "hr"
-        },
-        {
-          "outlet": "delo.si",
-          "title": "Kakšni bodo novi evrski bankovci",
-          "url": "https://delo.si/novice/svet/kaksni-bodo-novi-evrski-bankovci",
-          "publishedAt": "2026-12-14T19:15:00Z",
-          "language": "sl"
-        },
-        {
-          "outlet": "zurnal24.si",
-          "title": "Evrski bankovci dobivajo novo podobo, poglejte, kako bodo videti",
-          "url": "https://zurnal24.si/denar-in-posel/evrski-bankovci-dobivajo-novo-podobo-poglejte-kako-bodo-videti-469843",
-          "publishedAt": "2026-12-14T19:15:00Z",
-          "language": "sl"
+          "outlet": "dailyadvance.com",
+          "title": "2 planes clip tails on the ground at New York's JFK Airport, injuring 3",
+          "url": "https://dailyadvance.com/news/national/2-planes-clip-tails-on-the-ground-at-new-yorks-jfk-airport-injuring-3/article_bb91ab30-53f1-58a4-bb84-658c89336d1d.html",
+          "publishedAt": "2026-12-15T13:45:00Z",
+          "language": "en"
         }
       ],
       "aiGenerated": true,
-      "importance": 69.9,
+      "importance": 70.6,
       "countries": [
-        "DE",
-        "FR",
-        "IT",
-        "GR"
+        "US",
+        "IL"
       ],
       "scene": {
         "camera": {
-          "lng": 4.33333,
-          "lat": 50.8333,
+          "lng": -73.982,
+          "lat": 40.752,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "DE",
-            "tone": "focus"
+            "country": "US",
+            "tone": "alert"
           },
           {
             "type": "highlight",
             "id": "country-1",
-            "country": "FR",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "IT",
+            "country": "IL",
             "tone": "neutral"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              4.33333,
-              50.8333
+              -73.982,
+              40.752
             ],
-            "label": "Brussels",
+            "label": "New York",
             "emphasis": "primary"
           }
         ]
       },
       "images": [],
       "deeper": {
-        "background": "The euro was originally introduced on January 1, 2002, with a second generation of bills entering circulation in 2013.",
-        "keyPlayers": [
-          {
-            "name": "Christine Lagarde",
-            "role": "President of the European Central Bank"
-          },
-          {
-            "name": "Gisela Goppel",
-            "role": "Designer"
-          },
-          {
-            "name": "Florian Toperngpong",
-            "role": "Designer"
-          }
-        ],
-        "whatNext": "The ECB plans to further develop the new banknote design and technology before beginning to roll out the bills in the early 2030s.",
+        "background": "The Delta Connection flight had pushed back from its gate and stopped near a taxiway shortly before the collision took place.",
+        "keyPlayers": [],
+        "whatNext": "Aviation authorities inspect ground incidents while US lawmakers negotiate updated safety rules for aircraft.",
         "timeline": [
           {
-            "date": "1 January 2002",
-            "label": "The euro was introduced"
-          },
-          {
-            "date": "2013",
-            "label": "Second generation of euro bills started entering circulation"
-          },
-          {
-            "date": "14 December 2026",
-            "label": "ECB unveils winning banknote design"
+            "date": "15 December 2026",
+            "label": "Two planes clip tails at JFK Airport shortly after midnight."
           }
         ],
-        "simpler": "The European Central Bank showed off what future euro money will look like. The new paper money will have pictures of birds and rivers on one side and important European buildings on the other. People might start using them in the early 2030s."
+        "simpler": "Two airplanes bumped into each other on the ground at a airport in New York, causing minor injuries to three people."
       }
     },
     {
@@ -1788,102 +1891,6 @@
       }
     },
     {
-      "id": "ev-92ac2792cf51",
-      "headline": "US judge dismisses criminal case against former FBI director James Comey",
-      "summary": "A federal judge dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist in 2016. The judge ruled that the Justice Department had missed the 10-year legal time limit for bringing an indictment.",
-      "whyItMatters": "The ruling marks the second time in a year that a case against Comey has been dismissed by a federal district judge.",
-      "topic": "politics",
-      "time": "2026-12-15T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "France 24",
-          "title": "US judge dismisses latest criminal case against former FBI director James Comey",
-          "url": "https://france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
-          "publishedAt": "2026-12-14T23:54:23.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
-          "url": "https://aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
-          "publishedAt": "2026-12-14T23:33:57.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "kxl.com",
-          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-          "url": "https://kxl.com/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey",
-          "publishedAt": "2026-12-14T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bostonglobe.com",
-          "title": "Judge dismisses case against ex-FBI director James Comey",
-          "url": "https://bostonglobe.com/2026/12/14/nation/james-comey-classified-leak-case-dismissed",
-          "publishedAt": "2026-12-14T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "kktv.com",
-          "title": "Federal judge dismisses charges against James Comey in 2016 classified leak case",
-          "url": "https://kktv.com/us-news/federal-judge-dismisses-charges-against-james-comey-in-2016-leak-case",
-          "publishedAt": "2026-12-14T22:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 53.7,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-dc82ea1abea5",
       "headline": "Turkish and US leaders meet during G20 summit in Miami",
       "summary": "The leaders of Turkey and the United States met during the G20 Leaders' Summit in Miami to discuss bilateral relations and regional matters. They talked about strengthening trade, energy, investments, and defense cooperation, including the F-35 program.",
@@ -2152,6 +2159,292 @@
       }
     },
     {
+      "id": "ev-b1d5ef74ada0",
+      "headline": "European Parliament votes to ease 2035 combustion engine ban",
+      "summary": "The European Parliament voted to allow the sale of new cars with combustion engines beyond the previously set 2035 deadline. The proposal passed with 363 votes in favor and 189 against.",
+      "whyItMatters": "The decision could allow the automotive industry to continue selling combustion and hybrid vehicles without facing penalties, though it still requires agreement from EU member states.",
+      "topic": "politics",
+      "time": "2026-12-15T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "France",
+          "at": [
+            2.552,
+            46.696
+          ],
+          "country": "FR"
+        },
+        {
+          "name": "Austria",
+          "at": [
+            14.131,
+            47.519
+          ],
+          "country": "AT"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Politico Europe",
+          "title": "EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots",
+          "url": "https://politico.eu/article/eu-parlament-stimmt-fuer-bedingte-lockerung-des-verbrenner-verbots",
+          "publishedAt": "2026-12-15T14:04:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tlz.de",
+          "title": "Verbrenner-Aus: EU-Parlament stimmt für Abkehr",
+          "url": "https://tlz.de/politik/article413953487/eu-parlament-stimmt-fuer-abkehr-vom-verbrenner-aus.html",
+          "publishedAt": "2026-12-15T13:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "op-online.de",
+          "title": "EU-Parlament stimmt für Lockerung des „Verbrenner-Aus\"",
+          "url": "https://op-online.de/wirtschaft/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus-zr-94640102.html",
+          "publishedAt": "2026-12-15T12:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "volksstimme.de",
+          "title": "Automobilindustrie: EU-Parlament stimmt für Lockerung des „Verbrenner-Aus\"",
+          "url": "https://volksstimme.de/deutschland-und-welt/wirtschaft/eu-parlament-stimmt-fur-lockerung-des-verbrenner-aus-4374419",
+          "publishedAt": "2026-12-15T12:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "orf.at",
+          "title": "EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+          "url": "https://orf.at/stories/3451114",
+          "publishedAt": "2026-12-15T14:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.9,
+      "countries": [
+        "DE",
+        "FR",
+        "AT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 9.678,
+          "lat": 50.962,
+          "zoom": 5.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "AT",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The EU had previously set a 2035 target to phase out new combustion engine vehicles to meet climate goals.",
+        "keyPlayers": [
+          {
+            "name": "Manfred Weber",
+            "role": "EVP faction leader"
+          }
+        ],
+        "whatNext": "The Parliament must now negotiate the final policy with the 27 EU member states.",
+        "timeline": [
+          {
+            "date": "15 December 2026",
+            "label": "Parliamentary vote"
+          }
+        ],
+        "simpler": "The European Parliament voted to let car companies keep selling gas-powered cars after 2035."
+      }
+    },
+    {
+      "id": "ev-41d9866b54c9",
+      "headline": "Trump says Turkey will remove Russian S-400 missile systems",
+      "summary": "President Donald Trump stated that Turkey has reached a deal to dispose of its Russian-made S-400 missile defense systems. This agreement is expected to allow Turkey to return to the U.S. F-35 fighter jet program.",
+      "whyItMatters": "The acquisition of the S-400s previously led to U.S. sanctions against Turkey and its removal from the F-35 program.",
+      "topic": "politics",
+      "time": "2026-12-15T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Miami",
+          "at": [
+            -80.1937,
+            25.7743
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Ankara",
+          "at": [
+            32.8644,
+            39.9272
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "defensenews.com",
+          "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+          "url": "https://defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
+          "publishedAt": "2026-12-15T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "middle-east-online.com",
+          "title": "Trump says Turkey has agreed to get rid of Russian S-400s",
+          "url": "https://middle-east-online.com/en/trump-says-turkey-has-agreed-get-rid-russian-s-400s",
+          "publishedAt": "2026-12-15T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "typosthes.gr",
+          "title": "Bloomberg: Η Τουρκία μεταφέρει τους S-400 στην Ινδονησία - Ανοίγει ο δρόμος για τα F-35",
+          "url": "https://typosthes.gr/diethni/451929_bloomberg-i-toyrkia-metaferei-toys-s-400-stin-indonisia-anoigei-o-dromos-gia-ta-f-35",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "news247.gr",
+          "title": "Bloomberg: Η Τουρκία στέλνει τους S-400 στην Ινδονησία – Ανοίγει ο δρόμος για τα F-35",
+          "url": "https://news247.gr/kosmos/bloomberg-i-tourkia-stelnei-tous-s-400-stin-indonisia-anoigei-o-dromos-gia-ta-f-35",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "sigmalive.com",
+          "title": "Η Τουρκία μεταφέρει τους S-400 στην Ινδονησία για να πάρει τα F-35",
+          "url": "https://sigmalive.com/news/international/1341788/h-toyrkia-metaferei-toys-s-400-stin-indonisia-anighei-o-dromos-ghia-ta-f-35",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.5,
+      "countries": [
+        "TR",
+        "US",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -80.1937,
+          "lat": 25.7743,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -80.1937,
+              25.7743
+            ],
+            "label": "Miami",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              32.8644,
+              39.9272
+            ],
+            "label": "Ankara",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Turkey purchased the S-400 systems from Russia in 2019, causing a significant diplomatic rift with the United States.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          },
+          {
+            "name": "Recep Tayyip Erdogan",
+            "role": "President of Turkey"
+          }
+        ],
+        "whatNext": "It is not yet known which country will receive the S-400 systems from Turkey.",
+        "timeline": [
+          {
+            "date": "2019",
+            "label": "Turkey acquires S-400 systems"
+          },
+          {
+            "date": "1 December 2026",
+            "label": "Trump mentions Turkey's agreement to remove S-400s"
+          }
+        ],
+        "simpler": "Turkey is getting rid of Russian missile defense weapons so it can buy advanced American fighter jets."
+      }
+    },
+    {
       "id": "ev-e649c1145958",
       "headline": "Ferrari team principal Frédéric Vasseur resigns",
       "summary": "Frédéric Vasseur has resigned with immediate effect from his role as Team Principal and General Manager of Scuderia Ferrari HP. Ferrari CEO Benedetto Vigna has taken over the responsibilities on an interim basis ahead of the 2027 Formula 1 season.",
@@ -2335,6 +2628,279 @@
       }
     },
     {
+      "id": "ev-8cc6f780fd5d",
+      "headline": "Gas explosion in a residential building in Sverdlovsk Oblast",
+      "summary": "A domestic gas explosion caused a partial building collapse in Sverdlovsk Oblast, resulting in at least one fatality and multiple injuries. An emergency response headquarters has been established at the site, with rescue and medical teams deployed.",
+      "whyItMatters": "The incident has caused casualties and structural damage to a residential apartment building, prompting emergency services and medical teams to respond.",
+      "topic": "disaster",
+      "time": "2026-12-15T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Sverdlovsk",
+          "at": [
+            60.6125,
+            56.8575
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Ekaterinburg",
+          "at": [
+            60.6125,
+            56.8575
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Tagil",
+          "at": [
+            51.5,
+            56
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "ria.ru",
+          "title": "В Верхней Салде создали оперштаб после взрыва газа в пятиэтажном доме",
+          "url": "https://ria.ru/20261215/vzryv-2138450058.html",
+          "publishedAt": "2026-12-15T09:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "rg.ru",
+          "title": "Взрыв газа в Верхней Салде: есть жертвы",
+          "url": "https://rg.ru/2026/12/15/reg-urfo/pri-vzryve-v-verhnej-salde-odin-chelovek-pogib-i-dvoe-postradali.html",
+          "publishedAt": "2026-12-15T10:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "russiatoday.ru",
+          "title": "Оперштаб создан после обрушения части дома из-за взрыва газа в Верхней Салде",
+          "url": "https://russiatoday.ru/russia/news/1723610-opershtab-obrushenie-dom-verhnyaya-salda",
+          "publishedAt": "2026-12-15T09:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "vesti.ru",
+          "title": "Число пострадавших от взрыва газа в доме в Верхней Салде выросло до девяти",
+          "url": "https://vesti.ru/ns/chislo-postradavshikh-ot-vzryva-gaza-v-dome-v-verkhnej-salde-vyroslo-do-devyati",
+          "publishedAt": "2026-12-15T11:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "ng.ru",
+          "title": "Взрыв газа произошел в жилом доме в Верхней Салде на Урале, погиб один человек",
+          "url": "https://ng.ru/news/852951.html",
+          "publishedAt": "2026-12-15T11:45:00Z",
+          "language": "ru"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.8,
+      "countries": [
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 60.6125,
+          "lat": 56.8575,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              60.6125,
+              56.8575
+            ],
+            "label": "Sverdlovsk",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              60.6125,
+              56.8575
+            ],
+            "label": "Ekaterinburg",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              51.5,
+              56
+            ],
+            "label": "Tagil",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The sources state that a domestic gas explosion led to the collapse of building structures in an apartment building.",
+        "keyPlayers": [],
+        "whatNext": "Emergency and rescue operations are ongoing at the site, and the regional governor stated he will provide updates from the scene.",
+        "timeline": [
+          {
+            "date": "15 December 2026",
+            "label": "Gas explosion and building collapse occur"
+          }
+        ],
+        "simpler": "A gas explosion in an apartment building caused parts of the structure to collapse, leading to casualties and bringing emergency rescue workers to the scene."
+      }
+    },
+    {
+      "id": "ev-38761a36c320",
+      "headline": "Rescuers race to reach trapped miners after India mine blast",
+      "summary": "Rescue teams are working to reach more than 50 workers trapped underground following a coal mine explosion in West Bengal, India. Reports differ on the exact number of trapped workers and deaths, as officials have given conflicting figures.",
+      "whyItMatters": "Families are waiting anxiously outside the mine for news of their relatives while rescue operations continue underground.",
+      "topic": "disaster",
+      "time": "2026-12-15T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Kulti",
+          "at": [
+            86.85,
+            23.7333
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Asansol",
+          "at": [
+            86.9833,
+            23.6833
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "url": "https://npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "publishedAt": "2026-12-15T13:58:16.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "reflector.com",
+          "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+          "url": "https://reflector.com/news/national/rescuers-in-india-race-to-reach-dozens-of-workers-trapped-underground-after-coal-mine-explosion/article_e42595bb-3181-523e-aa33-bcdfed53b164.html",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wutc.org",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "url": "https://wutc.org/2026-12-15/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "publishedAt": "2026-12-15T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theadvocate.com.au",
+          "title": "Rescuers struggle to reach trapped Indian miners",
+          "url": "https://theadvocate.com.au/story/9409823/rescuers-struggle-to-reach-trapped-indian-miners",
+          "publishedAt": "2026-12-15T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/15/rescue-teams-struggle-to-reach-50-workers-trapped-in-indian-coal-mine",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.4,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 86.85,
+          "lat": 23.7333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              86.85,
+              23.7333
+            ],
+            "label": "Kulti",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              86.9833,
+              23.6833
+            ],
+            "label": "Asansol",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A powerful underground explosion occurred at the Chinakuri coal mine in the Kulti area near Asansol, triggered by a suspected buildup of methane gas during coal extraction.",
+        "keyPlayers": [
+          {
+            "name": "Suvendu Adhikari",
+            "role": "West Bengal Chief Minister"
+          },
+          {
+            "name": "Satish Jha",
+            "role": "Chairman of Eastern Coalfields Ltd."
+          },
+          {
+            "name": "Ajay Poddar",
+            "role": "State Minister"
+          }
+        ],
+        "whatNext": "Rescue teams are attempting to reach the 32nd level of the mine where the blast occurred after restoring ventilation up to the 27th level.",
+        "timeline": [
+          {
+            "date": "Sunday evening",
+            "label": "Explosion rips through the coal mine"
+          },
+          {
+            "date": "Monday",
+            "label": "West Bengal Chief Minister addresses the state assembly regarding casualties and trapped workers"
+          },
+          {
+            "date": "Monday into Tuesday",
+            "label": "Rescue teams work through the night to reach trapped workers"
+          }
+        ],
+        "simpler": "Rescue workers in India are trying to reach dozens of miners trapped deep underground after an explosion at a coal mine. Officials disagree on the exact number of people trapped and killed."
+      }
+    },
+    {
       "id": "ev-d5f0dcdb7aa6",
       "headline": "Deadly explosion hits explosives factory in Serbia",
       "summary": "A devastating series of blasts at the Prva Iskra explosives plant in Baric, Serbia, has killed at least 14 people and injured over 1,700. Ongoing small detonations and smoke continue to hinder emergency teams and investigative prosecutors at the charred site.",
@@ -2440,6 +3006,182 @@
           }
         ],
         "simpler": "A massive explosion at a chemical and explosives factory in Serbia killed at least 14 people and hurt more than 1,700 others, damaging thousands of nearby homes."
+      }
+    },
+    {
+      "id": "ev-2dfd16167e66",
+      "headline": "Spain to reopen Madrid-Seville high-speed rail line following fatal crash",
+      "summary": "Spain's rail operator Adif announced that high-speed train service between Madrid and Seville will resume on Dec. 17. The line was closed following an Oct. 28 collision that killed 69 people. Services will initially operate at 60 percent capacity while monitoring continues.",
+      "whyItMatters": "Reopening the line restores a key transit route while authorities implement new safety protocols after two fatal crashes on the corridor this year.",
+      "topic": "disaster",
+      "time": "2026-12-15T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Madrid",
+          "at": [
+            -3.68333,
+            40.4
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Andalusia",
+          "at": [
+            -4.5,
+            37.6
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Spain",
+          "at": [
+            -3.465,
+            40.091
+          ],
+          "country": "ES"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "hurriyetdailynews.com",
+          "title": "Spain aims to reopen Madrid-Seville line",
+          "url": "https://hurriyetdailynews.com/spain-aims-to-reopen-madrid-seville-line-230601",
+          "publishedAt": "2026-12-15T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Spain to reopen Madrid-Seville high-speed rail line weeks after deadly crash that killed 69",
+          "url": "https://timesofindia.indiatimes.com/world/europe/spain-to-reopen-madrid-seville-high-speed-rail-line-weeks-after-deadly-crash-that-killed-69/articleshow/136755541.cms",
+          "publishedAt": "2026-12-15T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thestar.com.my",
+          "title": "Spain to reopen Madrid-Seville high-speed rail line after train crash",
+          "url": "https://thestar.com.my/news/world/2026/12/15/spain-to-reopen-madrid-seville-high-speed-rail-line-after-train-crash",
+          "publishedAt": "2026-12-15T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "larioja.com",
+          "title": "Adif reabre la línea Madrid-Sevilla el próximo 17 de diciembre",
+          "url": "https://larioja.com/economia/adif-reabre-linea-madridsevilla-proximo-diciembre-20261215100257-ntrc.html",
+          "publishedAt": "2026-12-15T09:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "ideal.es",
+          "title": "Adif restablecerá este jueves la circulación en la línea de alta velocidad Madrid-Sevilla con servicios a un 60%",
+          "url": "https://ideal.es/andalucia/adif-restablecera-jueves-circulacion-linea-alta-velocidad-20261215100714-nt.html",
+          "publishedAt": "2026-12-15T10:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.1,
+      "countries": [
+        "ES"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -4.091665,
+          "lat": 39,
+          "zoom": 5.929664198119322
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "alert"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              -3.68333,
+              40.4
+            ],
+            "to": [
+              -4.5,
+              37.6
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -3.68333,
+              40.4
+            ],
+            "label": "Madrid",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -4.5,
+              37.6
+            ],
+            "label": "Andalusia",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-21350415",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Palacio_de_Comunicaciones_-_14.jpg/500px-Palacio_de_Comunicaciones_-_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_14.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Carlos Delgado",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Palace of Communication, Madrid, Spain.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "An Oct. 28 collision occurred when a Renfe high-speed train hit a stopped Iryo train near Urda following an automatic safety system failure, killing 69 people. It followed a January collision near Adamuz that killed 46 people.",
+        "keyPlayers": [
+          {
+            "name": "Adif",
+            "role": "Spain's state-owned rail infrastructure manager"
+          },
+          {
+            "name": "Renfe",
+            "role": "State-owned train operator"
+          },
+          {
+            "name": "Iryo",
+            "role": "Private train operator"
+          }
+        ],
+        "whatNext": "Train service will gradually increase to 100 percent capacity over approximately two months under enhanced safety monitoring.",
+        "timeline": [
+          {
+            "date": "January 2026",
+            "label": "An Iryo train derails near Adamuz and collides with a Renfe train, killing 46 people."
+          },
+          {
+            "date": "28 October 2026",
+            "label": "A Renfe train hits a stationary Iryo train near Urda, killing 69 people."
+          },
+          {
+            "date": "17 December 2026",
+            "label": "The Madrid-Seville high-speed line is scheduled to reopen."
+          }
+        ],
+        "simpler": "Spain is reopening its high-speed train line between Madrid and Seville after repairing the tracks and testing safety systems. The line was closed after a major train crash in October killed 69 people. Trains will start running again at lower capacity."
       }
     },
     {
@@ -2641,6 +3383,240 @@
           }
         ],
         "simpler": "Cacique Raoni, a famous 94-year-old indigenous leader from Brazil who spent his life protecting the Amazon rainforest and native rights, has passed away."
+      }
+    },
+    {
+      "id": "ev-8ffde75eaadf",
+      "headline": "OpenAI introduces Skydive feature enabling ChatGPT to control computers",
+      "summary": "OpenAI launched Skydive, a computer-use interface for ChatGPT on macOS that allows the AI to operate desktop software. Using voice or text commands, the tool views the screen and performs tasks like clicking, typing, and navigating applications. It is initially available to select paid subscribers, excluding users in the European Economic Area, the UK, and Switzerland.",
+      "whyItMatters": "The tool allows users to delegate complex multi-step tasks across desktop software directly to an AI assistant.",
+      "topic": "ai",
+      "time": "2026-12-15T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Switzerland",
+          "at": [
+            7.464,
+            46.719
+          ],
+          "country": "CH"
+        },
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "gizbot.com",
+          "title": "OpenAI Launches Skydive, And It Lets ChatGPT Take Control Of Your Computer",
+          "url": "https://gizbot.com/artificial-intelligence/openai-launches-skydive-and-it-lets-chatgpt-take-control-of-your-computer-130353.html",
+          "publishedAt": "2026-12-15T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "adgully.com",
+          "title": "OpenAI launches Skydive computer-use interface for ChatGPT",
+          "url": "https://adgully.com/post/25087/openai-launches-skydive-computer-use-interface-for-chatgpt",
+          "publishedAt": "2026-12-15T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aa.com.tr",
+          "title": "OpenAI launches Skydive to control computers through voice, text",
+          "url": "https://aa.com.tr/en/science-technology/openai-launches-skydive-to-control-computers-through-voice-text/4159333",
+          "publishedAt": "2026-12-15T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thedailystar.net",
+          "title": "OpenAI Launches Skydive Tool for Voice and Text Computer Control | OpenAI's new AI tool Skydive lets users operate computers by simply talking",
+          "url": "https://thedailystar.net/news/technology/news/openais-new-ai-tool-skydive-lets-users-operate-computers-simply-talking-4361341",
+          "publishedAt": "2026-12-15T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "siliconrepublic.com",
+          "title": "OpenAI's new Skydive takes voice commands to control a computer",
+          "url": "https://siliconrepublic.com/business/openai-skydive-gpt-6-live-ai-chatgpt-google-gemini-2026-launch",
+          "publishedAt": "2026-12-15T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47.8,
+      "countries": [
+        "CH",
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 7.464,
+          "lat": 46.719,
+          "zoom": 6.5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CH",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GB",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "OpenAI built Skydive using technology from its GPT-6 model family, utilizing a live desktop video feed and real-time speech processing rather than static screenshots.",
+        "keyPlayers": [
+          {
+            "name": "OpenAI",
+            "role": "Artificial intelligence research and deployment company"
+          }
+        ],
+        "whatNext": "OpenAI plans to roll out Skydive to Windows devices and expand access to Pro users in excluded regions like the UK and Switzerland.",
+        "timeline": [
+          {
+            "date": "14 December 2026",
+            "label": "OpenAI launches the Skydive computer-use interface for ChatGPT on macOS."
+          }
+        ],
+        "simpler": "OpenAI released a tool called Skydive for ChatGPT on Mac computers. It lets ChatGPT look at your screen and use your computer apps for you when you give it voice or text commands."
+      }
+    },
+    {
+      "id": "ev-3fc86d3a2037",
+      "headline": "Google Introduces New Gemini AI Agent and Live Updates",
+      "summary": "Google has launched a new Gemini AI agent designed to boost productivity by working across Gmail, Calendar, and Drive within a single conversation thread. The tool is initially available in the United States, Canada, Australia, and South Korea, with a free and ad-free tier currently offered. Additionally, Google is rolling out Gemini 4 Live globally, allowing users to share screens or cameras to create tasks.",
+      "whyItMatters": "Users can delegate daily tasks, manage plans, and receive proactive alerts about urgent matters like unpaid invoices or calendar conflicts without switching between apps.",
+      "topic": "ai",
+      "time": "2026-12-15T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Canada",
+          "at": [
+            -101.911,
+            60.324
+          ],
+          "country": "CA"
+        },
+        {
+          "name": "Australia",
+          "at": [
+            134.05,
+            -24.13
+          ],
+          "country": "AU"
+        },
+        {
+          "name": "South Korea",
+          "at": [
+            128.13,
+            36.385
+          ],
+          "country": "KR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "iheart.com",
+          "title": "Google Introduces Gemini AI Agent For Enhanced Productivity",
+          "url": "https://wbex.iheart.com/content/2026-12-15-google-introduces-gemini-ai-agent-for-enhanced-productivity",
+          "publishedAt": "2026-12-15T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "digitimes.com",
+          "title": "Google's new Gemini agent launches in only four countries",
+          "url": "https://digitimes.com/news/a20261215VL210/google-gemini-taiwan-meta-australia.html",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "themobileindian.com",
+          "title": "Google Launches New Gemini Agent for All Users, Agentic Capabilities in Gemini Live",
+          "url": "https://themobileindian.com/news/google-launches-new-gemini-agent-for-all-users-agentic-capabilities-in-gemini-live",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mix1049.com.au",
+          "title": "Google's New Free Gemini Agent Launches in Australia to Tackle Your Daily Admin",
+          "url": "https://mix1049.com.au/trending/technology/googles-new-free-gemini-agent-launches-in-australia-to-tackle-your-daily-admin",
+          "publishedAt": "2026-12-15T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Google's new Gemini agent can call businesses, sign in to websites and shop for you; India gets the Gemini Live upgrade for now",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/googles-new-gemini-agent-can-call-businesses-sign-in-to-websites-and-shop-for-you-india-gets-the-gemini-live-upgrade-for-now/articleshow/136761339.cms",
+          "publishedAt": "2026-12-15T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47,
+      "countries": [
+        "CA",
+        "AU",
+        "KR",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -101.911,
+          "lat": 60.324,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CA",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "AU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "KR",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Google introduced the new Gemini agent in a blog post on Monday to compete with similar AI tools.",
+        "keyPlayers": [
+          {
+            "name": "Josh Woodward",
+            "role": "Leads the Gemini app at Google"
+          }
+        ],
+        "whatNext": "Google plans to expand the Gemini agent to more countries next year and introduce a paid tier for heavy users.",
+        "timeline": [
+          {
+            "date": "Monday",
+            "label": "Google introduced the Gemini agent in a blog post"
+          }
+        ],
+        "simpler": "Google made a new AI assistant called Gemini that can help you organize your emails, calendar, and photos all in one chat. It is currently free and available in just four countries, with plans to launch in more places later."
       }
     },
     {
@@ -3072,6 +4048,115 @@
           }
         ],
         "simpler": "Lecco was named the best place to live in Italy in a new report, while Reggio Calabria ranked last."
+      }
+    },
+    {
+      "id": "ev-667a234af43a",
+      "headline": "Nvidia halts shipments of US-compliant AI chips to Chinese clients",
+      "summary": "Nvidia has notified customers in China that it is pausing deliveries of four artificial intelligence chips designed to comply with US export rules. The suspension affects several chip models, including the L20 and RTX Pro series, along with planned December deliveries. The decision comes amid increasing scrutiny from US lawmakers over chip sales to China.",
+      "whyItMatters": "The move cuts off Chinese technology firms from key AI hardware and marks a shift in Nvidia's business strategy in China.",
+      "topic": "business",
+      "time": "2026-12-15T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "indiatimes.com",
+          "title": "Nvidia halts China shipments of AI chips cleared under US export rules: Report",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/nvidia-halts-china-shipments-of-ai-chips-cleared-under-us-export-rules-report/articleshow/136747590.cms",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Nvidia shares extend losses after erasing gains from Huang’s return as CEO",
+          "url": "https://aa.com.tr/en/americas/nvidia-shares-extend-losses-after-erasing-gains-from-huang-s-return-as-ceo/4160086",
+          "publishedAt": "2026-12-15T15:15:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "krwg.org",
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "url": "https://krwg.org/national-news/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "publishedAt": "2026-12-15T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bworldonline.com",
+          "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+          "url": "https://bworldonline.com/technology/2026/12/15/801119/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say",
+          "publishedAt": "2026-12-15T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "jpost.com",
+          "title": "Nvidia shifts China strategy, pauses delivery of several AI chips to China",
+          "url": "https://jpost.com/international/article-918221",
+          "publishedAt": "2026-12-15T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.1,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "US trade controls led Nvidia to create specific lower-spec chips for China, but concerns over potential smuggling prompted deeper political scrutiny in Washington.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "CEO of Nvidia"
+          }
+        ],
+        "whatNext": "The pause affects major orders from Chinese companies including ByteDance, Alibaba, and Tencent, which had ordered over 3 million RTX Pro 5500 cards.",
+        "timeline": [
+          {
+            "date": "December 2026",
+            "label": "Nvidia informs Chinese customers that it is suspending shipments of select AI chips."
+          }
+        ],
+        "simpler": "Nvidia told its customers in China that it is stopping sales of four types of AI computer chips. The company made this decision while facing closer scrutiny from US officials."
       }
     },
     {
@@ -9032,127 +10117,6 @@
             ],
             "label": "Miami",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-0d291d7147c2",
-      "headline": "Gold prices decline across major Indian cities",
-      "summary": "Retail gold prices in India fell on Monday, December 14, 2026, with 24-carat gold averaging around ₹12,938 per gram. The downward trend is linked to shifting global monetary policy expectations and a stronger US dollar.",
-      "whyItMatters": "Fluctuating bullion prices impact retail buyers and investors across the country amidst broader international economic pressures.",
-      "topic": "business",
-      "time": "2026-12-14T16:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Chennai",
-          "at": [
-            80.2833,
-            13.0833
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "jagranjosh.com",
-          "title": "Gold Rate Today, December 14, 2026: 24K Gold Falls to ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru",
-          "url": "https://jagranjosh.com/general-knowledge/gold-rate-today-december-14-2026-24k-gold-falls-to-129-lakh-again-check-24k-22k-18k-rates-in-mumbai-chennai-delhi-and-bengaluru-1820014763-1",
-          "publishedAt": "2026-12-14T04:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "thehindubusinessline.com",
-          "title": "Gold Rate Today December 14: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-          "url": "https://thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-14-2026/article71813257.ece",
-          "publishedAt": "2026-12-14T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "californiatelegraph.com",
-          "title": "UST Inaugurates Fifth Office in Bengaluru",
-          "url": "https://californiatelegraph.com/news/279502606/ust-inaugurates-fifth-office-in-bengaluru",
-          "publishedAt": "2026-12-14T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ibtimes.co.in",
-          "title": "Gold prices fall on December 14 but is it the best time to buy jewellery? Check 24K, 22K and 18K rates",
-          "url": "https://ibtimes.co.in/gold-prices-fall-december-14-it-best-time-buy-jewellery-check-24k-22k-18k-rates-909147",
-          "publishedAt": "2026-12-14T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "livemint.com",
-          "title": "Gold, silver prices today, 14 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
-          "url": "https://livemint.com/money/gold-prices-24k-22k-18k-999-fine-silver-retail-rates-today-14-december-check-city-chennai-mumbai-delhi-bangalore-kolkata-11797221535451.html",
-          "publishedAt": "2026-12-14T07:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 31.3,
-      "countries": [
-        "IN",
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 72.8258,
-          "lat": 18.975,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "US",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              80.2833,
-              13.0833
-            ],
-            "label": "Chennai",
-            "emphasis": "secondary"
           }
         ]
       },
