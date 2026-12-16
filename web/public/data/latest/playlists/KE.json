@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "KE",
   "title": "Kenya",
   "eventIds": [
-    "ev-370ac6f4d351",
-    "ev-86134bccdc85",
-    "ev-aa5f44ce435a"
+    "ev-e65a3296379a",
+    "ev-239bc181dec5",
+    "ev-f4353319239f",
+    "ev-fe94696f2574"
   ]
 }

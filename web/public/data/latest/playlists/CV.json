@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "CV",
   "title": "Cape Verde",
-  "eventIds": [
-    "ev-121758ec5741"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Cape Verde in the last 24 hours."
 }

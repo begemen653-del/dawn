@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "UA",
   "title": "Ukraine",
   "eventIds": [
-    "ev-1aecf1a2a311",
-    "ev-f8d8202e85e6",
-    "ev-52cf6d6b2b20",
-    "ev-0a6720365ebf"
+    "ev-2f7c2a6e4940",
+    "ev-22ccd7fb6e53",
+    "ev-7b84cb5fcfda",
+    "ev-850f60d9c8e6",
+    "ev-f85b8b5ae99e",
+    "ev-33ba021c8b93"
   ]
 }

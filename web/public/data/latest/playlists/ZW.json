@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "ZW",
   "title": "Zimbabwe",
-  "eventIds": [
-    "ev-a6db80a7415f",
-    "ev-243260d6c699"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Zimbabwe in the last 24 hours."
 }

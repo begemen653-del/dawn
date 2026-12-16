@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "BD",
   "title": "Bangladesh",
   "eventIds": [
-    "ev-60d38cb5e504",
-    "ev-a44159c5983d"
+    "ev-0598834e7736",
+    "ev-4edb7ca577b2",
+    "ev-06f8c0c8b847"
   ]
 }

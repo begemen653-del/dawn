@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "KG",
   "title": "Kyrgyzstan",
   "eventIds": [
-    "ev-442214a88994"
+    "ev-dbee703f0f8e",
+    "ev-1bbaf455d295",
+    "ev-c62e181ad536"
   ]
 }

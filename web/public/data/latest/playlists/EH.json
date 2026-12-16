@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "EH",
   "title": "Western Sahara",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Western Sahara in the last 24 hours."
+  "eventIds": [
+    "ev-332f78337ee2"
+  ]
 }

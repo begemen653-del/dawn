@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "AL",
   "title": "Albania",
-  "eventIds": [
-    "ev-002f1c0e084e",
-    "ev-c83ab0343e34",
-    "ev-f059d1fda7e2"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Albania in the last 24 hours."
 }

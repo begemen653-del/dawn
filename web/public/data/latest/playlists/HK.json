@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": "HK",
   "title": "Hong Kong",
   "eventIds": [
-    "ev-91eebd5bf110"
+    "ev-a52aac916cdc",
+    "ev-685739caa1e7",
+    "ev-a22979957ee2"
   ]
 }
