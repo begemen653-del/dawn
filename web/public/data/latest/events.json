@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T03:31:16.522Z",
+  "generatedAt": "2026-12-16T17:01:25.908Z",
   "events": [
     {
       "id": "ev-2f7c2a6e4940",
@@ -732,146 +732,6 @@
       }
     },
     {
-      "id": "ev-aec7e9f4084f",
-      "headline": "Nvidia CEO Jensen Huang acknowledges affairs during congressional testimony",
-      "summary": "Nvidia CEO Jensen Huang acknowledged having extramarital affairs with foreign nationals, including a woman in Taiwan, during a classified congressional hearing. The testimony follows separate espionage and chip-smuggling scrutiny involving a former customer executive.",
-      "whyItMatters": "The disclosures and related investigations increase congressional and regulatory scrutiny over Nvidia's supply chain and overseas ties.",
-      "topic": "business",
-      "time": "2026-12-16T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Taipei",
-          "at": [
-            121.532,
-            25.0478
-          ],
-          "country": "TW"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
-          "url": "https://thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
-          "publishedAt": "2026-12-16T02:10:51.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "DW",
-          "title": "Can the US stop Nvidia's AI chips reaching China?",
-          "url": "https://dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-15T10:43:00.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wuwf.org",
-          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-          "url": "https://wuwf.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-          "publishedAt": "2026-12-15T13:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "deccanchronicle.com",
-          "title": "Nvidia Halts China Shipments of AI Chips That Comply With US Export Rules: Report",
-          "url": "https://deccanchronicle.com/artificial-intelligence/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-report-2014063",
-          "publishedAt": "2026-12-15T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newzealandstar.com",
-          "title": "U.S. stocks extend losses as savaging of Nvidia continues",
-          "url": "https://newzealandstar.com/news/279506097/u-s-stocks-extend-losses-as-savaging-of-nvidia-continues",
-          "publishedAt": "2026-12-15T22:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 66.4,
-      "countries": [
-        "CN",
-        "US",
-        "TW"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "CN",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "US",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "TW",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              121.532,
-              25.0478
-            ],
-            "label": "Taipei",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "U.S. lawmakers and prosecutors investigated whether restricted high-end AI chips were diverted to China through overseas partners.",
-        "keyPlayers": [
-          {
-            "name": "Jensen Huang",
-            "role": "Nvidia CEO"
-          },
-          {
-            "name": "Alice Huang",
-            "role": "Former Megaspeed executive"
-          }
-        ],
-        "whatNext": "Nvidia faces ongoing scrutiny from U.S. lawmakers regarding its operations, supply chain partners, and chip shipments.",
-        "timeline": [
-          {
-            "date": "December 2026",
-            "label": "Jensen Huang appears before congressional committees for classified testimony"
-          }
-        ],
-        "simpler": "The head of tech giant Nvidia answered questions from U.S. lawmakers about personal relationships abroad and chip shipments."
-      }
-    },
-    {
       "id": "ev-76b3d809a41d",
       "headline": "Three injured after planes clip tails at JFK airport",
       "summary": "Three people sustained minor injuries when two planes collided on the ground at New York's JFK International Airport early Tuesday. The tails of an El Al Israel Airlines Boeing 787-9 Dreamliner and an Endeavor Air Bombardier CRJ-900 made contact while both aircraft were on a terminal ramp.",
@@ -1179,175 +1039,273 @@
       }
     },
     {
-      "id": "ev-46491394d948",
-      "headline": "EU member states back Tesla's assisted driving software",
-      "summary": "European Union member states have voted to approve Tesla's assisted driving software, clearing a major hurdle for the company across the bloc. The system, which controls steering and speed while requiring the driver to remain attentive, still requires final formal rubber-stamping from the European Commission.",
-      "whyItMatters": "The approval allows Tesla to introduce its hands-free driver-assistance technology beyond the dozen countries where it is already available, helping the firm compete with local and Chinese electric vehicle rivals in Europe.",
-      "topic": "technology",
-      "time": "2026-12-16T01:15:00Z",
+      "id": "ev-1c11c2e95fb0",
+      "headline": "UK government proposes universal household levy to fund BBC",
+      "summary": "Prime Minister Andy Burnham's government plans to replace the current TV licence with a lower universal fee of £150 per year paid by every household. The proposal aims to secure funding stability for the BBC as fewer people pay the existing fee, though it has drawn criticism from political opponents.",
+      "whyItMatters": "Every household in the UK could be required to pay for the public broadcaster regardless of whether they use its services, though the overall annual cost will be reduced.",
+      "topic": "politics",
+      "time": "2026-12-16T15:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "Brussels",
+          "name": "United Kingdom",
           "at": [
-            4.33333,
-            50.8333
+            -2.116,
+            54.403
           ],
-          "country": "BE"
+          "country": "GB"
         },
         {
-          "name": "Beijing",
+          "name": "London",
           "at": [
-            116.388,
-            39.9289
+            -0.116667,
+            51.5
           ],
-          "country": "CN"
+          "country": "GB"
         }
       ],
       "sources": [
         {
-          "outlet": "DW",
-          "title": "EU greenlights assisted driving software for Musk's Tesla",
-          "url": "https://dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-15T13:30:00.000Z",
+          "outlet": "BBC News",
+          "title": "Government to propose £150 fee on all households to fund BBC",
+          "url": "https://bbc.co.uk/news/articles/cqgklvze1lp2o",
+          "publishedAt": "2026-12-16T09:09:25.000Z",
           "language": "en"
         },
         {
-          "outlet": "France 24",
-          "title": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
-          "url": "https://france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
-          "publishedAt": "2026-12-15T15:59:43.000Z",
+          "outlet": "The Hindu",
+          "title": "U.K. plans to charge every household to fund BBC",
+          "url": "https://thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece",
+          "publishedAt": "2026-12-16T11:54:27.000Z",
           "language": "en"
         },
         {
-          "outlet": "albuquerqueexpress.com",
-          "title": "Tesla clears key EU hurdle for hands-free driving system",
-          "url": "https://albuquerqueexpress.com/news/279505548/tesla-clears-key-eu-hurdle-for-hands-free-driving-system",
-          "publishedAt": "2026-12-15T23:15:00Z",
+          "outlet": "tivysideadvertiser.co.uk",
+          "title": "Burnham defends plans to replace BBC licence fee with £150 household levy",
+          "url": "https://tivysideadvertiser.co.uk/news/national/26821883.burnham-defends-plans-replace-bbc-licence-fee-gbp150-household-levy",
+          "publishedAt": "2026-12-16T06:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "laosnews.net",
-          "title": "EU states back Tesla Assisted Driving, full approval due January",
-          "url": "https://laosnews.net/news/279505548/eu-states-back-tesla-assisted-driving-full-approval-due-january",
-          "publishedAt": "2026-12-15T21:15:00Z",
+          "outlet": "juneesoutherncross.com.au",
+          "title": "UK to replace BBC licence fee with household levy",
+          "url": "https://juneesoutherncross.com.au/story/9410741/uk-to-replace-bbc-licence-fee-with-household-levy",
+          "publishedAt": "2026-12-16T07:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "ghanamma.com",
-          "title": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
-          "url": "https://ghanamma.com/2026/12/15/tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval-7",
-          "publishedAt": "2026-12-15T19:15:00Z",
+          "outlet": "chroniclelive.co.uk",
+          "title": "Andy Burnham defends plans to replace BBC licence fee with £150 household levy",
+          "url": "https://chroniclelive.co.uk/news/uk-news/andy-burnham-defends-plans-replace-35061349",
+          "publishedAt": "2026-12-16T09:45:00Z",
           "language": "en"
-        },
-        {
-          "outlet": "lalsace.fr",
-          "title": "Automobile. Conduite assistée de Tesla, protection de l'industrie... l'Union européenne avance sur plusieurs fronts",
-          "url": "https://lalsace.fr/economie/2026/12/15/conduite-assistee-de-tesla-l-ue-donne-son-feu-vert-au-deploiement-du-systeme",
-          "publishedAt": "2026-12-15T20:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "lefigaro.fr",
-          "title": "Les pays de l'UE autorisent la conduite assistée sur les véhicules Tesla",
-          "url": "https://lefigaro.fr/societes/les-pays-de-l-ue-autorisent-la-conduite-assistee-sur-les-vehicules-tesla-20261215",
-          "publishedAt": "2026-12-15T12:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "macg.co",
-          "title": "Tesla : après des mois de freinage, l'Europe donne son feu vert à la conduite assistée",
-          "url": "https://macg.co/mobilites/2026/12/tesla-apres-des-mois-de-freinage-leurope-donne-son-feu-vert-la-conduite-assistee-313115",
-          "publishedAt": "2026-12-15T14:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "linformatique.org",
-          "title": "Tesla Assisted Driving obtient le feu vert de l'Union européenne",
-          "url": "https://linformatique.org/tesla-assisted-driving-feu-vert-union-europeenne",
-          "publishedAt": "2026-12-15T16:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "kulturegeek.fr",
-          "title": "Tesla FSD : l'Europe autorise la conduite assistée, bientôt disponible en France",
-          "url": "https://kulturegeek.fr/news-366154/tesla-fsd-leurope-autorise-conduite-assistee-disponible-france",
-          "publishedAt": "2026-12-15T20:15:00Z",
-          "language": "fr"
         }
       ],
       "aiGenerated": true,
-      "importance": 54.2,
+      "importance": 59.1,
       "countries": [
-        "FR",
-        "DE",
-        "BE",
-        "CN"
+        "GB"
       ],
       "scene": {
         "camera": {
-          "lng": 4.33333,
-          "lat": 50.8333,
+          "lng": -2.116,
+          "lat": 54.403,
+          "zoom": 5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The BBC has faced funding challenges as the number of households paying the traditional licence fee declines while viewers shift to commercial streaming services.",
+        "keyPlayers": [
+          {
+            "name": "Andy Burnham",
+            "role": "Prime Minister"
+          },
+          {
+            "name": "Lisa Nandy",
+            "role": "Culture Secretary"
+          },
+          {
+            "name": "Kemi Badenoch",
+            "role": "Conservative leader"
+          }
+        ],
+        "whatNext": "Culture Secretary Lisa Nandy will set out the plans in the House of Commons on Wednesday, and the proposal will require approval from Parliament to take effect.",
+        "timeline": [
+          {
+            "date": "16 December 2026",
+            "label": "Government announces plans to replace the BBC licence fee"
+          },
+          {
+            "date": "2028",
+            "label": "Proposed effective date if approved by Parliament"
+          }
+        ],
+        "simpler": "The UK government wants to change how people pay for the BBC. Instead of a TV licence, every home would pay a lower yearly fee of £150, even if they do not watch the BBC."
+      }
+    },
+    {
+      "id": "ev-4427e444776c",
+      "headline": "Israel PM vows crackdown after racist attacks on Arab citizens",
+      "summary": "Israeli Prime Minister Gadi Eisenkot promised a tough response after right-wing anti-government protesters targeted Arab motorists and passers-by in Jerusalem. Supporters of former leader Benjamin Netanyahu chanted racist slogans, blocked roads, and assaulted individuals, leading to police intervention with water cannons and arrests.",
+      "whyItMatters": "The violence highlights deep political and social polarization in Israel following a change in government, raising concerns about the safety and security of minority Arab citizens.",
+      "topic": "society",
+      "time": "2026-12-16T16:02:12.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Tel Aviv",
+          "at": [
+            34.7667,
+            32.0667
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Israel's PM Gadi Eisenkot vows crackdown on 'racist' violence against Arab citizens",
+          "url": "https://euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+          "publishedAt": "2026-12-16T08:01:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Israel's Eisenkot vows crackdown after attacks on Arab motorists",
+          "url": "https://dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-16T09:44:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "url": "https://bbc.co.uk/news/articles/ckj05l606jggo",
+          "publishedAt": "2026-12-16T16:02:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hurriyetdailynews.com",
+          "title": "Israel PM vows crackdown on 'racist' anti-Arab protests",
+          "url": "https://hurriyetdailynews.com/israel-pm-vows-crackdown-on-racist-anti-arab-protests-230647",
+          "publishedAt": "2026-12-16T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cyprus-mail.com",
+          "title": "Israel's Eisenkot vows crackdown after Jerusalem protests",
+          "url": "https://cyprus-mail.com/2026/12/16/israels-eisenkot-vows-crackdown-after-violent-jerusalem-protests",
+          "publishedAt": "2026-12-16T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 55.1,
+      "countries": [
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.2333,
+          "lat": 31.7667,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "FR",
+            "country": "IL",
             "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "DE",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "BE",
-            "tone": "neutral"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              4.33333,
-              50.8333
+              35.2333,
+              31.7667
             ],
-            "label": "Brussels",
+            "label": "Jerusalem",
             "emphasis": "primary"
           },
           {
             "type": "marker",
             "id": "place-1",
             "at": [
-              116.388,
-              39.9289
+              34.7667,
+              32.0667
             ],
-            "label": "Beijing",
+            "label": "Tel Aviv",
             "emphasis": "secondary"
           }
         ]
       },
       "images": [],
       "deeper": {
-        "background": "Tesla has been working to win over authorities in European countries for its assisted driving technology to boost sales in the region.",
+        "background": "Gadi Eisenkot's new minority government took office after winning a confidence vote with the backing of Arab-led parties, ousting long-serving Prime Minister Benjamin Netanyahu. Netanyahu and his allies have questioned the legitimacy of the new administration.",
         "keyPlayers": [
           {
-            "name": "Elon Musk",
-            "role": "CEO of Tesla"
+            "name": "Gadi Eisenkot",
+            "role": "Israeli Prime Minister"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Former Israeli Prime Minister"
+          },
+          {
+            "name": "Yair Golan",
+            "role": "Minister for Public Security"
+          },
+          {
+            "name": "Yair Lapid",
+            "role": "Foreign Minister"
           }
         ],
-        "whatNext": "Full approval and rollout are expected to begin once the European Commission publishes the decision, which is anticipated by the end of January.",
+        "whatNext": "The sources don't say.",
         "timeline": [
           {
-            "date": "15 December 2026",
-            "label": "EU member states approve Tesla's assisted driving software rollout"
+            "date": "7 October 2023",
+            "label": "Hamas carries out a major attack against Israel."
+          },
+          {
+            "date": "Saturday",
+            "label": "Protesters hold a demonstration in Tel Aviv."
+          },
+          {
+            "date": "Tuesday",
+            "label": "Protesters gather in Jerusalem, leading to attacks on Arab motorists and police action."
+          },
+          {
+            "date": "Wednesday",
+            "label": "Prime Minister Gadi Eisenkot vows a crackdown on racist violence."
           }
         ],
-        "simpler": "EU countries have voted to approve Tesla's driver-assistance software, bringing it closer to a continent-wide rollout."
+        "simpler": "Israel's new Prime Minister promised to stop racist attacks after supporters of the former leader targeted Arab drivers during protests in Jerusalem."
       }
     },
     {
@@ -1586,6 +1544,254 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-ab85a0bf3dec",
+      "headline": "Prince Harry and Meghan release Christmas card after moving back to UK",
+      "summary": "Prince Harry and Meghan Markle have released their 2026 family Christmas card, marking their first holiday season since moving back to the United Kingdom from California. The portrait, taken by photographer Chris Allerton in their new English home, shows seven-year-old Prince Archie and five-year-old Princess Lilibet holding hands on a window seat. Harry and Meghan sit beside their children near a decorated Christmas tree.",
+      "whyItMatters": "The card confirms the family's seasonal tradition following their August 2026 move back to the UK, six years after stepping back from royal duties.",
+      "topic": "culture",
+      "time": "2026-12-16T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "indiatimes.com",
+          "title": "Meghan Markle And Prince Harry Christmas Card 2026: Prince Harry and Meghan's Christmas Card has everyone talking but it's Archie and Lilibet's sweet moment that steals the show!",
+          "url": "https://timesofindia.indiatimes.com/relationships/prince-harry-and-meghans-christmas-card-has-everyone-talking-but-its-archie-and-lilibets-sweet-moment-that-steals-the-show/articleshow/136783902.cms",
+          "publishedAt": "2026-12-16T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abc.net.au",
+          "title": "Prince Harry and Meghan reveal family Christmas card for 2026",
+          "url": "https://abc.net.au/news/2026-12-16/prince-harry-and-meghan-release-family-christmas-card/107507290",
+          "publishedAt": "2026-12-16T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nzcity.co.nz",
+          "title": "Prince Harry and Meghan reveal family Christmas card for 2026 - 16-Dec-2026",
+          "url": "https://home.nzcity.co.nz/news/article.aspx?id=460047&fm=psp,tst",
+          "publishedAt": "2026-12-16T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aol.co.uk",
+          "title": "Harry and Meghan unveil 2026 Christmas card featuring Archie and Lilibet. It gives a peek inside their new home.",
+          "url": "https://aol.co.uk/articles/harry-meghan-unveil-2026-christmas-092044000.html",
+          "publishedAt": "2026-12-16T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "Prince Harry, wife Meghan reveal first Christmas card after moving to UK in 2026, photo features kids and new home",
+          "url": "https://bignewsnetwork.com/news/279507471/prince-harry-wife-meghan-reveal-first-christmas-card-after-moving-to-uk-in-2026-photo-features-kids-and-new-home",
+          "publishedAt": "2026-12-16T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -2.116,
+          "lat": 54.403,
+          "zoom": 5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Prince Harry and Meghan stepped back from royal duties in 2020 and moved to the United States before relocating back to the United Kingdom in August 2026.",
+        "keyPlayers": [
+          {
+            "name": "Prince Harry",
+            "role": "Duke of Sussex"
+          },
+          {
+            "name": "Meghan Markle",
+            "role": "Duchess of Sussex"
+          },
+          {
+            "name": "Chris Allerton",
+            "role": "Photographer"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "2020",
+            "label": "Harry and Meghan step back from royal duties and move to the US."
+          },
+          {
+            "date": "August 2026",
+            "label": "The family relocates from California back to the United Kingdom."
+          },
+          {
+            "date": "15 December 2026",
+            "label": "The couple releases their 2026 Christmas card online."
+          }
+        ],
+        "simpler": "Prince Harry and Meghan shared a holiday photo featuring their two children inside their new home in England. It is their first Christmas card since moving back to the UK from America earlier this year."
+      }
+    },
+    {
+      "id": "ev-eba7bb2201b6",
+      "headline": "Anthrax-infected hippo meat kills five and hospitalizes 23 in Kenya",
+      "summary": "At least five people have died and 23 others have been hospitalized in Kenya's coastal Kilifi County after eating anthrax-contaminated hippo meat. Villagers discovered dead hippos along the Sabaki River earlier this month and harvested the meat for food. Health officials are monitoring over 150 people showing symptoms and warn that more than 1,000 residents may have been exposed.",
+      "whyItMatters": "Local authorities are considering mass livestock vaccinations and quarantine measures to stop the deadly bacterial outbreak from spreading further.",
+      "topic": "health",
+      "time": "2026-12-16T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Kilifi",
+          "at": [
+            39.8499,
+            -3.63045
+          ],
+          "country": "KE"
+        },
+        {
+          "name": "Sabaki River",
+          "at": [
+            40.1443,
+            -3.16829
+          ],
+          "country": "KE"
+        },
+        {
+          "name": "Kenya",
+          "at": [
+            37.908,
+            0.549
+          ],
+          "country": "KE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
+          "url": "https://euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+          "publishedAt": "2026-12-16T09:26:46.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "url": "https://bbc.co.uk/news/articles/c6205rz9np0ro",
+          "publishedAt": "2026-12-16T05:41:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Anthrax-infected hippo meat kills 5 people, sends 23 others to hospital in Kenya",
+          "url": "https://thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
+          "publishedAt": "2026-12-16T09:41:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+          "url": "https://dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-16T11:11:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thecourier.com.au",
+          "title": "Anthrax-infected hippo meat kills five people in Kenya",
+          "url": "https://thecourier.com.au/story/9410759/anthrax-infected-hippo-meat-kills-five-people-in-kenya",
+          "publishedAt": "2026-12-16T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 52.7,
+      "countries": [
+        "KE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 39.8499,
+          "lat": -3.63045,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              39.8499,
+              -3.63045
+            ],
+            "label": "Kilifi",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              40.1443,
+              -3.16829
+            ],
+            "label": "Sabaki River",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Villagers in Kilifi County found dead hippos along the Sabaki River on 1 December and consumed the meat, which lab tests later confirmed was infected with anthrax bacteria.",
+        "keyPlayers": [
+          {
+            "name": "Peter Mwarogo",
+            "role": "Kilifi County health executive"
+          },
+          {
+            "name": "Agnetta Karembo",
+            "role": "Kilifi County chief officer for livestock development"
+          }
+        ],
+        "whatNext": "Health authorities are monitoring symptomatic residents, urging people to avoid eating uninspected meat, and planning potential quarantine measures and livestock vaccinations.",
+        "timeline": [
+          {
+            "date": "1 December 2026",
+            "label": "Villagers discover dead hippos near the Sabaki River."
+          },
+          {
+            "date": "15 December 2026",
+            "label": "Health officials confirm five deaths and dozens of hospitalizations from anthrax infection."
+          }
+        ],
+        "simpler": "Five people in Kenya died after eating meat from a dead hippo that had a dangerous disease called anthrax. Doctors are treating dozens of sick people and warning everyone not to eat animals found dead."
+      }
     },
     {
       "id": "ev-e3ddd26af058",
@@ -2001,6 +2207,259 @@
           }
         ],
         "simpler": "A top official from Europe went to Israel to talk with its new leaders and help fix their friendship."
+      }
+    },
+    {
+      "id": "ev-e82870458b2d",
+      "headline": "Israeli artillery strike kills two UN peacekeepers in southern Syria",
+      "summary": "Two Nepalese UN peacekeepers were killed and 12 others wounded when an Israeli artillery shell struck a UN position near Mount Hermon in southern Syria. Israeli officials expressed regret, calling the hit inadvertent and confirming an investigation is underway. Syria denounced the strike as a blatant attack and a flagrant violation of international law.",
+      "whyItMatters": "The incident increases tension in the UN-monitored border zone where Israeli troops entered following the fall of Syria's former regime.",
+      "topic": "conflict",
+      "time": "2026-12-16T16:55:08.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Syria",
+          "at": [
+            38.278,
+            35.007
+          ],
+          "country": "SY"
+        },
+        {
+          "name": "Israel",
+          "at": [
+            34.848,
+            30.911
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+          "url": "https://bbc.co.uk/news/articles/c6j9mkke711no",
+          "publishedAt": "2026-12-16T16:46:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
+          "url": "https://dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-16T16:30:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+          "url": "https://france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+          "publishedAt": "2026-12-16T16:24:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Israeli artillery fire kills 2 UN peacekeepers, injures around 15 others in southern Syria",
+          "url": "https://aa.com.tr/en/middle-east/israeli-artillery-fire-kills-2-un-peacekeepers-injures-around-15-others-in-southern-syria/4161728",
+          "publishedAt": "2026-12-16T15:56:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
+          "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+          "publishedAt": "2026-12-16T14:53:16.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49,
+      "countries": [
+        "IL",
+        "SY",
+        "NP"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 38.278,
+          "lat": 35.007,
+          "zoom": 5.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "SY",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "NP",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Israel sent troops into the UN-patrolled buffer zone along the Golan Heights after the fall of Bashar al-Assad's regime in December 2024.",
+        "keyPlayers": [
+          {
+            "name": "António Guterres",
+            "role": "UN Secretary-General"
+          },
+          {
+            "name": "Yair Lapid",
+            "role": "Israeli Foreign Minister"
+          },
+          {
+            "name": "Eyal Zamir",
+            "role": "Israeli military chief"
+          }
+        ],
+        "whatNext": "The Israeli military stated that the incident will be immediately and thoroughly investigated.",
+        "timeline": [],
+        "simpler": "Israeli artillery accidentally hit a UN position in southern Syria, killing two peacekeepers from Nepal and injuring 12 others. Israel said it was a mistake, while Syria called it an attack."
+      }
+    },
+    {
+      "id": "ev-3012f00c964b",
+      "headline": "Far-right activist Tommy Robinson given suspended sentence for harassing reporters",
+      "summary": "British far-right activist Tommy Robinson received a 12-month suspended prison sentence for harassing two Daily Mail journalists. A court heard that Robinson used intimidating tactics and shared personal details online after the reporters covered his online activity during 2024 UK riots. He was also handed five-year restraining orders prohibiting contact with the journalists and their families.",
+      "whyItMatters": "The sentence sets a legal precedent against targeted personal harassment and online intimidation aimed at journalists.",
+      "topic": "society",
+      "time": "2026-12-16T16:37:39.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Southwark",
+          "at": [
+            -0.083333,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+          "url": "https://theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
+          "publishedAt": "2026-12-16T16:37:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dorsetecho.co.uk",
+          "title": "Far-right activist Tommy Robinson spared jail for harassing journalists",
+          "url": "https://dorsetecho.co.uk/news/national/26823303.far-right-activist-tommy-robinson-spared-jail-harassing-journalists",
+          "publishedAt": "2026-12-16T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thenews.com.pk",
+          "title": "UK activist Tommy Robinson spared jail for harassing journalists",
+          "url": "https://thenews.com.pk/latest/1427913-uk-activist-tommy-robinson-spared-jail-for-harassing-journalists",
+          "publishedAt": "2026-12-16T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "worcesternews.co.uk",
+          "title": "Tommy Robinson spared jail after harassing journalists",
+          "url": "https://worcesternews.co.uk/news/26823272.tommy-robinson-spared-jail-harassing-journalists",
+          "publishedAt": "2026-12-16T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aol.co.uk",
+          "title": "Tommy Robinson back in UK ahead of sentencing for harassing journalists",
+          "url": "https://aol.co.uk/articles/tommy-robinson-back-uk-ahead-091027000.html",
+          "publishedAt": "2026-12-16T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.7,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -0.083333,
+              51.5
+            ],
+            "label": "Southwark",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Robinson targeted two reporters after they published a story noting he was posting on social media about UK riots while on holiday in Cyprus following the August 2024 Southport murders.",
+        "keyPlayers": [
+          {
+            "name": "Tommy Robinson",
+            "role": "Far-right activist (real name Stephen Yaxley-Lennon)"
+          },
+          {
+            "name": "Mr Justice Cavanagh",
+            "role": "High Court judge"
+          },
+          {
+            "name": "Elon Musk",
+            "role": "Owner of X who funded Robinson's legal defence"
+          }
+        ],
+        "whatNext": "Robinson faces immediate imprisonment if he commits any criminal offence during his two-year suspension period.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Journalists published an article about Robinson posting about UK unrest while in Cyprus."
+          },
+          {
+            "date": "October 2026",
+            "label": "Robinson was convicted of two counts of harassment causing fear of violence."
+          }
+        ],
+        "simpler": "A British activist named Tommy Robinson received a suspended prison sentence for harassing two journalists who wrote news stories about him."
       }
     },
     {
@@ -2572,6 +3031,134 @@
       }
     },
     {
+      "id": "ev-51f1f266b5dd",
+      "headline": "Matheesha Pathirana Becomes Most Expensive IPL Player Ever After Rs 28 Crore Bid",
+      "summary": "Sri Lankan fast bowler Matheesha Pathirana was bought by the Mumbai Indians for Rs 28 crore at the IPL auction in Goa. The bid broke the previous Indian Premier League auction record of Rs 27 crore set in 2025. Pathirana will join fast bowlers Jasprit Bumrah and Arshdeep Singh in Mumbai's bowling attack.",
+      "whyItMatters": "The record auction deal reflects the growing financial power of the IPL and high demand for elite pace bowlers in T20 cricket.",
+      "topic": "sports",
+      "time": "2026-12-16T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Panaji",
+          "at": [
+            73.8333,
+            15.4833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Mumbai",
+          "at": [
+            72.8258,
+            18.975
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "srilankasource.com",
+          "title": "Matheesha Pathirana becomes most expensive player in IPL history with Rs 28 crore deal with MI",
+          "url": "https://srilankasource.com/news/279506960/matheesha-pathirana-becomes-most-expensive-player-in-ipl-history-with-rs-28-crore-deal-with-mi",
+          "publishedAt": "2026-12-16T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kashmirlife.net",
+          "title": "Mumbai Indians Sign Matheesha Pathirana For Record Rs 28 Crore At IPL 2027 Auction",
+          "url": "https://kashmirlife.net/mumbai-indians-sign-matheesha-pathirana-for-record-rs-28-crore-at-ipl-2027-auction-465508",
+          "publishedAt": "2026-12-16T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "\"Day will come when IPL will be number one league in the world\": BCCI VP Shukla",
+          "url": "https://bignewsnetwork.com/news/279507236/day-will-come-when-ipl-will-be-number-one-league-in-the-world-bcci-vp-shukla",
+          "publishedAt": "2026-12-16T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "prokerala.com",
+          "title": "IPL 2027 Auction: Matheesha Pathirana becomes costliest buy in IPL history at Rs 28 crore",
+          "url": "https://prokerala.com/news/articles/a1849652.html",
+          "publishedAt": "2026-12-16T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailypakistan.com.pk",
+          "title": "Matheesha Pathirana becomes most expensive player in IPL history",
+          "url": "https://en.dailypakistan.com.pk/16-Dec-2026/matheesha-pathirana-becomes-most-expensive-player-in-ipl-history",
+          "publishedAt": "2026-12-16T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46,
+      "countries": [
+        "IN",
+        "LK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 73.8333,
+          "lat": 15.4833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "LK",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              73.8333,
+              15.4833
+            ],
+            "label": "Panaji",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              72.8258,
+              18.975
+            ],
+            "label": "Mumbai",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The previous record for the costliest IPL player was held by Rishabh Pant, who was signed for Rs 27 crore in 2025 by Lucknow Super Giants.",
+        "keyPlayers": [
+          {
+            "name": "Matheesha Pathirana",
+            "role": "Sri Lankan fast bowler"
+          },
+          {
+            "name": "Akash Ambani",
+            "role": "Mumbai Indians co-owner"
+          }
+        ],
+        "whatNext": "Pathirana will play for Mumbai Indians in the upcoming season, though tournament rules cap his actual fee at Rs 18 crore with the remainder going to a player welfare fund.",
+        "timeline": [],
+        "simpler": "A fast bowler from Sri Lanka named Matheesha Pathirana was bought by an Indian cricket team for a record-breaking amount of money."
+      }
+    },
+    {
       "id": "ev-22ccd7fb6e53",
       "headline": "German Chancellor Merz confronts Russia at G20 summit",
       "summary": "During the G20 summit in Miami, German Chancellor Friedrich Merz sharply questioned Russian representatives about the war in Ukraine and called for a permanent ceasefire. At the same time, Merz noted that Russia belongs to a European peace order, while US President Donald Trump praised the German speech.",
@@ -2940,6 +3527,172 @@
           }
         ],
         "simpler": "Mexico, Brazil, and Canada have teamed up to work together on trade and security. They decided to create this group during a G20 summit while dealing with trade pressures from the United States."
+      }
+    },
+    {
+      "id": "ev-0c678b4edabe",
+      "headline": "Indian Prime Minister Narendra Modi arrives in Brussels for EU trade agreement",
+      "summary": "Indian Prime Minister Narendra Modi arrived in Brussels on an official visit to sign a free trade agreement with the European Union. His arrival follows the conclusion of the G20 summit in Miami, where India and the United States also announced progress on an interim trade pact. The agreement aims to boost trade, investment, and market access between India and European nations.",
+      "whyItMatters": "The trade deal strengthens economic links and commercial access between India and its European trade partners.",
+      "topic": "economy",
+      "time": "2026-12-16T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Miami",
+          "at": [
+            -80.1937,
+            25.7743
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "webindia123.com",
+          "title": "PM Modi leaves Miami for Brussels; EU Free Trade Agreement signing on cards",
+          "url": "https://news.webindia123.com/news/Articles/World/20261216/4533430.html",
+          "publishedAt": "2026-12-16T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "batonrougepost.com",
+          "title": "India-EU FTA signing on cards, PM Modi lands in Brussels",
+          "url": "https://batonrougepost.com/news/279506982/india-eu-fta-signing-on-cards-pm-modi-lands-in-brussels",
+          "publishedAt": "2026-12-16T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "heraldglobe.com",
+          "title": "PM Modi begins Brussels visit as India aims to",
+          "url": "https://heraldglobe.com/news/279507215/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu",
+          "publishedAt": "2026-12-16T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ianslive.in",
+          "title": "PM Modi arrives in Brussels, says visit to give strong impetus to India-EU ties",
+          "url": "https://ianslive.in/visit-to-give-strong-impetus-to-india-eu-ties-pm-modi-arrives-in-brussels--20261216132544",
+          "publishedAt": "2026-12-16T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "PM Modi begins Brussels leg of 4-nation visit; India-EU FTA signing to mark hat-trick of trade deals",
+          "url": "https://bignewsnetwork.com/news/279507206/pm-modi-begins-brussels-leg-of-4-nation-visit-india-eu-fta-signing-to-mark-hat-trick-of-trade-deals",
+          "publishedAt": "2026-12-16T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 44.1,
+      "countries": [
+        "IN",
+        "BE",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -37.930185,
+          "lat": 38.3038,
+          "zoom": 1.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "BE",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              -80.1937,
+              25.7743
+            ],
+            "to": [
+              4.33333,
+              50.8333
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -80.1937,
+              25.7743
+            ],
+            "label": "Miami",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "India and the EU agreed to framework negotiations at the 16th India-EU Summit in January 2026.",
+        "keyPlayers": [
+          {
+            "name": "Narendra Modi",
+            "role": "Prime Minister of India"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Maxime Prevot",
+            "role": "Belgian Foreign Minister"
+          },
+          {
+            "name": "Ursula von der Leyen",
+            "role": "European Commission President"
+          }
+        ],
+        "whatNext": "The India-US interim deal will undergo legal review and Indian Cabinet approval before final signing.",
+        "timeline": [
+          {
+            "date": "27 January 2026",
+            "label": "India and the EU announced free trade agreement terms at their bilateral summit."
+          },
+          {
+            "date": "16 December 2026",
+            "label": "Narendra Modi arrived in Brussels following the G20 summit in Florida."
+          }
+        ],
+        "simpler": "India's Prime Minister Narendra Modi flew to Belgium to sign a major trade deal with the European Union right after concluding talks with the US."
       }
     },
     {
@@ -3912,6 +4665,137 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-1d31fe8e7b4d",
+      "headline": "North Korea Fires Ballistic Missiles Toward Yellow Sea",
+      "summary": "North Korea launched several projectiles, including close-range ballistic missiles, toward the Yellow Sea on Wednesday, according to South Korea's military. The weapons launch came one day after Pyongyang announced it would strengthen its nuclear posture to counter threats from the US and its allies. This is North Korea's third day of missile testing within a week.",
+      "whyItMatters": "The tests elevate regional security tensions and demonstrate North Korea's intent to expand its missile capabilities despite ongoing international sanctions.",
+      "topic": "conflict",
+      "time": "2026-12-16T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "North Korea",
+          "at": [
+            126.445,
+            39.885
+          ],
+          "country": "KP"
+        },
+        {
+          "name": "South Korea",
+          "at": [
+            128.13,
+            36.385
+          ],
+          "country": "KR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "North Korea fires multiple projectiles including ballistic missiles into sea, Seoul says",
+          "url": "https://euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+          "publishedAt": "2026-12-16T08:40:22.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bendigoadvertiser.com.au",
+          "title": "N.Korea again launches ballistic missile towards sea",
+          "url": "https://bendigoadvertiser.com.au/story/9410764/nkorea-again-launches-ballistic-missile-towards-sea",
+          "publishedAt": "2026-12-16T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wn.com",
+          "title": "North Korea again launches ballistic missile toward the sea",
+          "url": "https://article.wn.com/view/2026/12/16/North_Korea_again_launches_ballistic_missile_toward_the_sea_0",
+          "publishedAt": "2026-12-16T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "leadertelegram.com",
+          "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
+          "url": "https://leadertelegram.com/news/world/south-korea-says-north-korea-has-launched-an-unidentified-projectile-toward-the-sea/article_352b8a10-e0e7-55ff-b188-cd56181ac19d.html",
+          "publishedAt": "2026-12-16T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyexcelsior.com",
+          "title": "South Korea says North Korea has launched unidentified projectile toward sea",
+          "url": "https://dailyexcelsior.com/south-korea-says-north-korea-has-launched-unidentified-projectile-toward-sea",
+          "publishedAt": "2026-12-16T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 37.9,
+      "countries": [
+        "KP",
+        "KR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 126.3775,
+          "lat": 38.2929,
+          "zoom": 6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KP",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "KR",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              125.755,
+              39.0194
+            ],
+            "to": [
+              127,
+              37.5664
+            ],
+            "kind": "flight",
+            "animated": true
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "North Korea has declared its nuclear status permanent and recently warned it would target long-range weapons sites in Japan.",
+        "keyPlayers": [
+          {
+            "name": "Kim Jong-sik",
+            "role": "Senior North Korean official"
+          }
+        ],
+        "whatNext": "South Korea's military said it has heightened its surveillance posture and remains ready to respond to further military actions.",
+        "timeline": [
+          {
+            "date": "9 December",
+            "label": "North Korea fires short-range ballistic missiles off its east coast"
+          },
+          {
+            "date": "10 December",
+            "label": "North Korea conducts a second consecutive day of missile launches"
+          },
+          {
+            "date": "16 December",
+            "label": "North Korea fires close-range ballistic missiles toward the Yellow Sea"
+          }
+        ],
+        "simpler": "North Korea launched test missiles into the sea again. The country said it is expanding its nuclear weapons program because it feels threatened by other nations."
+      }
     },
     {
       "id": "ev-1aa311233cc4",
@@ -6789,119 +7673,6 @@
       "deeper": null
     },
     {
-      "id": "ev-f30686557d8e",
-      "headline": "Supreme Court directs Centre to submit Air India crash report in sealed cover",
-      "summary": "India's Supreme Court ordered the Centre to submit its investigation report regarding the June 2025 Air India plane crash in a sealed cover. The court stated it will review the findings before deciding whether to make them public to prevent leaks.",
-      "whyItMatters": "The ruling handles sensitive safety and investigation details from a major aviation disaster that resulted in hundreds of fatalities.",
-      "topic": "disaster",
-      "time": "2026-12-15T22:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Ahmedabad",
-          "at": [
-            72.6167,
-            23.0333
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "business-standard.com",
-          "title": "SC directs Centre to submit Air India crash probe report in sealed cover",
-          "url": "https://business-standard.com/india-news/sc-directs-centre-to-submit-air-india-crash-probe-report-in-sealed-cover-126121501393_1.html",
-          "publishedAt": "2026-12-15T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "haitisun.com",
-          "title": "Top court directs government to seal Air India crash report",
-          "url": "https://haitisun.com/news/279505627/top-court-directs-government-to-seal-air-india-crash-report",
-          "publishedAt": "2026-12-15T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "africaleader.com",
-          "title": "SC directs Centre to submit AI171 crash probe report in sealed cover",
-          "url": "https://africaleader.com/news/279504929/sc-directs-centre-to-submit-ai171-crash-probe-report-in-sealed-cover",
-          "publishedAt": "2026-12-15T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "moneycontrol.com",
-          "title": "Air India Ahmedabad crash: Supreme Court seeks AAIB probe report in sealed cover",
-          "url": "https://moneycontrol.com/news/india/air-india-ahmedabad-crash-supreme-court-seeks-aaib-probe-report-in-sealed-cover-14104314.html",
-          "publishedAt": "2026-12-15T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "scroll.in",
-          "title": "Air India crash: Supreme Court directs Centre to submit probe report in sealed cover",
-          "url": "https://scroll.in/latest/1097765/air-india-crash-supreme-court-directs-centre-to-submit-probe-report-in-sealed-cover",
-          "publishedAt": "2026-12-15T12:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 33.8,
-      "countries": [
-        "IN",
-        "GB"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 72.6167,
-          "lat": 23.0333,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "alert"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "GB",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              72.6167,
-              23.0333
-            ],
-            "label": "Ahmedabad",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-1819acd123fd",
       "headline": "Mayor of Malinalco arrested after announcing intention to surrender",
       "summary": "Marlen Nieto Vázquez, the licensed mayor of Malinalco in the State of Mexico, was detained following accusations of extortion and kidnapping linked to Operation Enjambre. Prior to her arrest, Nieto reapareced in a video to deny the allegations and state she was turning herself in to face justice.",
@@ -8212,120 +8983,6 @@
       }
     },
     {
-      "id": "ev-b09eb9a719e9",
-      "headline": "UK government moves to deport mother of convicted killer",
-      "summary": "The UK government is moving to deport Kiran Kaur, the mother of a man convicted of murder in Southampton. Kaur served 12 months in prison for assisting an offender by removing a knife from the crime scene. Officials stated they will defend the deportation order against any upcoming legal challenges.",
-      "whyItMatters": "The case highlights UK rules that require non-citizens sentenced to a year or more in prison to be considered for deportation.",
-      "topic": "society",
-      "time": "2026-12-16T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Hampshire",
-          "at": [
-            -1.16667,
-            51.0833
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "Essex",
-          "at": [
-            0.583333,
-            51.8333
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "United Kingdom",
-          "at": [
-            -2.116,
-            54.403
-          ],
-          "country": "GB"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Mother of Henry Nowak’s killer faces deportation from UK",
-          "url": "https://theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
-          "publishedAt": "2026-12-15T21:31:58.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "eveningnews24.co.uk",
-          "title": "Government says it will 'defend any legal challenge' to deporting Kiran Kaur",
-          "url": "https://eveningnews24.co.uk/news/national/26821740.government-says-will-defend-legal-challenge-deporting-kiran-kaur",
-          "publishedAt": "2026-12-15T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dumbartonreporter.co.uk",
-          "title": "Government says it will 'defend any legal challenge' to deporting Kiran Kaur | Dumbarton and Vale of Leven Reporter",
-          "url": "https://dumbartonreporter.co.uk/news/national/26821740.government-says-will-defend-legal-challenge-deporting-kiran-kaur",
-          "publishedAt": "2026-12-15T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "brfm.net",
-          "title": "Government to 'defend any legal challenge' to deporting mother of Henry Nowak's killer",
-          "url": "https://brfm.net/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer",
-          "publishedAt": "2026-12-15T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "harwichandmanningtreestandard.co.uk",
-          "title": "Mother of Essex teen's killer due to be deported from UK",
-          "url": "https://harwichandmanningtreestandard.co.uk/news/26821721.mother-essex-teens-killer-due-deported-uk",
-          "publishedAt": "2026-12-15T20:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 33.1,
-      "countries": [
-        "GB"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -1.16667,
-          "lat": 51.0833,
-          "zoom": 5.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -1.16667,
-              51.0833
-            ],
-            "label": "Hampshire",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              0.583333,
-              51.8333
-            ],
-            "label": "Essex",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-ed3290038d49",
       "headline": "Strong cold front brings freezing weather to northern Vietnam",
       "summary": "A strengthening cold air mass is affecting northern Vietnam, bringing rain, dropping temperatures, and causing cold conditions across the northeast and Thanh Hoa regions. Mountainous areas are expected to experience severe cold, with some high altitudes dropping below 13 degrees Celsius.",
@@ -8415,112 +9072,6 @@
             ],
             "label": "Hanoi",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-889a82ca0f33",
-      "headline": "Firing reported outside Ektaa Kapoor's Mumbai office",
-      "summary": "Two unidentified men on a motorcycle opened fire outside producer Ektaa Kapoor's Balaji Telefilms office in Mumbai. No injuries were reported, and police launched an investigation after an account linked to the Lawrence Bishnoi gang claimed responsibility.",
-      "whyItMatters": "The incident adds to a series of recent security threats and shootings directed at prominent entertainment figures in Mumbai.",
-      "topic": "conflict",
-      "time": "2026-12-15T22:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Andheri",
-          "at": [
-            72.8333,
-            19.1167
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "freepressjournal.in",
-          "title": "Firing Reported Outside Ektaa Kapoor's Balaji Telefilms Office In Mumbai, Lawrence Bishnoi Gang Claims Responsibility",
-          "url": "https://freepressjournal.in/entertainment/firing-reported-outside-ektaa-kapoors-balaji-telefilms-office-in-mumbai-lawrence-bishnoi-gang-post-claims-responsibility",
-          "publishedAt": "2026-12-15T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newindianexpress.com",
-          "title": "Bishnoi gang link claimed after firing outside Ekta Kapoor's Balaji Telefilms office in Mumbai",
-          "url": "https://newindianexpress.com/states/maharashtra/2026/Dec/15/bishnoi-gang-link-claimed-after-firing-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai",
-          "publishedAt": "2026-12-15T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "ianslive.in",
-          "title": "Firing at Ektaa Kapoor's Balaji Telefilms office, Lawrence Bishnoi gang claims responsibility",
-          "url": "https://ianslive.in/firing-at-ekta-kapoors-balaji-telefilms-office-lawrence-bishnoi-gang-claims-responsibility--20261216000359",
-          "publishedAt": "2026-12-15T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "deccanchronicle.com",
-          "title": "Bishnoi Gang Claims Firing Outside Balaji Telefilms",
-          "url": "https://deccanchronicle.com/nation/bishnoi-gang-claims-firing-outside-balaji-telefilms-2014290",
-          "publishedAt": "2026-12-15T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "outlookindia.com",
-          "title": "Balaji Telefilms Firing: Bishnoi Gang Claims Responsibility",
-          "url": "https://outlookindia.com/art-entertainment/balaji-telefilms-firing-bishnoi-gang-claims-attack-threatens-ekta-kapoors-production-house",
-          "publishedAt": "2026-12-15T18:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 32.6,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 72.8258,
-          "lat": 18.975,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "alert"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              72.8333,
-              19.1167
-            ],
-            "label": "Andheri",
-            "emphasis": "secondary"
           }
         ]
       },
