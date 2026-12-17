@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "CM",
   "title": "Cameroon",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Cameroon in the last 24 hours."
+  "eventIds": [
+    "ev-2c198cc953ca"
+  ]
 }

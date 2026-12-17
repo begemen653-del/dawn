@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "LU",
   "title": "Luxembourg",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Luxembourg in the last 24 hours."
+  "eventIds": [
+    "ev-f109b574916f",
+    "ev-52453372b70a"
+  ]
 }

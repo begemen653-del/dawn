@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "KY",
   "title": "Cayman Islands",
-  "eventIds": [
-    "ev-c6f7393864d4"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Cayman Islands in the last 24 hours."
 }

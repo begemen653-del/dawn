@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "TG",
   "title": "Togo",
   "eventIds": [
-    "ev-153c5231628a"
+    "ev-d81bb698a3e1",
+    "ev-d7864bba7a65"
   ]
 }

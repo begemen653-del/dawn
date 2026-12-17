@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "CY",
   "title": "Cyprus",
   "eventIds": [
-    "ev-9d61e4a1d83e"
+    "ev-ba288a227833",
+    "ev-0fd9ff1c65e6"
   ]
 }

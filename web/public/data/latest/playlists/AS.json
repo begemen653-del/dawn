@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "AS",
   "title": "American Samoa",
-  "eventIds": [
-    "ev-45344ed08404"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about American Samoa in the last 24 hours."
 }

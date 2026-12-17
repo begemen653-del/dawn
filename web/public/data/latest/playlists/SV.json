@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "SV",
   "title": "El Salvador",
   "eventIds": [
-    "ev-917f832fb461",
-    "ev-9f8a71d0677d"
+    "ev-1ce4eac00ff7",
+    "ev-d593772009ba",
+    "ev-5002b8b0d29d",
+    "ev-a89fbae2c580"
   ]
 }

@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "VA",
   "title": "Vatican City",
   "eventIds": [
-    "ev-64c324d5f641",
-    "ev-62b16a290c90",
-    "ev-d84d4a30fa98"
+    "ev-1462069b5731",
+    "ev-6c7d2afb92b2"
   ]
 }

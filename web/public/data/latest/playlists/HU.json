@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "HU",
   "title": "Hungary",
   "eventIds": [
-    "ev-fb1eb47da887"
+    "ev-b0f7f2c16237",
+    "ev-53a84ec6bd1e",
+    "ev-bc1002f7c404"
   ]
 }

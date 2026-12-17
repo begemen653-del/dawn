@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "PG",
   "title": "Papua New Guinea",
   "eventIds": [
-    "ev-d2e9a2e9665c"
+    "ev-d773fd1c8f0f",
+    "ev-e3fe25e48986"
   ]
 }

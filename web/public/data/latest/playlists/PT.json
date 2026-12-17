@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "PT",
   "title": "Portugal",
   "eventIds": [
-    "ev-4988b49bed02",
-    "ev-20a550bc0e2f",
-    "ev-ce30d55cc841"
+    "ev-15dce5984aff",
+    "ev-e20a83f7a1ff",
+    "ev-f9defb1ca153"
   ]
 }

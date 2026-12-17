@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scope": "NP",
   "title": "Nepal",
   "eventIds": [
-    "ev-1bd0ba39353d",
-    "ev-09296dddc093",
-    "ev-967c71d629ae"
+    "ev-908ab3699c6c",
+    "ev-4172edf76b3a"
   ]
 }
