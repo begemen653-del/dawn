@@ -1,8 +1,112 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T03:31:23.338Z",
+  "generatedAt": "2026-12-17T17:01:23.867Z",
   "events": [
+    {
+      "id": "ev-a6aa6f361b9a",
+      "headline": "EU fines TikTok record €1.91 billion over addictive design",
+      "summary": "The European Union fined TikTok €1.91 billion on Thursday over its addictive design features, ordering the company to change how its video app works. The European Commission stated that the platform poses well-being risks to minors and vulnerable adults, functioning similarly to a slot machine.",
+      "whyItMatters": "The record penalty under the Digital Services Act aims to protect users, particularly children, from compulsive use that can lead to sleep deprivation, anxiety, and poorer attention spans.",
+      "topic": "technology",
+      "time": "2026-12-17T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "EU hits TikTok with record fine over addictive design",
+          "url": "https://dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-17T13:38:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Politico Europe",
+          "title": "EU slaps TikTok with record €1.9 billion fine over addictive design",
+          "url": "https://politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design",
+          "publishedAt": "2026-12-17T11:00:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+          "url": "https://aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+          "publishedAt": "2026-12-17T13:20:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "url": "https://bbc.co.uk/news/articles/ckj0552m0816o",
+          "publishedAt": "2026-12-17T14:55:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Trump ‘taking Russia’s side’: Zelenskyy",
+          "url": "https://thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
+          "publishedAt": "2026-12-17T08:02:24.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "BE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The European Commission investigated TikTok over how its design affects its 189 million users in the EU, finding that the platform failed to adequately assess and mitigate risks to children and vulnerable adults.",
+        "keyPlayers": [
+          {
+            "name": "Henna Virkkunen",
+            "role": "European Commission Executive Vice President for Tech Sovereignty, Security and Democracy"
+          }
+        ],
+        "whatNext": "TikTok is ordered to change how its video-sharing platform works to address the design risks identified by the European Commission.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "EU imposes €1.91 billion fine on TikTok"
+          }
+        ],
+        "simpler": "The European Union fined TikTok a record €1.91 billion because its video app is designed to be too addictive for children and other users, and ordered the company to change its features."
+      }
+    },
     {
       "id": "ev-daa9ee3359f1",
       "headline": "Russia and Ukraine execute major prisoner exchange",
@@ -354,6 +458,148 @@
       }
     },
     {
+      "id": "ev-2b1a218c4f0f",
+      "headline": "US House overrides Trump's veto of Epstein files transparency bill",
+      "summary": "The U.S. House of Representatives overwhelmingly voted to override President Donald Trump's veto of a bill requiring the release of more files related to sex offender Jeffrey Epstein. Trump had vetoed the legislation shortly before a midnight deadline, calling it unconstitutional.",
+      "whyItMatters": "The vote marks a stunning rebuke of President Trump and represents a significant break by Republicans in Congress, potentially securing the first veto override of his second term if the Senate follows suit.",
+      "topic": "politics",
+      "time": "2026-12-17T16:49:23.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Trump vetoes Epstein files transparency bill",
+          "url": "https://hurriyetdailynews.com/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline-230662",
+          "publishedAt": "2026-12-17T06:12:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "US President Donald Trump vetoes Epstein files bill",
+          "url": "https://dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-17T07:06:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "House overrides Trump’s veto of Epstein bill",
+          "url": "https://theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+          "publishedAt": "2026-12-17T16:49:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Trump vetoes bill forcing release of more Epstein files",
+          "url": "https://euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+          "publishedAt": "2026-12-17T07:27:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+          "publishedAt": "2026-12-17T16:27:32.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 93.4,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Lawmakers previously approved the Epstein Files Transparency Act II with broad bipartisan support to allow survivors, state attorneys general, and members of Congress to access withheld or redacted records.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          }
+        ],
+        "whatNext": "The Senate may soon follow the House in overriding the presidential veto, ensuring the bill becomes law.",
+        "timeline": [
+          {
+            "date": "16 December 2026",
+            "label": "President Trump vetoes the Epstein files transparency bill"
+          },
+          {
+            "date": "17 December 2026",
+            "label": "House of Representatives votes to override the veto"
+          }
+        ],
+        "simpler": "The US House of Representatives voted to reject President Donald Trump's block on a transparency bill, pushing to force the release of more documents about sex offender Jeffrey Epstein."
+      }
+    },
+    {
       "id": "ev-4ed2035a0f05",
       "headline": "EU and India sign trade agreement",
       "summary": "The European Union and India have signed a comprehensive trade pact following nearly two decades of negotiations. The agreement is designed to open up new opportunities across multiple industries as both sides seek to reduce trade dependence on the US and China.",
@@ -520,6 +766,110 @@
       }
     },
     {
+      "id": "ev-d7f422757a2e",
+      "headline": "UK Prime Minister Andy Burnham announces plan to abolish House of Lords",
+      "summary": "British Prime Minister Andy Burnham announced a 10-year plan that includes abolishing the unelected House of Lords and replacing it with an elected Senate of the Nations and Regions. The sweeping reforms also propose bringing failing water companies into public or nonprofit ownership.",
+      "whyItMatters": "The proposals mark a major constitutional and economic overhaul intended to spread power beyond Westminster, lower living costs, and reset public services across Britain.",
+      "topic": "politics",
+      "time": "2026-12-17T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "UK PM Andy Burnham vows to abolish the House of Lords",
+          "url": "https://dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-17T13:09:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
+          "url": "https://thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+          "publishedAt": "2026-12-17T13:34:03.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Failing water companies to become public-owned or not-for-profit, says Burnham",
+          "url": "https://theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+          "publishedAt": "2026-12-17T15:32:21.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+          "url": "https://aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+          "publishedAt": "2026-12-17T14:26:48.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "darlingtonandstocktontimes.co.uk",
+          "title": "What do we know about Andy Burnham's 10-year plan?",
+          "url": "https://darlingtonandstocktontimes.co.uk/news/national/26826364.know-andy-burnhams-10-year-plan",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.8,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Critics have long argued that the 700-year-old House of Lords with over 800 members is unwieldy and undemocratic, while the water industry has struggled with underinvestment and leaking infrastructure.",
+        "keyPlayers": [
+          {
+            "name": "Andy Burnham",
+            "role": "British Prime Minister"
+          }
+        ],
+        "whatNext": "Legislation to replace the House of Lords is planned to be derived from votes cast at the next general election, which must be held by 2029.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "Prime Minister Andy Burnham unveils his 10-year plan in Parliament"
+          }
+        ],
+        "simpler": "UK Prime Minister Andy Burnham announced plans to replace the unelected House of Lords with an elected senate and to take failing water companies into public ownership as part of a 10-year reform plan."
+      }
+    },
+    {
       "id": "ev-908ab3699c6c",
       "headline": "Four UN peacekeepers killed by Israeli strike in southern Syria",
       "summary": "An Israeli artillery strike on a UN facility in the Golan Heights of southern Syria has killed four UN peacekeepers from Nepal and wounded a dozen others. Israel's government expressed regret for the incident, describing the strike as inadvertent.",
@@ -681,114 +1031,6 @@
       }
     },
     {
-      "id": "ev-cc4c1ee9c511",
-      "headline": "Google agrees to $1bn FTC settlement over children's privacy and AI",
-      "summary": "Google has agreed to a $1 billion settlement with the US Federal Trade Commission over allegations that it violated children's privacy laws by turning on search AI features by default for school accounts. As part of the agreement, the company will allow US schools and parents to opt for a version of Google Search without generative AI features.",
-      "whyItMatters": "The settlement addresses growing regulatory concerns over children's data privacy and sets limits on how tech companies integrate artificial intelligence tools into educational environments.",
-      "topic": "technology",
-      "time": "2026-12-17T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-          "url": "https://theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-          "publishedAt": "2026-12-16T19:09:31.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "France 24",
-          "title": "Google agrees to $1 billion children's privacy settlement over AI search",
-          "url": "https://france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-          "publishedAt": "2026-12-16T22:37:13.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Google agrees to $1bn settlement over AI use in schools",
-          "url": "https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-          "publishedAt": "2026-12-16T21:48:39.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-          "url": "https://npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-          "publishedAt": "2026-12-16T22:01:42.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-          "url": "https://bbc.co.uk/news/articles/cr782p8756ggo",
-          "publishedAt": "2026-12-16T21:15:58.000Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 74.5,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "The FTC filed a complaint arguing that Google violated the Children's Online Privacy Protection Act by enabling AI tools in Search for child accounts without proper parental consent.",
-        "keyPlayers": [
-          {
-            "name": "Christopher Mufarrige",
-            "role": "FTC Consumer Protection Division Director"
-          },
-          {
-            "name": "Chris Phillips",
-            "role": "Google Vice-President and General Manager of Education"
-          }
-        ],
-        "whatNext": "In the coming months, K-12 school administrators globally and parents using Family Link will be able to choose a version of Search without AI features.",
-        "timeline": [
-          {
-            "date": "December 16, 2026",
-            "label": "Google announced the $1 billion settlement and FTC filing."
-          }
-        ],
-        "simpler": "Google agreed to pay $1 billion to settle claims that it broke rules protecting children's privacy by forcing AI features onto school accounts."
-      }
-    },
-    {
       "id": "ev-1c11c2e95fb0",
       "headline": "UK sets out plan to replace BBC TV licence with household levy",
       "summary": "The UK government has announced plans to replace the traditional £180 TV licence fee with a national media licence costing £150 per household starting in 2028. Under the new proposal, every household will pay the fee regardless of whether they use BBC services, though exemptions will be available for some struggling to pay.",
@@ -902,6 +1144,241 @@
           }
         ],
         "simpler": "The UK government plans to replace the old BBC TV fee with a lower yearly charge that every household must pay starting in 2028."
+      }
+    },
+    {
+      "id": "ev-3b3c1a1a06b1",
+      "headline": "US Commerce Secretary Lutnick says Alice Huang will be indicted soon",
+      "summary": "U.S. Commerce Secretary Howard Lutnick told the Senate Banking Committee that Chinese businesswoman Alice Huang will soon be indicted by the Justice Department. Lutnick faced tough questioning from senators regarding how high-powered Nvidia artificial intelligence chips reached China.",
+      "whyItMatters": "The case highlights ongoing national security concerns surrounding export controls and the illicit transfer of advanced artificial intelligence technology to foreign nations.",
+      "topic": "politics",
+      "time": "2026-12-17T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+          "url": "https://france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+          "publishedAt": "2026-12-17T15:48:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
+          "url": "https://euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
+          "publishedAt": "2026-12-17T16:32:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+          "url": "https://aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+          "publishedAt": "2026-12-17T15:30:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+          "url": "https://npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+          "publishedAt": "2026-12-17T10:00:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ketv.com",
+          "title": "Commerce Secretary Lutnick is testifying to hostile Senate seeking answers on Nvidia",
+          "url": "https://ketv.com/article/commerce-secretary-lutnick-testimony-senate-nvidia/74731215",
+          "publishedAt": "2026-12-17T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 72.8,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28253642",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/500px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol at dusk as seen from the eastern side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Lawmakers raised questions over national security implications and whether the Commerce Department facilitated chip sales despite existing export restrictions.",
+        "keyPlayers": [
+          {
+            "name": "Howard Lutnick",
+            "role": "US Commerce Secretary"
+          },
+          {
+            "name": "Alice Huang",
+            "role": "Chinese businesswoman"
+          }
+        ],
+        "whatNext": "Indictments for Alice Huang and an associate are expected very soon following investigative work by the Commerce Department and the Justice Department.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "Howard Lutnick testifies before the Senate Banking Committee"
+          }
+        ],
+        "simpler": "U.S. Commerce Secretary Howard Lutnick testified before a Senate committee investigating Nvidia chips and stated that Chinese businesswoman Alice Huang will soon face criminal indictments."
+      }
+    },
+    {
+      "id": "ev-d9b9c5aae11e",
+      "headline": "Philippine Senate ousts Vice President Sara Duterte in impeachment trial",
+      "summary": "The Philippine Senate voted to convict Vice President Sara Duterte of culpable violation of the Constitution and betrayal of public trust over unexplained wealth and undisclosed assets. Fifteen senators found her guilty, removing her from office and barring her from holding public office for life.",
+      "whyItMatters": "The verdict abruptly ends Duterte's political career and halts her widely anticipated run for the presidency in the 2028 elections, plunging the country into uncharted political waters.",
+      "topic": "politics",
+      "time": "2026-12-17T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Manila",
+          "at": [
+            120.982,
+            14.6042
+          ],
+          "country": "PH"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Philippines' Sara Duterte has been impeached",
+          "url": "https://bbc.co.uk/news/videos/cr20vvnp85nzo",
+          "publishedAt": "2026-12-17T12:42:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Philippine Senate ousts VP Sara Duterte from office",
+          "url": "https://dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-17T09:14:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Philippines’ Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
+          "url": "https://scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+          "publishedAt": "2026-12-17T07:49:32.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "publishedAt": "2026-12-17T10:22:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kunm.org",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://kunm.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth",
+          "publishedAt": "2026-12-17T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 68.3,
+      "countries": [
+        "PH"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 120.982,
+          "lat": 14.6042,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "PH",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              120.982,
+              14.6042
+            ],
+            "label": "Manila",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Prosecutors alleged during a five-month trial that Duterte amassed 817.87 million pesos in undeclared wealth and held prohibited business interests alongside her husband.",
+        "keyPlayers": [
+          {
+            "name": "Sara Duterte",
+            "role": "Vice President of the Philippines"
+          }
+        ],
+        "whatNext": "With a lifetime ban from public office, Duterte's bid to succeed President Ferdinand Marcos Jr. in 2028 is terminated.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "Philippine Senate convicts and ousts Vice President Sara Duterte"
+          }
+        ],
+        "simpler": "The Philippine Senate found Vice President Sara Duterte guilty of having unexplained wealth, removing her from office and banning her from future public service, ending her presidential ambitions."
       }
     },
     {
@@ -1314,6 +1791,169 @@
           }
         ],
         "simpler": "Prince Harry and Meghan shared a new Christmas photo of their children inside their home in the U.K."
+      }
+    },
+    {
+      "id": "ev-36b26dc35d00",
+      "headline": "European Prosecutor and police investigate Spain's Vox party over alleged EU fraud",
+      "summary": "Spain's UDEF police unit and the European Public Prosecutor's Office raided the Madrid headquarters of the Vox party to carry out investigative measures. The inquiry targets alleged EU budget fraud, public funds embezzlement, and document falsification regarding local parliamentary assistants.",
+      "whyItMatters": "The investigation coincides with a request to lift the parliamentary immunity of Jorge Buxadé, head of Vox's delegation in the European Parliament, marking a high-profile corruption probe involving European funds.",
+      "topic": "politics",
+      "time": "2026-12-17T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Madrid",
+          "at": [
+            -3.68333,
+            40.4
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "latribunadetoledo.es",
+          "title": "La Fiscalía Europea inicia una investigación en la sede de Vox",
+          "url": "https://latribunadetoledo.es/noticia/zfea8ac0a-5679-4b17-9b7e9bdd4875563b/202612/la-fiscalia-europea-inicia-una-investigacion-en-la-sede-de-vox",
+          "publishedAt": "2026-12-17T09:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "lavanguardia.com",
+          "title": "La Fiscalía Europea envía a la UDEF a la sede de Vox por presunto fraude al presupuesto de la UE",
+          "url": "https://lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
+          "publishedAt": "2026-12-17T09:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elprogreso.es",
+          "title": "La Fiscalía europea acude a la sede de Vox por presunto fraude al presupuesto de la UE",
+          "url": "https://elprogreso.es/espana/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue/202612171007012021309.html",
+          "publishedAt": "2026-12-17T09:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "estrelladigital.es",
+          "title": "La UDEF entra en la sede de Vox con la Fiscalía Europea",
+          "url": "https://estrelladigital.es/espana/tribunales/fiscalia-europea-udef-sede-vox-bambu-fraude-fondos-ue-malversacion/20261217110600455296.html",
+          "publishedAt": "2026-12-17T10:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "diariopalentino.es",
+          "title": "La Fiscalía Europea inicia una investigación en la sede de Vox | Todas las noticias de Palencia",
+          "url": "https://diariopalentino.es/noticia/zfea8ac0a-5679-4b17-9b7e9bdd4875563b/202612/la-fiscalia-europea-inicia-una-investigacion-en-la-sede-de-vox",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 61.9,
+      "countries": [
+        "ES",
+        "BE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 0.32499999999999996,
+          "lat": 45.61665,
+          "zoom": 3.887035501488396
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "BE",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              4.33333,
+              50.8333
+            ],
+            "to": [
+              -3.68333,
+              40.4
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -3.68333,
+              40.4
+            ],
+            "label": "Madrid",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-21350415",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Palacio_de_Comunicaciones_-_14.jpg/500px-Palacio_de_Comunicaciones_-_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_14.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Carlos Delgado",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Palace of Communication, Madrid, Spain.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The investigation into irregular contracts for European assistants began in 2025 under a National Court judge, mirroring similar scrutiny seen in other European political cases.",
+        "keyPlayers": [
+          {
+            "name": "Jorge Buxadé",
+            "role": "Head of Vox delegation in the European Parliament"
+          },
+          {
+            "name": "Santiago Abascal",
+            "role": "Leader of Vox"
+          }
+        ],
+        "whatNext": "Investigators are assessing evidence gathered from the party headquarters while awaiting decisions on parliamentary immunity.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "European Prosecutor and UDEF police search Vox headquarters in Madrid"
+          }
+        ],
+        "simpler": "Spanish police and European prosecutors searched the headquarters of the Vox political party in Madrid as part of an investigation into suspected fraud involving European Union funds."
       }
     },
     {
@@ -2069,134 +2709,6 @@
       }
     },
     {
-      "id": "ev-21fe7d28ce61",
-      "headline": "G20 leaders adopt Doral Declaration at Miami summit",
-      "summary": "Leaders at the G20 summit in Miami wrapped up their meeting by adopting the Doral Declaration, which promotes pro-growth deregulation, freer trade, and energy security. Hosted by U.S. President Donald Trump, the summit also addressed supply chain strains and artificial intelligence deployment.",
-      "whyItMatters": "The declaration guides international economic cooperation and policies on trade, energy, and emerging technology among major global economies.",
-      "topic": "politics",
-      "time": "2026-12-17T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Miami",
-          "at": [
-            -80.1937,
-            25.7743
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Florida",
-          "at": [
-            -81.717,
-            27.8333
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "G-20 leaders adopt Doral Declaration; urge deregulation, freer trade and counter-terrorism action",
-          "url": "https://thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
-          "publishedAt": "2026-12-16T06:15:11.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "en.ce.cn",
-          "title": "Doral Declaration released at G20 Miami Summit--China Economic Net",
-          "url": "https://en.ce.cn/main/latest/202612/t20261216_3332095.shtml",
-          "publishedAt": "2026-12-16T05:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "china.org.cn",
-          "title": "Doral Declaration released at G20 Miami Summit",
-          "url": "https://china.org.cn/2026-12/16/content_118816175.shtml",
-          "publishedAt": "2026-12-16T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "kbs.co.kr",
-          "title": "G20 Leaders Adopt 'Doral Declaration' at Summit l KBS WORLD",
-          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206231",
-          "publishedAt": "2026-12-16T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "iheart.com",
-          "title": "G20 Summit Wraps Up With \"Doral Declaration\" and Rubio Diplomacy as Traffic Closures Continue",
-          "url": "https://wiod.iheart.com/featured/florida-news/content/2026-12-16-g20-summit-wraps-up-with-doral-declaration-and-rubio-diplomacy-as-traffic-closures-continue",
-          "publishedAt": "2026-12-16T16:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 55.3,
-      "countries": [
-        "US",
-        "CN",
-        "GB"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -80.1937,
-          "lat": 25.7743,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "CN",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "GB",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -80.1937,
-              25.7743
-            ],
-            "label": "Miami",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -81.717,
-              27.8333
-            ],
-            "label": "Florida",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-4a3ee938f386",
       "headline": "Matheesha Pathirana sets IPL record with record bid from Mumbai",
       "summary": "Matheesha Pathirana secured the highest-ever bid in Indian Premier League history, joining Mumbai for 28 crore rupees ahead of the 2027 season. Meanwhile, Liam Livingstone announced his IPL retirement and opted to join the Karachi Kings for the Pakistan Super League.",
@@ -2337,6 +2849,117 @@
           }
         ],
         "simpler": "A cricketer named Matheesha Pathirana became the most expensive player in IPL history with a huge deal."
+      }
+    },
+    {
+      "id": "ev-2e4c9e226462",
+      "headline": "TikTok fined 1,910 million euros by Brussels for addictive design",
+      "summary": "TikTok has received a 1,910 million euro fine from Brussels for violating the Digital Services Act. Regulators found that features like infinite scrolling and autoplay create addictive use that harms the physical and mental health of users, particularly minors.",
+      "whyItMatters": "The company must present an action plan with corrective measures by May 2027 or face additional periodic penalty payments.",
+      "topic": "technology",
+      "time": "2026-12-17T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "larazon.es",
+          "title": "Bruselas multa a TikTok con 1.910 millones de euros por su diseño adictivo",
+          "url": "https://larazon.es/sociedad/bruselas-multa-tiktok-1910-millones-euros-diseno-adictivo_202612176b23c0d5182d56027db35ebd.html",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "huelvainformacion.es",
+          "title": "Bruselas multa a TikTok con 1.910 millones por su diseño adictivo",
+          "url": "https://huelvainformacion.es/tecnologia/bruselas-multa-tiktok-1-910_0_2008761124.html",
+          "publishedAt": "2026-12-17T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elcomercio.es",
+          "title": "Bruselas multa a TikTok con 1.910 millones de euros por ignorar el daño causado por su diseño adictivo",
+          "url": "https://elcomercio.es/economia/bruselas-multa-tiktok-191-billones-euros-ignorar-20261217120003-ntrc.html",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "laregion.es",
+          "title": "Bruselas multa a TikTok con 1.910 millones por su diseño adictivo: \"Funciona como una tragaperras\"",
+          "url": "https://laregion.es/sociedad/bruselas-multa-record-tiktok-1-910-millones-diseno-adictivo_1_20261217-4535356.html",
+          "publishedAt": "2026-12-17T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elmundo.es",
+          "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+          "url": "https://elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.1,
+      "countries": [
+        "BE",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "An investigation concluded that TikTok failed to evaluate and mitigate the risks of its platform design, prioritizing user retention over well-being.",
+        "keyPlayers": [
+          {
+            "name": "Henna Virkkunen",
+            "role": "Vicepresidenta"
+          }
+        ],
+        "whatNext": "TikTok must submit an action plan with mitigating measures to community services no later than May 2027.",
+        "timeline": [
+          {
+            "date": "May 2027",
+            "label": "Deadline to submit mitigating measures action plan"
+          }
+        ],
+        "simpler": "TikTok was given a very large fine because its app is designed to be too addictive, especially for children, and the company did not fix the problem."
       }
     },
     {
@@ -4751,6 +5374,132 @@
           }
         ],
         "simpler": "Fiorentina beat Napoli in a penalty shootout after a 1-1 tie to move forward in the Italian Cup."
+      }
+    },
+    {
+      "id": "ev-079161f530f5",
+      "headline": "Akhilesh Yadav targets BJP and Nishad party over reservation demand",
+      "summary": "Samajwadi Party leader Akhilesh Yadav criticized the Uttar Pradesh government and Nishad Party chief Sanjay Nishad following protests over caste quotas. Nishad Party supporters marched in Lucknow to demand Scheduled Caste status for their community before calling off the demonstration when officials promised a review committee.",
+      "whyItMatters": "The dispute highlights political friction over caste-based reservation policies in Uttar Pradesh.",
+      "topic": "politics",
+      "time": "2026-12-17T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Lucknow",
+          "at": [
+            80.9167,
+            26.85
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "at": [
+            80.75,
+            27.25
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "mangalorean.com",
+          "title": "Akhilesh Yadav takes swipe at Sanjay Nishad over reservation row, says 'True Nishads stand with PDA'",
+          "url": "https://mangalorean.com/akhilesh-yadav-takes-swipe-at-sanjay-nishad-over-reservation-row-says-true-nishads-stand-with-pda",
+          "publishedAt": "2026-12-17T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "oneindia.com",
+          "title": "Nishad Community Needs 'Genuine Leadership', Says Akhilesh; Targets Sanjay Nishad",
+          "url": "https://oneindia.com/india/nishad-community-needs-genuine-leadership-says-akhilesh-targets-sanjay-nishad-8291927.html",
+          "publishedAt": "2026-12-17T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newindianexpress.com",
+          "title": "'Our gates are open': Akhilesh courts Nishad amid NDA ally's protest over reservation demand",
+          "url": "https://newindianexpress.com/states/uttar-pradesh/2026/Dec/17/our-gates-are-open-akhilesh-courts-nishad-amid-nda-allys-protest-over-reservation-demand",
+          "publishedAt": "2026-12-17T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thehindu.com",
+          "title": "Nishad Party chief Sanjay Nishad, supporters stage protest in Lucknow",
+          "url": "https://thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece",
+          "publishedAt": "2026-12-17T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tribuneindia.com",
+          "title": "'Those who take away people's rights…': Akhilesh targets BJP over Nishad quota demand",
+          "url": "https://tribuneindia.com/news/india/those-who-take-away-peoples-rights-akhilesh-targets-bjp-over-nishad-quota-demand",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 43.7,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 80.9167,
+          "lat": 26.85,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              80.9167,
+              26.85
+            ],
+            "label": "Lucknow",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              80.75,
+              27.25
+            ],
+            "label": "Uttar Pradesh",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Nishad Party workers led by state minister Sanjay Nishad protested in Lucknow, demanding that the Nishad community be moved from the Other Backward Classes quota into the Scheduled Caste category.",
+        "keyPlayers": [
+          {
+            "name": "Akhilesh Yadav",
+            "role": "Samajwadi Party president"
+          },
+          {
+            "name": "Sanjay Nishad",
+            "role": "Nishad Party chief and Uttar Pradesh Cabinet Minister"
+          }
+        ],
+        "whatNext": "The Uttar Pradesh government agreed to form a panel to review the reservation demand.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "Nishad Party members march in Lucknow and later end their protest after a committee is promised."
+          }
+        ],
+        "simpler": "A political leader in Uttar Pradesh invited a rival party to join his alliance after they protested for better government quotas for their community."
       }
     },
     {
@@ -8089,6 +8838,113 @@
       "deeper": null
     },
     {
+      "id": "ev-335f0875c6c9",
+      "headline": "Vietnam cuts retail prices for gasoline and diesel fuel",
+      "summary": "Vietnam's Ministry of Industry and Trade and Ministry of Finance lowered retail fuel prices across the country starting December 17. Diesel prices saw the largest decrease, dropping by over 1,600 dong per liter.",
+      "whyItMatters": "Lower fuel prices reduce operating costs for transport businesses and lower daily travel expenses for consumers in Vietnam.",
+      "topic": "economy",
+      "time": "2026-12-17T11:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Hanoi",
+          "at": [
+            105.85,
+            21.0333
+          ],
+          "country": "VN"
+        },
+        {
+          "name": "Vietnam",
+          "at": [
+            105.387,
+            21.715
+          ],
+          "country": "VN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "techz.vn",
+          "title": "Giá xăng dầu hôm nay chiều 17/12: Xăng E10 giảm sâu, dầu diesel về sát 22.000 đồng/lít",
+          "url": "https://techz.vn/210-1226-5-gia-xang-dau-hom-nay-chieu-17-12-xang-e10-giam-sau-dau-diesel-ve-sat-22000-dong-lit-ylt721226.html",
+          "publishedAt": "2026-12-17T08:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "bongdaplus.vn",
+          "title": "Giá xăng dầu hôm nay 17/12: Giá xăng dầu trong nước đồng loạt giảm",
+          "url": "https://bongdaplus.vn/bong-da-cuoc-song/gia-xang-dau-hom-nay-17-12-gia-xang-dau-trong-nuoc-dong-loat-giam-5320782612.html",
+          "publishedAt": "2026-12-17T11:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "baodongnai.com.vn",
+          "title": "Giá xăng, dầu đồng loạt giảm",
+          "url": "https://baodongnai.com.vn/gia-xang-dau-dong-loat-giam-245047.html",
+          "publishedAt": "2026-12-17T10:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "petrotimes.vn",
+          "title": "Giá xăng dầu đồng loạt giảm, diesel giảm hơn 1.600 đồng/lít",
+          "url": "https://petrotimes.vn/gia-xang-dau-dong-loat-giam-diesel-giam-hon-1-600-dong-lit-749485.html",
+          "publishedAt": "2026-12-17T10:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "baotintuc.vn",
+          "title": "Giá xăng dầu giảm từ 15 giờ ngày 17/12, dầu diesel giảm mạnh",
+          "url": "https://baotintuc.vn/xang-dau-giam-gia-tu-15-gio-ngay-1712-post1411795.html",
+          "publishedAt": "2026-12-17T08:45:00Z",
+          "language": "vi"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 36.4,
+      "countries": [
+        "VN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 105.85,
+          "lat": 21.0333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "VN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              105.85,
+              21.0333
+            ],
+            "label": "Hanoi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Vietnamese ministries regularly set retail fuel price caps based on recent shifts in global oil product markets.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "Vietnam implements price cuts for gasoline, diesel, and mazut fuel."
+          }
+        ],
+        "simpler": "Vietnam made gasoline and diesel cheaper across the country after world oil prices dropped."
+      }
+    },
+    {
       "id": "ev-9d9f9f8c34bf",
       "headline": "Aena sufre un ciberataque con filtración de datos sin afectar vuelos",
       "summary": "La empresa Aena sufrió un acceso no autorizado por parte de un agente externo que resultó en la filtración de información de varios repositorios documentales. La compañía indicó que el incidente se conoció el 14 de diciembre y que las operaciones en su red de aeropuertos en España continúan funcionando con normalidad.",
@@ -9997,124 +10853,6 @@
             ],
             "label": "Managua",
             "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-51d83686eca8",
-      "headline": "Bank of England Faces Rate Hike Decision as Inflation Holds at 3.6%",
-      "summary": "Economists predict the Bank of England may raise interest rates for the second consecutive meeting, despite official figures showing UK inflation held steady at 3.6% in November. Lower fuel prices helped offset higher clothing and food costs, though inflation remains at a year-high level.",
-      "whyItMatters": "A potential rate hike would increase borrowing costs for consumers and businesses as policymakers try to bring inflation down to target levels.",
-      "topic": "economy",
-      "time": "2026-12-17T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "London",
-          "at": [
-            -0.116667,
-            51.5
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "United Kingdom",
-          "at": [
-            -2.116,
-            54.403
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "Iran",
-          "at": [
-            54.931,
-            32.166
-          ],
-          "country": "IR"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "kidderminstershuttle.co.uk",
-          "title": "Bank of England likely to raise interest rates despite steadier inflation",
-          "url": "https://kidderminstershuttle.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation",
-          "publishedAt": "2026-12-17T03:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "greenocktelegraph.co.uk",
-          "title": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-          "url": "https://greenocktelegraph.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies",
-          "publishedAt": "2026-12-16T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "winnipegfreepress.com",
-          "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
-          "url": "https://winnipegfreepress.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike",
-          "publishedAt": "2026-12-16T13:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "londonlovesbusiness.com",
-          "title": "Inflation refuses to fall as Britain faces another energy bill shock and threat of higher interest rates",
-          "url": "https://londonlovesbusiness.com/inflation-refuses-to-fall-as-britain-faces-another-energy-bill-shock-and-threat-of-higher-interest-rates",
-          "publishedAt": "2026-12-16T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "rte.ie",
-          "title": "UK inflation unexpectedly holds at 3.6% in November",
-          "url": "https://rte.ie/news/business/2026/1216/1603066-uk-inflation-figures",
-          "publishedAt": "2026-12-16T10:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 34.4,
-      "countries": [
-        "GB",
-        "IR",
-        "CA"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -0.116667,
-          "lat": 51.5,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "IR",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "CA",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -0.116667,
-              51.5
-            ],
-            "label": "London",
-            "emphasis": "primary"
           }
         ]
       },
