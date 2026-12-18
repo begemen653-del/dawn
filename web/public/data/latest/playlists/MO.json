@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "MO",
   "title": "Macau",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Macau in the last 24 hours."
+  "eventIds": [
+    "ev-2021a28cda41",
+    "ev-377cda53b976"
+  ]
 }

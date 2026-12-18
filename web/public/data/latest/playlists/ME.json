@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "ME",
   "title": "Montenegro",
-  "eventIds": [
-    "ev-1baa51f6e616",
-    "ev-f18376aaa1da"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Montenegro in the last 24 hours."
 }

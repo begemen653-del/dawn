@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "NE",
   "title": "Niger",
-  "eventIds": [
-    "ev-e035f307a672"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Niger in the last 24 hours."
 }

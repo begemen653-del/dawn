@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "CI",
   "title": "Ivory Coast",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Ivory Coast in the last 24 hours."
+  "eventIds": [
+    "ev-452f078b8ca6"
+  ]
 }

@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "BJ",
   "title": "Benin",
   "eventIds": [
-    "ev-77501ba0d118"
+    "ev-539c06984318",
+    "ev-bf19a3808f8c"
   ]
 }

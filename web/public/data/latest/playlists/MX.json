@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "MX",
   "title": "Mexico",
   "eventIds": [
-    "ev-fa1bb507b734",
-    "ev-7cbed34dac43",
-    "ev-7ca1f74c4004",
-    "ev-c772d2900550",
-    "ev-cee4cd5bd064"
+    "ev-a9171ba5575f",
+    "ev-0afe6ad0bf24",
+    "ev-c9bc83c4c48c",
+    "ev-c004d4ecdc2d",
+    "ev-e63e8effac14",
+    "ev-6a5cbad774de"
   ]
 }

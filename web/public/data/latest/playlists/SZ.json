@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "SZ",
   "title": "Eswatini",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Eswatini in the last 24 hours."
+  "eventIds": [
+    "ev-b77245ce62a7"
+  ]
 }

@@ -1,9 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "ZM",
   "title": "Zambia",
   "eventIds": [
-    "ev-e8f0e0967303"
+    "ev-365ca6403d08",
+    "ev-377f46dfd458",
+    "ev-84889df1456c",
+    "ev-486d4f0cb84c"
   ]
 }

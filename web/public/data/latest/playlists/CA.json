@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "CA",
   "title": "Canada",
   "eventIds": [
-    "ev-1cf40e5eb6c3",
-    "ev-5fba1609d50f",
-    "ev-86a5ac9613f5",
-    "ev-057c6a64d42f",
-    "ev-494a10090296",
-    "ev-3339fa246da5"
+    "ev-9c9092a825d6",
+    "ev-957bd44d354c",
+    "ev-f2d0285f1328",
+    "ev-df8c4a8d5a50",
+    "ev-f077d900343f",
+    "ev-b81bcfee619a",
+    "ev-5ba650111a8b"
   ]
 }

@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "IS",
   "title": "Iceland",
   "eventIds": [
-    "ev-7d93c5ac5fc0"
+    "ev-30c37b53a3ca",
+    "ev-39cc31fb9e8c",
+    "ev-4a562f1f7535"
   ]
 }

@@ -1,13 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "CG",
   "title": "Republic of the Congo",
   "eventIds": [
-    "ev-4f2608e0925a",
-    "ev-43989f1c36cf",
-    "ev-5cb4d13a846f",
-    "ev-07f01a655b5b",
-    "ev-6a4195f4896e"
+    "ev-6fcc55667ab6",
+    "ev-5d6e44f8aab7",
+    "ev-d29c9cf7a9aa"
   ]
 }

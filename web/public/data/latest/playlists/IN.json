@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "IN",
   "title": "India",
   "eventIds": [
-    "ev-079161f530f5",
-    "ev-4ed2035a0f05",
-    "ev-c6b4dd3eaaa0",
-    "ev-4a3ee938f386",
-    "ev-a60e9a958208",
-    "ev-aa89230484a6",
-    "ev-5467c7850e03",
-    "ev-d1871de69474"
+    "ev-a5a8d4b6d09e",
+    "ev-c12fbd8ce7a4",
+    "ev-e2cbd0b2ff51",
+    "ev-0214914386ad",
+    "ev-91aeabbcf02e",
+    "ev-8870b8cf222b",
+    "ev-20169c66d547",
+    "ev-66bd6725f9a9"
   ]
 }

@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "SB",
   "title": "Solomon Islands",
-  "eventIds": [
-    "ev-60c35f0c938a"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Solomon Islands in the last 24 hours."
 }

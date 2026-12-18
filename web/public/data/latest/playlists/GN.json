@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "GN",
   "title": "Guinea",
   "eventIds": [
-    "ev-a433c4a481f9"
+    "ev-bf19a3808f8c",
+    "ev-503bd684c4dd"
   ]
 }

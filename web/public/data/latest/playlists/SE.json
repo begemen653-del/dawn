@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "scope": "SE",
   "title": "Sweden",
   "eventIds": [
-    "ev-6cbadab8e570",
-    "ev-7a622ab24758"
+    "ev-80fc22457158"
   ]
 }
