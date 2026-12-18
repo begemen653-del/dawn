@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T03:31:17.498Z",
+  "generatedAt": "2026-12-18T17:01:28.923Z",
   "events": [
     {
       "id": "ev-2b1a218c4f0f",
@@ -488,6 +488,156 @@
       }
     },
     {
+      "id": "ev-4478a47e2fe8",
+      "headline": "Luigi Mangione faces sentencing for killing health CEO",
+      "summary": "Luigi Mangione arrived in a Manhattan courtroom for his sentencing hearing regarding the killing of UnitedHealthcare CEO Brian Thompson. Mangione previously pleaded guilty to federal stalking charges, while prosecutors seek a life sentence and his lawyers ask for 25 years.",
+      "whyItMatters": "The case drew widespread attention and stirred intense public discussion surrounding corporate America and the health insurance industry.",
+      "topic": "society",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Manhattan",
+          "at": [
+            -73.9662,
+            40.7834
+          ],
+          "country": "US"
+        },
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
+          "url": "https://theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+          "publishedAt": "2026-12-18T16:43:59.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "url": "https://thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+          "publishedAt": "2026-12-18T07:18:22.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Mangione faces sentencing over killing of US health care boss",
+          "url": "https://france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
+          "publishedAt": "2026-12-18T11:12:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "azfamily.com",
+          "title": "Luigi Mangione to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "url": "https://azfamily.com/2026/12/18/luigi-mangione-be-sentenced-federal-charges-killing-unitedhealthcare-ceo",
+          "publishedAt": "2026-12-18T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "niagarafallsreview.ca",
+          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "url": "https://niagarafallsreview.ca/business/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article_103c4cb9-1f89-500e-b879-331c08f0e81a.html",
+          "publishedAt": "2026-12-18T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 78.2,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -73.9662,
+          "lat": 40.7834,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -73.9662,
+              40.7834
+            ],
+            "label": "Manhattan",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Luigi Mangione admitted to trailing Brian Thompson to an investor conference and shooting him outside a midtown Manhattan hotel on December 4, 2024.",
+        "keyPlayers": [
+          {
+            "name": "Luigi Mangione",
+            "role": "Defendant"
+          },
+          {
+            "name": "Brian Thompson",
+            "role": "UnitedHealthcare CEO"
+          },
+          {
+            "name": "Margaret Garnett",
+            "role": "Judge"
+          },
+          {
+            "name": "Karen Friedman Agnifilo",
+            "role": "Defense Attorney"
+          },
+          {
+            "name": "Paulette Thompson",
+            "role": "Brian Thompson's widow"
+          }
+        ],
+        "whatNext": "Mangione is also likely to face a trial on state charges in February.",
+        "timeline": [
+          {
+            "date": "December 4, 2024",
+            "label": "Brian Thompson killed outside Manhattan hotel"
+          },
+          {
+            "date": "August",
+            "label": "Mangione pleaded guilty to federal stalking charges"
+          },
+          {
+            "date": "December 17, 2026",
+            "label": "Judge Margaret Garnett discusses sentencing schedule"
+          },
+          {
+            "date": "December 18, 2026",
+            "label": "Sentencing hearing takes place in court"
+          }
+        ],
+        "simpler": "Luigi Mangione is in court to find out his prison sentence after pleading guilty to killing UnitedHealthcare CEO Brian Thompson."
+      }
+    },
+    {
       "id": "ev-d7f422757a2e",
       "headline": "UK Prime Minister Andy Burnham unveils 10-year 'Hope for Britain' plan",
       "summary": "British Prime Minister Andy Burnham announced a 10-year 'Hope for Britain' plan which includes abolishing the House of Lords and replacing it with an elected Senate of the Nations and Regions. The blueprint also proposes free bus travel for 16 and 17-year-olds in England from 2028 and bringing failing water companies into public or nonprofit ownership.",
@@ -640,6 +790,125 @@
           }
         ],
         "simpler": "UK Prime Minister Andy Burnham announced a 10-year plan to change Britain, which includes replacing the unelected House of Lords with an elected chamber and bringing failing water companies into public ownership."
+      }
+    },
+    {
+      "id": "ev-d0eedec0d87d",
+      "headline": "Japan overhauls defense policy citing regional security crisis",
+      "summary": "Japan's government has approved major revisions to its national security strategy and defense budget to prepare for potential prolonged conflicts. Prime Minister Sanae Takaichi cited a growing sense of crisis and strategic challenges posed by China's military buildup. The updated plans include discussions on acquiring nuclear-powered submarines by 2028.",
+      "whyItMatters": "The security overhaul marks a major shift in Japan's defense posture and includes plans to expand domestic military production capacity.",
+      "topic": "politics",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Japan",
+          "at": [
+            138.442,
+            36.143
+          ],
+          "country": "JP"
+        },
+        {
+          "name": "Tokyo",
+          "at": [
+            139.751,
+            35.685
+          ],
+          "country": "JP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Japan overhauls defence strategy citing ‘strong sense of crisis’",
+          "url": "https://thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece",
+          "publishedAt": "2026-12-18T11:58:01.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Japan embarks on largest postwar military buildup",
+          "url": "https://dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-18T12:31:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Japan overhauls defense strategy, plans spending increase over next 5 years",
+          "url": "https://aa.com.tr/en/asia-pacific/japan-overhauls-defense-strategy-plans-spending-increase-over-next-5-years/4164085",
+          "publishedAt": "2026-12-18T16:22:50.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+          "url": "https://france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+          "publishedAt": "2026-12-18T15:55:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sitkasentinel.com",
+          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+          "url": "https://sitkasentinel.com/stories/a-quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-weather-agency-says,194127",
+          "publishedAt": "2026-12-18T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 70.7,
+      "countries": [
+        "JP",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 138.442,
+          "lat": 36.143,
+          "zoom": 5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JP",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              139.751,
+              35.685
+            ],
+            "label": "Tokyo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The government revised its 2022 strategy to respond to shifting geopolitical power balances in the region.",
+        "keyPlayers": [
+          {
+            "name": "Sanae Takaichi",
+            "role": "Prime Minister of Japan"
+          }
+        ],
+        "whatNext": "Japan aims to finalize a decision on acquiring nuclear-powered submarines by March 2028.",
+        "timeline": [
+          {
+            "date": "March 2028",
+            "label": "Target deadline for a decision on acquiring nuclear-powered submarines."
+          }
+        ],
+        "simpler": "Japan is changing its defense strategy to boost its military and build more weapons because of security worries in the region."
       }
     },
     {
@@ -831,6 +1100,148 @@
       }
     },
     {
+      "id": "ev-27aad2f38377",
+      "headline": "Inquiry into Bondi Beach Hanukkah attack finds no intelligence failure",
+      "summary": "An Australian Royal Commission has submitted its final report on the 2025 Bondi Beach mass shooting that killed 16 people at a Hanukkah celebration. The inquiry concluded that law enforcement agencies suffered no intelligence failure and could not have prevented the attack. However, it noted that flawed processes allowed one of the gunmen to get a weapons license.",
+      "whyItMatters": "The findings address nationwide concerns over antisemitism and highlight security and gun licensing procedures.",
+      "topic": "society",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Bondi Beach",
+          "at": [
+            151.276,
+            -33.8902
+          ],
+          "country": "AU"
+        },
+        {
+          "name": "Sydney",
+          "at": [
+            151.217,
+            -33.8833
+          ],
+          "country": "AU"
+        },
+        {
+          "name": "Australia",
+          "at": [
+            134.05,
+            -24.13
+          ],
+          "country": "AU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+          "url": "https://france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+          "publishedAt": "2026-12-18T11:08:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Bondi attack may not have been preventable, Australia inquiry says",
+          "url": "https://dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-18T04:09:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
+          "url": "https://thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
+          "publishedAt": "2026-12-18T05:00:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "url": "https://bbc.co.uk/news/articles/cqdj11emnmpno",
+          "publishedAt": "2026-12-18T08:22:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+          "url": "https://euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+          "publishedAt": "2026-12-18T10:04:08.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 67.5,
+      "countries": [
+        "AU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 151.276,
+          "lat": -33.8902,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "AU",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              151.276,
+              -33.8902
+            ],
+            "label": "Bondi Beach",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              151.217,
+              -33.8833
+            ],
+            "label": "Sydney",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "On December 14, 2025, two attackers inspired by the Islamic State group targeted a Hanukkah gathering at Sydney's Bondi Beach.",
+        "keyPlayers": [
+          {
+            "name": "Virginia Bell",
+            "role": "Former High Court Justice who led the Royal Commission inquiry"
+          },
+          {
+            "name": "Anthony Albanese",
+            "role": "Prime Minister of Australia"
+          }
+        ],
+        "whatNext": "The government is expected to publicly release parts of the final report and consider further recommendations on tackling antisemitism.",
+        "timeline": [
+          {
+            "date": "14 December 2025",
+            "label": "Sixteen people are killed in a mass shooting at Bondi Beach."
+          },
+          {
+            "date": "January 2026",
+            "label": "The Australian government establishes the Royal Commission inquiry."
+          },
+          {
+            "date": "April 2026",
+            "label": "The inquiry issues an interim report with 14 security recommendations."
+          }
+        ],
+        "simpler": "An official investigation in Australia found that police could not have stopped a deadly attack on a Jewish celebration at Bondi Beach."
+      }
+    },
+    {
       "id": "ev-d9b9c5aae11e",
       "headline": "Philippine Senate convicts and ousts Vice President Sara Duterte",
       "summary": "The Philippine Senate voted to convict Vice President Sara Duterte of culpable violation of the Constitution and betrayal of public trust over unexplained wealth. The verdict removes her from office and permanently bans her from holding public office.",
@@ -940,6 +1351,141 @@
           }
         ],
         "simpler": "The Philippine Senate found the Vice President guilty of hiding money, removing her from her job and stopping her from running for president."
+      }
+    },
+    {
+      "id": "ev-232d82228171",
+      "headline": "Ukraine targets Kerch Bridge connecting Russia to Crimea",
+      "summary": "Russian officials reported that Ukrainian drones struck the Crimean Bridge connecting Russia to annexed Crimea overnight. The attack temporarily suspended train traffic across the 19-kilometer structure. Russian authorities stated that no critical damage occurred and rail service was later restored.",
+      "whyItMatters": "The bridge is a crucial supply link between Russia and the Crimean peninsula that has been repeatedly targeted during the war.",
+      "topic": "conflict",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Crimea",
+          "at": [
+            34,
+            45
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://bbc.co.uk/news/articles/cvglrr7804rro",
+          "publishedAt": "2026-12-18T15:16:26.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+          "url": "https://dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-18T10:39:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+          "url": "https://thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+          "publishedAt": "2026-12-18T15:09:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "url": "https://theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "publishedAt": "2026-12-18T13:22:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+          "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+          "publishedAt": "2026-12-18T12:30:46.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.6,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34,
+          "lat": 45,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34,
+              45
+            ],
+            "label": "Crimea",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Russia built and opened the 12-mile bridge in 2018 after annexing Crimea from Ukraine in 2014.",
+        "keyPlayers": [
+          {
+            "name": "Sergei Aksyonov",
+            "role": "Russian-appointed head of Crimea"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "President of Russia"
+          }
+        ],
+        "whatNext": "Russian authorities plan to complete repair work while utilizing alternative supply routes.",
+        "timeline": [
+          {
+            "date": "2014",
+            "label": "Russia annexes Crimea from Ukraine."
+          },
+          {
+            "date": "2018",
+            "label": "Russian President Vladimir Putin officially opens the Kerch Bridge."
+          }
+        ],
+        "simpler": "Ukrainian drones hit a famous bridge linking Russia to Crimea, but Russian officials said the bridge was not severely damaged."
       }
     },
     {
@@ -1062,6 +1608,271 @@
           }
         ],
         "simpler": "Police and European investigators went to the Vox party offices in Madrid to look into possible misuse of EU funds by a top party member."
+      }
+    },
+    {
+      "id": "ev-f3beff9eebbc",
+      "headline": "UK Prime Minister details plan to replace House of Lords",
+      "summary": "British Prime Minister Andy Burnham outlined a proposal to abolish the House of Lords and replace it with a smaller Senate of the Nations and Regions. The plan would cut the chamber's size by more than half and distribute seats based on general election vote shares. Burnham stated he would address concerns raised by King Charles III regarding the changes.",
+      "whyItMatters": "The reform would end centuries of appointed membership in the upper house, changing how laws are reviewed in the UK.",
+      "topic": "politics",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "U.K. PM Burnham details plan to reduce House of Lords by 'at least half'",
+          "url": "https://thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece",
+          "publishedAt": "2026-12-18T14:38:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "url": "https://npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "publishedAt": "2026-12-18T09:06:24.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "islingtongazette.co.uk",
+          "title": "Burnham pledges to address King's concerns over plan to scrap House of Lords",
+          "url": "https://islingtongazette.co.uk/news/national/26828493.burnham-pledges-address-kings-concerns-plan-scrap-house-lords",
+          "publishedAt": "2026-12-18T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ealingtimes.co.uk",
+          "title": "PM says Britain cannot be a 'museum state' after King's Lords intervention",
+          "url": "https://ealingtimes.co.uk/news/national/26830227.pm-says-britain-cannot-museum-state-kings-lords-intervention",
+          "publishedAt": "2026-12-18T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "harrowtimes.co.uk",
+          "title": "Burnham will address King's concerns on House of Lords plan",
+          "url": "https://harrowtimes.co.uk/news/26828519.burnham-will-address-kings-concerns-house-lords-plan",
+          "publishedAt": "2026-12-18T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.7,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-6488843",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Buckingham_Palace%2C_London_-_April_2009.jpg/500px-Buckingham_Palace%2C_London_-_April_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Diliff",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Buckingham Palace in London, England. taken by myself with a Canon 5D and 24-105mm f/4L IS lens.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The U.K.'s upper house currently consists of about 800 appointed members, a system criticized by opponents as outdated.",
+        "keyPlayers": [
+          {
+            "name": "Andy Burnham",
+            "role": "Prime Minister of the United Kingdom"
+          },
+          {
+            "name": "King Charles III",
+            "role": "Monarch of the United Kingdom"
+          }
+        ],
+        "whatNext": "The proposed reforms require approval from both chambers of Parliament to take effect.",
+        "timeline": [],
+        "simpler": "The British prime minister wants to replace the old House of Lords with a smaller senate chosen based on general election results."
+      }
+    },
+    {
+      "id": "ev-57afae47674c",
+      "headline": "Путин назвал задачи экономики РФ на 2027 год и поручил доработать кадровую стратегию",
+      "summary": "Президент России заявил, что главной задачей российской экономики в 2027 году является сохранение ее устойчивости и развитие. На заседании Совета по стратегическому развитию и национальным проектам он также поручил правительству доработать кадровую стратегию.",
+      "whyItMatters": "Новые меры направлены на борьбу с дефицитом кадров, импортозамещение и обеспечение устойчивости экономики страны в условиях внешнего давления.",
+      "topic": "economy",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kremlin",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "vesti.ru",
+          "title": "Путин назвал главную задачу экономики России в 2027 году",
+          "url": "https://vesti.ru/ns/putin-nazval-glavnuyu-zadachu-ehkonomiki-rossii-v-2027-godu",
+          "publishedAt": "2026-12-18T12:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "ria.ru",
+          "title": "Путин поручил доработать кадровую стратегию для экономики России",
+          "url": "https://ria.ru/20261218/putin-2139579226.html",
+          "publishedAt": "2026-12-18T14:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "1prime.ru",
+          "title": "Путин поручил правительству доработать кадровую стратегию для экономики России",
+          "url": "https://1prime.ru/20261218/putin-876166172.html",
+          "publishedAt": "2026-12-18T14:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "vm.ru",
+          "title": "Путин: Безработица в России остается на уровне 2,2 процента",
+          "url": "https://vm.ru/news/1383231-putin-bezrabotica-v-rf-ostaetsya-na-urovne-22-procenta",
+          "publishedAt": "2026-12-18T13:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "vedomosti.ru",
+          "title": "Путин назвал обеление экономики одним из приоритетов правительства",
+          "url": "https://vedomosti.ru/politics/news/2026/12/18/1422079-obelenie-ekonomiki",
+          "publishedAt": "2026-12-18T12:45:00Z",
+          "language": "ru"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.4,
+      "countries": [
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Kremlin",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-62496781",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Museo_Estatal_de_Historia%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_49.jpg/500px-Museo_Estatal_de_Historia%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Estatal_de_Historia,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_49.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Diego Delso",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Building of the State Historical Museum view from the Red Square , Moscow , Russia . The host of the Russian history museum was built based on Sherwood 's neo-Russian design between 1875 and 1881.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Президент сообщил, что экономика России по итогам 2026 года покажет рост в 1%, а всего с 2022 года она выросла на 11,4%.",
+        "keyPlayers": [
+          {
+            "name": "Владимир Путин",
+            "role": "Президент России"
+          }
+        ],
+        "whatNext": "Правительство должно доработать кадровую стратегию с учетом документов стратегического планирования, разработать план ее реализации и сформировать систему мониторинга рынка труда.",
+        "timeline": [
+          {
+            "date": "18 декабря 2026",
+            "label": "Заседание Совета по стратегическому развитию и национальным проектам"
+          }
+        ],
+        "simpler": "Президент России Владимир Путин рассказал о планах для экономики на следующий год и поручил правительству лучше решать вопросы с работниками и кадрами."
       }
     },
     {
@@ -1216,6 +2027,284 @@
           }
         ],
         "simpler": "Four UN peacekeepers from Nepal died when an Israeli shell hit their post in southern Syria by mistake, according to the military."
+      }
+    },
+    {
+      "id": "ev-dea672dfc872",
+      "headline": "Bank of Japan Raises Interest Rates to 31-Year High of 1.5%",
+      "summary": "The Bank of Japan voted 7-2 to raise its benchmark interest rate from 1.25% to 1.5%, marking its third rate increase of the year. The move takes Japanese borrowing costs to their highest point since 1995 as the central bank works to manage inflation. Core consumer inflation reached 2.6% in November, remaining above the central bank's target for three straight months.",
+      "whyItMatters": "Higher interest rates in Japan raise domestic borrowing costs and affect global financial markets, where investors have long relied on cheap yen to fund investments.",
+      "topic": "economy",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tokyo",
+          "at": [
+            139.751,
+            35.685
+          ],
+          "country": "JP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "url": "https://bbc.co.uk/news/articles/c5y4jj91yrlyo",
+          "publishedAt": "2026-12-18T08:12:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "heraldglobe.com",
+          "title": "Bank of Japan raises rates to 31-year high of 1.5%, signals scope for further hikes",
+          "url": "https://heraldglobe.com/news/279510919/bank-of-japan-raises-rates-to-31-year-high-of-15-signals-scope-for-further-hikes",
+          "publishedAt": "2026-12-18T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Russia may need interest rate hikes in 2027: Central bank head",
+          "url": "https://aa.com.tr/en/economy/russia-may-need-interest-rate-hikes-in-2027-central-bank-head/4164010",
+          "publishedAt": "2026-12-18T15:03:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "neworleanssun.com",
+          "title": "Japan's central bank raises policy interest rate to 1.5 pct in 3rd hike of year",
+          "url": "https://neworleanssun.com/news/279511624/japan-central-bank-raises-policy-interest-rate-to-15-pct-in-3rd-hike-of-year",
+          "publishedAt": "2026-12-18T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "business-standard.com",
+          "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+          "url": "https://business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html",
+          "publishedAt": "2026-12-18T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 60.5,
+      "countries": [
+        "JP"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 139.751,
+          "lat": 35.685,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JP",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              139.751,
+              35.685
+            ],
+            "label": "Tokyo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Japan maintained ultra-low borrowing costs for decades to battle economic stagnation before shifting policy as persistent inflation took hold.",
+        "keyPlayers": [],
+        "whatNext": "The new interest rate will take effect on December 21, with officials signaling potential for further rate hikes.",
+        "timeline": [
+          {
+            "date": "June 2026",
+            "label": "Bank of Japan executes its first interest rate hike of the year"
+          },
+          {
+            "date": "September 2026",
+            "label": "Bank of Japan approves a second rate hike"
+          },
+          {
+            "date": "November 2026",
+            "label": "Core consumer inflation in Japan reaches 2.6%"
+          },
+          {
+            "date": "18 December 2026",
+            "label": "Bank of Japan raises benchmark rate to 1.5%"
+          },
+          {
+            "date": "21 December 2026",
+            "label": "New rate officially takes effect"
+          }
+        ],
+        "simpler": "Japan's central bank raised interest rates for the third time this year to help bring down rising prices."
+      }
+    },
+    {
+      "id": "ev-e9dfafeee322",
+      "headline": "At Least 14 Migrants Drown in Shipwreck off Italy's Lampedusa Island",
+      "summary": "A rubber dinghy carrying 49 migrants from Libya hit rocks and capsized near Lampedusa island in the dark. At least 14 to 16 people, predominantly women and children, drowned, while 32 others were rescued by authorities.",
+      "whyItMatters": "This tragedy underscores the ongoing dangers of the central Mediterranean migrant route, recognized as the deadliest migration path in the world.",
+      "topic": "disaster",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Lampedusa",
+          "at": [
+            12.6,
+            35.5
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Libya",
+          "at": [
+            18.011,
+            26.639
+          ],
+          "country": "LY"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
+          "url": "https://france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
+          "publishedAt": "2026-12-18T11:35:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "14 migrants drown in shipwreck off Italy’s Lampedusa, 32 rescued",
+          "url": "https://thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece",
+          "publishedAt": "2026-12-18T09:57:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+          "url": "https://aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+          "publishedAt": "2026-12-18T14:55:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
+          "url": "https://dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-18T15:35:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "reflector.com",
+          "title": "At least 14 migrants, including 6 children, die in shipwreck off Italian island of Lampedusa",
+          "url": "https://reflector.com/news/national/at-least-14-migrants-including-6-children-die-in-shipwreck-off-italian-island-of-lampedusa/article_22afd544-2b2e-53ef-b7ee-4dcd253fec50.html",
+          "publishedAt": "2026-12-18T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "agrigento.gds.it",
+          "title": "Gommone di migranti contro una scogliera a Lampedusa, 4 morti",
+          "url": "https://agrigento.gds.it/articoli/cronaca/2026/12/18/2220074-e9717230-d768-404c-92ef-0617318d1a47",
+          "publishedAt": "2026-12-18T07:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "nuovosud.it",
+          "title": "Gommone di migranti contro scogliera a Lampedusa, 4 morti",
+          "url": "https://nuovosud.it/articoli/334485-ip/gommone-di-migranti-contro-scogliera-lampedusa-4-morti",
+          "publishedAt": "2026-12-18T11:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "italpress.com",
+          "title": "Lampedusa, gommone di migranti contro gli scogli: 4 morti",
+          "url": "https://italpress.com/lampedusa-gommone-di-migranti-contro-gli-scogli-morti",
+          "publishedAt": "2026-12-18T08:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "gazzettadelsud.it",
+          "title": "Gommone con a bordo 32 migranti contro la scogliera di Lampedusa, 4 morti",
+          "url": "https://gazzettadelsud.it/articoli/cronaca/2026/12/18/gommone-di-migranti-contro-la-scogliera-di-lampedusa-4-morti-631125f7-0aac-4793-b7aa-7ab86198c2cf",
+          "publishedAt": "2026-12-18T08:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "askanews.it",
+          "title": "Gommone contro scogli a Lampedusa, 14 migranti morti di cui 6 bambini",
+          "url": "https://askanews.it/2026/12/18/gommone-contro-scogli-a-lampedusa-14-migranti-morti-di-cui-6-bambini",
+          "publishedAt": "2026-12-18T12:45:00Z",
+          "language": "it"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.2,
+      "countries": [
+        "IT",
+        "LY"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 15.305499999999999,
+          "lat": 31.069499999999998,
+          "zoom": 4.129972999117058
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IT",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "LY",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              18.011,
+              26.639
+            ],
+            "to": [
+              12.6,
+              35.5
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              12.6,
+              35.5
+            ],
+            "label": "Lampedusa",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The dinghy set off from Libya with migrants from countries including Ethiopia, Ghana, Nigeria, Sudan, and Somalia attempting to reach Europe.",
+        "keyPlayers": [],
+        "whatNext": "The Italian coast guard continues to search the area for any additional missing individuals.",
+        "timeline": [
+          {
+            "date": "18 December 2026",
+            "label": "Shipwreck occurs off the coast of Lampedusa"
+          }
+        ],
+        "simpler": "A boat carrying migrants from Libya crashed into rocks near an Italian island, resulting in the deaths of at least 14 women and children."
       }
     },
     {
@@ -1526,6 +2615,296 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-16754c6f6121",
+      "headline": "Mourners Gather for Funeral of Chinese Chef Fatally Beaten in NYC Subway",
+      "summary": "Family members and community leaders gathered at a Brooklyn funeral home for the memorial service of Liang Jiecai, a 42-year-old Chinese immigrant chef. Liang died on December 4 following severe head trauma from an attack at a New York City subway station. Three youths have been arrested in connection with the fatal beating, which triggered deep concern among local Asian American residents.",
+      "whyItMatters": "The killing has heightened public concern over transit safety in New York City and prompted state officials to expand subway security patrols.",
+      "topic": "society",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brooklyn",
+          "at": [
+            -75.1704,
+            42.3442
+          ],
+          "country": "US"
+        },
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "wjcl.com",
+          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
+          "url": "https://wjcl.com/article/new-york-city-mourns-immigrant-chef-killed-subway-attack/74742837",
+          "publishedAt": "2026-12-18T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mynews4.com",
+          "title": "Family gathers to say goodbye to Chinese chef Jacky Liang after deadly NYC subway beating",
+          "url": "https://mynews4.com/news/nation-world/family-gathers-to-say-goodbye-to-chinese-chef-jacky-liang-after-deadly-nyc-brooklyn-subway-beating-wan-shou-funeral-home-memorial-service-private-ceremony-teenagers-charged-murder-trump-emergency-visas",
+          "publishedAt": "2026-12-18T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "Family and NYC leaders will mourn Chinese chef fatally beaten in subway at funeral on Friday",
+          "url": "https://asiaone.com/world/family-nyc-leaders-mourn-jacky-liang-jiecai-fatally-beaten-funeral",
+          "publishedAt": "2026-12-18T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgauradio.com",
+          "title": "Funeral planned for Liang Jiecai, Chinese chef beaten in NYC subway",
+          "url": "https://wgauradio.com/news/national/family-nyc-leaders/LYASL37JEUYQTNYQCFQIK5MSMY",
+          "publishedAt": "2026-12-18T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "chicoer.com",
+          "title": "Family and NYC leaders will mourn Chinese chef Liang Jiecai at funeral",
+          "url": "https://chicoer.com/2026/12/18/liang-jiecai-funeral-new-york",
+          "publishedAt": "2026-12-18T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.7,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -75.1704,
+          "lat": 42.3442,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -75.1704,
+              42.3442
+            ],
+            "label": "Brooklyn",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Liang moved to the United States four years ago and worked in Chinese restaurants with the goal of opening his own business.",
+        "keyPlayers": [
+          {
+            "name": "Liang Jiecai",
+            "role": "Immigrant chef who died following subway attack"
+          },
+          {
+            "name": "Zohran Mamdani",
+            "role": "Mayor of New York City expected at the service"
+          },
+          {
+            "name": "Kathy Hochul",
+            "role": "Governor of New York who increased subway patrols"
+          }
+        ],
+        "whatNext": "Following the memorial service and family viewing, Liang will be buried on Staten Island.",
+        "timeline": [
+          {
+            "date": "4 December 2026",
+            "label": "Liang Jiecai dies in the hospital from head injuries"
+          },
+          {
+            "date": "18 December 2026",
+            "label": "Funeral and memorial service held in Brooklyn"
+          }
+        ],
+        "simpler": "People gathered in New York to mourn a Chinese chef who died after being attacked in a subway station."
+      }
+    },
+    {
+      "id": "ev-56722778fbe3",
+      "headline": "India Highlights New Trade Deals Including $250 Billion Canada Investment",
+      "summary": "Indian Commerce Minister Piyush Goyal announced that Canada has committed to investing $250 billion in India over 15 years under a new trade agreement. Goyal described India's recent trade pacts with the United States, the European Union, and Canada as a major boost for Indian exporters. The agreements provide reduced tariffs for Indian textiles and generic drugs while keeping protective measures for domestic agriculture and small businesses.",
+      "whyItMatters": "The trade agreements expand access for Indian exports in major global markets while securing long-term foreign direct investment to support economic growth.",
+      "topic": "economy",
+      "time": "2026-12-18T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "oneindia.com",
+          "title": "Canada Committed To Invest $250 Billion In India Under Trade Deal: Piyush Goyal",
+          "url": "https://oneindia.com/india/canada-committed-to-invest-250-billion-in-india-under-trade-deal-piyush-goyal-8293259.html",
+          "publishedAt": "2026-12-18T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sentinelassam.com",
+          "title": "India-EU FTA to boost trade, protect farmers, says Minister Piyush Goyal",
+          "url": "https://sentinelassam.com/more-news/national-news/india-eu-fta-to-boost-trade-protect-farmers-says-minister-piyush-goyal",
+          "publishedAt": "2026-12-18T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arabherald.com",
+          "title": "\"Protects every single sector where India is self-reliant\": Piyush Goyal rebuts Rahul Gandhi's allegations over India-US trade agreement",
+          "url": "https://arabherald.com/news/279511350/protects-every-single-sector-where-india-is-self-reliant-piyush-goyal-rebuts-rahul-gandhi-allegations-over-india-us-trade-agreement",
+          "publishedAt": "2026-12-18T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "torontotelegraph.com",
+          "title": "India's trade agreements open new opportunities for farmers, MSMEs, entrepreneurs: Piyush Goyal",
+          "url": "https://torontotelegraph.com/news/279510958/india-trade-agreements-open-new-opportunities-for-farmers-msmes-entrepreneurs-piyush-goyal",
+          "publishedAt": "2026-12-18T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "Services sector not part of interim India-US trade talks, to be taken up in comprehensive deal: Piyush Goyal",
+          "url": "https://news.webindia123.com/news/Articles/Business/20261218/4534643.html",
+          "publishedAt": "2026-12-18T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.4,
+      "countries": [
+        "IN",
+        "CA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-50647461",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg/500px-Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Bijay chaurasia",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "The Lotus Temple, located in New Delhi, India, is a Bahá'í House of Worship completed in 1986. NOTE: This image is a panorama consisting of multiple frames that were merged or stitched in software. A…",
+          "illustrative": true
+        },
+        {
+          "id": "commons-50647554",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lotus_Temple_ladder_-_During_WCI_2016-_IMG_6498.jpg/500px-Lotus_Temple_ladder_-_During_WCI_2016-_IMG_6498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Temple_ladder_-_During_WCI_2016-_IMG_6498.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Bijay chaurasia",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "The Lotus Temple, located in New Delhi, India, is a Bahá'í House of Worship completed in 1986.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "India has negotiated trade agreements with developed economies to expand market opportunities for its labor-intensive industries.",
+        "keyPlayers": [
+          {
+            "name": "Piyush Goyal",
+            "role": "Indian Minister of Commerce and Industry"
+          }
+        ],
+        "whatNext": "India and European partners plan to discuss linking India's UPI electronic payment system with European payment networks.",
+        "timeline": [
+          {
+            "date": "18 December 2026",
+            "label": "Minister Piyush Goyal outlines investment details and trade agreement terms"
+          }
+        ],
+        "simpler": "India signed major trade deals with Canada, the US, and Europe to bring in foreign investment and help Indian exporters."
+      }
     },
     {
       "id": "ev-736dd2b60a4f",
@@ -1895,106 +3274,6 @@
         ],
         "simpler": "A Brazilian Supreme Court justice stepped in to keep Deltan Dallagnol's election certificate valid after an electoral court tried to block it."
       }
-    },
-    {
-      "id": "ev-cff7881010ac",
-      "headline": "Everest Group and Yiren Digital Face Securities Class Actions",
-      "summary": "Institutional investors are facing approaching lead plaintiff deadlines for securities class action lawsuits filed against Everest Group, Ltd. and Yiren Digital Ltd. The lawsuits allege that the companies made misleading statements or failed to disclose critical information about their business operations and reserves.",
-      "whyItMatters": "Shareholders who suffered financial losses during the specified class periods have until December 28, 2026, to apply to become lead plaintiffs and seek potential recovery.",
-      "topic": "business",
-      "time": "2026-12-18T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        },
-        {
-          "name": "California",
-          "at": [
-            -119.746,
-            36.17
-          ],
-          "country": "US"
-        },
-        {
-          "name": "New York",
-          "at": [
-            -73.982,
-            40.752
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "prnewswire.com",
-          "title": "SueWallSt Reminds Everest Group, Ltd. Investors of Upcoming Securities Class Action Deadline",
-          "url": "https://prnewswire.com/news-releases/suewallst-reminds-everest-group-ltd-investors-of-upcoming-securities-class-action-deadline-302969509.html",
-          "publishedAt": "2026-12-17T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "gazettextra.com",
-          "title": "YIREN DIGITAL ALERT: Bragar Eagel & Squire, P.C. Reminds Investors that a Class Action ...",
-          "url": "https://gazettextra.com/news/nation_world/yiren-digital-alert-bragar-eagel-squire-p-c-reminds-investors-that-a-class-action/article_fd3860c2-18a5-513a-a1f2-1e228de8efc8.html",
-          "publishedAt": "2026-12-17T23:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "pr-inside.com",
-          "title": "O-I Glass, Inc. (OI) Securities Class Action: Investors With Losses ...",
-          "url": "https://pr-inside.com/o-i-glass-inc-oi-securities-class-action-investors-with-losses-r5254888.htm",
-          "publishedAt": "2026-12-18T00:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 47.4,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -97.483,
-          "lat": 39.538,
-          "zoom": 2.7
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -119.746,
-              36.17
-            ],
-            "label": "California",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -73.982,
-              40.752
-            ],
-            "label": "New York",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-9402a830053a",
@@ -9696,112 +10975,6 @@
       }
     },
     {
-      "id": "ev-ba45a1985f2b",
-      "headline": "Brandon Rainey Found Guilty of Murdering Chloe Mitchell in Northern Ireland",
-      "summary": "A jury at Belfast Crown Court found 30-year-old Brandon Rainey guilty of murdering 21-year-old Chloe Mitchell in June 2023. Rainey was also convicted of attempting to prevent the burial of her body after stabbing and dismembering her at his Ballymena flat.",
-      "whyItMatters": "The verdict concludes a four-week trial, delivering a murder conviction that carries a mandatory life sentence.",
-      "topic": "society",
-      "time": "2026-12-17T22:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Belfast",
-          "at": [
-            -5.93333,
-            54.5833
-          ],
-          "country": "GB"
-        },
-        {
-          "name": "Ballymena",
-          "at": [
-            -6.26667,
-            54.8667
-          ],
-          "country": "GB"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "rhyljournal.co.uk",
-          "title": "'Kindest person' Chloe Mitchell was a familiar face in Harryville",
-          "url": "https://rhyljournal.co.uk/news/national/26828231.kindest-person-chloe-mitchell-familiar-face-harryville",
-          "publishedAt": "2026-12-17T17:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "irishnews.com",
-          "title": "Chloe Mitchell's brother calls for Brandon Rainey 'never to be let out' of jail",
-          "url": "https://irishnews.com/news/northern-ireland/chloe-mitchells-brother-says-brandon-rainey-should-never-to-be-let-out-of-jail-KVZUOJV6Y5HKJMLJM4UXUHEU3A",
-          "publishedAt": "2026-12-17T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "aol.co.uk",
-          "title": "Justice 'finally served' for Chloe Mitchell, says murder victim's brother",
-          "url": "https://aol.co.uk/articles/justice-finally-served-chloe-mitchell-173957000.html",
-          "publishedAt": "2026-12-17T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bbc.co.uk",
-          "title": "Chloe Mitchell murder: Jury sent out in trial of Brandon Rainey",
-          "url": "https://bbc.co.uk/news/articles/cqe8770xkxz9o",
-          "publishedAt": "2026-12-17T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailymail.com",
-          "title": "Man, 30, is found guilty of murdering Chloe Mitchell, 21, who was stabbed 55 times before her body was found in wheelie bins",
-          "url": "https://dailymail.com/news/article-16378023/Chloe-Mitchell-stabbed-Ballymena-Northern-Ireland-murdered.html",
-          "publishedAt": "2026-12-17T20:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 32.3,
-      "countries": [
-        "GB"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -5.93333,
-          "lat": 54.5833,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -5.93333,
-              54.5833
-            ],
-            "label": "Belfast",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -6.26667,
-              54.8667
-            ],
-            "label": "Ballymena",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-c95cbd226e66",
       "headline": "Ronaldo accused of body shaming stadium steward after Al Nassr win",
       "summary": "Football star Cristiano Ronaldo scored twice in Al Nassr's 4-2 victory over Al Fayha, bringing his career total to 991 goals. However, his performance was overshadowed by accusations of body shaming a stadium steward.",
@@ -10004,130 +11177,6 @@
             ],
             "label": "Tenerife",
             "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-66bd6725f9a9",
-      "headline": "Gold prices decline across major Indian cities",
-      "summary": "Gold prices fell across multiple metro cities in India, including Delhi, Mumbai, Kolkata, and Chennai. In Delhi, 24-karat gold dropped to 12,390 rupees per gram, while 22-karat gold fell to 11,800 rupees per gram.",
-      "whyItMatters": "The drop in retail prices offers some relief to consumers looking to purchase gold during a period of lower domestic demand and falling international spot prices.",
-      "topic": "economy",
-      "time": "2026-12-17T18:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Kolkata",
-          "at": [
-            88.3697,
-            22.5697
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "thehindubusinessline.com",
-          "title": "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-          "url": "https://thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-17-2026/article71826315.ece",
-          "publishedAt": "2026-12-17T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "pudhari.news",
-          "title": "Gold Silver Price Today 24K, 22K Gold Rates Fall on December 17|Gold Silver Price Today: सोन्याच्या दरात सलग पाचव्या दिवशी घसरण; चांदीही झाली स्वस्त, १० ग्रॅमसाठी आता किती पैसे मोजावे लागणार?",
-          "url": "https://pudhari.news/features/arthabhan/gold-silver-price-today-gold-prices-continue-to-fall-24k-and-22k-gold-become-cheaper-silver-also-decline-rs98",
-          "publishedAt": "2026-12-17T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "nepalnational.com",
-          "title": "Gold smuggling: Delhi Customs seize 24-karat gold worth 1.09 cr at IGI Airport; foreign national arrested",
-          "url": "https://nepalnational.com/news/279509795/gold-smuggling-delhi-customs-seize-24-karat-gold-worth-109-cr-at-igi-airport-foreign-national-arrested",
-          "publishedAt": "2026-12-17T17:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "businesstoday.in",
-          "title": "Gold, silver prices on December 16: Check latest rates in Delhi, Mumbai, Kolkata, other cities",
-          "url": "https://businesstoday.in/personal-finance/story/gold-silver-prices-on-december-16-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-573889-2026-12-17",
-          "publishedAt": "2026-12-17T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "rediff.com",
-          "title": "IGI Airport Gold Smuggling: Foreign National Arrested With Rs 1 Crore Gold",
-          "url": "https://rediff.com/news/report/foreign-national-arrested-with-gold-at-delhi-airport/20261217.htm",
-          "publishedAt": "2026-12-17T15:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 31.7,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2167,
-          "lat": 28.6667,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "secondary"
-          },
-          {
-            "type": "marker",
-            "id": "place-2",
-            "at": [
-              88.3697,
-              22.5697
-            ],
-            "label": "Kolkata",
-            "emphasis": "secondary"
           }
         ]
       },
