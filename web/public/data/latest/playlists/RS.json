@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "RS",
   "title": "Serbia",
   "eventIds": [
-    "ev-c7e586637174"
+    "ev-c17db3bf1db3",
+    "ev-66906bb9edc7"
   ]
 }

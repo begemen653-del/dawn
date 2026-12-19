@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "MC",
   "title": "Monaco",
-  "eventIds": [
-    "ev-3634671ff6b9"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Monaco in the last 24 hours."
 }

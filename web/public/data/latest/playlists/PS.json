@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "PS",
   "title": "Palestine",
   "eventIds": [
-    "ev-439615feb979",
-    "ev-1b9eaca48e44",
-    "ev-0a4999219e08"
+    "ev-8eed457c4c90"
   ]
 }

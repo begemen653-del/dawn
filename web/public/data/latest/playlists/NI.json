@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "NI",
   "title": "Nicaragua",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Nicaragua in the last 24 hours."
+  "eventIds": [
+    "ev-eac817afeaa8"
+  ]
 }

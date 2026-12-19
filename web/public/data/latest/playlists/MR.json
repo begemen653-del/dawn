@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "MR",
   "title": "Mauritania",
-  "eventIds": [
-    "ev-48dc807cb476"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Mauritania in the last 24 hours."
 }

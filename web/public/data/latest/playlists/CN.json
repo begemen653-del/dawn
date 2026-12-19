@@ -1,15 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "CN",
   "title": "China",
   "eventIds": [
-    "ev-16754c6f6121",
-    "ev-78cdba4636b4",
-    "ev-736dd2b60a4f",
-    "ev-7969378eeac5",
-    "ev-91aeabbcf02e",
-    "ev-677424937ab3",
-    "ev-533d9cfb4d6f"
+    "ev-6dcce53a8e5f",
+    "ev-561d7e63f771",
+    "ev-747d49952d5e",
+    "ev-7db2bec373f6",
+    "ev-d986855eb8e4",
+    "ev-b5fcc330118d"
   ]
 }

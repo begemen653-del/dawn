@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "BG",
   "title": "Bulgaria",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Bulgaria in the last 24 hours."
+  "eventIds": [
+    "ev-9689a1469804",
+    "ev-e7f2e195c5de",
+    "ev-f774efe126de"
+  ]
 }

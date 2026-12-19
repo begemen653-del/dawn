@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "TT",
   "title": "Trinidad and Tobago",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Trinidad and Tobago in the last 24 hours."
+  "eventIds": [
+    "ev-3e5967108d5a",
+    "ev-9c56fea996ae"
+  ]
 }

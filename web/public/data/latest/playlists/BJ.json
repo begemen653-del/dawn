@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "BJ",
   "title": "Benin",
-  "eventIds": [
-    "ev-539c06984318",
-    "ev-bf19a3808f8c"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Benin in the last 24 hours."
 }

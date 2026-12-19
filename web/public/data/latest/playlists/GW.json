@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "GW",
   "title": "Guinea-Bissau",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Guinea-Bissau in the last 24 hours."
+  "eventIds": [
+    "ev-a1c5c0ba7ffb",
+    "ev-e39ca86f8cbf"
+  ]
 }

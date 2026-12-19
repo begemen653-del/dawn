@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "MT",
   "title": "Malta",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Malta in the last 24 hours."
+  "eventIds": [
+    "ev-a2fb144e7af1",
+    "ev-f1b5ebf546c5"
+  ]
 }

@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "CI",
   "title": "Ivory Coast",
   "eventIds": [
-    "ev-452f078b8ca6"
+    "ev-a5360b6c7889",
+    "ev-a19732d23756"
   ]
 }

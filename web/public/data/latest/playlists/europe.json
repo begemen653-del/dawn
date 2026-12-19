@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "europe",
   "title": "Europe",
   "eventIds": [
     "ev-232d82228171",
+    "ev-90d705dab3f5",
+    "ev-af2b98dc0efb",
     "ev-f3beff9eebbc",
-    "ev-57afae47674c",
-    "ev-e9dfafeee322",
-    "ev-d20d3673c5b1",
-    "ev-d7f422757a2e",
-    "ev-36b26dc35d00",
-    "ev-cfdd22a23592"
+    "ev-e69c9b17c16e",
+    "ev-9288229027b5"
   ]
 }

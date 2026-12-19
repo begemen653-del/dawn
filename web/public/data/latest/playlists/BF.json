@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "BF",
   "title": "Burkina Faso",
-  "eventIds": [
-    "ev-bf19a3808f8c"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Burkina Faso in the last 24 hours."
 }

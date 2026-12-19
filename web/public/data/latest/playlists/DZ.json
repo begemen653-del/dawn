@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "scope": "DZ",
   "title": "Algeria",
-  "eventIds": [
-    "ev-60001289934b",
-    "ev-25e5e12ac553"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Algeria in the last 24 hours."
 }
