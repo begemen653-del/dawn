@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T03:31:22.942Z",
+  "generatedAt": "2026-12-19T17:01:15.676Z",
   "events": [
     {
       "id": "ev-616b37c31272",
@@ -329,6 +329,418 @@
       }
     },
     {
+      "id": "ev-e16fda24a10a",
+      "headline": "US administration approves nearly $7 billion in arms sales to Israel",
+      "summary": "The US administration has approved nearly $7 billion in weapons sales to Israel, bypassing congressional approval. The package includes heavy bombs, guided munitions, and interceptor missiles.",
+      "whyItMatters": "The sale drew criticism from lawmakers who worry the delivery of offensive weapons is premature and urge Israel to respect regional ceasefires and a path to a Palestinian state.",
+      "topic": "politics",
+      "time": "2026-12-19T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
+          "url": "https://euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+          "publishedAt": "2026-12-19T10:22:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "U.S. approves $6 billion in arms sales to Israel",
+          "url": "https://thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+          "publishedAt": "2026-12-19T07:36:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
+          "url": "https://aa.com.tr/en/americas/us-notifies-congress-of-proposed-7b-arms-sale-to-israel-report/4164579",
+          "publishedAt": "2026-12-19T11:56:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "url": "https://france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+          "publishedAt": "2026-12-19T13:03:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "azerbaijannews.net",
+          "title": "Trump administration moves to advance nearly $7B in arms sales to Israel, bypassing Congress",
+          "url": "https://azerbaijannews.net/news/279513114/trump-administration-moves-to-advance-nearly-7b-in-arms-sales-to-israel-bypassing-congress",
+          "publishedAt": "2026-12-19T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 93.7,
+      "countries": [
+        "US",
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IL",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The announcements come as US President Donald Trump prepares to meet with new Israeli Prime Minister Gadi Eisenkot, following the departure of former leader Benjamin Netanyahu.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Israeli Prime Minister"
+          },
+          {
+            "name": "Jeanne Shaheen",
+            "role": "US Senator"
+          }
+        ],
+        "whatNext": "US President Donald Trump is scheduled to receive Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago resort in Florida on Tuesday.",
+        "timeline": [
+          {
+            "date": "October 2025",
+            "label": "A ceasefire was brokered by US President Donald Trump"
+          },
+          {
+            "date": "19 December 2026",
+            "label": "The US State Department and White House moved to approve arms sales to Israel"
+          }
+        ],
+        "simpler": "The United States approved about $7 billion worth of weapons for Israel without waiting for Congress to vote on it. Some lawmakers are worried this is happening too soon and want to make sure peace agreements are followed."
+      }
+    },
+    {
+      "id": "ev-d3b10a1da80d",
+      "headline": "US State Department opens way for deportation of thousands of Somali refugees",
+      "summary": "US Secretary of State Marco Rubio decided that thousands of Somali refugees without permanent residence status can face deportation because they present serious adverse foreign policy consequences. The decision allows the Department of Homeland Security to begin removal proceedings for these individuals.",
+      "whyItMatters": "Thousands of Somali refugees living in the United States who have not acquired a green card now face potential removal from the country.",
+      "topic": "politics",
+      "time": "2026-12-19T16:16:45.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Somalia",
+          "at": [
+            45.192,
+            3.569
+          ],
+          "country": "SO"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "url": "https://theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+          "publishedAt": "2026-12-19T16:16:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://bbc.co.uk/news/articles/c60qjqldx1kxo",
+          "publishedAt": "2026-12-19T07:27:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Trump administration moves to deport 4,400 Somali refugees",
+          "url": "https://dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-19T07:00:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mynbc5.com",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "url": "https://mynbc5.com/article/rubio-somali-refugees-permanent-residence-deported/74748223",
+          "publishedAt": "2026-12-19T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "iheart.com",
+          "title": "Rubio Clears Way For Deportation Of Somali Refugees",
+          "url": "https://newsradio967.iheart.com/content/2026-12-19-rubio-clears-way-for-deportation-of-somali-refugees",
+          "publishedAt": "2026-12-19T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 83.2,
+      "countries": [
+        "US",
+        "SO"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "SO",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "More than 150,000 Somalis have been admitted as refugees to the United States since 1991, and foreign refugees are eligible to apply for a green card after one year in the country.",
+        "keyPlayers": [
+          {
+            "name": "Marco Rubio",
+            "role": "US Secretary of State"
+          },
+          {
+            "name": "Dylan Johnson",
+            "role": "Assistant Secretary of State"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Krish O'Mara Vignarajah",
+            "role": "President of Global Refuge"
+          }
+        ],
+        "whatNext": "The Department of Homeland Security is allowed to begin removal proceedings and operations against the affected Somali nationals.",
+        "timeline": [
+          {
+            "date": "1991",
+            "label": "More than 150,000 Somalis admitted as refugees to the US since this year"
+          },
+          {
+            "date": "October 2022",
+            "label": "US resettled roughly 8,600 Somali refugees since this date, who will be unaffected"
+          },
+          {
+            "date": "January",
+            "label": "Crackdown actions by the Trump administration on the Somali immigrant community"
+          },
+          {
+            "date": "December 9, 2026",
+            "label": "File date associated with a photo of Marco Rubio"
+          },
+          {
+            "date": "2026-12-19",
+            "label": "Secretary of State Marco Rubio issued the determination on Friday"
+          }
+        ],
+        "simpler": "The United States government announced that thousands of Somali refugees who do not have permanent residence cards can be deported because officials say they pose a national security and foreign policy concern."
+      }
+    },
+    {
+      "id": "ev-e68ed5319a13",
+      "headline": "France deploys 70,000 police ahead of cost-of-living protests",
+      "summary": "France has deployed 70,000 police officers and gendarmes nationwide as authorities brace for potential violence and looting during cost-of-living demonstrations before Christmas. Cities like Paris have seen shops boarded up and demonstrations banned in central areas and near shopping malls.",
+      "whyItMatters": "The massive security operation aims to prevent violence and looting during a busy holiday shopping weekend, leading to heavy restrictions on movement and public gatherings in major cities.",
+      "topic": "conflict",
+      "time": "2026-12-19T14:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        },
+        {
+          "name": "France",
+          "at": [
+            2.552,
+            46.696
+          ],
+          "country": "FR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+          "url": "https://france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+          "publishedAt": "2026-12-19T14:08:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "France braces for fresh cost-of-living protests before Christmas",
+          "url": "https://dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-19T12:16:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+          "url": "https://aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+          "publishedAt": "2026-12-19T13:26:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bostonglobe.com",
+          "title": "France deploys 70,000 police ahead of cost of living protests",
+          "url": "https://bostonglobe.com/2026/12/19/world/france-70000-police-restrictions-cost-of-living-protests",
+          "publishedAt": "2026-12-19T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+          "url": "https://goskagit.com/news/world/france-deploys-70-000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/article_9207e070-b91b-5d8f-95b9-d270da4257f3.html",
+          "publishedAt": "2026-12-19T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 80.2,
+      "countries": [
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 2.33333,
+          "lat": 48.8667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "FR",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Shopkeepers began boarding up windows following earlier riots and looting during youth- and student-led protests that occurred two months prior.",
+        "keyPlayers": [
+          {
+            "name": "Laurent Nunez",
+            "role": "Interior Minister"
+          },
+          {
+            "name": "Emmanuel Macron",
+            "role": "President"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "19 December 2026",
+            "label": "Authorities announced security measures and curfews ahead of weekend protests."
+          }
+        ],
+        "simpler": "France has sent 70,000 police officers to watch the streets because people are planning protests over the cost of living right before Christmas. Stores are boarding up their windows, and some protests have been banned to stop any violence or looting."
+      }
+    },
+    {
       "id": "ev-9e6dd2913863",
       "headline": "Trump threatens to pull US troops from South Korea over trade and costs",
       "summary": "During a meeting with South Korean President Lee Jae Myung at Mar-a-Lago, U.S. President Donald Trump warned that he could withdraw U.S. troops from the Korean Peninsula unless Seoul reaches an agreement on trade and military costs. Trump criticized past arrangements that he described as leaving the U.S. with massive deficits while providing free military protection. The South Korean president was visiting for bilateral talks.",
@@ -536,6 +948,283 @@
       }
     },
     {
+      "id": "ev-3a2897f52479",
+      "headline": "Two people die after high-speed train hits car near Potsdam",
+      "summary": "Two people died when an ICE train collided with a car at a level crossing near the Potsdam city limit around midnight. None of the approximately 120 passengers on the train were injured, though the front part of the train derailed and the important rail route was closed until further notice.",
+      "whyItMatters": "The accident has caused travel disruptions on a major east-west rail route during the holiday travel weekend before Christmas, leading to train delays and some stations being bypassed.",
+      "topic": "disaster",
+      "time": "2026-12-19T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Potsdam",
+          "at": [
+            13.07,
+            52.4
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Berlin",
+          "at": [
+            13.4,
+            52.524
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Hanover",
+          "at": [
+            9.71667,
+            52.3667
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Brandenburg: ICE rammt Auto an Bahnübergang",
+          "url": "https://tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+          "publishedAt": "2026-12-19T12:24:12.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "nordkurier.de",
+          "title": "Einschränkungen im Fernverkehr nach ICE-Unfall bei Potsdam",
+          "url": "https://nordkurier.de/panorama/einschraenkungen-im-fernverkehr-nach-ice-unfall-bei-potsdam-5098407",
+          "publishedAt": "2026-12-19T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "sueddeutsche.de",
+          "title": "Tödlicher Unfall bei Potsdam - ICE rammt Auto an Bahnübergang - Ost-West-Achse betroffen",
+          "url": "https://sueddeutsche.de/wirtschaft/toedlicher-unfall-bei-potsdam-ice-rammt-auto-an-bahnuebergang-ost-west-achse-betroffen-dpa.urn-newsml-dpa-com-20090101-261219-930-173562",
+          "publishedAt": "2026-12-19T07:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "suedostschweiz.ch",
+          "title": "ICE rammt Auto an Bahnübergang – Ost-West-Achse blockiert",
+          "url": "https://suedostschweiz.ch/schweiz-und-welt/ice-rammt-auto-an-bahnuebergang-ost-west-achse-blockiert-2-2276015",
+          "publishedAt": "2026-12-19T04:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "watson.ch",
+          "title": "ICE rammt Auto an Bahnübergang – 2 Tote und grosse Einschränkungen",
+          "url": "https://watson.ch/international/deutschland/974456900-ice-rammt-auto-an-bahnuebergang-2-tote-und-grosse-einschraenkungen",
+          "publishedAt": "2026-12-19T08:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 72,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 13.07,
+          "lat": 52.4,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              13.07,
+              52.4
+            ],
+            "label": "Potsdam",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              13.4,
+              52.524
+            ],
+            "label": "Berlin",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              9.71667,
+              52.3667
+            ],
+            "label": "Hanover",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The train, ICE 655, was traveling from Bonn toward Berlin-Ostbahnhof on an alternative route currently used due to general renovations on the Hanover-Berlin line.",
+        "keyPlayers": [],
+        "whatNext": "Investigators still need to determine whether the level crossing barrier was closed at the time of the crash. Experts will assess the damage to the track and the train once a crane puts the derailed train back on the tracks.",
+        "timeline": [
+          {
+            "date": "19 December 2026",
+            "label": "Accident occurs near Potsdam and causes travel disruptions"
+          }
+        ],
+        "simpler": "A fast train hit a car at a crossing near Potsdam, killing two people in the car. Nobody on the train was hurt, but the train partially came off the tracks and blocked an important train line just before Christmas."
+      }
+    },
+    {
+      "id": "ev-d7679ef276aa",
+      "headline": "Berlin police arrest 23-year-old man from Islamist scene",
+      "summary": "Police in Berlin arrested a 23-year-old man in the Reinickendorf district for allegedly breaking rules that banned him from visiting markets. A court ordered him held until the 25th of December. The arrest took place around the tenth anniversary of the attack at Breitscheidplatz.",
+      "whyItMatters": "Authorities are on high alert to keep holiday markets safe, leading to increased monitoring and the recent custody order.",
+      "topic": "other",
+      "time": "2026-12-19T15:58:52.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Berlin",
+          "at": [
+            13.4,
+            52.5167
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Spandau",
+          "at": [
+            13.2,
+            52.55
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+          "url": "https://tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+          "publishedAt": "2026-12-19T15:58:52.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "watson.ch",
+          "title": "Terroranschlag vor zehn Jahren – Gefährder in Berlin festgenommen",
+          "url": "https://watson.ch/international/deutschland/273607747-terroranschlag-vor-zehn-jahren-gefaehrder-in-berlin-festgenommen",
+          "publishedAt": "2026-12-19T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "kreisbote.de",
+          "title": "Polizei nimmt islamistischen Gefährder vorsorglich fest",
+          "url": "https://kreisbote.de/politik/polizei-nimmt-islamistischen-gefaehrder-vorsorglich-fest-zr-94647088.html",
+          "publishedAt": "2026-12-19T13:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "kurier.at",
+          "title": "Deutsche Polizei nimmt islamistischen Gefährder vorsorglich fest",
+          "url": "https://kurier.at/chronik/welt/deutschland-berlin-weihnachtsmarkt-islamistischer-gefaehrder-festgenommen/403214309",
+          "publishedAt": "2026-12-19T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "idowa.de",
+          "title": "Terroranschlag vor zehn Jahren",
+          "url": "https://idowa.de/politik/polizei-nimmt-islamistischen-gefaehrder-vorsorglich-fest-art-432149",
+          "publishedAt": "2026-12-19T14:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.8,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 13.4,
+          "lat": 52.5167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              13.4,
+              52.5167
+            ],
+            "label": "Berlin",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              13.2,
+              52.55
+            ],
+            "label": "Spandau",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-155567327",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/20240819_Borsigturm_03.jpg/500px-20240819_Borsigturm_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240819_Borsigturm_03.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Flocci Nivis",
+          "license": {
+            "id": "cc-by",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "alt": "View up to the Borsigturm in Berlin-Tegel, Reinickendorf, Berlin, Germany.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The suspect received restrictions following the Christopher Street Day incident, including a ban on entering certain public markets.",
+        "keyPlayers": [
+          {
+            "name": "Spranger",
+            "role": "Senator for the Interior"
+          },
+          {
+            "name": "Michael Götschenberg",
+            "role": "ARD terrorism expert"
+          }
+        ],
+        "whatNext": "The sources do not say.",
+        "timeline": [
+          {
+            "date": "19 December 2026",
+            "label": "Police arrest the 23-year-old man in Berlin-Reinickendorf"
+          }
+        ],
+        "simpler": "Police in Berlin caught a 23-year-old man who broke his rules by visiting holiday markets. He will stay in custody until the 25th of December."
+      }
+    },
+    {
       "id": "ev-6d50d5a74b4a",
       "headline": "Death toll rises to 42 in Indian coal mine explosion as rescue pauses",
       "summary": "Rescue operations at an explosion-hit coal mine near Asansol, India, were temporarily paused after the death toll climbed to 42. Crews recovered nine additional bodies from deep underground before damage to the ventilation system halted their search through toxic gases.",
@@ -649,6 +1338,158 @@
           }
         ],
         "simpler": "Forty-two people have died following an explosion at a coal mine in India. Rescue workers had to temporarily pause their search for missing miners because the mine's ventilation system was damaged."
+      }
+    },
+    {
+      "id": "ev-fa8c03697118",
+      "headline": "Romania Accuses Russia of Attacking Three Commercial Ships in the Black Sea",
+      "summary": "Romanian President Nicusor Dan accused Russia of using drones launched from Crimea to strike three commercial vessels in Romania's Black Sea waters near the port of Sulina. One tanker caught fire, leaving its captain missing, while two other merchant ships were hit shortly after. Romania also reported that one of its F-16 fighter jets shot down a drone in its airspace.",
+      "whyItMatters": "Direct strikes on commercial shipping inside NATO member territory heighten security risks and threaten maritime trade in the Black Sea region.",
+      "topic": "conflict",
+      "time": "2026-12-19T16:52:57.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Sulina",
+          "at": [
+            29.6667,
+            45.15
+          ],
+          "country": "RO"
+        },
+        {
+          "name": "Romania",
+          "at": [
+            24.973,
+            45.733
+          ],
+          "country": "RO"
+        },
+        {
+          "name": "Crimean Peninsula",
+          "at": [
+            34,
+            45
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+          "url": "https://thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+          "publishedAt": "2026-12-19T16:52:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+          "url": "https://dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-19T16:48:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Politico Europe",
+          "title": "Three ships hit by drones off Romania’s Black Sea coast",
+          "url": "https://politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania",
+          "publishedAt": "2026-12-19T10:05:15.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/19/romania-accuses-russia-over-black-sea-drone-attacks-on-ships",
+          "publishedAt": "2026-12-19T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "euronews.com",
+          "title": "Captain missing after drones strike three merchant ships in Black Sea",
+          "url": "https://euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+          "publishedAt": "2026-12-19T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71.5,
+      "countries": [
+        "RO",
+        "RU",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 29.6667,
+          "lat": 45.15,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RO",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              29.6667,
+              45.15
+            ],
+            "label": "Sulina",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              34,
+              45
+            ],
+            "label": "Crimean Peninsula",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Since Russia launched its full-scale invasion of Ukraine in 2022, NATO member Romania has repeatedly reported Russian drone incursions into its airspace and maritime incidents off its coast.",
+        "keyPlayers": [
+          {
+            "name": "Nicusor Dan",
+            "role": "President of Romania"
+          },
+          {
+            "name": "Ursula von der Leyen",
+            "role": "European Commission President"
+          }
+        ],
+        "whatNext": "Search operations continue for the missing captain, and Romanian authorities are analyzing drone debris while monitoring airspace security.",
+        "timeline": [
+          {
+            "date": "18 December 2026",
+            "label": "Three commercial ships were hit by drones off the Romanian port of Sulina."
+          },
+          {
+            "date": "19 December 2026",
+            "label": "Romanian President Nicusor Dan publicly blamed Russia for the drone strikes, and an F-16 shot down a drone over the Black Sea."
+          }
+        ],
+        "simpler": "Romania says Russian drones hit three cargo ships in Romanian waters near the Black Sea. One ship caught fire and its captain disappeared, while Romania's military shot down another drone flying in its sky."
       }
     },
     {
@@ -2157,6 +2998,158 @@
       }
     },
     {
+      "id": "ev-cb8d59c46d80",
+      "headline": "West Bengal Coal Mine Blast Death Toll Reaches 50",
+      "summary": "The death toll following a December 13 explosion at the Chinakuri No. 3 underground coal mine in West Bengal's Paschim Bardhaman district rose to 50 on Saturday. Rescue operations continue as teams search for eight remaining missing workers.",
+      "whyItMatters": "The tragedy highlights ongoing safety concerns in the region's mining sector, prompting a high-level response from government agencies and local authorities.",
+      "topic": "disaster",
+      "time": "2026-12-19T14:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Kulti",
+          "at": [
+            86.85,
+            23.7333
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Asansol",
+          "at": [
+            86.9833,
+            23.6833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Kolkata",
+          "at": [
+            88.3697,
+            22.5697
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "asianage.com",
+          "title": "Bengal Mine Blast: 11 More Bodies Recovered, Toll Rises to 34",
+          "url": "https://asianage.com/nation/current-affairs/bengal-mine-blast-11-more-bodies-recovered-toll-rises-to-34-2015430",
+          "publishedAt": "2026-12-19T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiatimes.com",
+          "title": "Bengal coal mine blast: Death toll rises to 50, eight workers still missing",
+          "url": "https://economictimes.indiatimes.com/news/india/bengal-coal-mine-blast-death-toll-rises-to-50-eight-workers-still-missing/articleshow/136877628.cms",
+          "publishedAt": "2026-12-19T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "Asansol coal mine tragedy: 11 more bodies recovered overnight as teams continue search for trapped workers",
+          "url": "https://calcuttanews.net/news/279512773/asansol-coal-mine-tragedy-11-more-bodies-recovered-overnight-as-teams-continue-search-for-trapped-workers",
+          "publishedAt": "2026-12-19T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theindianawaaz.com",
+          "title": "West Bengal coal mine blast: Death toll rises to 42, rescue operations underway",
+          "url": "https://theindianawaaz.com/west-bengal-coal-mine-blast-death-toll-rises-to-42-rescue-operations-underway",
+          "publishedAt": "2026-12-19T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "theshillongtimes.com",
+          "title": "Bengal mine disaster: Death toll stands at 42, with 34 bodies recovered so far",
+          "url": "https://theshillongtimes.com/2026/12/19/bengal-mine-disaster-death-toll-stands-at-42-with-34-bodies-recovered-so-far",
+          "publishedAt": "2026-12-19T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.7,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 86.85,
+          "lat": 23.7333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              86.85,
+              23.7333
+            ],
+            "label": "Kulti",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              86.9833,
+              23.6833
+            ],
+            "label": "Asansol",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              88.3697,
+              22.5697
+            ],
+            "label": "Kolkata",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "An explosion occurred on December 13 during the second shift at the Chinakuri No. 3 underground coal mine in the Kulti area of Asansol, operated under an arrangement with Eastern Coalfields Limited.",
+        "keyPlayers": [
+          {
+            "name": "Satish Chandra Jha",
+            "role": "Eastern Coalfields Limited Chairman"
+          },
+          {
+            "name": "Suvendu Adhikari",
+            "role": "Chief Minister"
+          },
+          {
+            "name": "Dilip Ghosh",
+            "role": "West Bengal Minister"
+          }
+        ],
+        "whatNext": "Rescue and recovery teams continue to work inside the colliery under challenging conditions to retrieve the remaining bodies and locate missing workers.",
+        "timeline": [
+          {
+            "date": "December 13",
+            "label": "Explosion occurs at Chinakuri No. 3 underground coal mine."
+          },
+          {
+            "date": "December 19",
+            "label": "Death toll rises to 50 as additional bodies are found."
+          }
+        ],
+        "simpler": "A coal mine blast in India has left 50 people dead, and rescue workers are still searching for workers who are missing underground."
+      }
+    },
+    {
       "id": "ev-561d7e63f771",
       "headline": "U.S. Commerce Secretary expects imminent criminal charges in Nvidia chip smuggling probe",
       "summary": "U.S. Commerce Secretary Howard Lutnick told senators that federal prosecutors are expected to soon bring criminal charges against Alice Huang, a former executive at cloud provider Megaspeed, and associate Kang Wei. The anticipated indictments are part of a broader investigation into the alleged smuggling of advanced Nvidia artificial intelligence chips into China. Lutnick defended Nvidia CEO Jensen Huang during the hearing, stating he did not believe Huang endangered national security or knew about the smuggling.",
@@ -2416,6 +3409,157 @@
       }
     },
     {
+      "id": "ev-402c2d11bd6f",
+      "headline": "US president links troop presence in South Korea to financial demands",
+      "summary": "The leader of the United States raised the possibility of removing American forces from South Korea during a meeting in Palm Beach, Florida. The American side cited trade imbalances and defence funding as key issues that need to be addressed.",
+      "whyItMatters": "Any withdrawal or restructuring of American forces could reshape regional security and economic ties between Washington and Seoul.",
+      "topic": "politics",
+      "time": "2026-12-19T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Palm Beach",
+          "at": [
+            -80.0364,
+            26.7056
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Seoul",
+          "at": [
+            127,
+            37.5664
+          ],
+          "country": "KR"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "kp.ua",
+          "title": "Трамп пригрозив вивести війська США з Південної Кореї",
+          "url": "https://kp.ua/ua/politics/a740812-tramp-prihroziv-vivesti-vijska-ssha-z-pivdennoji-koreji",
+          "publishedAt": "2026-12-19T11:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "glavcom.ua",
+          "title": "Трамп пригрозив вивести американські війська з Південної Кореї",
+          "url": "https://glavcom.ua/world/observe/tramp-prihroziv-vivesti-amerikanski-vijska-z-pivdennoji-koreji-1163339.html",
+          "publishedAt": "2026-12-19T08:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "rbc.ua",
+          "title": "Трамп загрожує вивести війська з Південної Кореї",
+          "url": "https://rbc.ua/rus/news/tramp-prigroziv-vivesti-viyska-pivdennoyi-1797657383.html",
+          "publishedAt": "2026-12-19T06:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "ukrinform.ua",
+          "title": "Трамп пригрозив вивести війська з Південної Кореї через торговельний дефіцит",
+          "url": "https://ukrinform.ua/rubric-world/4197016-tramp-prigroziv-vivesti-vijska-z-pivdennoi-korei-cerez-torgovelnij-deficit.html",
+          "publishedAt": "2026-12-19T11:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "gordonua.com",
+          "title": "Трамп пригрозив вивести американські війська з Південної Кореї. Яка причина",
+          "url": "https://gordonua.com/ukr/section-politics/news-tramp-pryhrozyv-vyvesty-amerykanski-viyska-z-pivdennoyi-koreyi-yaka-prychyna-19-12-2026.html",
+          "publishedAt": "2026-12-19T12:45:00Z",
+          "language": "uk"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62,
+      "countries": [
+        "US",
+        "KR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -80.0364,
+          "lat": 26.7056,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "KR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -80.0364,
+              26.7056
+            ],
+            "label": "Palm Beach",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              127,
+              37.5664
+            ],
+            "label": "Seoul",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The two nations have ongoing discussions regarding how to share the costs of hosting the American military contingent and resolving trade deficits.",
+        "keyPlayers": [
+          {
+            "name": "The US leader",
+            "role": "President of the United States"
+          },
+          {
+            "name": "The South Korean leader",
+            "role": "President of South Korea"
+          }
+        ],
+        "whatNext": "The leaders plan to continue discussions regarding trade and defence funding to reach a formal agreement.",
+        "timeline": [
+          {
+            "date": "19 December 2026",
+            "label": "Leaders meet in Florida to discuss costs and trade"
+          }
+        ],
+        "simpler": "The leader of the United States said American troops might leave South Korea unless the country pays more money for their upkeep and fixes a trade imbalance."
+      }
+    },
+    {
       "id": "ev-747d49952d5e",
       "headline": "Mourners and NYC Leaders Gather for Subway Beating Victim Jacky Liang",
       "summary": "Family members and city leaders gathered at a Brooklyn funeral home to remember Jacky Liang, a 42-year-old Chinese immigrant chef. Liang died on December 4 following a violent attack at a New York City subway station. Mayor Zohran Mamdani and Governor Kathy Hochul attended the memorial service to pay their respects.",
@@ -2557,118 +3701,124 @@
       }
     },
     {
-      "id": "ev-c9e72d60267d",
-      "headline": "Elizabeth Holmes files new legal motion to overturn fraud conviction",
-      "summary": "Lawyers for former Theranos CEO Elizabeth Holmes filed a motion in a California federal court seeking to vacate her fraud conviction. The defense alleges that prosecutors suppressed millions of files from the blood-testing startup's lab database that would have proven the accuracy of its technology.",
-      "whyItMatters": "Holmes is currently serving an 11-year prison sentence following her 2022 conviction for defrauding investors about her blood-testing startup's capabilities.",
-      "topic": "society",
-      "time": "2026-12-19T02:15:00Z",
+      "id": "ev-fa8acb8b7069",
+      "headline": "Vietnam marks 80 years since the National Resistance Day",
+      "summary": "Leaders and citizens gathered in Hanoi to commemorate the 80th anniversary of the National Resistance Day. General Secretary and President Tô Lâm delivered a speech recalling the historic events of December 19, 1946.",
+      "whyItMatters": "The observance honors the historic defense of the country's independence and calls for applying national unity principles to modern development.",
+      "topic": "culture",
+      "time": "2026-12-19T14:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "San Francisco",
+          "name": "Hanoi",
           "at": [
-            -122.419,
-            37.7749
+            105.85,
+            21.0333
           ],
-          "country": "US"
+          "country": "VN"
         },
         {
-          "name": "California",
+          "name": "Vietnam",
           "at": [
-            -119.746,
-            36.17
+            105.387,
+            21.715
           ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
+          "country": "VN"
         }
       ],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "url": "https://bbc.co.uk/news/articles/cqx2ee6evd8eo",
-          "publishedAt": "2026-12-18T07:48:21.000Z",
-          "language": "en"
+          "outlet": "baovanhoa.vn",
+          "title": "Diễn văn của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+          "url": "https://baovanhoa.vn/dien-van-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien.html",
+          "publishedAt": "2026-12-19T09:45:00Z",
+          "language": "vi"
         },
         {
-          "outlet": "thebusinessjournal.com",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction",
-          "url": "https://thebusinessjournal.com/elizabeth-holmes-theranos-fraud-conviction",
-          "publishedAt": "2026-12-19T02:15:00Z",
-          "language": "en"
+          "outlet": "giaoduc.net.vn",
+          "title": "Bài phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 80 năm Ngày toàn quốc kháng chiến",
+          "url": "https://giaoduc.net.vn/bai-phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post264850.gd",
+          "publishedAt": "2026-12-19T12:45:00Z",
+          "language": "vi"
         },
         {
-          "outlet": "wsls.com",
-          "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-          "url": "https://wsls.com/business/2026/12/18/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out",
-          "publishedAt": "2026-12-18T22:15:00Z",
-          "language": "en"
+          "outlet": "vovgiaothong.vn",
+          "title": "Tổng Bí thư, Chủ tịch nước dự Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+          "url": "https://vovgiaothong.vn/newsaudio/tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-d57821.html",
+          "publishedAt": "2026-12-19T09:45:00Z",
+          "language": "vi"
         },
         {
-          "outlet": "adn.com",
-          "title": "What to know about Elizabeth Holmes' fight to get her fraud conviction thrown out",
-          "url": "https://adn.com/nation-world/2026/12/18/what-to-know-about-elizabeth-holmes-fight-to-get-her-fraud-conviction-thrown-out",
-          "publishedAt": "2026-12-18T23:15:00Z",
-          "language": "en"
+          "outlet": "baomoi.com",
+          "title": "Tổng Bí thư, Chủ tịch nước: Trong giai đoạn mới, chúng ta càng cần 'Tinh thần Ngày toàn quốc kháng chiến'",
+          "url": "https://baomoi.com/tong-bi-thu-chu-tich-nuoc-trong-giai-doan-moi-chung-ta-cang-can-tinh-than-ngay-toan-quoc-khang-chien-c56796652.epi",
+          "publishedAt": "2026-12-19T05:45:00Z",
+          "language": "vi"
         },
         {
-          "outlet": "nbcchicago.com",
-          "title": "Elizabeth Holmes files new challenge to Theranos fraud conviction",
-          "url": "https://nbcchicago.com/news/national-international/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-evidence/4030849",
-          "publishedAt": "2026-12-18T14:15:00Z",
-          "language": "en"
+          "outlet": "sggp.org.vn",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Phát huy tinh thần Toàn quốc kháng chiến, quyết tâm làm chủ tương lai",
+          "url": "https://sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-phat-huy-tinh-than-toan-quoc-khang-chien-quyet-tam-lam-chu-tuong-lai-post887570.html",
+          "publishedAt": "2026-12-19T08:45:00Z",
+          "language": "vi"
         }
       ],
       "aiGenerated": true,
-      "importance": 60.7,
+      "importance": 59.2,
       "countries": [
-        "US"
+        "VN"
       ],
       "scene": {
         "camera": {
-          "lng": -122.419,
-          "lat": 37.7749,
+          "lng": 105.85,
+          "lat": 21.0333,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "US",
+            "country": "VN",
             "tone": "focus"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              -122.419,
-              37.7749
+              105.85,
+              21.0333
             ],
-            "label": "San Francisco",
+            "label": "Hanoi",
             "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -119.746,
-              36.17
-            ],
-            "label": "California",
-            "emphasis": "secondary"
           }
         ]
       },
       "images": [],
-      "deeper": null
+      "deeper": {
+        "background": "Eighty years ago, on December 19, 1946, the military and people of Hanoi and the entire country began a prolonged resistance against French colonial invaders to protect newly won independence.",
+        "keyPlayers": [
+          {
+            "name": "Tô Lâm",
+            "role": "General Secretary and President of Vietnam"
+          },
+          {
+            "name": "Hồ Chí Minh",
+            "role": "Late President who issued the historical appeal"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "19 December 1946",
+            "label": "The start of the nationwide resistance"
+          },
+          {
+            "date": "19 December 2026",
+            "label": "The 80th anniversary ceremony in Hanoi"
+          }
+        ],
+        "simpler": "Vietnam held a big ceremony in Hanoi to remember the day 80 years ago when the country started its long fight to protect its independence, with leaders gathering to honor past heroes and look forward to the future."
+      }
     },
     {
       "id": "ev-b2b6e7ce0cbb",
@@ -2933,126 +4083,6 @@
           }
         ],
         "simpler": "Canada's highest court ruled that police can no longer stop drivers without a good reason, finding that random stops led to unfair targeting of Black motorists."
-      }
-    },
-    {
-      "id": "ev-ef4a19278298",
-      "headline": "House Ethics Committee refers Rep. Cory Mills to Justice Department for criminal probe",
-      "summary": "The U.S. House Ethics Committee has referred Representative Cory Mills to the Department of Justice to investigate potential criminal activity related to more than $450,000 in cash. Bank records showed frequent ATM cash deposits under $10,000, and a former housemate testified to seeing bags of cash kept in a closet. The panel also voted to compel Mills to pay over $11,000 to the Treasury for improper gifts.",
-      "whyItMatters": "The referral moves a congressional ethics inquiry into a federal criminal investigation as Mills prepares to leave Congress after losing his primary.",
-      "topic": "politics",
-      "time": "2026-12-19T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-          "url": "https://npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-          "publishedAt": "2026-12-18T23:47:40.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wbaa.org",
-          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-          "url": "https://wbaa.org/npr-news/2026-12-18/house-ethics-panel-refers-rep-cory-mills-for-criminal-investigation",
-          "publishedAt": "2026-12-19T03:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "capitalgazette.com",
-          "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-          "url": "https://capitalgazette.com/2026/12/18/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits",
-          "publishedAt": "2026-12-18T22:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "adn.com",
-          "title": "House Ethics Committee refers Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-          "url": "https://adn.com/nation-world/2026/12/18/house-ethics-committee-refers-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits",
-          "publishedAt": "2026-12-18T23:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "komu.com",
-          "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe",
-          "url": "https://komu.com/news/nationworld/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe/article_fd504305-5fe7-5fc9-b7a2-147df3a07995.html",
-          "publishedAt": "2026-12-18T19:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 56.2,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "Cory Mills, an Army veteran who took office in 2023 representing Florida, lost his primary election in November 2026. Ethics investigators reviewed over 4,800 documents and interviewed over 30 witnesses.",
-        "keyPlayers": [
-          {
-            "name": "Cory Mills",
-            "role": "U.S. Representative from Florida"
-          }
-        ],
-        "whatNext": "The Justice Department may investigate the origin of the funds, and Mills must pay over $11,000 to the Treasury Department.",
-        "timeline": [
-          {
-            "date": "2023",
-            "label": "Cory Mills takes office in the U.S. House of Representatives"
-          },
-          {
-            "date": "November 2026",
-            "label": "Mills loses his primary election"
-          },
-          {
-            "date": "18 December 2026",
-            "label": "House Ethics Committee refers Mills to the Justice Department"
-          }
-        ],
-        "simpler": "A congressional committee asked federal prosecutors to investigate U.S. lawmaker Cory Mills after finding he deposited hundreds of thousands of dollars in cash from unknown sources."
       }
     },
     {

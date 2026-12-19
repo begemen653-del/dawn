@@ -3,17 +3,15 @@
   "ok": true,
   "mode": "live",
   "date": "2026-12-19",
-  "startedAt": "2026-12-19T03:31:22.942Z",
-  "finishedAt": "2026-12-19T04:47:31.836Z",
+  "startedAt": "2026-12-19T17:01:15.676Z",
+  "finishedAt": "2026-12-19T17:05:31.543Z",
   "counts": {
-    "articles": 6075,
-    "events": 348,
+    "articles": 371,
+    "events": 355,
     "playlists": 240
   },
   "warnings": [
-    "AI budget reached: some lower-priority chapters have fewer stories today.",
-    "106 events dropped: 78 failed the fact check, 28 not news.",
-    "37 image searches failed."
+    "Evening update: 9 new stories added."
   ],
   "errors": []
 }

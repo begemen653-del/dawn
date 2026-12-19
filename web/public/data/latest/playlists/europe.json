@@ -4,11 +4,13 @@
   "scope": "europe",
   "title": "Europe",
   "eventIds": [
+    "ev-e68ed5319a13",
+    "ev-3a2897f52479",
+    "ev-d7679ef276aa",
+    "ev-fa8c03697118",
     "ev-232d82228171",
     "ev-90d705dab3f5",
     "ev-af2b98dc0efb",
-    "ev-f3beff9eebbc",
-    "ev-e69c9b17c16e",
-    "ev-9288229027b5"
+    "ev-f3beff9eebbc"
   ]
 }
