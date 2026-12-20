@@ -1,8 +1,138 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T03:31:13.584Z",
+  "generatedAt": "2026-12-20T17:01:15.750Z",
   "events": [
+    {
+      "id": "ev-61e00924e959",
+      "headline": "Violence erupts at anti-government protests in Tel Aviv",
+      "summary": "Thousands of right-wing protesters took to the streets of Tel Aviv to demonstrate against Prime Minister Gadi Eisenkot's new coalition government. The protests turned violent, resulting in dozens of police officers being injured and numerous arrests.",
+      "whyItMatters": "The clashes highlight deep political divisions in Israel following the formation of a government supported by Arab parties, which former Prime Minister Benjamin Netanyahu has denounced as illegitimate.",
+      "topic": "politics",
+      "time": "2026-12-20T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tel Aviv",
+          "at": [
+            34.7667,
+            32.0667
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "url": "https://bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "publishedAt": "2026-12-20T11:14:22.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
+          "url": "https://thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+          "publishedAt": "2026-12-20T13:46:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+          "url": "https://euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+          "publishedAt": "2026-12-20T07:53:06.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "url": "https://france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "publishedAt": "2026-12-20T09:52:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Israeli protests turn violent amid racists attacks, chants",
+          "url": "https://hurriyetdailynews.com/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office-230767",
+          "publishedAt": "2026-12-20T06:19:00.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.7667,
+          "lat": 32.0667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34.7667,
+              32.0667
+            ],
+            "label": "Tel Aviv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The protests follow the formation of Prime Minister Gadi Eisenkot's new coalition government, which relies on the support of Arab parties and has been strongly opposed by former Prime Minister Benjamin Netanyahu and his nationalist base.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Israeli Prime Minister"
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Former Israeli Prime Minister"
+          }
+        ],
+        "whatNext": "The sources do not say what specific actions will follow, though Netanyahu has vowed to continue fighting the government.",
+        "timeline": [
+          {
+            "date": "19 December 2026",
+            "label": "Mass anti-government protests take place in Tel Aviv."
+          },
+          {
+            "date": "20 December 2026",
+            "label": "Prime Minister Eisenkot condemns the violence during a Cabinet meeting."
+          }
+        ],
+        "simpler": "Thousands of people protested against Israel's new government in Tel Aviv. The protest turned violent, leaving dozens of police officers injured and leading to many arrests."
+      }
+    },
     {
       "id": "ev-259ad85c945f",
       "headline": "U.S. Approves Arms Sales to Israel as New Leadership Takes Over",
@@ -1082,6 +1212,141 @@
       }
     },
     {
+      "id": "ev-5098dff1edc9",
+      "headline": "Hezbollah supporters stage massive anti-government protest in Beirut",
+      "summary": "Tens of thousands of Hezbollah supporters gathered in central Beirut to protest government efforts to disarm the militia under a deal brokered by the US. Security sources reported that two people were killed and several were wounded in gunfire following the rally.",
+      "whyItMatters": "The large-scale demonstration underscores a deepening stand-off between the Lebanese government and Hezbollah over the group's weapons stash.",
+      "topic": "politics",
+      "time": "2026-12-20T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Beirut",
+          "at": [
+            35.5097,
+            33.8719
+          ],
+          "country": "LB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "url": "https://bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "publishedAt": "2026-12-20T16:23:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "url": "https://dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-20T15:40:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Thousands of Hezbollah supporters protest outside government HQ in Beirut",
+          "url": "https://aa.com.tr/en/middle-east/thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut-/4165153",
+          "publishedAt": "2026-12-20T13:02:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Hezbollah supporters set for show of force in major Beirut rally",
+          "url": "https://france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+          "publishedAt": "2026-12-20T10:35:48.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+          "url": "https://thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+          "publishedAt": "2026-12-20T16:27:27.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 74.9,
+      "countries": [
+        "LB",
+        "US",
+        "IL",
+        "IR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.5097,
+          "lat": 33.8719,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "LB",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "IL",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.5097,
+              33.8719
+            ],
+            "label": "Beirut",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-7600610",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/St_georges_orthodox_cathedral_beirut.jpg/500px-St_georges_orthodox_cathedral_beirut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_georges_orthodox_cathedral_beirut.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Vladanr",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "St. George's Greek-Orthodox Cathedral in Downtown Beirut. In the background spires of Mohammad Al-Amin Mosque can be seen.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The stand-off stems from a government decision to disarm Hezbollah as part of a deal between Lebanon and Israel brokered earlier in the year by the United States.",
+        "keyPlayers": [
+          {
+            "name": "Naim Qassem",
+            "role": "Hezbollah Chief"
+          }
+        ],
+        "whatNext": "Hezbollah's chief stated there are 'no limits and no ceiling' to their action until their objectives are achieved.",
+        "timeline": [
+          {
+            "date": "20 December 2026",
+            "label": "Tens of thousands protest in Beirut; gunfire leaves two dead."
+          }
+        ],
+        "simpler": "Thousands of Hezbollah supporters protested in Beirut against government plans to take away their weapons. Reports indicate two people were killed in gunfire after the rally."
+      }
+    },
+    {
       "id": "ev-48790e677cba",
       "headline": "Sydney to host Prince William's 2027 Earthshot Prize",
       "summary": "Prince William announced that Sydney, Australia, will host the 2027 Earthshot Prize. This environmental award gives one million pounds to five projects each year and will be held in the Pacific region for the first time.",
@@ -1265,6 +1530,182 @@
           }
         ],
         "simpler": "Prince William announced that Sydney, Australia, will host his environmental award ceremony, the Earthshot Prize, in 2027. It is the first time the prize will be held in the Pacific region."
+      }
+    },
+    {
+      "id": "ev-417824d177ed",
+      "headline": "Ukraine launches fresh drone and missile attack on Crimea bridge",
+      "summary": "Ukraine targeted the Kerch Bridge connecting Crimea to Russia with more than 200 drones and missiles, according to a Russian official. The strike suspended traffic across the bridge for the second time in two days, ahead of planned end-of-year ceasefires.",
+      "whyItMatters": "The repeated long-range strikes on vital infrastructure highlight ongoing hostilities despite upcoming holiday ceasefires agreed upon by both countries.",
+      "topic": "conflict",
+      "time": "2026-12-20T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Crimean Peninsula",
+          "at": [
+            34,
+            45
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Ukraine stages new attack on Crimea bridge: Russia",
+          "url": "https://hurriyetdailynews.com/ukraine-stages-new-attack-on-crimea-bridge-russia-230800",
+          "publishedAt": "2026-12-20T11:50:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
+          "url": "https://thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+          "publishedAt": "2026-12-20T08:20:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "publishedAt": "2026-12-20T13:05:44.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "publishedAt": "2026-12-20T15:28:15.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+          "url": "https://france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+          "publishedAt": "2026-12-20T10:45:35.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 73.9,
+      "countries": [
+        "UA",
+        "RU",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 32.25835,
+          "lat": 47.71665,
+          "zoom": 4.886713484463979
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              30.5167,
+              50.4333
+            ],
+            "to": [
+              34,
+              45
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34,
+              45
+            ],
+            "label": "Crimean Peninsula",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The attack follows months of intensified long-range strikes by both Ukraine and Russia targeting each other's infrastructure, refineries, and energy networks.",
+        "keyPlayers": [
+          {
+            "name": "Sergei Aksyonov",
+            "role": "Russian-installed head of Crimea"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Russian President"
+          }
+        ],
+        "whatNext": "The two countries have agreed to three-day ceasefires on December 24-26 for Christmas, at New Year, and on January 6-8 for Orthodox Christmas.",
+        "timeline": [
+          {
+            "date": "18 December 2026",
+            "label": "Ukraine targets the Crimea bridge, halting rail traffic for several hours."
+          },
+          {
+            "date": "20 December 2026",
+            "label": "Ukraine launches a new assault with over 200 drones and missiles."
+          }
+        ],
+        "simpler": "Ukraine launched a large drone and missile attack on the bridge linking Crimea to Russia. The strike halted traffic across the bridge."
       }
     },
     {
@@ -1929,6 +2370,262 @@
           }
         ],
         "simpler": "A U.S. soldier who helped capture the former leader of Venezuela was found guilty of fraud for secretly betting on the mission's success and winning over $400,000."
+      }
+    },
+    {
+      "id": "ev-1c3fcb86799b",
+      "headline": "J.D. Vance heckled by conservative activists at Turning Point USA event",
+      "summary": "US Vice-President J.D. Vance faced heavy boos and interruptions from dissidents during a speech at Turning Point USA's AmericaFest in Phoenix, Arizona. Vance acknowledged young conservatives' disappointment following midterm losses and outlined a populist vision.",
+      "whyItMatters": "The hostile reception underscores deep divisions within the Republican Party as figures position themselves for future political runs.",
+      "topic": "politics",
+      "time": "2026-12-20T15:29:13.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Phoenix",
+          "at": [
+            -112.074,
+            33.4484
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+          "url": "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece",
+          "publishedAt": "2026-12-20T06:19:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://bbc.co.uk/news/articles/c933g3k08dd7o",
+          "publishedAt": "2026-12-20T15:29:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bicesteradvertiser.net",
+          "title": "Vance booed as he bids to rally support after midterm losses",
+          "url": "https://bicesteradvertiser.net/news/national/26832948.vance-booed-bids-rally-support-midterm-losses",
+          "publishedAt": "2026-12-20T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kdhnews.com",
+          "title": "Vance faces jeers at Turning Point as he tries to rally crowd after midterm defeats",
+          "url": "https://kdhnews.com/news/nation/vance-faces-jeers-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article_827c371f-db56-5637-bb11-0d2d90502d28.html",
+          "publishedAt": "2026-12-20T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "the-star.co.ke",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://the-star.co.ke/news/world/2026-12-20-vance-calls-out-hecklers-as-hes-booed-at-conservative-conference",
+          "publishedAt": "2026-12-20T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 68.5,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -112.074,
+          "lat": 33.4484,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -112.074,
+              33.4484
+            ],
+            "label": "Phoenix",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Republican Party is dealing with heavy losses from the November midterm elections, creating friction among different factions of the right.",
+        "keyPlayers": [
+          {
+            "name": "J.D. Vance",
+            "role": "US Vice-President"
+          },
+          {
+            "name": "Nick Fuentes",
+            "role": "Far-right commentator"
+          }
+        ],
+        "whatNext": "Speculation continues to grow regarding J.D. Vance's political plans for 2028.",
+        "timeline": [
+          {
+            "date": "19 December 2026",
+            "label": "Vance speaks and faces heckles at Turning Point USA's annual convention."
+          }
+        ],
+        "simpler": "US Vice-President J.D. Vance was booed and heckled while giving a speech at a conservative conference in Arizona."
+      }
+    },
+    {
+      "id": "ev-4f8fe2a7bb84",
+      "headline": "Death toll rises in Indian coal mine disaster as rescue efforts continue",
+      "summary": "Rescue operations at the Chinakuri coal mine in West Bengal, India, recovered 11 more bodies, bringing the total recovered to 34 following an underground explosion on December 13. Army divers and administrative officials have joined the ongoing efforts to locate trapped workers.",
+      "whyItMatters": "Toxic gases and ventilation problems have severely hampered rescue operations, leaving little hope for any remaining survivors a week after the blast.",
+      "topic": "disaster",
+      "time": "2026-12-20T12:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Asansol",
+          "at": [
+            86.9833,
+            23.6833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "India news: Army divers join rescue efforts at coal mine",
+          "url": "https://dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-20T06:45:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mexicostar.com",
+          "title": "Asansol coal mine accident: CM Suvendu Adhikari chairs review meeting on rescue operations, visits injured at hospital",
+          "url": "https://mexicostar.com/news/279514230/asansol-coal-mine-accident-cm-suvendu-adhikari-chairs-review-meeting-on-rescue-operations-visits-injured-at-hospital",
+          "publishedAt": "2026-12-20T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Families wait for worst as India mine rescue enters final push",
+          "url": "https://scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+          "publishedAt": "2026-12-20T10:46:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "West Bengal: 1 more body shifted to hospital, 35 recovered in Asansol mine rescue operation",
+          "url": "https://news.webindia123.com/news/Articles/India/20261220/4535207.html",
+          "publishedAt": "2026-12-20T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "jacarandafm.com",
+          "title": "Army divers join rescue at India coal mine after blast kills 42",
+          "url": "https://jacarandafm.com/news/news/army-divers-join-rescue-at-india-coal-mine-after-blast",
+          "publishedAt": "2026-12-20T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.1,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 86.9833,
+          "lat": 23.6833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              86.9833,
+              23.6833
+            ],
+            "label": "Asansol",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "An explosion occurred at the Chinakuri No. 3 underground mine in the Paschim Bardhaman district on December 13, trapping workers underground.",
+        "keyPlayers": [
+          {
+            "name": "Suvendu Adhikari",
+            "role": "West Bengal Chief Minister"
+          },
+          {
+            "name": "Satish Chandra Dubey",
+            "role": "Union Minister of State for Coal and Mines"
+          }
+        ],
+        "whatNext": "Efforts remain underway to bring out the remaining located bodies and search for any other trapped workers.",
+        "timeline": [
+          {
+            "date": "13 December 2026",
+            "label": "An explosion occurs at the Chinakuri coal mine."
+          },
+          {
+            "date": "20 December 2026",
+            "label": "Rescue operations recover 11 more bodies, raising the total found to 34."
+          }
+        ],
+        "simpler": "Rescue workers at an Indian coal mine recovered more bodies following a blast last week. Toxic gases and damaged equipment have made the rescue work very difficult."
       }
     },
     {
@@ -2662,6 +3359,152 @@
           }
         ],
         "simpler": "Nepal and Syria want an independent UN investigation after an Israeli military strike killed four Nepalese peacekeepers in a buffer zone."
+      }
+    },
+    {
+      "id": "ev-b82f6cea8853",
+      "headline": "Jordan executes nine people convicted of terrorist offences",
+      "summary": "Jordan carried out its largest mass execution in nearly a decade, hanging nine individuals convicted of terrorism offenses at Sawaqa prison. Three of those executed were responsible for an October attack on a Greek Orthodox church in Karak that left 10 people dead and 25 wounded.",
+      "whyItMatters": "The mass executions mark a rare and severe application of capital punishment in the country, drawing condemnation from the European Union while bringing a sense of legal closure to families affected by the deadly church attack.",
+      "topic": "conflict",
+      "time": "2026-12-20T16:39:47.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Karak",
+          "at": [
+            35.7047,
+            31.1847
+          ],
+          "country": "JO"
+        },
+        {
+          "name": "Amman",
+          "at": [
+            35.9333,
+            31.95
+          ],
+          "country": "JO"
+        },
+        {
+          "name": "Jordan",
+          "at": [
+            36.376,
+            30.805
+          ],
+          "country": "JO"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Jordan executes nine people convicted in church attack",
+          "url": "https://thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece",
+          "publishedAt": "2026-12-20T13:16:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://bbc.co.uk/news/articles/cw144zz42exeo",
+          "publishedAt": "2026-12-20T11:32:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+          "publishedAt": "2026-12-20T16:39:47.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Jordan executes nine people convicted of terrorism offences",
+          "url": "https://euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
+          "publishedAt": "2026-12-20T11:48:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "israelnationalnews.com",
+          "title": "Jordan executes three men convicted in deadly church attack",
+          "url": "https://israelnationalnews.com/flashes/700907",
+          "publishedAt": "2026-12-20T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62.1,
+      "countries": [
+        "JO"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.7047,
+          "lat": 31.1847,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JO",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.7047,
+              31.1847
+            ],
+            "label": "Karak",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              35.9333,
+              31.95
+            ],
+            "label": "Amman",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-154667192",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Karak_Castle%2C_Jordan_%28%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83%29.jpg/500px-Karak_Castle%2C_Jordan_%28%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karak_Castle,_Jordan_(%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83).jpg",
+          "provider": "wikimedia-commons",
+          "author": "Petar Milošević",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Karak Castle, Jordan (قلعة الكرك)",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The executions followed a series of security incidents, including an October church shooting in Karak that killed 10 people and a 2016 car bomb attack near the Syrian border that killed seven members of the Jordanian Armed Forces.",
+        "keyPlayers": [
+          {
+            "name": "Mohammed al-Momani",
+            "role": "Jordanian government spokesman"
+          }
+        ],
+        "whatNext": "The relevant authorities will be responsible for burying the bodies after families disown them, with no funeral processions or wakes permitted.",
+        "timeline": [
+          {
+            "date": "20 December 2026",
+            "label": "Nine individuals executed by hanging at Sawaqa prison"
+          }
+        ],
+        "simpler": "Jordan hanged nine people convicted of terrorism, including men behind a deadly church attack, in the country's biggest mass execution in nearly 10 years."
       }
     },
     {
@@ -4918,6 +5761,286 @@
       "deeper": null
     },
     {
+      "id": "ev-45c5895a38c0",
+      "headline": "Pope Leo XIV welcomes holiday ceasefires in Ukraine and Cuban pardons",
+      "summary": "During his Sunday Angelus prayer at the Vatican, Pope Leo XIV expressed hope that holiday ceasefires in Ukraine announced by US President Donald Trump would lead to a lasting peace. He also praised Cuba's decision to grant a Christmas pardon to 709 prisoners and expressed dismay over a recent migrant shipwreck near Lampedusa.",
+      "whyItMatters": "The Pope's remarks offer moral backing to international diplomatic efforts aimed at easing armed conflict and humanitarian crises during the festive season.",
+      "topic": "society",
+      "time": "2026-12-20T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Lampedusa",
+          "at": [
+            12.6,
+            35.5
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Cuba",
+          "at": [
+            -77.976,
+            21.334
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "url": "https://npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "publishedAt": "2026-12-20T14:12:40.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dunmowbroadcast.co.uk",
+          "title": "Pope voices hope Russian ceasefires in Ukraine may bring lasting peace",
+          "url": "https://dunmowbroadcast.co.uk/news/national/26833330.pope-voices-hope-russian-ceasefires-ukraine-may-bring-lasting-peace",
+          "publishedAt": "2026-12-20T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ktep.org",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "url": "https://ktep.org/arts/2026-12-20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "publishedAt": "2026-12-20T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "juneesoutherncross.com.au",
+          "title": "Pope welcomes Cuban prisoner release, Ukraine ceasefire",
+          "url": "https://juneesoutherncross.com.au/story/9412562/pope-welcomes-cuban-prisoner-release-ukraine-ceasefire",
+          "publishedAt": "2026-12-20T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyadvance.com",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+          "url": "https://dailyadvance.com/news/world/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine/article_7f661782-9727-5b37-ac75-11bb4955effe.html",
+          "publishedAt": "2026-12-20T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.7,
+      "countries": [
+        "CU",
+        "RU",
+        "UA",
+        "IT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 12.6,
+          "lat": 35.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              12.6,
+              35.5
+            ],
+            "label": "Lampedusa",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Pope Leo XIV delivered his final Sunday blessing before presiding over the Vatican's upcoming Christmas celebrations.",
+        "keyPlayers": [
+          {
+            "name": "Pope Leo XIV",
+            "role": "Head of the Catholic Church"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Russian President"
+          }
+        ],
+        "whatNext": "The Vatican will proceed with its festive Christmas celebrations at the end of the week.",
+        "timeline": [
+          {
+            "date": "20 December 2026",
+            "label": "Pope Leo XIV delivers his Sunday blessing addressing international events"
+          }
+        ],
+        "simpler": "The Pope expressed hope that holiday ceasefires in Ukraine and the release of prisoners in Cuba will help bring peace."
+      }
+    },
+    {
+      "id": "ev-52a14feaa752",
+      "headline": "Ataque ucraniano con drones y misiles suspende el tráfico en el puente",
+      "summary": "Ucrania atacó el puente que conecta Rusia con la península con más de 200 drones y misiles, obligando a suspender el tráfico ferroviario por segunda vez en menos de una semana. Las autoridades locales informaron de la ofensiva, mientras que los equipos de inspección evalúan los daños estructurales sufridos por la infraestructura.",
+      "whyItMatters": "La interrupción del transporte ferroviario afecta una ruta de conexión clave entre Rusia y la península, la cual ya sufría restricciones previas en el tráfico por carretera debido a incidentes anteriores.",
+      "topic": "conflict",
+      "time": "2026-12-20T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Crimea",
+          "at": [
+            34,
+            45
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "elmundo.es",
+          "title": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+          "url": "https://elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+          "publishedAt": "2026-12-20T08:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "eldiadecordoba.es",
+          "title": "Ucrania lanza un ataque masivo contra el puente de Crimea",
+          "url": "https://eldiadecordoba.es/mundo/ucrania-lanza-ataque-masivo-puente-crimea_0_2008783938.html",
+          "publishedAt": "2026-12-20T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "dw.com",
+          "title": "Ucrania ataca el puente de Crimea con más de 200 drones",
+          "url": "https://dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414",
+          "publishedAt": "2026-12-20T08:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "lasillarota.com",
+          "title": "Ucrania ataca nuevamente el puente de Crimea con drones y misiles",
+          "url": "https://lasillarota.com/mundo/2026/12/20/ucrania-ataca-nuevamente-el-puente-de-crimea-con-drones-y-misiles-542504.html",
+          "publishedAt": "2026-12-20T15:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "clarin.com",
+          "title": "Con más de 200 drones y misiles, Ucrania volvió a atacar el puente de Crimea",
+          "url": "https://clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html",
+          "publishedAt": "2026-12-20T15:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.7,
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34,
+          "lat": 45,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34,
+              45
+            ],
+            "label": "Crimea",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "El puente que une el territorio ruso con la península ha sido blanco de múltiples ataques en los últimos meses, incluyendo incidentes registrados en noviembre y en los días previos de la misma semana.",
+        "keyPlayers": [
+          {
+            "name": "Serguéi Axiónov",
+            "role": "Jefe de la península nombrado por Rusia"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Líder de Rusia"
+          }
+        ],
+        "whatNext": "Los especialistas del Ministerio de Transporte ruso inspeccionan la zona para determinar el alcance real de los daños, y expertos temen que la reconstrucción completa no finalice hasta el fin de los combates.",
+        "timeline": [
+          {
+            "date": "18 de diciembre",
+            "label": "Ataque previo al puente con interrupción temporal de trenes"
+          },
+          {
+            "date": "20 de diciembre",
+            "label": "Nuevo ataque con más de 200 drones y misiles"
+          }
+        ],
+        "simpler": "Ucrania lanzó un gran ataque con más de 200 drones y misiles contra el puente que une Rusia con la península, lo que obligó a suspender de nuevo el paso de los trenes mientras se revisan los daños."
+      }
+    },
+    {
       "id": "ev-3cc53d49805e",
       "headline": "Latest Letter Bomb in Northern Ireland Targeted PSNI Station",
       "summary": "Police believe a viable explosive device delivered to a business in Strabane was intended for the town's police station. Authorities note the item was discovered after the business owner saw pictures from a police appeal regarding a series of similar devices attributed to dissident republicans.",
@@ -5157,6 +6280,142 @@
           }
         ],
         "simpler": "Brazil's highest court sentenced a former court worker to over 11 years in prison for leaking private messages and blocking investigations."
+      }
+    },
+    {
+      "id": "ev-ef651a32f237",
+      "headline": "Earthquakes hit Malatya and Van in Turkey",
+      "summary": "Earthquakes struck Turkey with magnitudes of 4.2 in Malatya's Doğanşehir district and 5.7 in Van's Muradiye district. Reports differ on damages, with Malatya officials reporting no negative impacts so far while some houses in Van suffered damage and people took to the streets in fear.",
+      "whyItMatters": "The earthquakes caused concern and sent residents into the streets, while emergency teams launched field inspections to check for damage and ensure public safety.",
+      "topic": "disaster",
+      "time": "2026-12-20T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Malatya",
+          "at": [
+            38.3167,
+            38.3502
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Ulusar",
+          "at": [
+            43.7359,
+            38.8876
+          ],
+          "country": "TR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "TRT Haber",
+          "title": "Malatya'da 4,2 büyüklüğünde deprem",
+          "url": "https://trthaber.com/haber/turkiye/malatyada-42-buyuklugunde-deprem-967241.html",
+          "publishedAt": "2026-12-20T13:16:00.000Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "diyarbakirsoz.com",
+          "title": "Van'da 5.7 büyüklüğünde deprem",
+          "url": "https://diyarbakirsoz.com/turkiye/vanda-57-buyuklugunde-deprem-572789",
+          "publishedAt": "2026-12-20T11:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "haberler.com",
+          "title": "AFAD verilerine göre Malatya Doğanşehir'de 4.2 büyüklüğünde deprem meydana geldi",
+          "url": "https://haberler.com/guncel/afad-verilerine-gore-malatya-dogansehir-de-4-2-20544360-haberi",
+          "publishedAt": "2026-12-20T14:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "haberaktuel.com",
+          "title": "Van'da 5,7 Büyüklüğünde Deprem Meydana Geldi",
+          "url": "https://haberaktuel.com/vanda-57-buyuklugunde-deprem-meydana-geldi-3548755",
+          "publishedAt": "2026-12-20T10:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "gazetevatan.com",
+          "title": "Malatya deprem SON DAKİKA! Malatya'da deprem saat kaçta oldu, nerelerde hissedildi?",
+          "url": "https://gazetevatan.com/galeri/son-dakika-malatyada-korkutan-deprem-malatyada-saat-kacta-deprem-oldu-cevre-illerde-hissedildi-mi-2478775",
+          "publishedAt": "2026-12-20T15:45:00Z",
+          "language": "tr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.3,
+      "countries": [
+        "TR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 38.3167,
+          "lat": 38.3502,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "alert"
+          },
+          {
+            "type": "area",
+            "id": "area",
+            "center": [
+              38.3167,
+              38.3502
+            ],
+            "radiusKm": 50,
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              38.3167,
+              38.3502
+            ],
+            "label": "Malatya",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              43.7359,
+              38.8876
+            ],
+            "label": "Ulusar",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Earthquakes occurred in different regions of Turkey, including a 4.2 magnitude tremor in Malatya and a 5.7 magnitude tremor in Van.",
+        "keyPlayers": [
+          {
+            "name": "Abdullah Erin",
+            "role": "Governor of Malatya"
+          },
+          {
+            "name": "Mustafa Çiftçi",
+            "role": "Minister of Interior"
+          }
+        ],
+        "whatNext": "Teams are continuing field scanning and inspection work in the affected areas.",
+        "timeline": [
+          {
+            "date": "2026-12-20",
+            "label": "Earthquakes struck Malatya and Van according to AFAD data."
+          }
+        ],
+        "simpler": "Two earthquakes hit Turkey: a smaller one in Malatya with no immediate bad news reported, and a larger one in Van that damaged some homes and made people run outside in fear."
       }
     },
     {
@@ -5708,6 +6967,160 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-f29c4e00b1e0",
+      "headline": "NATO sees no immediate Russian attack threat from Kaliningrad",
+      "summary": "As NATO concludes a tumultuous year and prepares for complex security challenges in 2027, senior military officials stated the alliance has observed no signs that Russian forces are preparing to launch an imminent attack from the Kaliningrad exclave or elsewhere. The alliance continues to tighten its eastern flank defenses amid ongoing concerns over sabotage and the aftermath of Russian missiles striking Polish territory last month.",
+      "whyItMatters": "The assessment provides a measured evaluation of border stability in Eastern Europe, balancing vigilance against hybrid threats with reassurance that direct military escalation is not immediately pending.",
+      "topic": "conflict",
+      "time": "2026-12-20T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kaliningrad",
+          "at": [
+            20.511,
+            54.7065
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "NATO weighs security needs on its eastern flank as new challenges loom",
+          "url": "https://hurriyetdailynews.com/nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-230801",
+          "publishedAt": "2026-12-20T11:57:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "NATO weighs security needs on its eastern flank as new challenges loom",
+          "url": "https://abcnews.com/International/wireStory/war-peace-nato-weighs-security-eastern-flank-new-139069880",
+          "publishedAt": "2026-12-20T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wdtimes.com",
+          "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+          "url": "https://wdtimes.com/news/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as/article_06156257-9250-5761-b934-793bc99e66ce.html",
+          "publishedAt": "2026-12-20T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wokv.com",
+          "title": "NATO eyes its eastern flank and new challenges as Russia ramps up hostile action",
+          "url": "https://wokv.com/news/business/neither-war-nor/I3WHGXFQMQ6H5MXVBRK7KIFMT4",
+          "publishedAt": "2026-12-20T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "24tv.ua",
+          "title": "НАТО не видит признаков подготовки России к нападению из Калининграда",
+          "url": "https://24tv.ua/ru/nato-ne-vidit-priznakov-podgotovki-rossii-k-napadeniju-iz-kaliningrada_n3229759",
+          "publishedAt": "2026-12-20T15:45:00Z",
+          "language": "ru"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.7,
+      "countries": [
+        "RU",
+        "PL",
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 20.511,
+          "lat": 54.7065,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "PL",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              20.511,
+              54.7065
+            ],
+            "label": "Kaliningrad",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Throughout 2026, NATO and Western authorities have accused Russia of executing a wider campaign of sabotage across Europe, which escalated further following incidents involving missiles striking Polish territory.",
+        "keyPlayers": [
+          {
+            "name": "Mark Rutte",
+            "role": "NATO Secretary General"
+          }
+        ],
+        "whatNext": "The transatlantic alliance plans to conduct several military exercises in 2027, including submarine maneuvers, cyberdefense drills, and operations in Estonia, Germany, the Black Sea, and the Mediterranean region.",
+        "timeline": [
+          {
+            "date": "December 2026",
+            "label": "NATO officials assess eastern flank readiness and dismiss imminent attack indicators"
+          }
+        ],
+        "simpler": "NATO says it currently sees no signs that Russia is planning an immediate attack from Kaliningrad, even as the alliance strengthens its eastern European defenses."
+      }
     },
     {
       "id": "ev-54050a81969b",
