@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "north-america",
   "title": "North America",
   "eventIds": [
-    "ev-e16fda24a10a",
-    "ev-d3b10a1da80d",
-    "ev-402c2d11bd6f",
-    "ev-616b37c31272",
-    "ev-4478a47e2fe8",
-    "ev-d803d116a2a5",
-    "ev-561d7e63f771",
-    "ev-747d49952d5e"
+    "ev-259ad85c945f",
+    "ev-c21362def782",
+    "ev-7fe3f186aa34",
+    "ev-3d66e09dd19f",
+    "ev-2877b2a4ed63",
+    "ev-6c906ae98c04"
   ]
 }

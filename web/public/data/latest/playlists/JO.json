@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "JO",
   "title": "Jordan",
   "eventIds": [
-    "ev-c956b2e402a9"
+    "ev-19cbdd86c205",
+    "ev-2ae636ac8a70"
   ]
 }

@@ -1,13 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "FI",
   "title": "Finland",
   "eventIds": [
-    "ev-601f60efaf20",
-    "ev-83be85ed1fcf",
-    "ev-84df2da5acc1",
-    "ev-0b06b9acaa02",
-    "ev-1e301042da60"
+    "ev-a75097ff24e4",
+    "ev-ae382163a452"
   ]
 }

@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "FM",
   "title": "Micronesia",
-  "eventIds": [
-    "ev-a58229408afb"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Micronesia in the last 24 hours."
 }

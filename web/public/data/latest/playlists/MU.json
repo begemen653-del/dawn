@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "MU",
   "title": "Mauritius",
   "eventIds": [
-    "ev-cf0fdf54bd78",
-    "ev-761396c3bedf"
+    "ev-328400d80ca9"
   ]
 }

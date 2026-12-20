@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "ZM",
   "title": "Zambia",
-  "eventIds": [
-    "ev-dd64f979c3b9"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Zambia in the last 24 hours."
 }

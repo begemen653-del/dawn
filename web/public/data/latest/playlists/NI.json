@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "NI",
   "title": "Nicaragua",
   "eventIds": [
-    "ev-eac817afeaa8"
+    "ev-133746b14635",
+    "ev-fb445244405f"
   ]
 }

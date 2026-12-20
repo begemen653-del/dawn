@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "OM",
   "title": "Oman",
-  "eventIds": [
-    "ev-9175088a301f"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Oman in the last 24 hours."
 }

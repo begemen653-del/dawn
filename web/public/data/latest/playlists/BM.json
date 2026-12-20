@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "BM",
   "title": "Bermuda",
-  "eventIds": [
-    "ev-a304b803d7f5"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Bermuda in the last 24 hours."
 }

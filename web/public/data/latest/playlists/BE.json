@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "BE",
   "title": "Belgium",
   "eventIds": [
-    "ev-af2b98dc0efb",
-    "ev-bee9657bc026",
-    "ev-7f6ec4da3bf4",
-    "ev-d0792d03d001",
-    "ev-fc7d0e8aea08",
-    "ev-6346acb593ea"
+    "ev-aa0b549ad25b",
+    "ev-c3280061b3e4",
+    "ev-b9d78518ff49",
+    "ev-171f82178a70",
+    "ev-dbdeb0ca9189",
+    "ev-04a628b5cd95",
+    "ev-a393a3e6ea6e"
   ]
 }

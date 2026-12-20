@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "RW",
   "title": "Rwanda",
   "eventIds": [
-    "ev-bb9b896e89e8",
-    "ev-e19a129fa60f"
+    "ev-62be23d37a0b"
   ]
 }

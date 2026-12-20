@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "PS",
   "title": "Palestine",
-  "eventIds": [
-    "ev-8eed457c4c90"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Palestine in the last 24 hours."
 }

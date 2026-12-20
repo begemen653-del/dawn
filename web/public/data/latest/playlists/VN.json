@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "VN",
   "title": "Vietnam",
   "eventIds": [
-    "ev-fa8acb8b7069",
-    "ev-d695e7bdd07f",
-    "ev-e4ccf4486c22"
+    "ev-eaeb631d30be",
+    "ev-be5732648917",
+    "ev-4ac622b9b2a3",
+    "ev-2f8b99c9ca2f"
   ]
 }

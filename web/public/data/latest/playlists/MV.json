@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "MV",
   "title": "Maldives",
-  "eventIds": [
-    "ev-a5dd0d232216",
-    "ev-7e90eb39cb3e"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Maldives in the last 24 hours."
 }

@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "scope": "PL",
   "title": "Poland",
   "eventIds": [
-    "ev-fc7d0e8aea08",
-    "ev-b2bd8d034ee1",
-    "ev-21719a345985"
+    "ev-da933ae7b97a",
+    "ev-09a9e956ac2f",
+    "ev-04a628b5cd95",
+    "ev-de42ac054332",
+    "ev-3ffba86f909d"
   ]
 }
