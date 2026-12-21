@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T03:31:14.638Z",
+  "generatedAt": "2026-12-21T17:01:32.191Z",
   "sample": false,
   "scopes": [
     {
@@ -17,7 +17,7 @@
     {
       "scope": "asia",
       "file": "playlists/asia.json",
-      "count": 5
+      "count": 8
     },
     {
       "scope": "north-america",
@@ -32,7 +32,7 @@
     {
       "scope": "middle-east",
       "file": "playlists/middle-east.json",
-      "count": 5
+      "count": 6
     },
     {
       "scope": "africa",
@@ -662,7 +662,7 @@
     {
       "scope": "MY",
       "file": "playlists/MY.json",
-      "count": 2
+      "count": 3
     },
     {
       "scope": "MV",
@@ -967,7 +967,7 @@
     {
       "scope": "RS",
       "file": "playlists/RS.json",
-      "count": 3
+      "count": 4
     },
     {
       "scope": "SC",
@@ -1132,12 +1132,12 @@
     {
       "scope": "AE",
       "file": "playlists/AE.json",
-      "count": 6
+      "count": 7
     },
     {
       "scope": "GB",
       "file": "playlists/GB.json",
-      "count": 7
+      "count": 8
     },
     {
       "scope": "US",

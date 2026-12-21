@@ -3,16 +3,15 @@
   "ok": true,
   "mode": "live",
   "date": "2026-12-21",
-  "startedAt": "2026-12-21T03:31:14.638Z",
-  "finishedAt": "2026-12-21T04:35:35.134Z",
+  "startedAt": "2026-12-21T17:01:32.191Z",
+  "finishedAt": "2026-12-21T17:08:34.814Z",
   "counts": {
-    "articles": 4395,
-    "events": 319,
+    "articles": 875,
+    "events": 324,
     "playlists": 240
   },
   "warnings": [
-    "95 events dropped: 61 failed the fact check, 34 not news.",
-    "50 image searches failed."
+    "Evening update: 9 new stories added."
   ],
   "errors": []
 }
