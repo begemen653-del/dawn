@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "scope": "JE",
   "title": "Jersey",
-  "eventIds": [
-    "ev-1686030a7f28"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Jersey in the last 24 hours."
 }

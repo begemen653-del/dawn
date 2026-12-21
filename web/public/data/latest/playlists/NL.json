@@ -1,12 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "scope": "NL",
   "title": "Netherlands",
   "eventIds": [
-    "ev-1d82ab34c7fd",
-    "ev-f4b5f7de2520",
-    "ev-a269a0718d09",
-    "ev-709c8812bff1"
+    "ev-51186e91dac9",
+    "ev-55f1a2a9e7a1",
+    "ev-d02b27793f00"
   ]
 }

@@ -2,16 +2,17 @@
   "schemaVersion": 1,
   "ok": true,
   "mode": "live",
-  "date": "2026-12-20",
-  "startedAt": "2026-12-20T17:01:15.750Z",
-  "finishedAt": "2026-12-20T17:02:16.700Z",
+  "date": "2026-12-21",
+  "startedAt": "2026-12-21T03:31:14.638Z",
+  "finishedAt": "2026-12-21T04:35:35.134Z",
   "counts": {
-    "articles": 646,
-    "events": 323,
+    "articles": 4395,
+    "events": 319,
     "playlists": 240
   },
   "warnings": [
-    "Evening update: 10 new stories added."
+    "95 events dropped: 61 failed the fact check, 34 not news.",
+    "50 image searches failed."
   ],
   "errors": []
 }

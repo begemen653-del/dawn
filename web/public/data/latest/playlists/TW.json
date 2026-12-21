@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "scope": "TW",
   "title": "Taiwan",
   "eventIds": [
-    "ev-c988aabf2a25",
-    "ev-e9cc54f68607",
-    "ev-a627b688b8f0"
+    "ev-a316ab5182de"
   ]
 }

@@ -1,15 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "scope": "AT",
   "title": "Austria",
   "eventIds": [
-    "ev-2e13c3eb1129",
-    "ev-5433eb906d36",
-    "ev-237cd4976233",
-    "ev-466e6674d41b",
-    "ev-1686030a7f28",
-    "ev-5b8691a7d9a0",
-    "ev-2292bad2fbba"
+    "ev-0b9f5a8c13e3",
+    "ev-52dc752485d8",
+    "ev-5a11a69d9063",
+    "ev-e1db08c84074"
   ]
 }

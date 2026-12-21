@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "scope": "JM",
   "title": "Jamaica",
   "eventIds": [
-    "ev-551503fcc12a",
-    "ev-d0ef82ac2823"
+    "ev-1e78ce8bdf1d"
   ]
 }

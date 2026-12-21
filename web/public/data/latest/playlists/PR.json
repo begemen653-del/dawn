@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "scope": "PR",
   "title": "Puerto Rico",
-  "eventIds": [
-    "ev-e72263aec84b",
-    "ev-6a4bcd0c6c99"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Puerto Rico in the last 24 hours."
 }
