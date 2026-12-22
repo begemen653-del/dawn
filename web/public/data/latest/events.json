@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:31:18.608Z",
+  "generatedAt": "2026-12-22T17:01:27.053Z",
   "events": [
     {
       "id": "ev-cccb401a3b1e",
@@ -621,6 +621,152 @@
           }
         ],
         "simpler": "The United Nations Security Council chose top UN official Catherine Pollard to run the organization temporarily starting in January."
+      }
+    },
+    {
+      "id": "ev-c689a1fdbb6a",
+      "headline": "SpaceX shares deposited into millions of Trump Accounts for kids",
+      "summary": "SpaceX and its CEO Elon Musk have donated two shares of SpaceX stock, worth over $300, into more than 9 million Trump Accounts established for American children. The tax-advantaged investment accounts were created under a 2025 federal law to help children build long-term wealth.",
+      "whyItMatters": "While the government has set up over 70 million accounts, parents and legal guardians must formally claim and activate them before they can manage the investments or receive additional benefits.",
+      "topic": "business",
+      "time": "2026-12-22T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+          "url": "https://bbc.co.uk/news/articles/crlyy43184q7o",
+          "publishedAt": "2026-12-22T03:30:59.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kxl.com",
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "url": "https://kxl.com/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children",
+          "publishedAt": "2026-12-22T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "fox6now.com",
+          "title": "Trump Accounts: How to claim your child's SpaceX shares, $1,000 deposit",
+          "url": "https://fox6now.com/news/who-is-eligible-trump-accounts-what-parents-need-know-after-spacex-deposit",
+          "publishedAt": "2026-12-22T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aol.com",
+          "title": "SpaceX, Elon Musk add stock to Trump Accounts. Who qualifies in AL",
+          "url": "https://aol.com/articles/spacex-elon-musk-add-stock-143901000.html",
+          "publishedAt": "2026-12-22T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "onenewspage.com",
+          "title": "Musk and SpaceX Donate Shares to Trump Accounts: Multi-Source Coverage",
+          "url": "https://onenewspage.com/story/elon-musk-and-spacex-donate-shares-worth-billions-to-trump-accounts-for-childr-c84d031b",
+          "publishedAt": "2026-12-22T06:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 71,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The Trump Accounts program was introduced earlier in the year through a Republican tax and spending law to provide investment vehicles for children under 18.",
+        "keyPlayers": [
+          {
+            "name": "Elon Musk",
+            "role": "CEO of SpaceX"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Scott Bessent",
+            "role": "US Treasury Secretary"
+          }
+        ],
+        "whatNext": "Parents and guardians can claim the accounts online to manage the shares and explore additional annual contributions.",
+        "timeline": [
+          {
+            "date": "June 2026",
+            "label": "SpaceX launches its initial public offering"
+          },
+          {
+            "date": "October 2026",
+            "label": "Treasury Department begins automatically creating accounts"
+          },
+          {
+            "date": "21 December 2026",
+            "label": "SpaceX shares arrive in children's accounts"
+          }
+        ],
+        "simpler": "Millions of children in the US received free shares of SpaceX stock in special government-backed savings accounts."
       }
     },
     {
@@ -1434,6 +1580,182 @@
       }
     },
     {
+      "id": "ev-05ad43899dcb",
+      "headline": "US approves possible $12 billion defense sale to Saudi Arabia",
+      "summary": "The US State Department has approved a potential $12 billion sale of ballistic missile warning satellites and ground control stations to Saudi Arabia. The proposed package aims to support US foreign policy goals by improving the security of a major ally amid a surge in fighting with Yemen-backed Houthi forces.",
+      "whyItMatters": "The defense package arrives as Saudi Arabia faces near-daily Houthi strikes targeting civilian infrastructure, energy facilities, and cities following the collapse of a truce in Yemen's civil war.",
+      "topic": "politics",
+      "time": "2026-12-22T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Riyadh",
+          "at": [
+            46.7728,
+            24.6408
+          ],
+          "country": "SA"
+        },
+        {
+          "name": "Sanaa",
+          "at": [
+            44.2067,
+            15.3547
+          ],
+          "country": "YE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "U.S. approves possible defence package sale to Saudi Arabia",
+          "url": "https://thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
+          "publishedAt": "2026-12-22T15:42:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Türkiye condemns Houthi attacks on Saudi Arabia",
+          "url": "https://hurriyetdailynews.com/turkiye-condemns-houthi-attacks-on-saudi-arabia-230881",
+          "publishedAt": "2026-12-22T11:24:43.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+          "url": "https://aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "publishedAt": "2026-12-22T15:06:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "arabtimesonline.com",
+          "title": "US Approves Possible $12 Billion Missile Warning and Satellite Communications Sale to Saudi Arabia",
+          "url": "https://arabtimesonline.com/news/us-approves-possible-12-billion-missile-warning-and-satellite-communications-sale-to-saudi-arabia",
+          "publishedAt": "2026-12-22T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "US approves possible $12 billion defense and satellite tech sale to Saudi Arabia amid Houthi attacks",
+          "url": "https://hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
+          "publishedAt": "2026-12-22T05:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.7,
+      "countries": [
+        "US",
+        "SA",
+        "YE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -15.131800000000002,
+          "lat": 31.76795,
+          "zoom": 1.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "SA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "YE",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              -77.0364,
+              38.8951
+            ],
+            "to": [
+              46.7728,
+              24.6408
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              46.7728,
+              24.6408
+            ],
+            "label": "Riyadh",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              44.2067,
+              15.3547
+            ],
+            "label": "Sanaa",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Fighting in the Arabian Peninsula intensified after a four-year truce in Yemen's civil war collapsed in July, leading to renewed hostilities between the Saudi-led coalition and the Houthis.",
+        "keyPlayers": [
+          {
+            "name": "Mohammed bin Salman",
+            "role": "Crown Prince of Saudi Arabia"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          }
+        ],
+        "whatNext": "The potential sale will move forward for congressional review and contracting details.",
+        "timeline": [
+          {
+            "date": "July 2026",
+            "label": "Yemen truce collapses and fighting surges"
+          },
+          {
+            "date": "21 December 2026",
+            "label": "US State Department approves the defense package sale"
+          }
+        ],
+        "simpler": "The US agreed to sell $12 billion worth of missile defense and satellite equipment to Saudi Arabia to help protect the country from attacks."
+      }
+    },
+    {
       "id": "ev-11756998239c",
       "headline": "Buffalo supermarket gunman convicted of federal hate crimes",
       "summary": "Payton Gendron, 23, was convicted of 27 federal hate crime and firearms charges for killing 10 Black people at a supermarket in Buffalo, New York, in 2022. He is already serving a life sentence on state charges, but a jury will decide next month whether he will face the federal death penalty.",
@@ -1546,6 +1868,165 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-40275516f419",
+      "headline": "Deposed Bangladesh Prime Minister Sheikh Hasina Announces Possible Return",
+      "summary": "Bangladesh's ousted former Prime Minister Sheikh Hasina has announced plans to potentially return to the country between December 25 and 27. The announcement comes amid heightened political tensions, a crackdown on her Awami League party, and ongoing extradition requests from Dhaka to India.",
+      "whyItMatters": "Her potential return raises security concerns and fears of political unrest in Bangladesh, testing diplomatic ties and security measures in the region.",
+      "topic": "politics",
+      "time": "2026-12-22T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Dhaka",
+          "at": [
+            90.4086,
+            23.7231
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Bangladesh",
+          "at": [
+            89.685,
+            24.215
+          ],
+          "country": "BD"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27",
+          "url": "https://thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece",
+          "publishedAt": "2026-12-22T05:11:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ianslive.in",
+          "title": "Sheikh Hasina announces possible return to Bangladesh between Dec 25",
+          "url": "https://ianslive.in/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-27--20261222082434",
+          "publishedAt": "2026-12-22T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "orissapost.com",
+          "title": "Sheikh Hasina announces possible return to Bangladesh between Dec 25-27",
+          "url": "https://orissapost.com/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-27",
+          "publishedAt": "2026-12-22T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newindianexpress.com",
+          "title": "Ex-PM Hasina announces possible return to Bangladesh between Dec 25 and 27",
+          "url": "https://newindianexpress.com/world/2026/Dec/22/ex-pm-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27",
+          "publishedAt": "2026-12-22T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "Sheikh Hasina announces possible return to Bangladesh any day between Dec 25-27",
+          "url": "https://news.webindia123.com/news/Articles/Asia/20261222/4535956.html",
+          "publishedAt": "2026-12-22T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 56.1,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 83.80430000000001,
+          "lat": 26.16155,
+          "zoom": 3.772137910658336
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              77.2,
+              28.6
+            ],
+            "to": [
+              90.4086,
+              23.7231
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              90.4086,
+              23.7231
+            ],
+            "label": "Dhaka",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina fled to India on August 5, 2024, following a student-led uprising that ended her 15-year rule, and was later sentenced to death in absentia by a special tribunal.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Deposed Prime Minister of Bangladesh"
+          }
+        ],
+        "whatNext": "Authorities in Bangladesh are stepping up security preparations ahead of her announced return dates.",
+        "timeline": [
+          {
+            "date": "5 August 2024",
+            "label": "Sheikh Hasina is ousted and flees to India."
+          },
+          {
+            "date": "November 2025",
+            "label": "A special tribunal sentences her to death in absentia."
+          },
+          {
+            "date": "25-27 December 2026",
+            "label": "Hasina announces she may return to Bangladesh."
+          }
+        ],
+        "simpler": "Bangladesh's former leader, Sheikh Hasina, who fled the country in 2024, said she might return home late in December, causing heavy security preparations and political tension."
+      }
     },
     {
       "id": "ev-e9399f238c3d",
@@ -1816,6 +2297,127 @@
         "whatNext": "Russian authorities stated that full rail services will only resume after the bridge's structures are fully restored.",
         "timeline": [],
         "simpler": "Ukraine attacked a major bridge that connects Russia to Crimea. The bridge is damaged, and trains cannot fully use it, making it harder for Russia to move people and goods."
+      }
+    },
+    {
+      "id": "ev-13b86493dc8d",
+      "headline": "Sopranos actor Richard Portnow dies at age 79",
+      "summary": "American character actor Richard Portnow has died unexpectedly at age 79 in Los Angeles. He was best known for his role as lawyer Harold Mel Melvoin in the television series The Sopranos. His family announced his death through a statement released by his niece.",
+      "whyItMatters": "Portnow had a career spanning several decades on stage, in films, and across major television series.",
+      "topic": "culture",
+      "time": "2026-12-22T13:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "California",
+          "at": [
+            -119.746,
+            36.17
+          ],
+          "country": "US"
+        },
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "mz.de",
+          "title": "US-Schauspieler: „Sopranos\"-Star Richard Portnow mit 79 Jahren gestorben",
+          "url": "https://mz.de/kultur/tv-und-streaming/sopranos-star-richard-portnow-mit-79-jahren-gestorben-4378038",
+          "publishedAt": "2026-12-22T03:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "azonline.de",
+          "title": "«Sopranos»-Star Richard Portnow mit 79 Jahren gestorben",
+          "url": "https://azonline.de/welt/vermischtes/sopranos-star-richard-portnow-mit-79-jahren-gestorben-3766625",
+          "publishedAt": "2026-12-22T04:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "derbund.ch",
+          "title": "Richard Portnow: «Sopranos»-Schauspieler mit 79 gestorben",
+          "url": "https://derbund.ch/richard-portnow-sopranos-schauspieler-mit-79-gestorben-684501402169",
+          "publishedAt": "2026-12-22T04:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "abendzeitung-muenchen.de",
+          "title": "\"Sopranos\"-Star Richard Portnow ist tot",
+          "url": "https://abendzeitung-muenchen.de/promis/sopranos-star-richard-portnow-ist-tot-art-1181075",
+          "publishedAt": "2026-12-22T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "op-online.de",
+          "title": "Richard Portnow ist tot – „Sopranos\"-Schauspieler wurde 79",
+          "url": "https://op-online.de/unterhaltung/richard-portnow-ist-tot-sopranos-schauspieler-wurde-79-zr-94650677.html",
+          "publishedAt": "2026-12-22T11:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.9,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -119.746,
+          "lat": 36.17,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -119.746,
+              36.17
+            ],
+            "label": "California",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Richard Portnow began his career on stage in New York before taking on roles in film and television projects.",
+        "keyPlayers": [
+          {
+            "name": "Richard Portnow",
+            "role": "Actor known for playing lawyer Harold Mel Melvoin in The Sopranos"
+          },
+          {
+            "name": "Maia Lorian",
+            "role": "Actress and niece of Richard Portnow"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Actor Richard Portnow, who played lawyer Harold Mel Melvoin on The Sopranos, died unexpectedly in Los Angeles at age 79."
       }
     },
     {
@@ -3736,6 +4338,140 @@
           }
         ],
         "simpler": "Saddam Haftar has replaced his father as the head of the military forces in eastern Libya following a unanimous vote by the parliament."
+      }
+    },
+    {
+      "id": "ev-0e1576aeee0c",
+      "headline": "Massive Ancient Mosaic Unearthed at Mieza in Greece",
+      "summary": "Archaeologists in northern Greece have uncovered a large 150-square-meter mosaic made from thousands of tiny river pebbles. The artwork, dating back to the 4th century BC, was discovered at the royal gymnasium of Mieza, where Aristotle once taught Alexander the Great.",
+      "whyItMatters": "The discovery highlights a significant archaeological site known as the world's first university, offering new insights into classical-era art and the education of ancient leaders.",
+      "topic": "culture",
+      "time": "2026-12-22T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Naousa",
+          "at": [
+            25.2333,
+            37.1167
+          ],
+          "country": "GR"
+        },
+        {
+          "name": "Athens",
+          "at": [
+            23.7333,
+            37.9833
+          ],
+          "country": "GR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+          "url": "https://theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+          "publishedAt": "2026-12-22T11:19:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Rare, massive mosaic unearthed at Alexander the Great's school",
+          "url": "https://dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-22T09:21:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clickorlando.com",
+          "title": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great",
+          "url": "https://clickorlando.com/entertainment/2026/12/22/archaeologists-in-greece-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great",
+          "publishedAt": "2026-12-22T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
+          "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
+          "publishedAt": "2026-12-22T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aa.com.tr",
+          "title": "Mosaic unearthed where Aristotle may have taught Alexander the Great",
+          "url": "https://aa.com.tr/en/culture/mosaic-unearthed-where-aristotle-may-have-taught-alexander-the-great/4167414",
+          "publishedAt": "2026-12-22T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.3,
+      "countries": [
+        "GR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 25.2333,
+          "lat": 37.1167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              25.2333,
+              37.1167
+            ],
+            "label": "Naousa",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              23.7333,
+              37.9833
+            ],
+            "label": "Athens",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "King Philip II of Macedon established the school in 343 BC, recruiting Aristotle to educate his son Alexander and other nobles.",
+        "keyPlayers": [
+          {
+            "name": "Lina Mendoni",
+            "role": "Greek Culture Minister"
+          },
+          {
+            "name": "Aristotle",
+            "role": "Ancient Greek philosopher and teacher"
+          },
+          {
+            "name": "Alexander the Great",
+            "role": "Ancient conqueror and student at the gymnasium"
+          }
+        ],
+        "whatNext": "Archaeologists plan to uncover the remainder of the mosaic next year.",
+        "timeline": [
+          {
+            "date": "343 BC",
+            "label": "King Philip II establishes the school at Mieza."
+          },
+          {
+            "date": "22 December 2026",
+            "label": "The Greek Culture Ministry announces the discovery of the mosaic."
+          }
+        ],
+        "simpler": "Scientists in Greece found a huge, beautiful floor picture made of thousands of tiny stones at an ancient school where a famous teacher named Aristotle taught a young prince named Alexander the Great."
       }
     },
     {
