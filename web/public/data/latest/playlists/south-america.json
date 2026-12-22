@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "scope": "south-america",
   "title": "South America",
   "eventIds": [
-    "ev-cd6ed529f490",
-    "ev-32837c991190",
-    "ev-b073972fc608",
-    "ev-b68c7e145784",
-    "ev-7a2b2ac8eb38",
-    "ev-147e7d405316"
+    "ev-e20fe59685d3",
+    "ev-9a521820ecd6",
+    "ev-857dc917f6af",
+    "ev-607a5a6717f1",
+    "ev-80f42efae42e",
+    "ev-16bf2e1b30b0"
   ]
 }

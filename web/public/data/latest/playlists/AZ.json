@@ -1,9 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "scope": "AZ",
   "title": "Azerbaijan",
   "eventIds": [
-    "ev-4602c60d678c"
+    "ev-694b97875d8b",
+    "ev-720576d13ac7",
+    "ev-f9b091054d4a",
+    "ev-552d4e51e103"
   ]
 }

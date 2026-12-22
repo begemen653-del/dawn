@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "scope": "GL",
   "title": "Greenland",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Greenland in the last 24 hours."
+  "eventIds": [
+    "ev-9a521820ecd6",
+    "ev-854d01332643",
+    "ev-615f525934bb"
+  ]
 }

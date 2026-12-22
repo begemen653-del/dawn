@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "scope": "PE",
   "title": "Peru",
   "eventIds": [
-    "ev-76cfe3c07437",
-    "ev-208654cfc832",
-    "ev-f9b9588bd510"
+    "ev-0573d2750012",
+    "ev-e3655baa18a3"
   ]
 }
