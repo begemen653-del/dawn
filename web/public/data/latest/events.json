@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T03:31:17.602Z",
+  "generatedAt": "2026-12-23T17:01:27.899Z",
   "events": [
     {
       "id": "ev-cfdf67391e82",
@@ -281,6 +281,100 @@
           }
         ],
         "simpler": "SpaceX successfully caught both parts of its massive Starship rocket on consecutive days, achieving the first-ever complete reuse of an orbital rocket system."
+      }
+    },
+    {
+      "id": "ev-9af8dd21ad57",
+      "headline": "Hollywood icon Clint Eastwood dies at 96",
+      "summary": "Legendary actor and Oscar-winning director Clint Eastwood has died at the age of 96. Known for his roles in films like the Dirty Harry franchise, he was a major figure in the American film industry for decades.",
+      "whyItMatters": "Eastwood's death marks the end of a long and influential career that spanned both acting and directing, leaving a significant legacy in Hollywood.",
+      "topic": "culture",
+      "time": "2026-12-23T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Hollywood",
+          "at": [
+            -118.327,
+            34.0983
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Clint Eastwood dies at 96",
+          "url": "https://france24.com/en/clint-eastwood-dies-at-96",
+          "publishedAt": "2026-12-23T09:18:26.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+          "url": "https://dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-23T07:57:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Hollywood stars, Trump pay tribute to Oscar-winning director Clint Eastwood",
+          "url": "https://aa.com.tr/en/americas/hollywood-stars-trump-pay-tribute-to-oscar-winning-director-clint-eastwood/4168967",
+          "publishedAt": "2026-12-23T16:06:47.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+          "url": "https://thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+          "publishedAt": "2026-12-23T09:32:32.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+          "url": "https://bbc.co.uk/news/videos/cmzxxdr3p9ego",
+          "publishedAt": "2026-12-23T05:21:15.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 70,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -118.327,
+          "lat": 34.0983,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -118.327,
+              34.0983
+            ],
+            "label": "Hollywood",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Clint Eastwood rose to fame in the 1970s and 80s and later became a highly regarded director. He was also known for his occasional public comments on politics.",
+        "keyPlayers": [],
+        "whatNext": "The sources do not say.",
+        "timeline": [],
+        "simpler": "Clint Eastwood, a famous American actor and movie director, has passed away at age 96."
       }
     },
     {
@@ -592,6 +686,569 @@
           }
         ],
         "simpler": "A court in Argentina found six medical workers responsible for the death of famous football player Diego Maradona. His main doctor got 10 years in prison, and the others received sentences between 3 and 9 years. They do not have to go to prison right away because they are allowed to appeal."
+      }
+    },
+    {
+      "id": "ev-05b2ff3074bd",
+      "headline": "Nvidia chips discovered in Iranian drones",
+      "summary": "U.S. intelligence reports that Iranian drones intercepted in the Middle East contained advanced Nvidia chips. The chips were reportedly obtained through intermediaries in China and Southeast Asia, bypassing U.S. sanctions.",
+      "whyItMatters": "The discovery has raised concerns about the effectiveness of U.S. export controls and has led to increased scrutiny of Nvidia's internal oversight.",
+      "topic": "technology",
+      "time": "2026-12-23T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New York",
+          "at": [
+            -73.982,
+            40.752
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Nvidia chips found in Iranian drones: Report",
+          "url": "https://hurriyetdailynews.com/nvidia-chips-found-in-iranian-drones-report-230908",
+          "publishedAt": "2026-12-23T07:46:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sitkasentinel.com",
+          "title": "Asian shares are mixed after chip stocks sank on Wall Street",
+          "url": "https://sitkasentinel.com/stories/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street,195112",
+          "publishedAt": "2026-12-23T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kdhnews.com",
+          "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "url": "https://kdhnews.com/news/world/world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls/article_32ecfb26-7cd4-5d4f-b7a2-72dcc8e08ed9.html",
+          "publishedAt": "2026-12-23T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "middleeaststar.com",
+          "title": "Nvidia hit by S&P downgrade amid export probes, governance concerns",
+          "url": "https://middleeaststar.com/news/279519329/nvidia-hit-by-s-p-downgrade-amid-export-probes-governance-concerns",
+          "publishedAt": "2026-12-23T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wptf.com",
+          "title": "BEFORE THE BELL: World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "url": "https://wptf.com/2026/12/23/before-the-bell-world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls-3",
+          "publishedAt": "2026-12-23T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 64.4,
+      "countries": [
+        "CN",
+        "US",
+        "IR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -73.982,
+          "lat": 40.752,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "IR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -73.982,
+              40.752
+            ],
+            "label": "New York",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The U.S. has strict embargoes on exporting advanced technology to certain countries, including Iran and China, to prevent military use.",
+        "keyPlayers": [
+          {
+            "name": "Nvidia",
+            "role": "Chip manufacturer"
+          }
+        ],
+        "whatNext": "Congress recently passed a law to tighten restrictions on chip exports.",
+        "timeline": [
+          {
+            "date": "21 December 2026",
+            "label": "Congress passes law tightening chip export restrictions"
+          }
+        ],
+        "simpler": "Advanced computer chips made by the American company Nvidia were found inside Iranian drones, even though there are rules meant to stop this."
+      }
+    },
+    {
+      "id": "ev-150a67821cc9",
+      "headline": "Kenya declared Ebola-free after 42 days",
+      "summary": "Kenya has been officially declared free of Ebola by its health ministry after 42 days passed without any new confirmed cases. The outbreak, which began in October, resulted in nine cases and two deaths.",
+      "whyItMatters": "The containment of the virus is a significant health milestone for the region, though officials plan to maintain border surveillance for another 90 days.",
+      "topic": "health",
+      "time": "2026-12-23T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Nairobi",
+          "at": [
+            36.8167,
+            -1.28333
+          ],
+          "country": "KE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+          "url": "https://france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+          "publishedAt": "2026-12-23T13:44:43.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Kenya: Ebola outbreak over, says Health Ministry",
+          "url": "https://dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-23T06:32:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://bbc.co.uk/news/articles/cqm22902kn23o",
+          "publishedAt": "2026-12-23T11:09:01.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+          "url": "https://aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+          "publishedAt": "2026-12-23T15:52:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Kenya officially Ebola-free: health ministry",
+          "url": "https://thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+          "publishedAt": "2026-12-23T16:03:30.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.9,
+      "countries": [
+        "KE",
+        "CG"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 36.8167,
+          "lat": -1.28333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KE",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CG",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              36.8167,
+              -1.28333
+            ],
+            "label": "Nairobi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The outbreak in Kenya was linked to the Bundibugyo species of Ebola, which was introduced by a traveler arriving from the Democratic Republic of Congo.",
+        "keyPlayers": [
+          {
+            "name": "Aden Duale",
+            "role": "Kenyan Health Secretary"
+          }
+        ],
+        "whatNext": "Kenya will continue enhanced surveillance at points of entry for 90 days.",
+        "timeline": [
+          {
+            "date": "6 October 2026",
+            "label": "First Ebola case recorded in Kenya"
+          },
+          {
+            "date": "11 November 2026",
+            "label": "Last patient discharged from hospital"
+          },
+          {
+            "date": "23 December 2026",
+            "label": "Kenya declared Ebola-free"
+          }
+        ],
+        "simpler": "Kenya is now officially free of Ebola after no new cases were found for 42 days."
+      }
+    },
+    {
+      "id": "ev-b7821084a7c0",
+      "headline": "Spain to boycott 2027 Eurovision over Israel's participation",
+      "summary": "Spain's state broadcaster RTVE announced it will not participate in the 2027 Eurovision Song Contest in protest of Israel's inclusion. This follows a similar boycott by Spain in 2026, as well as planned boycotts by Ireland and the Netherlands.",
+      "whyItMatters": "The decision reflects ongoing diplomatic tensions and public criticism regarding Israel's military actions in Gaza and Iran.",
+      "topic": "culture",
+      "time": "2026-12-23T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Madrid",
+          "at": [
+            -3.68333,
+            40.4
+          ],
+          "country": "ES"
+        },
+        {
+          "name": "Burgas",
+          "at": [
+            27.4678,
+            42.5061
+          ],
+          "country": "BG"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
+          "url": "https://theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+          "publishedAt": "2026-12-23T12:28:34.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "1049thewolf.com",
+          "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+          "url": "https://1049thewolf.com/2026/12/23/spain-boycotts-2027-eurovision-contest-over-israels-presence",
+          "publishedAt": "2026-12-23T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mymixfm.com",
+          "title": "Spain boycotts 2027 Eurovision contest over Israel's presence | 100.7 MIX-FM",
+          "url": "https://mymixfm.com/2026/12/23/spain-boycotts-2027-eurovision-contest-over-israels-presence",
+          "publishedAt": "2026-12-23T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "singletonargus.com.au",
+          "title": "Spain says it will boycott 2027 Eurovision over Israel",
+          "url": "https://singletonargus.com.au/story/9413790/spain-says-it-will-boycott-2027-eurovision-over-israel",
+          "publishedAt": "2026-12-23T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bgnes.com",
+          "title": "Spain boycotts Eurovision 2027 over Israel's participation",
+          "url": "https://bgnes.com/entertainment/spain-boycotts-eurovision-2027-over-israel-s-participation",
+          "publishedAt": "2026-12-23T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.9,
+      "countries": [
+        "ES",
+        "IL",
+        "BG",
+        "NL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -3.68333,
+          "lat": 40.4,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ES",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IL",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "BG",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -3.68333,
+              40.4
+            ],
+            "label": "Madrid",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              27.4678,
+              42.5061
+            ],
+            "label": "Burgas",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-33723175",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_de_Comunicaciones_-_47.jpg/500px-Palacio_de_Comunicaciones_-_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_47.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Carlos Delgado",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Palace of Communications, Madrid , Spain .",
+          "illustrative": true
+        },
+        {
+          "id": "commons-21350415",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Palacio_de_Comunicaciones_-_14.jpg/500px-Palacio_de_Comunicaciones_-_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_14.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Carlos Delgado",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Palace of Communication, Madrid, Spain.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The European Broadcasting Union allows Israel to compete in the contest, a decision that has faced opposition from several national broadcasters.",
+        "keyPlayers": [
+          {
+            "name": "José Pablo López",
+            "role": "RTVE Head"
+          }
+        ],
+        "whatNext": "The 2027 contest is scheduled to take place in Burgas, Bulgaria.",
+        "timeline": [
+          {
+            "date": "May 2026",
+            "label": "Eurovision contest held in Vienna"
+          },
+          {
+            "date": "23 December 2026",
+            "label": "Spain confirms 2027 boycott"
+          }
+        ],
+        "simpler": "Spain will not join the 2027 Eurovision song contest because they do not want to participate alongside Israel."
+      }
+    },
+    {
+      "id": "ev-b6f88526b99a",
+      "headline": "Hezbollah Supporters Block Beirut Roads in Expanded Protests",
+      "summary": "Supporters of Hezbollah blocked roads across Beirut with concrete blocks, trucks, and burning tires on Wednesday, intensifying anti-government protests. The unrest disrupted traffic, blocked access to Beirut International Airport, and led to the torching of a Christmas tree in Martyrs' Square. Prime Minister Nawaf Salam criticized the blockages, while protest organizers denied involvement in the property damage.",
+      "whyItMatters": "The widespread road closures severely disrupted daily commutes and airport access in the Lebanese capital, heightening political tensions surrounding government efforts to disarm Hezbollah.",
+      "topic": "politics",
+      "time": "2026-12-23T16:56:28.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Beirut",
+          "at": [
+            35.5097,
+            33.8719
+          ],
+          "country": "LB"
+        },
+        {
+          "name": "Bekaa Valley",
+          "at": [
+            36,
+            33.8333
+          ],
+          "country": "LB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+          "url": "https://france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+          "publishedAt": "2026-12-23T08:10:13.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Lebanon: Hezbollah supporters block roads, light fires",
+          "url": "https://dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-23T10:02:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
+          "url": "https://euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+          "publishedAt": "2026-12-23T10:48:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "url": "https://bbc.co.uk/news/articles/cme33zrnk2ero",
+          "publishedAt": "2026-12-23T16:56:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+          "publishedAt": "2026-12-23T13:27:48.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 63.8,
+      "countries": [
+        "LB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.5097,
+          "lat": 33.8719,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "LB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.5097,
+              33.8719
+            ],
+            "label": "Beirut",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              36,
+              33.8333
+            ],
+            "label": "Bekaa Valley",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-7600610",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/St_georges_orthodox_cathedral_beirut.jpg/500px-St_georges_orthodox_cathedral_beirut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_georges_orthodox_cathedral_beirut.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Vladanr",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "St. George's Greek-Orthodox Cathedral in Downtown Beirut. In the background spires of Mohammad Al-Amin Mosque can be seen.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Protests began on December 1 following a government decision to refer the seizure of half a tonne of Hezbollah explosives to Lebanon's top exceptional criminal court. The unrest was further fueled by the death of Hezbollah supporter Hassan al-Miqdad during earlier demonstrations.",
+        "keyPlayers": [
+          {
+            "name": "Nawaf Salam",
+            "role": "Prime Minister of Lebanon"
+          },
+          {
+            "name": "Joseph Aoun",
+            "role": "President of Lebanon"
+          },
+          {
+            "name": "Hassan al-Miqdad",
+            "role": "Hezbollah supporter killed during protests"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "1 December",
+            "label": "Protests begin following government referral of explosives case"
+          },
+          {
+            "date": "Sunday",
+            "label": "Hassan al-Miqdad killed during protests against government clampdown"
+          },
+          {
+            "date": "23 December",
+            "label": "Hezbollah supporters block roads across Beirut and airport access"
+          }
+        ],
+        "simpler": "Supporters of the Hezbollah group blocked roads and burned tires in Beirut to protest against the government. The actions closed roads leading to the airport and caused heavy traffic in the city."
       }
     },
     {
@@ -945,6 +1602,171 @@
       }
     },
     {
+      "id": "ev-2f9d4bf9ca84",
+      "headline": "Cross-Border Airstrikes in Eastern Afghanistan Cause Casualties",
+      "summary": "Pakistani airstrikes targeted locations in Afghanistan's Paktika province on Wednesday, leading to conflicting casualty reports. Afghan officials and the United Nations stated that 12 civilians, mostly women and children, were killed in the Barmal district. Meanwhile, the Pakistani government maintained that the strikes killed 19 to 21 militants and destroyed safe havens.",
+      "whyItMatters": "The deadly cross-border strikes have further escalated tensions between Pakistan and Afghanistan, drawing condemnation from Afghan officials.",
+      "topic": "conflict",
+      "time": "2026-12-23T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Paktika",
+          "at": [
+            68.75,
+            32.4167
+          ],
+          "country": "AF"
+        },
+        {
+          "name": "Barmal",
+          "at": [
+            65.8992,
+            33.8063
+          ],
+          "country": "AF"
+        },
+        {
+          "name": "Kabul",
+          "at": [
+            69.1833,
+            34.5167
+          ],
+          "country": "AF"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+          "url": "https://thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+          "publishedAt": "2026-12-23T10:50:59.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
+          "url": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "naharnet.com",
+          "title": "Afghan officials say Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
+          "url": "https://naharnet.com/stories/en/324639-afghan-officials-say-pakistani-airstrikes-killed-12-civilians-pakistan-says-19-militants-killed",
+          "publishedAt": "2026-12-23T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clickorlando.com",
+          "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+          "url": "https://clickorlando.com/news/world/2026/12/23/afghan-officials-say-new-pakistani-airstrikes-have-killed-12-people-mostly-women-and-children",
+          "publishedAt": "2026-12-23T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "myanmarnews.net",
+          "title": "12 civilians, mostly women and children, killed in Pakistani airstrike in Paktika-Afghanistan",
+          "url": "https://myanmarnews.net/news/279519943/12-civilians-mostly-women-and-children-killed-in-pakistani-airstrike-in-paktika-afghanistan",
+          "publishedAt": "2026-12-23T05:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 59.4,
+      "countries": [
+        "PK",
+        "AF"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 70.95835,
+          "lat": 33.058350000000004,
+          "zoom": 5.481308441645727
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "PK",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "AF",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              73.1667,
+              33.7
+            ],
+            "to": [
+              68.75,
+              32.4167
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              68.75,
+              32.4167
+            ],
+            "label": "Paktika",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              65.8992,
+              33.8063
+            ],
+            "label": "Barmal",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              69.1833,
+              34.5167
+            ],
+            "label": "Kabul",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The two neighboring countries have traded attacks sporadically throughout the year, with Pakistan conducting targeted operations against groups like the Tehreek-i-Taliban Pakistan.",
+        "keyPlayers": [
+          {
+            "name": "Attaullah Tarar",
+            "role": "Pakistan's Information Minister"
+          },
+          {
+            "name": "Hamdullah Fitrat",
+            "role": "Afghan Deputy Government Spokesperson"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "23 December",
+            "label": "Pakistan carries out airstrikes in Paktika province, Afghanistan"
+          }
+        ],
+        "simpler": "Pakistan launched airstrikes in eastern Afghanistan. Afghan officials said 12 civilians were killed, while Pakistan said the targets were militants and that 19 to 21 fighters died."
+      }
+    },
+    {
       "id": "ev-df366c0ee8b6",
       "headline": "Brazilian police search addresses tied to Flávio Bolsonaro",
       "summary": "Federal police in Brazil carried out search warrants targeting locations linked to Senator Flávio Bolsonaro and lawyer Willer Tomaz. The investigation focuses on alleged money laundering involving sports betting platforms, payment institutions, and lottery contracts.",
@@ -1258,6 +2080,214 @@
           }
         ],
         "simpler": "Bangladesh's former leader, who fled to India in 2024, says she will return home around Christmas, causing political tension and protests."
+      }
+    },
+    {
+      "id": "ev-1cee8c069e81",
+      "headline": "Dejan Šoškić chosen as candidate for Serbia's new Prime Minister",
+      "summary": "Dejan Šoškić, a professor and former governor of the National Bank of Serbia, has been selected as the candidate to form the new Serbian government. He secured the position after receiving 277 points from student plenums and candidates on the Students' List.",
+      "whyItMatters": "This selection marks a significant step in the formation of a new government following the constitution of the National Assembly over a month ago.",
+      "topic": "politics",
+      "time": "2026-12-23T10:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Serbia",
+          "at": [
+            20.788,
+            44.19
+          ],
+          "country": "RS"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "naslovi.net",
+          "title": "Dejan Šoškić izabran za mandatara za sastav nove Vlade Srbije",
+          "url": "https://naslovi.net/2026-12-23/stav/dejan-soskic-izabran-za-mandatara-za-sastav-nove-vlade-srbije/42778034",
+          "publishedAt": "2026-12-23T08:45:00Z",
+          "language": "sr"
+        },
+        {
+          "outlet": "021.rs",
+          "title": "Dejan Šoškić izabran za mandatara nove Vlade Srbije",
+          "url": "https://021.rs/info/komentari/465589",
+          "publishedAt": "2026-12-23T03:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "nin.rs",
+          "title": "Dejan Šoškić izabran za kandidata za mandatara nove Vlade Srbije",
+          "url": "https://nin.rs/politika/vesti/132985/dejan-soskic-izabran-za-kandidata-za-mandatara-nove-vlade-srbije",
+          "publishedAt": "2026-12-23T10:45:00Z",
+          "language": "sr"
+        },
+        {
+          "outlet": "federalna.ba",
+          "title": "Dejan Šoškić kandidat Studentske liste za mandatara za sastav nove Vlade Srbije",
+          "url": "https://federalna.ba/dejan-soskic-kandidat-studentske-liste-za-mandatara-za-sastav-nove-vlade-srbije-hdakq",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "danas.rs",
+          "title": "Dejan Šoškić mandatar za sastav Vlade Srbije: mediji",
+          "url": "https://danas.rs/bbc-news-serbian/dejan-soskic-mandatar-za-sastav-vlade-srbije-mediji",
+          "publishedAt": "2026-12-23T07:45:00Z",
+          "language": "sr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.9,
+      "countries": [
+        "RS"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 20.788,
+          "lat": 44.19,
+          "zoom": 6.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RS",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The selection process followed the constitution of the new National Assembly and involved multiple rounds of voting, including a previously cancelled round and changes to voting rules.",
+        "keyPlayers": [
+          {
+            "name": "Dejan Šoškić",
+            "role": "Candidate for Prime Minister"
+          },
+          {
+            "name": "Jugoslav Gašić",
+            "role": "Candidate"
+          },
+          {
+            "name": "Vesna Spasojević Brkić",
+            "role": "Candidate"
+          },
+          {
+            "name": "Miloš Pavlović",
+            "role": "Candidate"
+          }
+        ],
+        "whatNext": "The sources do not say.",
+        "timeline": [
+          {
+            "date": "23 December 2026",
+            "label": "Dejan Šoškić is selected as the candidate for Prime Minister."
+          }
+        ],
+        "simpler": "Dejan Šoškić, a university professor and former bank governor, was chosen by student groups to lead the new government of Serbia. He won the vote against three other candidates."
+      }
+    },
+    {
+      "id": "ev-9f30499d6a52",
+      "headline": "MC Stan shares photo of Bigg Boss trophy in a toilet",
+      "summary": "Rapper MC Stan posted an image of his Bigg Boss 16 winning trophy inside a toilet bowl and deleted his show memories from Instagram. The action followed remarks made by host Salman Khan during the Bigg Boss 20 finale comparing him to new winner Yung DSA.",
+      "whyItMatters": "The social media posts and subsequent responses have sparked debate and speculation among fans of the reality show.",
+      "topic": "culture",
+      "time": "2026-12-23T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "mid-day.com",
+          "title": "MC Stan dumps Bigg Boss 16 trophy in toilet; BB 20 winner Yung DSA reacts",
+          "url": "https://mid-day.com/entertainment/television-news/article/mc-stan-dumps-bigg-boss-16-winner-trophy-in-toilet-deletes-final-pics-with-host-salman-khan-23665224",
+          "publishedAt": "2026-12-23T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Rapper MC Stan puts Bigg Boss 16 trophy in toilet, Bigg Boss 20 winner Yung DSA responds with cryptic post",
+          "url": "https://moneycontrol.com/entertainment/rapper-mc-stan-puts-bigg-boss-16-trophy-in-toilet-bigg-boss-20-winner-yung-dsa-responds-with-cryptic-post-article-14109759.html",
+          "publishedAt": "2026-12-23T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailypioneer.com",
+          "title": "MC Stan puts Bigg Boss 16 trophy in toilet, wipes show memories from Instagram",
+          "url": "https://dailypioneer.com/entertainment/mc-stan-puts-bigg-boss-16-trophy-in-toilet-wipes-show-memories-from-instagram",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sanjeevnitoday.com",
+          "title": "MC Stan ने हटाईं Bigg Boss की यादें, ट्रॉफी विवाद के बीच Yung DSA ने दिखाई अपनी जीत",
+          "url": "https://sanjeevnitoday.com/mc-stan-removed-bigg-boss-memories-amid-trophy-controversy-yung-dsa-showed-his-victory",
+          "publishedAt": "2026-12-23T08:45:00Z",
+          "language": "hi"
+        },
+        {
+          "outlet": "punjabkesari.in",
+          "title": "तुमने MC Stan की वाट लगा दी...Salman के कमेंट के बाद भड़के Stan, Toilet में डाली Bigg Boss की ट्रॉफी",
+          "url": "https://punjabkesari.in/entertainment/news/mc-stan-trophy-controversy-2412030",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "hi"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.8,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 79.358,
+          "lat": 22.687,
+          "zoom": 3.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "During the Bigg Boss 20 grand finale, host Salman Khan made a remark comparing MC Stan to the new winner Yung DSA. Following this, MC Stan removed pictures related to Bigg Boss 16 from his Instagram account and posted the controversial picture of his trophy.",
+        "keyPlayers": [
+          {
+            "name": "MC Stan",
+            "role": "Rapper and former Bigg Boss 16 winner"
+          },
+          {
+            "name": "Yung DSA",
+            "role": "Rapper and Bigg Boss 20 winner"
+          },
+          {
+            "name": "Salman Khan",
+            "role": "Show host"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "22 December 2026",
+            "label": "MC Stan shares the trophy photograph on his Instagram Story."
+          }
+        ],
+        "simpler": "A rapper named MC Stan put his television show winning trophy in a toilet and deleted his show photos after the host made a comparison to a newer winner."
       }
     },
     {
@@ -1628,6 +2658,162 @@
       }
     },
     {
+      "id": "ev-7f20e7553ce4",
+      "headline": "Rahul Gandhi's Convoy Blocked in West Bengal Near Mine Blast Site",
+      "summary": "Security forces stopped Congress leader Rahul Gandhi's convoy at Niyamatpur in West Bengal as he traveled to visit the blast-hit Chinakuri coal mine in Kulti. His convoy was forced to take a U-turn after he spoke with police officers and security personnel at the spot. Meanwhile, rescue and identification operations continue at the mine following the December 13 explosion.",
+      "whyItMatters": "The block led to political confrontation between Congress workers and police, with party members accusing the administration of deliberately preventing the opposition leader from visiting the accident site and families.",
+      "topic": "politics",
+      "time": "2026-12-23T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Asansol",
+          "at": [
+            86.9833,
+            23.6833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Kulti",
+          "at": [
+            86.85,
+            23.7333
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "dailypioneer.com",
+          "title": "Rahul Gandhi's Convoy Blocked in Bengal En Route to Blast-Hit Chinakuri Coal Mine",
+          "url": "https://dailypioneer.com/india/rahul-gandhi-stopped-chinakuri-coal-mine-visit",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "business-standard.com",
+          "title": "DNA tests identify eight more Chinakuri mine blast victims in West Bengal",
+          "url": "https://business-standard.com/india-news/dna-tests-identify-eight-more-chinakuri-mine-blast-victims-in-west-bengal-126122300102_1.html",
+          "publishedAt": "2026-12-23T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "Rahul Gandhi enroute to Chinakuri mine tragedy site, State admin to block entry to mine complex",
+          "url": "https://calcuttanews.net/news/279520269/rahul-gandhi-enroute-to-chinakuri-mine-tragedy-site-state-admin-to-block-entry-to-mine-complex",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mangalorean.com",
+          "title": "Rahul Gandhi to visit Bengal's Asansol, meet families of Chinakuri mine accident victims",
+          "url": "https://mangalorean.com/rahul-gandhi-to-visit-bengals-asansol-meet-families-of-chinakuri-mine-accident-victims",
+          "publishedAt": "2026-12-23T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "siasat.com",
+          "title": "Rahul Gandhi to meet families of Chinakuri mine accident victims",
+          "url": "https://siasat.com/rahul-gandhi-to-meet-families-of-chinakuri-mine-accident-victims-3606347",
+          "publishedAt": "2026-12-23T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 86.9833,
+          "lat": 23.6833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              86.9833,
+              23.6833
+            ],
+            "label": "Asansol",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              86.85,
+              23.7333
+            ],
+            "label": "Kulti",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "An explosion occurred at the Chinakuri No. 3 underground coal mine in Kulti, Asansol, on December 13, leading to numerous casualties and ongoing rescue efforts.",
+        "keyPlayers": [
+          {
+            "name": "Rahul Gandhi",
+            "role": "Leader of the Opposition in the Lok Sabha"
+          },
+          {
+            "name": "Subhankar Sarkar",
+            "role": "Pradesh Congress president"
+          },
+          {
+            "name": "Adhir Ranjan Chowdhury",
+            "role": "Congress leader"
+          },
+          {
+            "name": "S Ponnamballam",
+            "role": "Paschim Bardhaman District Magistrate"
+          }
+        ],
+        "whatNext": "Search, dewatering, and restoration operations remain underway at the mine, and further identifications and compensation distributions are expected.",
+        "timeline": [
+          {
+            "date": "December 13",
+            "label": "Blast occurs at Chinakuri underground coal mine"
+          },
+          {
+            "date": "December 23",
+            "label": "Rahul Gandhi arrives in West Bengal and his convoy is stopped by police"
+          }
+        ],
+        "simpler": "Opposition leader Rahul Gandhi was blocked by security forces in West Bengal while trying to visit a coal mine where a deadly explosion happened earlier in December. Rescue operations and DNA testing to identify victims are still ongoing at the site."
+      }
+    },
+    {
       "id": "ev-cd0755636eec",
       "headline": "Federal judge orders release of woman detained by ICE at Seattle airport",
       "summary": "A federal judge ordered the release of 25-year-old Sofia Larrondo Hernandez Mejia, who had been held in immigration detention for a month following a chaotic arrest by ICE agents on a jet bridge at Seattle-Tacoma International Airport. Her attorney confirmed she was released Monday evening, allowing her to reunite with family for the holidays.",
@@ -1754,87 +2940,6 @@
         ],
         "simpler": "A federal judge ordered the release of a woman who spent a month in immigration detention after she and her father were arrested by immigration agents on an airport bridge in Seattle."
       }
-    },
-    {
-      "id": "ev-67f6ff1173b5",
-      "headline": "Investors reminded of class action lawsuit deadlines",
-      "summary": "Law firms are reminding investors of upcoming deadlines to join class action lawsuits against companies including Portillo's and Fervo Energy. These legal actions allow shareholders to seek potential compensation for investment losses.",
-      "whyItMatters": "Investors have limited windows to participate in legal proceedings to recover losses related to company securities.",
-      "topic": "business",
-      "time": "2026-12-23T01:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New York",
-          "at": [
-            -73.982,
-            40.752
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "prnewswire.com",
-          "title": "PTLO EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Portillo's (NASDAQ: PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
-          "url": "https://prnewswire.com/news-releases/ptlo-equity-action-reminder-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302972197.html",
-          "publishedAt": "2026-12-22T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wallstreet-online.de",
-          "title": "FERVO DEADLINE: ROSEN, NATIONAL INVESTOR COUNSEL, Encourages Fervo Energy Company Investors to Secure Counsel Before Important Deadline in Securities Class Action",
-          "url": "https://wallstreet-online.de/nachricht/21877062-fervo-deadline-rosen-national-investor-counsel-encourages-fervo-energy-company-investors-to-secure-counsel-before-deadline-securities-class-action-frvo",
-          "publishedAt": "2026-12-23T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "pr-inside.com",
-          "title": "CABA Investor Alert: Levi & Korsinsky Notifies Investors of Investigation ...",
-          "url": "https://pr-inside.com/caba-investor-alert-levi-korsinsky-notifies-investors-of-investigation-r5256068.htm",
-          "publishedAt": "2026-12-22T13:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "gazettextra.com",
-          "title": "LULU INVESTOR DEADLINE: Lululemon Athletica Inc. Investors Have Until January 4th to Contact ...",
-          "url": "https://gazettextra.com/news/nation_world/lulu-investor-deadline-lululemon-athletica-inc-investors-have-until-january-4th-to-contact/article_0f862515-70b2-53e2-8796-fdc5af0e009a.html",
-          "publishedAt": "2026-12-22T22:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 46.4,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -73.982,
-          "lat": 40.752,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -73.982,
-              40.752
-            ],
-            "label": "New York",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-490eb1046960",
@@ -2255,100 +3360,101 @@
       }
     },
     {
-      "id": "ev-8f0dafc8a3d9",
-      "headline": "US FTC sues Roblox over child safety claims",
-      "summary": "The US Federal Trade Commission is suing gaming platform Roblox and its chief executive David Baszucki. The FTC alleges the company made false promises regarding child protection and prioritized revenue over user safety.",
-      "whyItMatters": "Parents may have been misled about how safe the platform is for children, who officials say were exposed to severe risks including grooming and exploitation.",
-      "topic": "business",
-      "time": "2026-12-23T02:15:00Z",
+      "id": "ev-91881d4ce220",
+      "headline": "Turkish President Erdogan announces new minimum wage and support amount",
+      "summary": "Turkish President and AK Party leader Recep Tayyip Erdogan spoke at a party group meeting in parliament, announcing updates to the minimum wage and employer support. He also evaluated the recently completed budget process and addressed other political topics.",
+      "whyItMatters": "The changes affect the income of workers and the cost burdens of employers across the country.",
+      "topic": "politics",
+      "time": "2026-12-23T13:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "United States",
+          "name": "Türkiye (Turkey)",
           "at": [
-            -97.483,
-            39.538
+            34.508,
+            39.345
           ],
-          "country": "US"
-        },
-        {
-          "name": "Utah",
-          "at": [
-            -111.854,
-            40.1135
-          ],
-          "country": "US"
+          "country": "TR"
         }
       ],
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-          "url": "https://bbc.co.uk/news/articles/c6zxxg4n80wvo",
-          "publishedAt": "2026-12-22T11:56:42.000Z",
-          "language": "en"
+          "outlet": "haberturk.com",
+          "title": "Son dakika: Cumhurbaşkanı Erdoğan'dan açıklamalar",
+          "url": "https://haberturk.com/gundem/cumhurbaskani-erdogan-dan-aciklamalar-3937131",
+          "publishedAt": "2026-12-23T09:45:00Z",
+          "language": "tr"
         },
         {
-          "outlet": "sun-sentinel.com",
-          "title": "Feds, 2 states sue Roblox, accuse it of deceiving parents that it's safe",
-          "url": "https://sun-sentinel.com/2026/12/22/roblox-sued-deceiving-parents",
-          "publishedAt": "2026-12-22T20:15:00Z",
-          "language": "en"
+          "outlet": "tgrthaber.com",
+          "title": "Cumhurbaşkanı Erdoğan'dan asgari ücret açıklaması",
+          "url": "https://tgrthaber.com/politika/cumhurbaskani-erdogandan-onemli-aciklamalar-3378789",
+          "publishedAt": "2026-12-23T12:45:00Z",
+          "language": "tr"
         },
         {
-          "outlet": "thegazette.com",
-          "title": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids",
-          "url": "https://thegazette.com/news/national/feds-2-states-sue-roblox-and-accuse-the-popular-game-of-deceiving-parents-that-it/article_be587547-9ea0-5d0a-9508-98c82fbcd130.html",
-          "publishedAt": "2026-12-22T21:15:00Z",
-          "language": "en"
+          "outlet": "mynet.com",
+          "title": "AK Parti'nin acı günü: Erdoğan'dan Reşat Sözen için taziye mesajı",
+          "url": "https://mynet.com/haber/ak-parti-nin-aci-gunu-erdogan-dan-resat-sozen-icin-taziye-mesaji-110107326263",
+          "publishedAt": "2026-12-23T07:45:00Z",
+          "language": "tr"
         },
         {
-          "outlet": "iheart.com",
-          "title": "FTC Sues Roblox Over Child Safety Claims",
-          "url": "https://wmanfm.iheart.com/content/2026-12-22-ftc-sues-roblox-over-child-safety-claims",
-          "publishedAt": "2026-12-22T13:15:00Z",
-          "language": "en"
+          "outlet": "bursahakimiyet.com.tr",
+          "title": "Cumhurbaşkanı Erdoğan'dan parti grubunu ayağa kaldıran diploma sözleri!",
+          "url": "https://bursahakimiyet.com.tr/gundem/cumhurbaskani-erdogan-dan-parti-grubunu-ayaga-kaldiran-diploma-sozleri-1779905",
+          "publishedAt": "2026-12-23T10:45:00Z",
+          "language": "tr"
         },
         {
-          "outlet": "techcrunch.com",
-          "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety",
-          "publishedAt": "2026-12-22T17:15:00Z",
-          "language": "en"
+          "outlet": "habermeydan.com",
+          "title": "Erdoğan'dan Yalova teşkilat kurucusu Reşat Sözen için taziye mesajı",
+          "url": "https://habermeydan.com/gundem/erdogandan-yalova-teskilat-kurucusu-resat-sozen-icin-taziye-mesaji-h234663",
+          "publishedAt": "2026-12-23T08:45:00Z",
+          "language": "tr"
         }
       ],
       "aiGenerated": true,
-      "importance": 43.8,
+      "importance": 45,
       "countries": [
-        "US"
+        "TR"
       ],
       "scene": {
         "camera": {
-          "lng": -97.483,
-          "lat": 39.538,
-          "zoom": 2.7
+          "lng": 34.508,
+          "lat": 39.345,
+          "zoom": 4.3
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "US",
+            "country": "TR",
             "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -111.854,
-              40.1135
-            ],
-            "label": "Utah",
-            "emphasis": "primary"
           }
         ]
       },
       "images": [],
-      "deeper": null
+      "deeper": {
+        "background": "The budget negotiations and the evaluation of the minimum wage were discussed during the party's group meeting in the parliament.",
+        "keyPlayers": [
+          {
+            "name": "Recep Tayyip Erdogan",
+            "role": "Turkish President and AK Party General Chairman"
+          },
+          {
+            "name": "Bekir Bozdag",
+            "role": "Mentioned party member"
+          },
+          {
+            "name": "Resat Sozen",
+            "role": "Founder of the Yalova organization"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Turkish President Erdogan announced a new minimum wage and more financial support for employers during a meeting in parliament."
+      }
     },
     {
       "id": "ev-b2b6de148d11",
@@ -5576,94 +6682,6 @@
               51.5
             ],
             "label": "London",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
-      "id": "ev-2c3d67833c65",
-      "headline": "Delhi Court Sends DTC Bus Driver to Police Custody After Deadly Crash",
-      "summary": "A court in Delhi has granted two days of police custody for the driver of a Delhi Transport Corporation bus involved in a fatal crash in the Sangam Vihar area. The speeding bus hit several vehicles before crashing into a wall, leaving eight people dead and 36 injured. Police have invoked charges of culpable homicide and rash driving, while the driver claimed the accident was caused by brake failure.",
-      "whyItMatters": "Tragic traffic accidents highlight ongoing concerns regarding public transport safety and road regulations in urban areas.",
-      "topic": "disaster",
-      "time": "2026-12-23T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "deccanchronicle.com",
-          "title": "Delhi Bus Accident: Court Sends DTC Bus Driver To 2-Day Police Custody",
-          "url": "https://deccanchronicle.com/nation/delhi-bus-accident-court-sends-dtc-bus-driver-to-2-day-police-custody-2016394",
-          "publishedAt": "2026-12-22T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "oneindia.com",
-          "title": "What Happened Inside The DTC Bus Before The Deadly Sangam Vihar Crash? CCTV Reveals",
-          "url": "https://oneindia.com/new-delhi/what-happened-inside-the-dtc-bus-before-the-deadly-sangam-vihar-crash-cctv-reveals-8297191.html",
-          "publishedAt": "2026-12-22T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "heraldgoa.in",
-          "title": "CCTV Inside DTC Bus Captures Moments Before Fatal Delhi Crash That Killed Eight",
-          "url": "https://heraldgoa.in/globe-nation/cctv-inside-dtc-bus-captures-moments-before-fatal-delhi-crash-that-killed-eight/499836",
-          "publishedAt": "2026-12-22T16:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "moneycontrol.com",
-          "title": "Sangam Vihar crash: DTC bus driver was booked in 2019 after traffic cop was run over, say police",
-          "url": "https://moneycontrol.com/city/sangam-vihar-crash-dtc-bus-driver-was-booked-in-2019-after-traffic-cop-was-run-over-say-police-article-14109739.html",
-          "publishedAt": "2026-12-23T03:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dainiktribuneonline.com",
-          "title": "DTC Bus Accident: आंखों के सामने छा गया था अंधेरा या ब्रेक हुए थे फेल? ड्राइवर के बयानों ने बढ़ाई पुलिस की उलझन",
-          "url": "https://dainiktribuneonline.com/news/nation/dtc-bus-accident-was-it-darkness-or-did-the-brakes-fail-the-drivers-statements-have-compounded-the-polices-confusion",
-          "publishedAt": "2026-12-22T13:15:00Z",
-          "language": "hi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 35.3,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2167,
-          "lat": 28.6667,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "alert"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
             "emphasis": "primary"
           }
         ]
