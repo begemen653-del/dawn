@@ -1,12 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "EE",
   "title": "Estonia",
-  "eventIds": [
-    "ev-bb57721a8138",
-    "ev-8fe74677ab72",
-    "ev-eb1f6da5d757",
-    "ev-4fe391a39d97"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Estonia in the last 24 hours."
 }

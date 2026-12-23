@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "GQ",
   "title": "Equatorial Guinea",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Equatorial Guinea in the last 24 hours."
+  "eventIds": [
+    "ev-e414f5e991f5"
+  ]
 }

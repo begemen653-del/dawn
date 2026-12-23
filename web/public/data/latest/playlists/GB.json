@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "GB",
   "title": "United Kingdom",
   "eventIds": [
-    "ev-159c282db9e7",
-    "ev-e9399f238c3d",
-    "ev-54d5775c2633",
-    "ev-cb26e6d08799",
-    "ev-d16ea4bd046c",
-    "ev-7813a3abc4bb",
-    "ev-4c63857aac1a",
-    "ev-c12f3c33a2da"
+    "ev-09471063fa12",
+    "ev-962ed3304737",
+    "ev-84e65d1f75b1",
+    "ev-0c0c9a8fa599",
+    "ev-ec8f6d8f3902",
+    "ev-4f84e60a842e"
   ]
 }

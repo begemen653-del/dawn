@@ -1,13 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "BG",
   "title": "Bulgaria",
   "eventIds": [
-    "ev-53b655c860e6",
-    "ev-6081a9664c64",
-    "ev-30bc6bf11932",
-    "ev-ce2a41e367ff",
-    "ev-568bd8c9b83c"
+    "ev-525c592fb002",
+    "ev-3641d02dd694",
+    "ev-fe5454e43f0b"
   ]
 }

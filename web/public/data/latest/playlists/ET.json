@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "ET",
   "title": "Ethiopia",
-  "eventIds": [
-    "ev-54f9438bbe94",
-    "ev-45bdcbd2f552"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Ethiopia in the last 24 hours."
 }

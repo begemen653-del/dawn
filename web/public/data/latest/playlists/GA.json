@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "GA",
   "title": "Gabon",
-  "eventIds": [
-    "ev-921203101b92"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Gabon in the last 24 hours."
 }

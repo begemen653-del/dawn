@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "TZ",
   "title": "Tanzania",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Tanzania in the last 24 hours."
+  "eventIds": [
+    "ev-c2d83e014d73"
+  ]
 }

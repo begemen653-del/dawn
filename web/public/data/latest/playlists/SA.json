@@ -1,15 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scope": "SA",
   "title": "Saudi Arabia",
   "eventIds": [
     "ev-05ad43899dcb",
-    "ev-94670702a561",
-    "ev-a03014e20894",
-    "ev-49f8c2e32446",
-    "ev-993b71ac5a42",
-    "ev-de00f117038b",
-    "ev-bcfabb6f5a4a"
+    "ev-bc2723c90ccf",
+    "ev-eb185f91c0d6"
   ]
 }
