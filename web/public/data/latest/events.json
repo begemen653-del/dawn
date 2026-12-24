@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T03:31:15.624Z",
+  "generatedAt": "2026-12-24T17:01:23.526Z",
   "events": [
     {
       "id": "ev-3f7b587b3e01",
@@ -192,6 +192,250 @@
           }
         ],
         "simpler": "US President Donald Trump met with Israel's new leader in Florida, and they agreed they do not need to attack Iran right away."
+      }
+    },
+    {
+      "id": "ev-0598834e7736",
+      "headline": "Ousted Bangladesh leader Sheikh Hasina plans return from exile in India",
+      "summary": "Former Prime Minister Sheikh Hasina plans to end her exile in India and return to Bangladesh via a land border on 26 December 2026. Hasina fled to India in August 2024 following a popular uprising and faces a death sentence issued by a special tribunal under the interim government. Her aides state she will return without valid travel documents and has asked supporters to meet her at the border.",
+      "whyItMatters": "Hasina's planned return has intensified political turmoil in Bangladesh, where post-uprising violence has already resulted in dozens of deaths.",
+      "topic": "politics",
+      "time": "2026-12-24T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Bangladesh",
+          "at": [
+            89.685,
+            24.215
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+          "url": "https://thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+          "publishedAt": "2026-12-24T09:54:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+          "url": "https://bbc.co.uk/news/articles/crn44yd9q1d5o",
+          "publishedAt": "2026-12-24T12:46:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bangladesh: Hasina plans return despite death sentence",
+          "url": "https://france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+          "publishedAt": "2026-12-24T11:37:09.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "myanmarnews.net",
+          "title": "UN urges India, Bangladesh to resolve Sheikh Hasina return issue",
+          "url": "https://myanmarnews.net/news/279521912/un-urges-india-bangladesh-to-resolve-sheikh-hasina-return-issue-in-spirit-of-good-neighbourly-relations",
+          "publishedAt": "2026-12-24T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiagazette.com",
+          "title": "Sheikh Hasina has the right to return to Bangladesh, says Activist Taslima Nasreen",
+          "url": "https://indiagazette.com/news/279523066/sheikh-hasina-has-the-right-to-return-to-bangladesh-says-activist-taslima-nasreen",
+          "publishedAt": "2026-12-24T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 78.7,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 89.685,
+          "lat": 24.215,
+          "zoom": 5.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina governed Bangladesh for two decades before being ousted in August 2024 amid widespread public protests against her increasingly autocratic administration.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Ousted former Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Abu Obaidha Arin",
+            "role": "Aide to Sheikh Hasina"
+          },
+          {
+            "name": "Syed Mozammel Ali",
+            "role": "Spokesman for Sheikh Hasina"
+          }
+        ],
+        "whatNext": "Supporters plan to gather at the border between West Bengal in India and Bangladesh's Jashore district to welcome her on 26 December.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Sheikh Hasina fled to India following a mass uprising."
+          },
+          {
+            "date": "November 2026",
+            "label": "Hasina publicly announced her intention to return to Bangladesh."
+          },
+          {
+            "date": "26 December 2026",
+            "label": "Target date set by Hasina to cross back into Bangladesh."
+          }
+        ],
+        "simpler": "Former leader Sheikh Hasina says she is going back home to Bangladesh from India, even though the current government sentenced her to death."
+      }
+    },
+    {
+      "id": "ev-270ff0c3afd3",
+      "headline": "Bethlehem marks Christmas Eve celebrations with hope for regional peace",
+      "summary": "Bethlehem opened its Christmas Eve celebrations on 24 December 2026 with scout bands marching into Manger Square ahead of midnight Mass at the Church of the Nativity. Local residents gathered alongside a small number of international visitors to mark the holiday. Attendees expressed hope for economic recovery and peace following recent regional conflict.",
+      "whyItMatters": "The return of public holiday events offers encouragement to Palestinian Christian communities and local tourism businesses that suffered heavy losses during recent fighting.",
+      "topic": "culture",
+      "time": "2026-12-24T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Palestine",
+          "at": [
+            35.291,
+            32.047
+          ],
+          "country": "PS"
+        },
+        {
+          "name": "Jerusalem",
+          "at": [
+            35.2333,
+            31.7667
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+          "url": "https://thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+          "publishedAt": "2026-12-24T13:18:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+          "url": "https://aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+          "publishedAt": "2026-12-24T13:00:19.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Israeli defense minister to seek prosecution of Netanyahu over ‘last-minute’ Iran strike order: Report",
+          "url": "https://aa.com.tr/en/middle-east/israeli-defense-minister-to-seek-prosecution-of-netanyahu-over-last-minute-iran-strike-order-report/4170091",
+          "publishedAt": "2026-12-24T13:46:47.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "khqa.com",
+          "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+          "url": "https://khqa.com/news/nation-world/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/article_2f2b95b0-fe01-54ac-9c31-886e5d2560bd.html",
+          "publishedAt": "2026-12-24T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgauradio.com",
+          "title": "Crowds celebrate Christmas Eve in Bethlehem with cautious hope",
+          "url": "https://wgauradio.com/news/world/thousands-gather/7LUZILXLME2HBKXZY7S2ZTVTDM",
+          "publishedAt": "2026-12-24T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 75.7,
+      "countries": [
+        "PS",
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.291,
+          "lat": 32.047,
+          "zoom": 7.5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "PS",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IL",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.2333,
+              31.7667
+            ],
+            "label": "Jerusalem",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Years of war in the region severely depressed international tourism and disrupted traditional religious gatherings in the West Bank city.",
+        "keyPlayers": [
+          {
+            "name": "Pierbattista Pizzaballa",
+            "role": "Latin Patriarch of Jerusalem"
+          }
+        ],
+        "whatNext": "The festive events culminate in midnight Mass at the Church of the Nativity.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "Scout bands and religious leaders led Christmas Eve processions into Manger Square."
+          }
+        ],
+        "simpler": "People in Bethlehem gathered in Manger Square to celebrate Christmas Eve, playing music and praying for peace after long years of conflict."
       }
     },
     {
@@ -899,6 +1143,230 @@
           }
         ],
         "simpler": "Because countries could not agree on a new leader for the United Nations, diplomat Catherine Pollard was chosen to run the organization temporarily for two months. She is the first woman ever to lead the UN."
+      }
+    },
+    {
+      "id": "ev-fd4cb4eea833",
+      "headline": "South Korea's top court confirms $706 million SK Group divorce settlement",
+      "summary": "South Korea's Supreme Court dismissed an appeal by SK Group Chairman Chey Tae-won, confirming he must pay 944 billion won ($706 million) to his ex-wife Roh Soh-yeong. The final ruling ends a nine-year legal battle over marital assets. Chey's legal team stated he respects the decision and will focus on his business operations.",
+      "whyItMatters": "The outcome concludes one of the most expensive high-profile corporate divorce cases in South Korea's history.",
+      "topic": "business",
+      "time": "2026-12-24T13:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Seoul",
+          "at": [
+            127,
+            37.5664
+          ],
+          "country": "KR"
+        },
+        {
+          "name": "South Korea",
+          "at": [
+            128.13,
+            36.385
+          ],
+          "country": "KR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "url": "https://bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "publishedAt": "2026-12-24T03:20:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "SK chairman to pay ex-wife US$706 million in South Korea’s ‘divorce of the century’",
+          "url": "https://scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
+          "publishedAt": "2026-12-24T06:50:56.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "South Korea's top court upholds SK Chairman Chey's divorce settlement",
+          "url": "https://asiaone.com/asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
+          "publishedAt": "2026-12-24T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "South Korea's Top Court Acquits Ex-President in Funding Case",
+          "url": "https://deccanchronicle.com/world/asia/south-koreas-top-court-acquits-ex-president-in-funding-case-2017088",
+          "publishedAt": "2026-12-24T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dunyanews.tv",
+          "title": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says",
+          "url": "https://dunyanews.tv/en/World/990008-seoul-court-orders-28-months-jail-for-unification-church-leader-yonh",
+          "publishedAt": "2026-12-24T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 68.3,
+      "countries": [
+        "KR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 127,
+          "lat": 37.5664,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              127,
+              37.5664
+            ],
+            "label": "Seoul",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The legal dispute over finances and corporate ownership began after the unraveling of Chey's marriage to Roh, the daughter of a former South Korean president.",
+        "keyPlayers": [
+          {
+            "name": "Chey Tae-won",
+            "role": "Chairman of SK Group"
+          },
+          {
+            "name": "Roh Soh-yeong",
+            "role": "Ex-wife of Chey Tae-won"
+          }
+        ],
+        "whatNext": "Chey's lawyers stated he will fulfill his financial obligations under the ruling and devote his efforts to SK Group's growth.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "South Korea's Supreme Court dismissed Chey's appeal and finalized the settlement."
+          }
+        ],
+        "simpler": "South Korea's highest court ordered a top business leader to pay his ex-wife $706 million after a nine-year legal fight."
+      }
+    },
+    {
+      "id": "ev-42d996d1a55a",
+      "headline": "Dutch court bans Meta smart glasses sales over privacy concerns",
+      "summary": "A court in the Netherlands ordered an immediate halt to the sale of Meta smart glasses, citing risks of covert recording and structural privacy breaches. The ruling also blocks Meta from using videos of local residents to train artificial intelligence.",
+      "whyItMatters": "The decision restricts a major consumer tech product in the country and highlights growing legal pushback against wearable devices equipped with built-in cameras.",
+      "topic": "technology",
+      "time": "2026-12-24T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Amsterdam",
+          "at": [
+            4.91667,
+            52.35
+          ],
+          "country": "NL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "publishedAt": "2026-12-24T14:01:14.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o",
+          "publishedAt": "2026-12-24T16:40:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-24T15:06:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clickondetroit.com",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://clickondetroit.com/business/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns",
+          "publishedAt": "2026-12-24T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kcci.com",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+          "url": "https://kcci.com/article/dutch-court-bans-sales-meta-glasses-netherlands-citing-privacy-concerns/74789483",
+          "publishedAt": "2026-12-24T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.1,
+      "countries": [
+        "NL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.91667,
+          "lat": 52.35,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "NL",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.91667,
+              52.35
+            ],
+            "label": "Amsterdam",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Consumer and privacy groups, including Consumentenbond, Offlimits, and The Firewall, brought the legal case against Meta over privacy safeguards.",
+        "keyPlayers": [
+          {
+            "name": "Mirjam de Witte",
+            "role": "Consumentenbond spokeswoman"
+          }
+        ],
+        "whatNext": "Meta stated that it fundamentally disagrees with the interim decision and plans to appeal the ruling.",
+        "timeline": [
+          {
+            "date": "2021",
+            "label": "Meta Ray-Ban smart glasses launched"
+          },
+          {
+            "date": "24 December 2026",
+            "label": "Dutch court orders immediate sales ban"
+          }
+        ],
+        "simpler": "A court in the Netherlands has banned the sale of Meta's smart glasses because their built-in cameras can record people without their knowledge, violating privacy."
       }
     },
     {
@@ -1717,6 +2185,161 @@
       }
     },
     {
+      "id": "ev-2f4769b87a93",
+      "headline": "Two Indian crew members missing after oil tanker attack off Oman",
+      "summary": "A Nicaragua-flagged oil tanker carrying Indian and Bangladeshi crew members was struck by a projectile off the coast of Shinas in the Gulf of Oman. Two Indian seafarers are missing and three others were injured.",
+      "whyItMatters": "The attack prompted rescue operations by Omani authorities and drew strong condemnation from New Delhi regarding maritime safety.",
+      "topic": "conflict",
+      "time": "2026-12-24T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Shinas",
+          "at": [
+            56.4658,
+            24.7433
+          ],
+          "country": "OM"
+        },
+        {
+          "name": "Gulf Of Oman",
+          "at": [
+            58,
+            25
+          ],
+          "country": "OM"
+        },
+        {
+          "name": "Sohar",
+          "at": [
+            56.7468,
+            24.3643
+          ],
+          "country": "OM"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "tribuneindia.com",
+          "title": "2 Indian seafarers missing after oil tanker struck by projectile off Oman coast",
+          "url": "https://tribuneindia.com/news/india/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast",
+          "publishedAt": "2026-12-24T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "Two Indian seafarers missing after projectile attack on oil tanker in Gulf of Oman: Sonowal",
+          "url": "https://calcuttanews.net/news/279523073/two-indian-seafarers-missing-after-projectile-attack-on-oil-tanker-in-gulf-of-oman-sonowal",
+          "publishedAt": "2026-12-24T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Two Indian crew missing after tankers struck off Oman coast",
+          "url": "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "publishedAt": "2026-12-24T16:04:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "prokerala.com",
+          "title": "Two Indian seafarers missing after tanker struck by projectile off Oman: Sonowal",
+          "url": "https://prokerala.com/news/articles/a1853148.html",
+          "publishedAt": "2026-12-24T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "globalarabnetwork.com",
+          "title": "Oil Tanker Struck by Unidentified Projectile Off Oman Coast",
+          "url": "https://english.globalarabnetwork.com/2026/12/24/oil-tanker-struck-by-unidentified-projectile-off-oman-coast",
+          "publishedAt": "2026-12-24T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 55.8,
+      "countries": [
+        "OM",
+        "IN",
+        "QA",
+        "BD"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 56.4658,
+          "lat": 24.7433,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "OM",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "QA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              56.4658,
+              24.7433
+            ],
+            "label": "Shinas",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              58,
+              25
+            ],
+            "label": "Gulf Of Oman",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              56.7468,
+              24.3643
+            ],
+            "label": "Sohar",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The oil tanker MT Al Tarf was at anchorage off Shinas when it was hit by an unidentified projectile.",
+        "keyPlayers": [
+          {
+            "name": "Sarbananda Sonowal",
+            "role": "Union Minister of Ports, Shipping and Waterways"
+          }
+        ],
+        "whatNext": "Omani coast guard authorities are continuing search and rescue operations for the missing crew members while the injured receive medical care.",
+        "timeline": [
+          {
+            "date": "24 December",
+            "label": "Tanker struck off Oman coast, search launched"
+          }
+        ],
+        "simpler": "An oil tanker near Oman was hit by a projectile, leaving two Indian sailors missing and three injured."
+      }
+    },
+    {
       "id": "ev-77bdfb3be169",
       "headline": "Russia begins 48-hour Christmas truce in Ukraine conflict",
       "summary": "The Russian Defense Ministry announced the start of a 48-hour ceasefire along the entire Ukrainian conflict frontline for Catholic Christmas. Moscow instructed its troops to observe a full halt to strikes from December 24 to December 26.",
@@ -2237,6 +2860,150 @@
       }
     },
     {
+      "id": "ev-0568b724aaa4",
+      "headline": "Rusia y Ucrania inician una tregua temporal impulsada por Estados Unidos",
+      "summary": "Rusia y Ucrania han dado inicio a una pausa temporal en los combates tras una iniciativa de Estados Unidos. La medida busca frenar los ataques en la línea de contacto durante las festividades actuales.",
+      "whyItMatters": "Esta pausa ofrece un alivio temporal a los habitantes afectados por el conflicto prolongado entre ambas naciones.",
+      "topic": "conflict",
+      "time": "2026-12-24T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "latribunadetoledo.es",
+          "title": "Trump celebra la tregua de Navidad entre Rusia y Ucrania",
+          "url": "https://latribunadetoledo.es/noticia/z2f1573fe-b4f0-4d97-a019590b04496c2c/202612/trump-celebra-la-tregua-de-navidad-entre-rusia-y-ucrania",
+          "publishedAt": "2026-12-24T10:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "anroca.com.ar",
+          "title": "Rusia y Ucrania iniciaron una tregua de 48 horas por Navidad tras bombardeos rusos",
+          "url": "https://anroca.com.ar/noticias/2026/12/24/238625-rusia-y-ucrania-iniciaron-una-tregua-de-48-horas-por-navidad-tras-bombardeos-rusos",
+          "publishedAt": "2026-12-24T13:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "sana.sy",
+          "title": "Entra en vigor la tregua navideña entre Rusia y Ucrania",
+          "url": "https://sana.sy/es/world/2350987",
+          "publishedAt": "2026-12-24T06:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "colombia.com",
+          "title": "La tensa tregua navideña entre Rusia y Ucrania tras ataques",
+          "url": "https://colombia.com/actualidad/internacionales/la-tensa-tregua-navidena-entre-rusia-y-ucrania-tras-ataques-617956",
+          "publishedAt": "2026-12-24T03:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "calibre800.com",
+          "title": "TRUMP CELEBRA LA ENTRADA EN VIGOR DE LA PRIMERA TREGUA NAVIDEÑA ENTRE RUSIA Y UCRANIA",
+          "url": "https://calibre800.com/2026/12/24/trump-celebra-la-entrada-en-vigor-de-la-primera-tregua-navidena-entre-rusia-y-ucrania",
+          "publishedAt": "2026-12-24T15:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 52.5,
+      "countries": [
+        "RU",
+        "UA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "El presidente de Estados Unidos, Donald Trump, anunció previamente que se acordaron tres treguas en torno a las festividades tras conversaciones con el liderazgo ruso.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente de Estados Unidos"
+          },
+          {
+            "name": "Dmitry Peskov",
+            "role": "Portavoz del Kremlin"
+          },
+          {
+            "name": "Marco Rubio",
+            "role": "Secretario de Estado de Estados Unidos"
+          }
+        ],
+        "whatNext": "Las partes esperan cumplir los compromisos para intentar poner fin al conflicto, aunque el Kremlin advirtió que responderá a cualquier violación por parte ucraniana y el Ministerio de Defensa ruso indicó que la medida se mantendrá hasta el final del día 26.",
+        "timeline": [
+          {
+            "date": "11 de diciembre",
+            "label": "Anuncio de conversaciones sobre treguas"
+          }
+        ],
+        "simpler": "Rusia y Ucrania han empezado una tregua corta para detener los ataques temporalmente gracias a la mediación de Estados Unidos."
+      }
+    },
+    {
       "id": "ev-5159de681687",
       "headline": "Court orders detention and escort for witness in wiretapping trial",
       "summary": "A court ordered the detention and escort of a witness to the prosecutor's office after he refused to testify on the merits in a wiretapping trial, citing confidentiality. He will be released because of his status as a practicing lawyer, which subjects him to a special legal jurisdiction.",
@@ -2728,6 +3495,104 @@
       }
     },
     {
+      "id": "ev-3304b08c92c1",
+      "headline": "Deadly suicide bombing targets funeral gathering in northwest Pakistan",
+      "summary": "A suicide bomber detonated an explosive vest during a funeral gathering in the village of Qambar Khel in Pakistan's Khyber Pakhtunkhwa province, resulting in multiple casualties. Reports on the exact number of dead varied between at least 19 and 27 people, with dozens more injured.",
+      "whyItMatters": "The attack is one of the most severe violent incidents in the region in years, raising immediate concerns over escalating local terrorism.",
+      "topic": "disaster",
+      "time": "2026-12-24T14:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Pakistan",
+          "at": [
+            68.546,
+            29.328
+          ],
+          "country": "PK"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+          "url": "https://tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+          "publishedAt": "2026-12-24T11:51:01.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "nordkurier.de",
+          "title": "Mindestens 27 Tote bei Selbstmordanschlag in Pakistan",
+          "url": "https://nordkurier.de/politik/mindestens-27-tote-bei-selbstmordanschlag-in-pakistan-5109471",
+          "publishedAt": "2026-12-24T11:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "suedostschweiz.ch",
+          "title": "Mindestens 17 Tote bei Selbstmordanschlag in Pakistan",
+          "url": "https://suedostschweiz.ch/schweiz-und-welt/mindestens-17-tote-bei-selbstmordanschlag-in-pakistan-2-2281163",
+          "publishedAt": "2026-12-24T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "rnz.de",
+          "title": "Terrorismus: Mindestens 17 Tote bei Selbstmordanschlag in Pakistan",
+          "url": "https://rnz.de/politik/nachrichten_artikel,-Terrorismus-Mindestens-17-Tote-bei-Selbstmordanschlag-in-Pakistan-_arid,2519184.html",
+          "publishedAt": "2026-12-24T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "wiwo.de",
+          "title": "Terrorismus: Mindestens 27 Tote bei Selbstmordanschlag in Pakistan",
+          "url": "https://wiwo.de/politik/ausland/terrorismus-mindestens-27-tote-bei-selbstmordanschlag-in-pakistan/100280134.html",
+          "publishedAt": "2026-12-24T12:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.6,
+      "countries": [
+        "PK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 68.546,
+          "lat": 29.328,
+          "zoom": 4.3
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "PK",
+            "tone": "alert"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The border region with Afghanistan has faced a sharp rise in militant attacks in recent years.",
+        "keyPlayers": [
+          {
+            "name": "Asif Ali Zardari",
+            "role": "Pakistani President"
+          },
+          {
+            "name": "Shehbaz Sharif",
+            "role": "Pakistani Prime Minister"
+          }
+        ],
+        "whatNext": "Prime Minister Shehbaz Sharif ordered an official investigation into the blast.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "Suicide bombing occurs during funeral"
+          }
+        ],
+        "simpler": "A suicide bomber attacked a funeral in northwest Pakistan, killing and injuring many people."
+      }
+    },
+    {
       "id": "ev-ac7e377b2e6a",
       "headline": "Deadly mudslides strike Peru amid heavy rains",
       "summary": "Heavy rainfall linked to El Nino triggered devastating mudslides in the San Gaban district of Peru's Andes mountains, leaving dozens of people dead and many more missing. Inter-city buses and cars were swept away by thick mud, severely hampering local rescue efforts.",
@@ -3071,6 +3936,125 @@
       }
     },
     {
+      "id": "ev-e42e70f80ce8",
+      "headline": "Greek retail shops and supermarkets set reduced hours for Christmas Eve",
+      "summary": "Commercial stores, supermarkets, and food markets across Greece adjusted their operating hours on Christmas Eve to accommodate holiday shoppers. Retail shops in Athens closed at 18:00, while supermarkets generally stayed open until later in the evening.",
+      "whyItMatters": "Consumers rushed to complete final purchases for festive meals and last-minute gifts before markets closed for the Christmas holidays.",
+      "topic": "society",
+      "time": "2026-12-24T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Athens",
+          "at": [
+            23.7333,
+            37.9833
+          ],
+          "country": "GR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "alphatv.gr",
+          "title": "Παραμονή Χριστουγέννων: Τι ώρα κλείνουν σήμερα καταστήματα και σούπερ μάρκετ",
+          "url": "https://alphatv.gr/koinonia/paramoni-xristougennon-ti-ora-kleinoun-simera-katastimata-kai-souper-market",
+          "publishedAt": "2026-12-24T10:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "madata.gr",
+          "title": "Εορταστικό ωράριο: Τι ώρα κλείνουν σήμερα καταστήματα και σούπερ μάρκετ",
+          "url": "https://madata.gr/epikairotita/economy/1002859-eortastiko-orario-ti-ora-kleinoyn-simera-katastimata-kai-soyper-market.html",
+          "publishedAt": "2026-12-24T11:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "inewsgr.com",
+          "title": "Παραμονή Χριστουγέννων: Πώς θα λειτουργήσουν σήμερα καταστήματα, σούπερ μάρκετ και αγορές τροφίμων",
+          "url": "https://inewsgr.com/441/paramoni-christougennon-pos-tha-leitourgisoun-simera-katastimata-souper-market-kai-agores-trofimon.htm",
+          "publishedAt": "2026-12-24T06:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "skai.gr",
+          "title": "Παραμονή Χριστουγέννων: To εορταστικό ωράριο σε καταστήματα και σούπερ μάρκετ",
+          "url": "https://skai.gr/news/greece/paramoni-xristougennon-to-eortastiko-orario-se-katastimata-kai-souper-market",
+          "publishedAt": "2026-12-24T11:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "kathimerini.gr",
+          "title": "Πώς θα λειτουργήσουν σήμερα εμπορικά καταστήματα και αγορές τροφίμων",
+          "url": "https://kathimerini.gr/economy/local/564676066/pos-tha-leitoyrgisoyn-simera-emporika-katastimata-kai-agores-trofimon",
+          "publishedAt": "2026-12-24T06:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.9,
+      "countries": [
+        "GR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 23.7333,
+          "lat": 37.9833,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              23.7333,
+              37.9833
+            ],
+            "label": "Athens",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-45676407",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Akademie_von_Athen.jpg/500px-Akademie_von_Athen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akademie_von_Athen.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Thomas Wolf , www.foto-tw.de",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0 de",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+          },
+          "alt": "Academy of Athens , Greece",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Greek retail guidelines dictate special festive operating hours ahead of official public holidays.",
+        "keyPlayers": [],
+        "whatNext": "Markets will remain closed on Christmas Day and the following day, with optional Sunday openings expected later in the week.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "Christmas Eve festive shopping hours"
+          },
+          {
+            "date": "25-26 December 2026",
+            "label": "Retail stores closed for Christmas holidays"
+          }
+        ],
+        "simpler": "Greek shops and supermarkets closed early on Christmas Eve so workers could celebrate the holiday."
+      }
+    },
+    {
       "id": "ev-d08e77d8552d",
       "headline": "US authorities release Venezuelan man shot by ICE and fire officer in Maine case",
       "summary": "A Venezuelan man shot by an ICE agent during a Texas traffic stop has been released from federal custody after nearly three months of detention. Meanwhile, the Department of Homeland Security fired the ICE officer responsible for the fatal shooting of a Colombian man in Maine earlier this year.",
@@ -3237,6 +4221,171 @@
           }
         ],
         "simpler": "A Venezuelan man shot by immigration officers in Texas was freed from custody, while the officer who killed a Colombian man in Maine was fired by the government."
+      }
+    },
+    {
+      "id": "ev-34741a0dfc22",
+      "headline": "Emergency declared in parts of Rostov-on-Don following drone attacks",
+      "summary": "An emergency situation was declared on certain streets in Rostov-on-Don after a night drone attack damaged buildings and a shopping center. Reports differ on the number of casualties, with sources mentioning one person dead and six injured, while another report states the death toll rose to two.",
+      "whyItMatters": "Residents in the affected areas face property damage, temporary displacement, and heating repairs as emergency services continue their work.",
+      "topic": "conflict",
+      "time": "2026-12-24T14:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Rostov",
+          "at": [
+            39.7139,
+            47.2364
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Millerovskiy",
+          "at": [
+            40.2808,
+            49.0594
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "interfax.ru",
+          "title": "В Ростове-на-Дону ввели режим ЧС в зоне падения БПЛА",
+          "url": "https://interfax.ru/russia/1138634",
+          "publishedAt": "2026-12-24T07:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "life.ru",
+          "title": "Один человек погиб и шестеро пострадали при атаке БПЛА на Ростовскую область",
+          "url": "https://life.ru/p/odin-chelovek-pogib-i-shestero-postradali-pri-atake-bpla-na-rostovskuyu-oblast",
+          "publishedAt": "2026-12-24T04:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "russiatoday.ru",
+          "title": "В Ростове-на-Дону на ряде улиц ввели режим ЧС после ночной атаки БПЛА",
+          "url": "https://russiatoday.ru/ussr/news/1727920-rostov-na-donu-ataka-rezhim-chs",
+          "publishedAt": "2026-12-24T08:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "vedomosti.ru",
+          "title": "Число погибших при атаке БПЛА на Ростов-на-Дону выросло до двух",
+          "url": "https://vedomosti.ru/society/news/2026/12/24/1423699-chislo-pogibshih-viroslo",
+          "publishedAt": "2026-12-24T14:45:00Z",
+          "language": "ru"
+        },
+        {
+          "outlet": "nakanune.ru",
+          "title": "ВСУ атаковали Ростовскую область, погиб один человек, пострадали шестеро",
+          "url": "https://nakanune.ru/news/2026/12/24/22899401",
+          "publishedAt": "2026-12-24T05:45:00Z",
+          "language": "ru"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46,
+      "countries": [
+        "RU",
+        "UA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 39.7139,
+          "lat": 47.2364,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              39.7139,
+              47.2364
+            ],
+            "label": "Rostov",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              40.2808,
+              49.0594
+            ],
+            "label": "Millerovskiy",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-152886501",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C_Russia.jpg/500px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83,_Russia.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Vyacheslav Argenberg",
+          "license": {
+            "id": "cc-by",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "alt": "View of Rostov-on-Don. Rostov-on-Don, Russia.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The drone attacks targeted several districts in the Rostov region overnight, prompting air defense responses and subsequent emergency measures.",
+        "keyPlayers": [],
+        "whatNext": "Search and rescue operations continue, damage assessments are underway, and a holiday truce mediated by the United States is scheduled to last until December 26.",
+        "timeline": [
+          {
+            "date": "24 December",
+            "label": "Emergency declared and holiday truce begins"
+          }
+        ],
+        "simpler": "Nighttime drone attacks in the Rostov region caused damage and casualties, leading local authorities to declare an emergency in parts of Rostov-on-Don."
       }
     },
     {
@@ -5632,110 +6781,6 @@
         ],
         "simpler": "Finnish fighter jets shot down an unknown flying drone over a safe area. Officials are searching for the pieces to find out where it came from."
       }
-    },
-    {
-      "id": "ev-48528e449a7a",
-      "headline": "Dense fog causes flight cancellations and delays at Delhi airport",
-      "summary": "Dense fog created poor visibility conditions that disrupted flight operations at Delhi's airport. Official sources report that airlines canceled around 20 flights and delayed more than 150, while flight tracking data showed even higher numbers.",
-      "whyItMatters": "Passengers faced long waits inside waiting aircraft and crowded terminals, prompting major airlines like Air India and IndiGo to issue travel advisories.",
-      "topic": "disaster",
-      "time": "2026-12-24T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "newindianexpress.com",
-          "title": "Dense fog impacts operations at Delhi airport; airlines cancel 20 flights, 150 delayed",
-          "url": "https://newindianexpress.com/india/2026/Dec/23/dense-fog-impacts-operations-at-delhi-airport-airlines-cancel-20-flights-150-delayed",
-          "publishedAt": "2026-12-23T17:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "thestar.com.my",
-          "title": "Nearly 20 flights cancelled, 150 delayed at Delhi airport amid dense fog",
-          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/23/nearly-20-flights-cancelled-150-delayed-at-delhi-airport-amid-dense-fog",
-          "publishedAt": "2026-12-23T12:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "newsx.com",
-          "title": "Delhi Airport Travel Alert: Over 200 Flights Delayed, Over 30 Cancelled Due To Dense Fog; Airlines Issue Warnings",
-          "url": "https://newsx.com/business/delhi-airport-travel-alert-over-200-flights-delayed-over-30-cancelled-due-to-dense-fog-airlines-issue-warnings-check-this-update-300756",
-          "publishedAt": "2026-12-23T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "tribuneindia.com",
-          "title": "100 flights face delays as dense fog impacts operations at Delhi airport",
-          "url": "https://tribuneindia.com/news/delhi/100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport",
-          "publishedAt": "2026-12-23T08:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "freepressjournal.in",
-          "title": "Dense Fog Disrupts Flight Operations At Delhi Airport, Over 150 Flights Delayed, 20 Cancelled; Air India, IndiGo Issue Advisories",
-          "url": "https://freepressjournal.in/india/dense-fog-disrupts-flight-operations-at-delhi-airport-over-150-flights-delayed-20-cancelled-air-india-indigo-issue-advisories",
-          "publishedAt": "2026-12-23T06:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 38.6,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 77.2167,
-          "lat": 28.6667,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "alert"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [
-        {
-          "id": "commons-26774964",
-          "kind": "photo",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bhopal_Shatabdi_Express%2C_New_Delhi%2C_2008_%284%29.JPG/500px-Bhopal_Shatabdi_Express%2C_New_Delhi%2C_2008_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhopal_Shatabdi_Express,_New_Delhi,_2008_(4).JPG",
-          "provider": "wikimedia-commons",
-          "author": "Bahnfrend",
-          "license": {
-            "id": "cc-by-sa",
-            "name": "CC BY-SA 3.0",
-            "url": "https://creativecommons.org/licenses/by-sa/3.0"
-          },
-          "alt": "View of platform 1 at New Delhi railway station , India, early on a foggy morning. At left is the Bhopal Shatabdi Express , which is awaiting departure for Bhopal Junction .",
-          "illustrative": true
-        }
-      ],
-      "deeper": null
     },
     {
       "id": "ev-563a25c7bc8d",
@@ -9316,144 +10361,6 @@
           "illustrative": true
         }
       ],
-      "deeper": null
-    },
-    {
-      "id": "ev-0834f90d19ac",
-      "headline": "Main Shooter in Balaji Telefilms Firing Case Arrested in Assam",
-      "summary": "Mumbai Crime Branch, aided by the Delhi Police Special Cell, arrested the alleged main shooter, Himanshu Goswami, from a hotel in Guwahati, Assam. Police also detained three alleged members of the Rana gang in Gwalior, Madhya Pradesh, for allegedly helping Goswami evade arrest.",
-      "whyItMatters": "Authorities stated that Goswami was planning to flee the country to Myanmar after an initial plan to escape to Nepal failed. The arrests bring the total number of individuals held in connection with the recent firing incidents in Goa and outside Ekta Kapoor's Mumbai office to eight.",
-      "topic": "conflict",
-      "time": "2026-12-23T19:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Guwahati",
-          "at": [
-            91.7333,
-            26.1833
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Mumbai",
-          "at": [
-            72.8258,
-            18.975
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "bhaskar.com",
-          "title": "बालाजी टेलिफिल्म्स गोळीबार प्रकरणात मोठी कारवाई: मुख्य शूटर हिमांशू गोस्वामीला गुवाहाटीतून अटक, तर ग्वाल्हेरमधून 3 कथित साथीदार ताब्यात - Balaji Telefilms Firing Case; Main Shooter Himanshu Goswami Arrested",
-          "url": "https://divyamarathi.bhaskar.com/local/maharashtra/news/balaji-telefilms-firing-case-shooter-himanshu-goswami-arrested-140072403.html",
-          "publishedAt": "2026-12-23T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "freepressjournal.in",
-          "title": "Balaji Telefilms Firing Case: Main Shooter Himanshu Goswami Planned To Escape To Myanmar But Assam Police Foiled It; 3 Rana Gang Members Held",
-          "url": "https://freepressjournal.in/mumbai/balaji-telefilms-firing-case-main-shooter-himanshu-goswami-planned-to-escape-to-myanmar-but-assam-police-foiled-it-3-rana-gang-members-held",
-          "publishedAt": "2026-12-23T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiagazette.com",
-          "title": "Balaji Telefilms firing case: Another accused held, total arrests reach eight",
-          "url": "https://indiagazette.com/news/279520243/balaji-telefilms-firing-case-another-accused-held-total-arrests-reach-eight",
-          "publishedAt": "2026-12-23T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bollywoodhungama.com",
-          "title": "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held",
-          "url": "https://bollywoodhungama.com/news/bollywood/balaji-telefilms-firing-case-alleged-main-shooter-himanshu-goswamis-brother-arrested-eighth-accused-held",
-          "publishedAt": "2026-12-23T13:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bignewsnetwork.com",
-          "title": "Balaji Telefilms Firing Case: Four accused produced before in-charge court",
-          "url": "https://bignewsnetwork.com/news/279521246/balaji-telefilms-firing-case-four-accused-produced-before-in-charge-court",
-          "publishedAt": "2026-12-23T18:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 32.8,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 82.27955,
-          "lat": 22.57915,
-          "zoom": 3.2138997787462342
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "alert"
-          },
-          {
-            "type": "arc",
-            "id": "route",
-            "from": [
-              91.7333,
-              26.1833
-            ],
-            "to": [
-              72.8258,
-              18.975
-            ],
-            "kind": "other",
-            "animated": true
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              91.7333,
-              26.1833
-            ],
-            "label": "Guwahati",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              72.8258,
-              18.975
-            ],
-            "label": "Mumbai",
-            "emphasis": "secondary"
-          },
-          {
-            "type": "marker",
-            "id": "place-2",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
       "deeper": null
     },
     {

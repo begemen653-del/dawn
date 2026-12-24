@@ -4,13 +4,13 @@
   "scope": "global",
   "title": "Global",
   "eventIds": [
+    "ev-0598834e7736",
+    "ev-270ff0c3afd3",
+    "ev-fd4cb4eea833",
+    "ev-42d996d1a55a",
     "ev-3f7b587b3e01",
     "ev-3cd149c1787f",
     "ev-a302f8f3f21f",
-    "ev-48d112e95a21",
-    "ev-d8ebe7f1c5c7",
-    "ev-7c092309b4d3",
-    "ev-e8b7f220f140",
-    "ev-98a044e8d3ad"
+    "ev-48d112e95a21"
   ]
 }
