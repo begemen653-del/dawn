@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "SL",
   "title": "Sierra Leone",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Sierra Leone in the last 24 hours."
+  "eventIds": [
+    "ev-310a289e389b",
+    "ev-5cd446663949"
+  ]
 }

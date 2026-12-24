@@ -1,13 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "LB",
   "title": "Lebanon",
   "eventIds": [
     "ev-b6f88526b99a",
-    "ev-99cc7accd50d",
-    "ev-9a63c5a16258",
-    "ev-59f495cde7ac",
-    "ev-89b1298cd03c"
+    "ev-8b06e9f377e1"
   ]
 }

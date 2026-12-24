@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "KG",
   "title": "Kyrgyzstan",
-  "eventIds": [
-    "ev-da8ba9621c53"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Kyrgyzstan in the last 24 hours."
 }

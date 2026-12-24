@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "PY",
   "title": "Paraguay",
   "eventIds": [
-    "ev-57ede6e45d59",
-    "ev-3d0a5765dcba"
+    "ev-793de7e2d8b2",
+    "ev-eed4765b6409",
+    "ev-fae63dd26fb1",
+    "ev-7bc9fc63297f"
   ]
 }

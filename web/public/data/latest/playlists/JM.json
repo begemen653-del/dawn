@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "JM",
   "title": "Jamaica",
-  "eventIds": [
-    "ev-3328000a9630",
-    "ev-e06a8200c656"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Jamaica in the last 24 hours."
 }

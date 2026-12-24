@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "LY",
   "title": "Libya",
   "eventIds": [
-    "ev-5545d3ae7ebe",
-    "ev-6dfb36f7ebed"
+    "ev-cd68bcb40006",
+    "ev-f9e44f0adb7a",
+    "ev-3fb07199bb69"
   ]
 }

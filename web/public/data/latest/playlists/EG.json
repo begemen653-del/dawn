@@ -1,11 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "EG",
   "title": "Egypt",
   "eventIds": [
-    "ev-636c66d1d089",
-    "ev-5a17b7996306",
-    "ev-7db033a3e88e"
+    "ev-e3eafb48edcb",
+    "ev-c0d675841662",
+    "ev-9a3d5f794bf1",
+    "ev-ec1465c43c4f",
+    "ev-fe50a697aad6",
+    "ev-3fb07199bb69"
   ]
 }

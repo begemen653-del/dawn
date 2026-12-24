@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "LC",
   "title": "Saint Lucia",
-  "eventIds": [
-    "ev-2d543eba854c",
-    "ev-c1b2dd31d190"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Saint Lucia in the last 24 hours."
 }

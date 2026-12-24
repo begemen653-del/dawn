@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "LS",
   "title": "Lesotho",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Lesotho in the last 24 hours."
+  "eventIds": [
+    "ev-5e66dc52ee9e",
+    "ev-fe3cbe0e629d"
+  ]
 }

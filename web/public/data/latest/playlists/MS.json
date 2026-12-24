@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "scope": "MS",
   "title": "Montserrat",
-  "eventIds": [
-    "ev-c1b2dd31d190"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Montserrat in the last 24 hours."
 }
