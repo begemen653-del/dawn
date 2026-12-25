@@ -3,6 +3,7 @@
   "date": "2026-12-25",
   "scope": "KZ",
   "title": "Kazakhstan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Kazakhstan in the last 24 hours."
+  "eventIds": [
+    "ev-86a8b5ee6335"
+  ]
 }

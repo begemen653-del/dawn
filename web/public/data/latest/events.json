@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T03:31:11.489Z",
+  "generatedAt": "2026-12-25T17:01:13.818Z",
   "events": [
     {
       "id": "ev-802c52d33024",
@@ -190,6 +190,166 @@
       }
     },
     {
+      "id": "ev-56ce644c2a7a",
+      "headline": "Queen Camilla misses Sandringham Christmas service with flu",
+      "summary": "Queen Camilla missed the royal family's traditional Christmas Day church service at Sandringham on December 25, 2026, due to seasonal flu. King Charles III led other members of the royal family to St Mary Magdalene Church as the queen prioritized rest.",
+      "whyItMatters": "The absence disrupted traditional holiday plans and prevented the queen from greeting well-wishers, though she hoped to join private family celebrations later in the day.",
+      "topic": "culture",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Sandringham",
+          "at": [
+            0.516667,
+            52.8333
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Buckingham Palace",
+          "at": [
+            -0.133333,
+            51.5
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+          "url": "https://theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+          "publishedAt": "2026-12-25T10:51:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "King Charles III leads royal family at Sandringham Christmas service",
+          "url": "https://euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
+          "publishedAt": "2026-12-25T15:00:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Britain's Queen Camilla misses Christmas Day church service due to flu",
+          "url": "https://aa.com.tr/en/europe/britains-queen-camilla-misses-christmas-day-church-service-due-to-flu/4171105",
+          "publishedAt": "2026-12-25T14:12:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clydebankpost.co.uk",
+          "title": "Queen to miss Sandringham service as she recovers from flu, Palace says",
+          "url": "https://clydebankpost.co.uk/news/national/26847381.queen-miss-sandringham-service-recovers-flu-palace-says",
+          "publishedAt": "2026-12-25T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "irvinetimes.com",
+          "title": "Royal family to attend Christmas Day service at Sandringham",
+          "url": "https://irvinetimes.com/news/national/26847315.royal-family-attend-christmas-day-service-sandringham",
+          "publishedAt": "2026-12-25T03:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 99.8,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 0.516667,
+          "lat": 52.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              0.516667,
+              52.8333
+            ],
+            "label": "Sandringham",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -0.133333,
+              51.5
+            ],
+            "label": "Buckingham Palace",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-6488843",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Buckingham_Palace%2C_London_-_April_2009.jpg/500px-Buckingham_Palace%2C_London_-_April_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Diliff",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Buckingham Palace in London, England. taken by myself with a Canon 5D and 24-105mm f/4L IS lens.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The British royal family traditionally celebrates Christmas with carols and prayers at St Mary Magdalene church on the King's private Sandringham estate in Norfolk.",
+        "keyPlayers": [
+          {
+            "name": "Queen Camilla",
+            "role": "Queen of the United Kingdom"
+          },
+          {
+            "name": "King Charles III",
+            "role": "King of the United Kingdom"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "25 December 2026",
+            "label": "Christmas Day service held at Sandringham"
+          }
+        ],
+        "simpler": "Britain's Queen Camilla had to stay home from the family's Christmas church service because she has the flu. King Charles led the rest of the family to church instead."
+      }
+    },
+    {
       "id": "ev-9062729fb625",
       "headline": "Russia and Ukraine accuse each other of Christmas ceasefire violations",
       "summary": "A U.S.-brokered Christmas ceasefire took effect between Russia and Ukraine, but both sides quickly accused each other of violating the agreement in frontline areas. Meanwhile, Ukrainian President Volodymyr Zelenskyy and European leaders called for the temporary holiday truces to be extended.",
@@ -350,6 +510,425 @@
           }
         ],
         "simpler": "Russia and Ukraine agreed to a temporary Christmas ceasefire, but both sides reported violations almost immediately."
+      }
+    },
+    {
+      "id": "ev-e2f21269d7a1",
+      "headline": "Trump says he will sign bill restricting China's access to AI chips",
+      "summary": "U.S. President Donald Trump stated on December 25, 2026, that he will sign the Export Controls Modernisation Act, which restricts Beijing's access to advanced computing chips. China urged Washington not to enact the legislation, warning of resolute countermeasures.",
+      "whyItMatters": "The legislation risks destabilizing global semiconductor supply chains and thwarting artificial intelligence cooperation, while testing U.S.-China trade relations.",
+      "topic": "technology",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Miami",
+          "at": [
+            -80.1937,
+            25.7743
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+          "url": "https://thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+          "publishedAt": "2026-12-25T11:48:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "publishedAt": "2026-12-25T10:56:42.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+          "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+          "publishedAt": "2026-12-25T08:54:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wjct.org",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://news.wjct.org/national-news/2026-12-25/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips",
+          "publishedAt": "2026-12-25T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wboc.com",
+          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "url": "https://wboc.com/news/international/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/article_430e5355-f014-5e4a-8b74-c49b39f002e8.html",
+          "publishedAt": "2026-12-25T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Tagesschau",
+          "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+          "url": "https://tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+          "publishedAt": "2026-12-25T07:40:55.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "rheinpfalz.de",
+          "title": "China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
+          "url": "https://rheinpfalz.de/wirtschaft_artikel,-china-droht-den-usa-im-chipstreit-erneut-mit-gegenma%C3%9Fnahmen-_arid,5961419.html",
+          "publishedAt": "2026-12-25T05:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "wiwo.de",
+          "title": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
+          "url": "https://wiwo.de/unternehmen/technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen/100280212.html",
+          "publishedAt": "2026-12-25T07:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "gmx.ch",
+          "title": "China droht den USA im Chipstreit erneut mit Gegenmassnahmen",
+          "url": "https://gmx.ch/magazine/politik/us-politik/china-droht-usa-chipstreit-gegenmassnahmen-43086036",
+          "publishedAt": "2026-12-25T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "spiegel.de",
+          "title": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+          "url": "https://spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30",
+          "publishedAt": "2026-12-25T06:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 95.4,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -80.1937,
+              25.7743
+            ],
+            "label": "Miami",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28253642",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/500px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "US Capitol at dusk as seen from the eastern side",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The bill gained strong bipartisan support in Congress following revelations that advanced Nvidia artificial intelligence chips had reached China.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President"
+          },
+          {
+            "name": "Guo Jiakun",
+            "role": "Chinese Foreign Ministry Spokesperson"
+          }
+        ],
+        "whatNext": "President Trump intends to review the legislation and use presidential discretion to decide which chips can be sold globally.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "Congress passes the Export Controls Modernisation Act and Trump announces his intent to sign"
+          },
+          {
+            "date": "25 December 2026",
+            "label": "China warns of countermeasures if the bill is implemented"
+          }
+        ],
+        "simpler": "President Trump announced he will sign a new law limiting China's access to powerful U.S. computer chips. China warned that it will take countermeasures if the bill goes into effect."
+      }
+    },
+    {
+      "id": "ev-f8ec97e666a8",
+      "headline": "Finland says downed unmanned object was likely a Russian cruise missile",
+      "summary": "Finnish President Alexander Stubb announced on December 25, 2026, that an unmanned object shot down in Finnish airspace two days prior was \"highly likely\" an armed Russian Kh-101 cruise missile. Authorities stated there is no indication the incident was a deliberate attack against Finland.",
+      "whyItMatters": "The rare military action marks the first time Finland has opened fire on a hostile target within its borders since World War II, prompting expressions of solidarity from NATO allies.",
+      "topic": "conflict",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Helsinki",
+          "at": [
+            24.9342,
+            60.1756
+          ],
+          "country": "FI"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Finnish President says downed object was likely Russian cruise missile",
+          "url": "https://thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+          "publishedAt": "2026-12-25T14:34:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Downed unmanned object likely Russian missile: Finland",
+          "url": "https://hurriyetdailynews.com/downed-unmanned-object-likely-russian-missile-finland-231006",
+          "publishedAt": "2026-12-25T11:38:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Finland downed suspected Russian cruise missile, Stubb says",
+          "url": "https://dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-25T13:45:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+          "publishedAt": "2026-12-25T15:10:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Finland summons Russian ambassador over Dec. 23 airspace violation",
+          "url": "https://aa.com.tr/en/europe/finland-summons-russian-ambassador-over-dec-23-airspace-violation/4170998",
+          "publishedAt": "2026-12-25T12:48:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Tagesschau",
+          "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+          "url": "https://tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+          "publishedAt": "2026-12-25T14:09:48.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "volksstimme.de",
+          "title": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab",
+          "url": "https://volksstimme.de/deutschland-und-welt/politik/finnland-schiesst-russische-rakete-ab-nato-reagiert-4379712",
+          "publishedAt": "2026-12-25T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "weser-kurier.de",
+          "title": "Finnland schießt russische Rakete ab",
+          "url": "https://weser-kurier.de/politik/ausland/finnland-schiesst-russische-rakete-ab-nato-reagiert-doc891ykjgjt1g82lc638q",
+          "publishedAt": "2026-12-25T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "ksta.de",
+          "title": "Finnland hat mit Sprengstoff bestückte russische Rakete abgeschossen",
+          "url": "https://ksta.de/politik/finnland-mit-sprengstoff-bestueckte-russische-rakete-abgeschossen-1448345",
+          "publishedAt": "2026-12-25T12:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "suedostschweiz.ch",
+          "title": "Finnland schiesst russische Rakete ab",
+          "url": "https://suedostschweiz.ch/schweiz-und-welt/finnland-schiesst-russische-rakete-ab-nato-reagiert-2-2282018",
+          "publishedAt": "2026-12-25T15:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 93.9,
+      "countries": [
+        "FI",
+        "RU",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 24.9342,
+          "lat": 60.1756,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "FI",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              24.9342,
+              60.1756
+            ],
+            "label": "Helsinki",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-178969701",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Helsingfors_domkyrka_November_2025_01.jpg/500px-Helsingfors_domkyrka_November_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helsingfors_domkyrka_November_2025_01.jpg",
+          "provider": "wikimedia-commons",
+          "author": "ArildV",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Helsinki Cathedral (Finnish: Helsingin tuomiokirkko, Suurkirkko; Swedish: Helsingfors domkyrka, Storkyrkan) is the Finnish Evangelical Lutheran cathedral of the Diocese of Helsinki, located in the ne…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Finland's fighter jets intercepted and shot down the object over a forest in central Finland on December 23, 2026, after it crossed the eastern border.",
+        "keyPlayers": [
+          {
+            "name": "Alexander Stubb",
+            "role": "President of Finland"
+          },
+          {
+            "name": "Mark Rutte",
+            "role": "NATO Secretary General"
+          }
+        ],
+        "whatNext": "An investigation into the airspace violation remains underway, and Finland has summoned the Russian ambassador.",
+        "timeline": [
+          {
+            "date": "23 December 2026",
+            "label": "Finnish fighter jets shoot down an unidentified object entering airspace from Russia"
+          },
+          {
+            "date": "25 December 2026",
+            "label": "Finnish President Stubb identifies the downed object as likely a Russian Kh-101 cruise missile"
+          }
+        ],
+        "simpler": "Finland's president said an object shot down by fighter jets in Finnish airspace was likely an armed Russian cruise missile that strayed across the border."
       }
     },
     {
@@ -554,6 +1133,100 @@
       }
     },
     {
+      "id": "ev-6cab63c0f451",
+      "headline": "Suspected AI hack exposes traveler data in South Korea",
+      "summary": "South Korean authorities reported on December 25, 2026, that a suspected artificial intelligence cyberattack compromised the personal data of approximately 860,000 travelers.",
+      "whyItMatters": "The massive data breach exposes hundreds of thousands of people to potential privacy risks and highlights vulnerabilities in customs and travel databases.",
+      "topic": "technology",
+      "time": "2026-12-25T16:09:27.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Seoul",
+          "at": [
+            127,
+            37.5664
+          ],
+          "country": "KR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+          "url": "https://scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+          "publishedAt": "2026-12-25T07:14:47.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+          "url": "https://aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+          "publishedAt": "2026-12-25T16:09:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "South Korea says suspected AI hack exposes data of 86,000 travellers",
+          "url": "https://asiaone.com/asia/south-korea-suspected-ai-hack-exposes-data-86k-travellers",
+          "publishedAt": "2026-12-25T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "news.tuoitre.vn",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+          "url": "https://news.tuoitre.vn/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-103261225141615906.htm",
+          "publishedAt": "2026-12-25T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thehindubusinessline.com",
+          "title": "South Korea customs agency says suspected AI hack exposed data of about 8,60,000 people",
+          "url": "https://thehindubusinessline.com/info-tech/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/article71855742.ece",
+          "publishedAt": "2026-12-25T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 83.5,
+      "countries": [
+        "KR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 127,
+          "lat": 37.5664,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              127,
+              37.5664
+            ],
+            "label": "Seoul",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The sources don't say.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "South Korea's customs agency announced that a suspected AI-related cyberattack exposed the personal information of about 860,000 travelers."
+      }
+    },
+    {
       "id": "ev-4030ae4300aa",
       "headline": "Catherine Pollard sworn in as first female UN caretaker chief",
       "summary": "Guyanese diplomat Catherine Pollard was unanimously approved by the UN General Assembly to serve as interim United Nations Secretary-General for two months starting January 1. She becomes the first woman in the organization's 81-year history to lead it, following a deadlock in the Security Council.",
@@ -752,6 +1425,117 @@
           }
         ],
         "simpler": "Guyanese diplomat Catherine Pollard became the first woman to lead the United Nations, taking over as interim secretary-general for two months."
+      }
+    },
+    {
+      "id": "ev-322509c9c5fb",
+      "headline": "Trump Talks Santa, Watches, and 'Home Alone 2' on Christmas Eve",
+      "summary": "U.S. President Donald Trump spent Christmas Eve taking traditional phone calls from children tracking Santa Claus through NORAD and speaking with members of the military. During the calls from his Mar-a-Lago estate in Florida, he promoted his brand of watches, referenced his cameo in 'Home Alone 2', and briefly discussed foreign policy topics like Iran and Venezuela.",
+      "whyItMatters": "The holiday tradition combined lighthearted interactions with children with unconventional commentary and product self-promotion by the president.",
+      "topic": "politics",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Palm Beach",
+          "at": [
+            -80.0364,
+            26.7056
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
+          "url": "https://thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece",
+          "publishedAt": "2026-12-25T05:30:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "whtimes.co.uk",
+          "title": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
+          "url": "https://whtimes.co.uk/news/national/26847339.donald-trump-discusses-home-alone-2-iran-chats-children-military",
+          "publishedAt": "2026-12-25T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newsday.com",
+          "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
+          "url": "https://newsday.com/news/nation/trump-christmas-calls-norad-kids-v97965",
+          "publishedAt": "2026-12-25T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wdbo.com",
+          "title": "Trump talks Lee Greenwood and 'Home Alone 2' during Christmas calls",
+          "url": "https://wdbo.com/news/politics/iran-his-watches/FHMUHTFMRM6MVGRLLDRJKQNWJ4",
+          "publishedAt": "2026-12-25T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcphiladelphia.com",
+          "title": "What Trump told kids and service members on Christmas Eve",
+          "url": "https://nbcphiladelphia.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4517416",
+          "publishedAt": "2026-12-25T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 73.2,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -80.0364,
+          "lat": 26.7056,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -80.0364,
+              26.7056
+            ],
+            "label": "Palm Beach",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "President Trump has maintained the holiday tradition of speaking to families calling the North American Aerospace Defense Command (NORAD) since his first term in office.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President"
+          },
+          {
+            "name": "Melania Trump",
+            "role": "First Lady"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "While participating in traditional holiday phone calls to talk about Santa with children and troops, U.S. President Donald Trump also promoted his own watches and talked about movies."
       }
     },
     {
@@ -1092,6 +1876,149 @@
       }
     },
     {
+      "id": "ev-86a8b5ee6335",
+      "headline": "China shares lab findings with WHO on first MERS cases since 2015",
+      "summary": "China shared laboratory findings with the World Health Organization regarding three human cases of MERS confirmed in Urumqi, Xinjiang, which are China's first reported infections since 2015. One patient has died and two are hospitalized, while the source of the infection remains under investigation with no direct exposure to camels identified so far.",
+      "whyItMatters": "Health authorities are closely monitoring the cases because MERS is a severe respiratory illness with epidemic potential, prompting international expert review.",
+      "topic": "health",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Xinjiang",
+          "at": [
+            116.274,
+            27.7481
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "dailysabah.com",
+          "title": "China shares lab findings as WHO probes 1st MERS cases since 2015",
+          "url": "https://dailysabah.com/world/europe/china-shares-lab-findings-as-who-probes-1st-mers-cases-since-2015",
+          "publishedAt": "2026-12-25T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "miragenews.com",
+          "title": "WHO Advisory Group Issues Statement on MERS Coronavirus",
+          "url": "https://miragenews.com/who-advisory-group-issues-statement-on-mers-1800185",
+          "publishedAt": "2026-12-25T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "adnkronos.com",
+          "title": "Casi Mers in Cina, Oms convoca esperti: si indaga su cammelli e la pista Kazakistan",
+          "url": "https://adnkronos.com/internazionale/esteri/casi-mers-cina-oms-esperti-cammelli-kazakistan_4AtAiC0e9UO9TQ1J5ZwYBL",
+          "publishedAt": "2026-12-25T09:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "abril.com.br",
+          "title": "China divulga resultados de laboratório em três casos de coronavírus Mers, diz OMS",
+          "url": "https://veja.abril.com.br/saude/china-divulga-resultados-de-laboratorio-em-tres-casos-de-coronavirus-mers-diz-oms",
+          "publishedAt": "2026-12-25T15:45:00Z",
+          "language": "pt"
+        },
+        {
+          "outlet": "listindiario.com",
+          "title": "China comunica resultados de laboratorio en tres casos de coronavirus MERS, dice OMS",
+          "url": "https://listindiario.com/las-mundiales/china/20261224/china-comunica-resultados-laboratorio-tres-casos-coronavirus-mers-dice-oms_934978.html",
+          "publishedAt": "2026-12-25T08:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.5,
+      "countries": [
+        "CN",
+        "KZ",
+        "SA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 116.274,
+          "lat": 27.7481,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "KZ",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "SA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              116.274,
+              27.7481
+            ],
+            "label": "Xinjiang",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "China notified the WHO on December 18 of the three laboratory-confirmed MERS cases in Urumqi, Xinjiang, marking the country's first reported infections with the virus since 2015.",
+        "keyPlayers": [],
+        "whatNext": "The source of the infection remains under investigation by authorities.",
+        "timeline": [
+          {
+            "date": "18 December 2026",
+            "label": "China notified WHO of three MERS cases"
+          },
+          {
+            "date": "23 December 2026",
+            "label": "WHO convened its Technical Advisory Group on Virus Evolution"
+          }
+        ],
+        "simpler": "China reported three human cases of a severe respiratory virus called MERS to the World Health Organization, leading health experts to meet and review the findings while the source of the infection is still being investigated."
+      }
+    },
+    {
       "id": "ev-1ca3930da2ab",
       "headline": "Christmas Eve spacewalk on ISS delayed by connector issue",
       "summary": "A Christmas Eve spacewalk by two astronauts to replace a failed external cooling pump on the International Space Station was derailed by a stubborn connector. Flight controllers delayed the repair attempt until Saturday after failing to remove one of the ammonia lines.",
@@ -1379,6 +2306,288 @@
           }
         ],
         "simpler": "Bangladesh's former leader, who has been living in exile in India since 2024, plans to return home by December 26 despite political tensions and legal threats."
+      }
+    },
+    {
+      "id": "ev-db61fe5f1dc8",
+      "headline": "Japan Approves Record Defense Budget Focused on Drones and Stealth",
+      "summary": "The Japanese Cabinet approved a record-breaking defense budget of over 13.4 trillion yen ($82.8 billion) for the upcoming fiscal year. The spending plan prioritizes uncrewed drones and stealth strike capabilities in response to increased naval activity by China in the Pacific.",
+      "whyItMatters": "The nearly 50% jump in defense spending marks the start of a multiyear national security strategy aimed at bolstering regional security and addressing Japan's aging population with automated military technology.",
+      "topic": "politics",
+      "time": "2026-12-25T16:29:51.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tokyo",
+          "at": [
+            139.751,
+            35.685
+          ],
+          "country": "JP"
+        },
+        {
+          "name": "Japan",
+          "at": [
+            138.442,
+            36.143
+          ],
+          "country": "JP"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+          "url": "https://thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+          "publishedAt": "2026-12-25T09:37:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Japan approves a record €77.3 billion defence budget",
+          "url": "https://euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+          "publishedAt": "2026-12-25T16:29:51.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcnews.com",
+          "title": "Japan approves a record $83B defense budget, ramping up drones and stealth strike",
+          "url": "https://nbcnews.com/world/asia/japan-approves-record-83b-defense-budget-ramping-drones-stealth-strike-rcna616386",
+          "publishedAt": "2026-12-25T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Japan approves record $937 billion budget, defence outlay jumps nearly 50%",
+          "url": "https://moneycontrol.com/world/japan-approves-record-937-billion-budget-defence-outlay-jumps-nearly-50-article-14111245.html",
+          "publishedAt": "2026-12-25T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wn.com",
+          "title": "Japan's cabinet approves record budget, raising sustainability questions",
+          "url": "https://article.wn.com/view/2026/12/25/Japans_cabinet_approves_record_budget_raising_sustainability_2",
+          "publishedAt": "2026-12-25T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 67.2,
+      "countries": [
+        "JP",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 139.751,
+          "lat": 35.685,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JP",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              139.751,
+              35.685
+            ],
+            "label": "Tokyo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-179962435",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/500px-Tokyo_Tower%2C_Minato_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+          "provider": "wikimedia-commons",
+          "author": "David Kernan",
+          "license": {
+            "id": "cc-by",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "alt": "A high-angle night photograph of Tokyo , Japan. The Tokyo Tower is prominently illuminated in its traditional orange \"Landmark Light.\" To the left, several modern skyscrapers are visible, including t…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Japan has experienced worsening tensions with China for over a year following remarks about Taiwan by Prime Minister Sanae Takaichi, alongside growing military activity near southwestern Japan and Iwo Jima.",
+        "keyPlayers": [
+          {
+            "name": "Sanae Takaichi",
+            "role": "Prime Minister of Japan"
+          },
+          {
+            "name": "Shinjiro Koizumi",
+            "role": "Defense Minister of Japan"
+          }
+        ],
+        "whatNext": "The draft budget moves toward the fiscal year beginning in April as part of a strategy aiming for 66.3 trillion yen in defense spending over five years.",
+        "timeline": [
+          {
+            "date": "December 18, 2026",
+            "label": "Cabinet approved security document revision"
+          },
+          {
+            "date": "December 25, 2026",
+            "label": "Japanese Cabinet approved record draft defense budget"
+          }
+        ],
+        "simpler": "Japan's government approved a huge record budget to buy more military drones and submarines, responding to growing security worries involving China."
+      }
+    },
+    {
+      "id": "ev-f87c1d93f0d8",
+      "headline": "OpenAI CEO Sam Altman warns AI reached turning point and urges oversight",
+      "summary": "OpenAI CEO Sam Altman stated that artificial intelligence models can now outperform humans in certain key areas, marking an urgent turning point. He renewed his call for the U.S. federal government to establish clearer oversight and a dedicated regulatory agency.",
+      "whyItMatters": "Rapid advancements in artificial intelligence and growing competitive pressure among leading companies prompt industry leaders to seek formal government direction on safety and security.",
+      "topic": "ai",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+          "url": "https://thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
+          "publishedAt": "2026-12-25T05:20:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wmtw.com",
+          "title": "Altman warns AI has reached turning point, urges federal oversight",
+          "url": "https://wmtw.com/article/altman-warn-ai-turning-point-stronger-federal-oversight/74792430",
+          "publishedAt": "2026-12-25T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+          "url": "https://asiaone.com/digital/openai-sam-altman-warns-ai-turning-point-urges-stronger-federal-oversight",
+          "publishedAt": "2026-12-25T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thehindubusinessline.com",
+          "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+          "url": "https://thehindubusinessline.com/info-tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855493.ece",
+          "publishedAt": "2026-12-25T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcphiladelphia.com",
+          "title": "OpenAI CEO Sam Altman calls for new federal agency to regulate AI",
+          "url": "https://nbcphiladelphia.com/news/national-international/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/4517428",
+          "publishedAt": "2026-12-25T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "OpenAI executives visited Washington, D.C. earlier in the month to discuss creating a federal agency to regulate AI alongside an international body.",
+        "keyPlayers": [
+          {
+            "name": "Sam Altman",
+            "role": "OpenAI CEO"
+          },
+          {
+            "name": "Greg Brockman",
+            "role": "OpenAI President"
+          }
+        ],
+        "whatNext": "The federal government may consider proposals regarding the establishment of new regulatory bodies for artificial intelligence.",
+        "timeline": [
+          {
+            "date": "23 December 2026",
+            "label": "Sam Altman posted his public appeal for federal oversight."
+          }
+        ],
+        "simpler": "The head of OpenAI says artificial intelligence has become smarter than humans in some ways, and he wants the U.S. government to create new rules to keep the technology safe."
       }
     },
     {
@@ -1683,6 +2892,161 @@
           }
         ],
         "simpler": "A bus driver in Singapore who was experiencing a mental health crisis crashed into dozens of cars during a high-speed chase before police shot him."
+      }
+    },
+    {
+      "id": "ev-a9e3315c79e6",
+      "headline": "Bangladesh Braces for Possible Return of Ousted Former PM Hasina",
+      "summary": "Ousted former Prime Minister Sheikh Hasina plans to return to Bangladesh from India on December 28 via the Benapole land border crossing, according to an announcement by her Awami League party. Dhaka's High Commission spokesperson has warned that the entry plan is considered illegal and that law enforcement will respond accordingly.",
+      "whyItMatters": "The announced return has heightened national tensions following a deadly student-led uprising in August 2024 that removed Hasina from power and recent clashes between her supporters and security forces.",
+      "topic": "politics",
+      "time": "2026-12-25T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Benapole",
+          "at": [
+            88.9077,
+            23.048
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Bangladesh",
+          "at": [
+            89.685,
+            24.215
+          ],
+          "country": "BD"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+          "url": "https://thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+          "publishedAt": "2026-12-25T14:34:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "url": "https://dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-25T13:34:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+          "url": "https://scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+          "publishedAt": "2026-12-25T14:46:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Ousted former Premier Hasina to return to Bangladesh on Monday",
+          "url": "https://aa.com.tr/en/asia-pacific/ousted-former-premier-hasina-to-return-to-bangladesh-on-monday/4171072",
+          "publishedAt": "2026-12-25T13:45:01.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "url": "https://aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+          "publishedAt": "2026-12-25T10:48:41.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 62,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 83.05385000000001,
+          "lat": 25.823999999999998,
+          "zoom": 3.8780487204776652
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              77.2,
+              28.6
+            ],
+            "to": [
+              88.9077,
+              23.048
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              88.9077,
+              23.048
+            ],
+            "label": "Benapole",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina fled to India in August 2024 following a mass uprising. She was subsequently sentenced to death in absentia and has faced accusations related to a deadly crackdown during the protests.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Deposed Prime Minister of Bangladesh"
+          }
+        ],
+        "whatNext": "The Awami League has urged supporters to gather at the Benapole Land Port on December 28 to welcome her, while authorities remain on alert.",
+        "timeline": [
+          {
+            "date": "August 5, 2024",
+            "label": "Hasina ousted and flees to India"
+          },
+          {
+            "date": "December 25, 2026",
+            "label": "Awami League announces return date of December 28"
+          }
+        ],
+        "simpler": "Bangladesh is on high alert as the political party of former leader Sheikh Hasina says she plans to cross the border back into the country from India."
       }
     },
     {
@@ -2125,102 +3489,6 @@
         ],
         "simpler": "Air India is bringing in new airplanes for its Mumbai to New York routes and plans to significantly increase international flights from Mumbai."
       }
-    },
-    {
-      "id": "ev-616f9a93d40e",
-      "headline": "Judge throws out lawsuit blocking Trump's Miami library tower",
-      "summary": "A federal judge dismissed a lawsuit attempting to stop Donald Trump's planned 47-story presidential library in Miami. The court ruled that the plaintiffs lacked standing to sue over the state's land donation because their alleged harms were speculative.",
-      "whyItMatters": "The ruling removes a legal hurdle for the proposed library project, though the judge noted the plans remain subject to change.",
-      "topic": "politics",
-      "time": "2026-12-25T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Miami",
-          "at": [
-            -80.1937,
-            25.7743
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "khqa.com",
-          "title": "Judge throws out lawsuit challenging Donald Trump's planned presidential library tower in Miami",
-          "url": "https://khqa.com/news/nation-world/judge-throws-out-lawsuit-challenging-donald-trump-s-planned-presidential-library-tower-in-miami/article_b351cad1-5b86-5df3-802a-a9396252dd08.html",
-          "publishedAt": "2026-12-24T18:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "nbcmiami.com",
-          "title": "Judge throws out Trump presidential library tower lawsuit in Miami – NBC 6 South Florida",
-          "url": "https://nbcmiami.com/news/local/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/3904213",
-          "publishedAt": "2026-12-25T01:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "kfoxtv.com",
-          "title": "Judge throws out lawsuit attempting to stop Trump's presidential library",
-          "url": "https://kfoxtv.com/news/nation-world/judge-throws-out-lawsuit-attempting-to-stop-trumps-presidential-library-air-force-one-miami-english-property-values-rrt",
-          "publishedAt": "2026-12-24T17:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "nbcnews.com",
-          "title": "Judge dismisses lawsuit to block Trump's presidential library in Florida",
-          "url": "https://nbcnews.com/politics/donald-trump/judge-dismisses-lawsuit-block-trumps-presidential-library-florida-rcna616263",
-          "publishedAt": "2026-12-24T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "troyrecord.com",
-          "title": "Lawsuit challenging Trump's Miami presidential library plans tossed",
-          "url": "https://troyrecord.com/2026/12/24/lawsuit-donald-trump-presidential-library-miami",
-          "publishedAt": "2026-12-24T19:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 58,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -80.1937,
-          "lat": 25.7743,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -80.1937,
-              25.7743
-            ],
-            "label": "Miami",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-4f514cd5f3d8",
@@ -3050,6 +4318,138 @@
           }
         ],
         "simpler": "NORAD is using its technology on Christmas Eve to show everyone where Santa is as he travels around the world delivering presents."
+      }
+    },
+    {
+      "id": "ev-2ea81091c3cb",
+      "headline": "Marking ten years since the death of George Michael",
+      "summary": "Ten years after the death of British pop star George Michael, his musical and cultural impact continues to resonate worldwide. Born in London as Georgios Kyriacos Panayiotou, he rose to fame in the 1980s with the pop duo Wham! alongside Andrew Ridgeley before launching a successful solo career.",
+      "whyItMatters": "His enduring songs, including 'Last Christmas' and 'Careless Whisper', remain heavily played global hits, keeping his musical legacy alive for new generations of listeners.",
+      "topic": "culture",
+      "time": "2026-12-25T10:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "London",
+          "at": [
+            -0.116667,
+            51.5
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Greece",
+          "at": [
+            21.726,
+            39.493
+          ],
+          "country": "GR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Pop-Ikone der 1980er-Jahre: Was heute von George Michael bleibt",
+          "url": "https://tagesschau.de/kultur/george-michael-214.html",
+          "publishedAt": "2026-12-25T05:49:01.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "savonanews.it",
+          "title": "George Michael, dieci anni senza la voce di 'Last Christmas'",
+          "url": "https://savonanews.it/2026/12/25/leggi-notizia/argomenti/ultimora/articolo/george-michael-dieci-anni-senza-la-voce-di-last-christmas.html",
+          "publishedAt": "2026-12-25T07:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "viveresanbenedetto.it",
+          "title": "George Michael, dieci anni senza la voce di 'Last Christmas' • Vivere San Benedetto",
+          "url": "https://viveresanbenedetto.it/altrigiornali/14/238863-2026",
+          "publishedAt": "2026-12-25T10:45:00Z",
+          "language": "it"
+        },
+        {
+          "outlet": "wikipedia.org",
+          "title": "George Michael - Wikipedia, la enciclopedia libre",
+          "url": "https://es.wikipedia.org/wiki/George_Michael",
+          "publishedAt": "2026-12-25T04:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.9,
+      "countries": [
+        "GB",
+        "GR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -0.116667,
+          "lat": 51.5,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -0.116667,
+              51.5
+            ],
+            "label": "London",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "George Michael began his rise to international fame in the 1980s as part of the pop duo Wham! with his school friend Andrew Ridgeley, later transitioning into a celebrated solo artist and songwriter.",
+        "keyPlayers": [
+          {
+            "name": "George Michael",
+            "role": "Pop artist, singer, and songwriter"
+          },
+          {
+            "name": "Andrew Ridgeley",
+            "role": "Member of the pop duo Wham!"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "25 June 1963",
+            "label": "George Michael is born in London"
+          },
+          {
+            "date": "August 1984",
+            "label": "Solo debut single 'Careless Whisper' is released"
+          },
+          {
+            "date": "25 December 2016",
+            "label": "George Michael passes away at his home in Goring-on-Thames"
+          }
+        ],
+        "simpler": "Ten years ago, the famous British pop singer George Michael passed away. He became a global star in the 1980s with the band Wham! and later as a solo artist, writing famous songs like 'Last Christmas' that people still listen to today."
       }
     },
     {
@@ -11294,119 +12694,6 @@
         ],
         "simpler": "China sent emergency and rescue ships to patrol the sea east of Taiwan. China said it did this because Japan and the Philippines decided to talk about drawing sea borders nearby."
       }
-    },
-    {
-      "id": "ev-534982ecaade",
-      "headline": "Trump orders review of white-collar job offshoring",
-      "summary": "U.S. President Donald Trump signed a memorandum directing an economic assessment of white-collar job offshoring within 45 days. The action focuses on global capability centres and foreign contractors, bringing attention to major outsourcing hubs like India.",
-      "whyItMatters": "The review could lead to recommendations regarding federal contractors and impacts a major billion-dollar sector employing millions in overseas locations.",
-      "topic": "economy",
-      "time": "2026-12-25T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "White House",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Bengaluru",
-          "at": [
-            77.5833,
-            12.9833
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Trump orders review of offshoring of American jobs through GCCs",
-          "url": "https://thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
-          "publishedAt": "2026-12-25T01:09:00.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wsau.com",
-          "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
-          "url": "https://wsau.com/2026/12/24/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs",
-          "publishedAt": "2026-12-24T20:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "prokerala.com",
-          "title": "Trump orders review of white-collar offshoring",
-          "url": "https://prokerala.com/news/articles/a1853300.html",
-          "publishedAt": "2026-12-25T03:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "russiaherald.com",
-          "title": "Trump orders review of US white-collar job offshoring, considers curbs on federal contractors",
-          "url": "https://russiaherald.com/news/279521938/trump-orders-review-of-us-white-collar-job-offshoring-considers-curbs-on-federal-contractors",
-          "publishedAt": "2026-12-24T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wiky.com",
-          "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
-          "url": "https://wiky.com/2026/12/24/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs",
-          "publishedAt": "2026-12-24T22:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 37.3,
-      "countries": [
-        "US",
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "IN",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "White House",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              77.5833,
-              12.9833
-            ],
-            "label": "Bengaluru",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-9e20d54daaec",
