@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "HN",
   "title": "Honduras",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Honduras in the last 24 hours."
+  "eventIds": [
+    "ev-747866a88b67",
+    "ev-c638bc60c397"
+  ]
 }

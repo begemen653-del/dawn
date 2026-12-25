@@ -1,15 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "RU",
   "title": "Russia",
   "eventIds": [
-    "ev-0568b724aaa4",
-    "ev-34741a0dfc22",
-    "ev-3cd149c1787f",
-    "ev-77bdfb3be169",
-    "ev-6c45948b081d",
-    "ev-d8ebe7f1c5c7",
-    "ev-2494ab922d08"
+    "ev-9062729fb625",
+    "ev-52ff1d520bdc",
+    "ev-840a571265b2",
+    "ev-e02f4e01e3b9"
   ]
 }

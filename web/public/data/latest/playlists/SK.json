@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "SK",
   "title": "Slovakia",
   "eventIds": [
-    "ev-a887c0d1091e"
+    "ev-023c15734ced",
+    "ev-b76ea2d6c0c9"
   ]
 }

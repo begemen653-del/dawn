@@ -1,12 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "YE",
   "title": "Yemen",
   "eventIds": [
-    "ev-369a8b22bb49",
-    "ev-ca94f03dc594",
-    "ev-042b1a3149ad",
-    "ev-8c63f0482626"
+    "ev-5fd05839c0ef"
   ]
 }

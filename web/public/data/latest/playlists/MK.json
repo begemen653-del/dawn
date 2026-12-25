@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "MK",
   "title": "North Macedonia",
-  "eventIds": [
-    "ev-253024c8f68d"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about North Macedonia in the last 24 hours."
 }

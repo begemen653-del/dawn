@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "LS",
   "title": "Lesotho",
   "eventIds": [
-    "ev-5e66dc52ee9e",
-    "ev-fe3cbe0e629d"
+    "ev-6be253ea2d1a"
   ]
 }

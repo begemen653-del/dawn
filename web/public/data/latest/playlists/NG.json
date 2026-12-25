@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "NG",
   "title": "Nigeria",
   "eventIds": [
-    "ev-c2538d5f8e7c",
-    "ev-c1fe5fe78a1f",
-    "ev-321fc693a01d",
-    "ev-3bca235be50d",
-    "ev-9d4fe2c3631b"
+    "ev-caa4e835d36f",
+    "ev-1d062dcebf8c",
+    "ev-776b4ae37862",
+    "ev-a692d425ba02",
+    "ev-3c6d73f0f970"
   ]
 }

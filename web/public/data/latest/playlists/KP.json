@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "KP",
   "title": "North Korea",
   "eventIds": [
-    "ev-c777daa2f25f"
+    "ev-8ed34a252fc2",
+    "ev-1bdae39b60a1"
   ]
 }

@@ -1,12 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "SO",
   "title": "Somalia",
   "eventIds": [
-    "ev-5bcb1526f77f",
-    "ev-c0acc7468ecd",
-    "ev-8c63f0482626",
-    "ev-91d6445b388e"
+    "ev-5d1e269b6bd2",
+    "ev-e1baa750f302",
+    "ev-81f4b794f46f"
   ]
 }

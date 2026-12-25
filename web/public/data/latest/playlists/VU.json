@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "VU",
   "title": "Vanuatu",
-  "eventIds": [
-    "ev-5b81ba5977c0",
-    "ev-c26be2b49298"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Vanuatu in the last 24 hours."
 }

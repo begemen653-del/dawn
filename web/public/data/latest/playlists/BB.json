@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "BB",
   "title": "Barbados",
-  "eventIds": [
-    "ev-bbb5ec8026c6",
-    "ev-d4dfbfb0fdff",
-    "ev-d1c7a933486c"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Barbados in the last 24 hours."
 }

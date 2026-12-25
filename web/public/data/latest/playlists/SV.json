@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "SV",
   "title": "El Salvador",
-  "eventIds": [],
-  "emptyReason": "Almost no news about El Salvador in the last 24 hours."
+  "eventIds": [
+    "ev-70ec34a6d670",
+    "ev-314546f1eb53"
+  ]
 }

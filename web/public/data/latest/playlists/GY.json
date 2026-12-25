@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "GY",
   "title": "Guyana",
   "eventIds": [
-    "ev-d8ebe7f1c5c7",
-    "ev-dcf6017035b2"
+    "ev-4030ae4300aa"
   ]
 }

@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "scope": "BZ",
   "title": "Belize",
   "eventIds": [
-    "ev-4871bdbbe3ac"
+    "ev-c3055759f03d",
+    "ev-711b40ca35b9"
   ]
 }
