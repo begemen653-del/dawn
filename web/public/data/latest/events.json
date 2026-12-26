@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T03:31:31.854Z",
+  "generatedAt": "2026-12-26T17:01:15.526Z",
   "events": [
     {
       "id": "ev-cef8307a576e",
@@ -157,6 +157,169 @@
           }
         ],
         "simpler": "Russia fired a missile at Kyiv right after a two-day Christmas ceasefire ended, hitting a building and an infrastructure spot."
+      }
+    },
+    {
+      "id": "ev-cbd851edd7d3",
+      "headline": "Russian missiles hit Kyiv after Christmas truce ends",
+      "summary": "Russian ballistic missiles struck Kyiv and other Ukrainian regions overnight, injuring at least 11 people and disrupting water supplies after a 48-hour Christmas ceasefire expired. Ukrainian President Volodymyr Zelenskyy warned of potential massive strikes ahead of New Year's Eve, while Moscow rejected calls to extend the holiday truce.",
+      "whyItMatters": "The renewed attacks and rejection of truce extensions signal a continuation of heavy fighting as the conflict approaches its five-year mark, directly impacting civilian infrastructure and safety.",
+      "topic": "conflict",
+      "time": "2026-12-26T16:48:08.000Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+          "url": "https://dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-26T07:40:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Russian missiles hit Kiev after Christmas truce ends",
+          "url": "https://hurriyetdailynews.com/russian-missiles-hit-kiev-after-christmas-truce-ends-231037",
+          "publishedAt": "2026-12-26T07:42:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "publishedAt": "2026-12-26T14:39:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://bbc.co.uk/news/articles/cmq55l7xl5qpo",
+          "publishedAt": "2026-12-26T16:48:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "publishedAt": "2026-12-26T09:09:57.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 96,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.06615,
+          "lat": 53.09275,
+          "zoom": 4.683699981374783
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              37.6156,
+              55.7522
+            ],
+            "to": [
+              30.5167,
+              50.4333
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-59256129",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/80-391-5003_Kyiv_Volodymyrska_Hirka_RB.jpg/500px-80-391-5003_Kyiv_Volodymyrska_Hirka_RB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:80-391-5003_Kyiv_Volodymyrska_Hirka_RB.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Rbrechko",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Saint Volodymyr Hill , Kyiv, Ukraine",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "A U.S.-brokered 48-hour Christmas truce between Russia and Ukraine recently concluded, leading directly to renewed military strikes.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "President of Ukraine"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "President of Russia"
+          }
+        ],
+        "whatNext": "Additional holiday ceasefires are planned for New Year's Eve and Orthodox Christmas in January.",
+        "timeline": [
+          {
+            "date": "December 26, 2026",
+            "label": "Missile strikes on Kyiv following truce expiration"
+          }
+        ],
+        "simpler": "Right after a two-day Christmas ceasefire ended, Russian missiles hit the Ukrainian capital of Kyiv, injuring people and damaging water and power systems."
       }
     },
     {
@@ -949,6 +1112,105 @@
       }
     },
     {
+      "id": "ev-920e66f93bcd",
+      "headline": "DR Congo Ebola outbreak death toll surpasses 7,000",
+      "summary": "Government data reveals that the Ebola death toll in the Democratic Republic of Congo has crossed 7,021, with nearly 14,000 recorded cases across eight provinces. The outbreak is driven by the Bundibugyo species of the virus, which currently lacks an approved vaccine or treatment.",
+      "whyItMatters": "The high fatality ratio and mounting deaths point to significant gaps in healthcare access, case detection, and surveillance in the country's worst-ever Ebola epidemic.",
+      "topic": "health",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kinshasa",
+          "at": [
+            15.315,
+            -4.32972
+          ],
+          "country": "CD"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+          "url": "https://dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-26T10:48:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ebola death toll surpasses 7,000 in DR Congo",
+          "url": "https://aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+          "publishedAt": "2026-12-26T11:35:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+          "url": "https://france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+          "publishedAt": "2026-12-26T10:12:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "runcornandwidnesworld.co.uk",
+          "title": "Death toll in DR Congo's Ebola outbreak surpasses 7,000",
+          "url": "https://runcornandwidnesworld.co.uk/news/national/26847663.death-toll-dr-congos-ebola-outbreak-surpasses-7-000",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thegazette.com",
+          "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+          "url": "https://thegazette.com/news/world/death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/article_d7f6b009-2e7d-552c-99a5-1f54606d026a.html",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 83.8,
+      "countries": [
+        "CG"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 15.315,
+          "lat": -4.32972,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CG",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              15.315,
+              -4.32972
+            ],
+            "label": "Kinshasa",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The outbreak has heavily impacted provinces like North Kivu, while neighboring countries in the region have successfully contained their own related cases.",
+        "keyPlayers": [],
+        "whatNext": "Public health agencies continue to monitor the epidemic as new infections average around 60 per day.",
+        "timeline": [
+          {
+            "date": "December 26, 2026",
+            "label": "Government data published showing death toll passing 7,000"
+          }
+        ],
+        "simpler": "The deadliest Ebola outbreak in the Democratic Republic of Congo's history has now killed more than 7,000 people because there is no approved vaccine or treatment for this specific strain."
+      }
+    },
+    {
       "id": "ev-a9e3315c79e6",
       "headline": "Ousted Bangladesh PM Sheikh Hasina plans December 28 return home",
       "summary": "Deposed Prime Minister Sheikh Hasina plans to return to Bangladesh on December 28 through the Benapole-Petrapole border crossing, according to the Awami League. Her aide stated she intends to end more than two years of exile in India, while Bangladesh's High Commission spokesperson considers the planned entry illegal and warned law enforcement will respond adequately.",
@@ -1287,6 +1549,144 @@
       }
     },
     {
+      "id": "ev-dc43523129f1",
+      "headline": "U.S. warship spotted off coast of Cuba amid tensions",
+      "summary": "A U.S. Navy warship, the USS Hershel \"Woody\" Williams, was spotted by cruise ship passengers just 12 kilometers off the coast of Cuba. The sighting comes as tensions rise and rumors of potential U.S. military strikes circulate, prompting the Cuban government to update its defense plans.",
+      "whyItMatters": "The visible military presence near Cuba escalates diplomatic and security tensions between Washington and Havana, increasing fears of potential conflict.",
+      "topic": "politics",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+          "url": "https://thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+          "publishedAt": "2026-12-26T05:15:53.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "US warship spotted off Cuban coast",
+          "url": "https://france24.com/en/us-warship-spotted-off-cuban-coast",
+          "publishedAt": "2026-12-26T10:48:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aawsat.com",
+          "title": "US Warship Spotted off Cuba as Fears of Military Strike Mount",
+          "url": "https://english.aawsat.com/world/5357004-us-warship-spotted-cuba-fears-military-strike-mount",
+          "publishedAt": "2026-12-26T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ghanamma.com",
+          "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "url": "https://ghanamma.com/2026/12/26/us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions-2",
+          "publishedAt": "2026-12-26T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "perthnow.com.au",
+          "title": "US warship seen off Cuba as fears of strike mount",
+          "url": "https://perthnow.com.au/news/conflict/us-warship-seen-off-cuba-as-fears-of-strike-mount-c-23341815",
+          "publishedAt": "2026-12-26T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 78.6,
+      "countries": [
+        "US",
+        "CU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -79.7003,
+          "lat": 31.0135,
+          "zoom": 3.4153480856565834
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              -77.0364,
+              38.8951
+            ],
+            "to": [
+              -82.3642,
+              23.1319
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The U.S. military has recently conducted maritime and amphibious drills in the Caribbean near Guantanamo Bay.",
+        "keyPlayers": [],
+        "whatNext": "The Cuban government has stepped up military preparations in response to the perceived threat.",
+        "timeline": [
+          {
+            "date": "December 24, 2026",
+            "label": "U.S. warship filmed near Playa Covarrubias, Cuba"
+          }
+        ],
+        "simpler": "A U.S. Navy warship was seen close to the coast of Cuba over the holidays, making people on the island nervous about possible military actions."
+      }
+    },
+    {
       "id": "ev-6cb010b46b38",
       "headline": "King Charles III warns in Christmas message that technology must not eclipse humanity",
       "summary": "In his annual Christmas Day address, King Charles III warned that rapidly developing new technologies and artificial intelligence must never eclipse the light of humanity. While acknowledging that new technologies possess limitless potential for both good and harm, he stated they can never replace human compassion, selflessness, and community work.",
@@ -1594,6 +1994,114 @@
           }
         ],
         "simpler": "A crowd rushing to a Christmas charity event for food in Nigeria caused a stampede that killed at least 19 people."
+      }
+    },
+    {
+      "id": "ev-a143d6488a8c",
+      "headline": "At least 14 killed in retirement home fire in southern Brazil",
+      "summary": "A Christmas Day fire at a retirement home in Porto Belo, Brazil, killed at least 14 people and injured eight others. Local authorities and fire departments have brought the blaze under control and launched an investigation to determine its cause.",
+      "whyItMatters": "The tragic incident has devastated the small coastal community, prompting the municipality of Porto Belo to declare seven days of mourning while forensic teams investigate the site.",
+      "topic": "disaster",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Porto Belo",
+          "at": [
+            -48.5397,
+            -27.1575
+          ],
+          "country": "BR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "At least 14 die in retirement home fire in Brazil",
+          "url": "https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "publishedAt": "2026-12-26T05:27:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Retirement home fire kills 14, injures eight in Brazil",
+          "url": "https://thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+          "publishedAt": "2026-12-26T06:27:19.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo",
+          "publishedAt": "2026-12-26T12:10:29.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Fire at retirement home in Brazil leaves several dead",
+          "url": "https://dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-26T08:00:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "At least 14 killed in nursing home fire in southern Brazil",
+          "url": "https://aa.com.tr/en/americas/at-least-14-killed-in-nursing-home-fire-in-southern-brazil/4171937",
+          "publishedAt": "2026-12-26T15:10:56.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.2,
+      "countries": [
+        "BR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -48.5397,
+          "lat": -27.1575,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BR",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -48.5397,
+              -27.1575
+            ],
+            "label": "Porto Belo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The fire broke out on the evening of Christmas Day at the Lírio do Campo facility, trapping residents inside an unsafe structure.",
+        "keyPlayers": [
+          {
+            "name": "Jorgino Mello",
+            "role": "Governor of Santa Catarina state"
+          },
+          {
+            "name": "Joel Orlando Lucinda",
+            "role": "Mayor of Porto Belo"
+          }
+        ],
+        "whatNext": "Investigators will inspect the damaged building and conduct forensic work to establish the cause of the fire and any liability.",
+        "timeline": [
+          {
+            "date": "December 25, 2026",
+            "label": "Fire reported and brought under control in Porto Belo"
+          }
+        ],
+        "simpler": "A fire at a nursing home in southern Brazil on Christmas Day killed at least 14 people and left eight others injured."
       }
     },
     {
@@ -2048,6 +2556,122 @@
       }
     },
     {
+      "id": "ev-83901dd92e05",
+      "headline": "Shah Rukh Khan's Film 'King' to Remove Controversial Durga Puja Scene",
+      "summary": "Makers of the Shah Rukh Khan-starrer 'King' announced they will remove a fight sequence set against a Durga Puja backdrop following audience backlash. Director Siddharth Anand stated the team did not intend to hurt religious sentiments, adding that the revised film will also have a shorter runtime.",
+      "whyItMatters": "The decision alters the theatrical cut of a major movie release to address audience concerns and prevent further controversy over religious symbol depictions.",
+      "topic": "culture",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Mumbai",
+          "at": [
+            72.8258,
+            18.975
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "indiatimes.com",
+          "title": "Shah Rukh Khan's 'King' to remove controversial Durga Puja scene after backlash; Siddharth Anand announces shorter cut",
+          "url": "https://economictimes.indiatimes.com/news/india/shah-rukh-khans-king-to-remove-controversial-durga-puja-scene-after-backlash-siddharth-anand-announces-shorter-cut/articleshow/137061068.cms",
+          "publishedAt": "2026-12-26T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newindianexpress.com",
+          "title": "'King' controversy: Goddess Durga scene removed from Shah Rukh Khan's movie after massive backlash",
+          "url": "https://newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+          "publishedAt": "2026-12-26T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "businessofcinema.com",
+          "title": "Shah Rukh Khan's King needs ₹326.69 crore this weekend to match Jawan",
+          "url": "https://businessofcinema.com/boxoffice/shah-rukh-khans-king-needs-%E2%82%B9326-69-crore-this-weekend-to-match-jawan/472087",
+          "publishedAt": "2026-12-26T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "variety.com",
+          "title": "Shah Rukh Khan's 'King' to Lose Sequence and Get Shorter Runtime",
+          "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
+          "publishedAt": "2026-12-26T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "calcuttanews.net",
+          "title": "\"Personally, I loved that...\": Fans come out in support of 'King' amid Durga Puja scene controversy",
+          "url": "https://calcuttanews.net/news/279526348/personally-i-loved-that-fans-come-out-in-support-of-king-amid-durga-puja-scene-controversy",
+          "publishedAt": "2026-12-26T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 64.4,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 72.8258,
+          "lat": 18.975,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              72.8258,
+              18.975
+            ],
+            "label": "Mumbai",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The film faced criticism over an action sequence filmed inside a Durga Puja pandal, leading the Central Board of Film Certification and creators to modify and eventually cut the sequence entirely.",
+        "keyPlayers": [
+          {
+            "name": "Siddharth Anand",
+            "role": "Director of King"
+          },
+          {
+            "name": "Shah Rukh Khan",
+            "role": "Lead Actor"
+          }
+        ],
+        "whatNext": "The revised, shorter version of the film will screen in cinemas following the post-certification changes.",
+        "timeline": [
+          {
+            "date": "26 December",
+            "label": "Director Siddharth Anand announced the removal of the scene"
+          }
+        ],
+        "simpler": "The makers of a new Shah Rukh Khan movie are cutting a fight scene that caused anger over religious symbols, and making the film shorter."
+      }
+    },
+    {
       "id": "ev-34214d2a1e42",
       "headline": "Pakistan orders closure of Al Jazeera bureau in Islamabad",
       "summary": "Pakistan has shut down Al Jazeera's office in Islamabad, stating the news network failed to meet legal requirements and renew expired permits. The decision follows government friction over Al Jazeera's reporting on a December 5 militant attack at a mining camp. Al Jazeera strongly condemned the move, calling it a violation of press freedom.",
@@ -2453,6 +3077,232 @@
       }
     },
     {
+      "id": "ev-1aec9d589641",
+      "headline": "Armed robbery at dairy plant in Trikala",
+      "summary": "Six armed people broke into a dairy facility in Trikala early Saturday morning, holding security guards at gunpoint. They took a bag from the logistics department and fled in one car after their second vehicle broke down.",
+      "whyItMatters": "Police are investigating the incident, while the exact contents of the bag remain unknown since no money is kept at that location.",
+      "topic": "conflict",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Trikala",
+          "at": [
+            22.4667,
+            38
+          ],
+          "country": "GR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "iefimerida.gr",
+          "title": "Ένοπλη εισβολή με καλάσνικοφ στα Ελληνικά Γαλακτοκομεία στα Τρίκαλα",
+          "url": "https://iefimerida.gr/ellada/enopli-eisboli-me-kalasnikof-sta-ellinika-galaktokomeia-sta-trikala",
+          "publishedAt": "2026-12-26T09:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "trikalanews.gr",
+          "title": "Τρίκαλα: Ένοπλη ληστεία στα Ελληνικά Γαλακτοκομεία",
+          "url": "https://trikalanews.gr/enopli-listeia-ellinika-galaktokomeia-trikala",
+          "publishedAt": "2026-12-26T11:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "madata.gr",
+          "title": "Κινηματογραφική εισβολή με καλάσνικοφ στα Ελληνικά Γαλακτοκομεία στα Τρίκαλα",
+          "url": "https://madata.gr/epikairotita/social/1003141-kinimatografiki-eisvoli-me-kalasnikof-sta-ellinika-galaktokomeia-sta-trikala.html",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "inewsgr.com",
+          "title": "Εισβολή με καλάσνικοφ στα Ελληνικά Γαλακτοκομεία στα Τρίκαλα – Έφυγαν με μια μαύρη σακούλα οι δράστες",
+          "url": "https://inewsgr.com/362/eisvoli-me-kalasnikof-sta-ellinika-galaktokomeia-sta-trikala--efygan-me-mia-mavri-sakoula-oi-drastes.htm",
+          "publishedAt": "2026-12-26T08:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "skaikritis.gr",
+          "title": "Εισβολή με καλάσνικοφ σε γαλακτοβιομηχανία στα Τρίκαλα",
+          "url": "https://skaikritis.gr/eisvoli-me-kalasnikof-se-galaktoviomichania-sta-trikala",
+          "publishedAt": "2026-12-26T11:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 59.7,
+      "countries": [
+        "GR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 22.4667,
+          "lat": 38,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GR",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              22.4667,
+              38
+            ],
+            "label": "Trikala",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Six individuals approached the dairy industry facilities using two cars and threatened security personnel with weapons before heading to the logistics area.",
+        "keyPlayers": [],
+        "whatNext": "The police authorities are investigating the case to clarify what happened.",
+        "timeline": [
+          {
+            "date": "26 December",
+            "label": "Armed robbery occurred early Saturday morning"
+          }
+        ],
+        "simpler": "Six armed people entered a factory in Trikala, took a bag, and left in a car because their other car broke down. The police are looking into what happened."
+      }
+    },
+    {
+      "id": "ev-35a1adf70582",
+      "headline": "North Korea's Kim Opens Ski Resort Near Mount Paektu",
+      "summary": "North Korean leader Kim Jong Un attended the opening ceremony of the Bukpotaesan Ski Culture Resort in the northern border city of Samjiyon. State media reported that the facility features ski runs, hotels, and lodging places designed to boost tourism and leisure development. Kim's teenage daughter, Ju-ae, was also seen skiing down the slopes during the visit.",
+      "whyItMatters": "The isolated country is stepping up efforts to develop tourist destinations to secure new revenue sources for its sanctions-hit economy.",
+      "topic": "society",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Samjiyon",
+          "at": [
+            128.319,
+            41.8036
+          ],
+          "country": "KP"
+        },
+        {
+          "name": "North Korea",
+          "at": [
+            126.445,
+            39.885
+          ],
+          "country": "KP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "thenews.com.pk",
+          "title": "Kim Jong Un opens Samjiyon ski resort near Mount Paektu as daughter Ju-ae skis",
+          "url": "https://thenews.com.pk/latest/1429156-kim-jong-un-opens-samjiyon-ski-resort-near-mount-paektu-as-daughter-ju-ae-skis",
+          "publishedAt": "2026-12-26T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aawsat.com",
+          "title": "North Korea's Kim Opens Ski Resort as Daughter Hits Slopes",
+          "url": "https://english.aawsat.com/world/5357014-north-koreas-kim-opens-ski-resort-daughter-hits-slopes",
+          "publishedAt": "2026-12-26T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bernerzeitung.ch",
+          "title": "Kim Jong Un eröffnet Ski-Resort mit Tochter Ju Ae",
+          "url": "https://bernerzeitung.ch/kim-jong-un-eroeffnet-ski-resort-mit-tochter-ju-ae-596608366113",
+          "publishedAt": "2026-12-26T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "rundschau-online.de",
+          "title": "Nordkorea: Kim Jong Un zeigt sich mit Tochter im Ski-Resort",
+          "url": "https://rundschau-online.de/politik/nordkorea-kim-jong-un-zeigt-sich-mit-tochter-im-ski-resort-1448586",
+          "publishedAt": "2026-12-26T13:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "kreiszeitung.de",
+          "title": "Nordkorea: Kim Jong Un eröffnet Skiresort mit Tochter Kim Ju Ae",
+          "url": "https://kreiszeitung.de/politik/nordkorea-kim-jong-un-eroeffnet-skiresort-mit-kim-ju-ae-zr-94654698.html",
+          "publishedAt": "2026-12-26T15:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 55.7,
+      "countries": [
+        "KP",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 128.319,
+          "lat": 41.8036,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KP",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              128.319,
+              41.8036
+            ],
+            "label": "Samjiyon",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The resort is situated in Samjiyon near Mount Paektu, which is considered in North Korean lore as a sacred site tied to state founders.",
+        "keyPlayers": [
+          {
+            "name": "Kim Jong Un",
+            "role": "North Korean Leader"
+          },
+          {
+            "name": "Ju-ae",
+            "role": "Kim Jong Un's daughter"
+          }
+        ],
+        "whatNext": "The state aims to continue developing tourist locations to bring in additional revenue.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "Resort inaugurated"
+          },
+          {
+            "date": "26 December 2026",
+            "label": "State media reports on the opening ceremony"
+          }
+        ],
+        "simpler": "North Korea opened a new ski resort near the Chinese border, and the leader's daughter was seen trying out the slopes."
+      }
+    },
+    {
       "id": "ev-043756084ab5",
       "headline": "Japan approves record draft defense budget of 13.4 trillion yen",
       "summary": "Japan's cabinet approved a record draft defense budget of over 13.4 trillion yen for the fiscal year starting in April. The draft represents a jump of nearly 50 percent from the previous year, prioritizing uncrewed drones and stealth strike capabilities. The expanded spending follows increased Chinese naval activity in the Pacific region.",
@@ -2581,6 +3431,128 @@
           }
         ],
         "simpler": "Japan decided to spend a record amount of money on its military next year to build more drones and defense equipment."
+      }
+    },
+    {
+      "id": "ev-a0f29660b34f",
+      "headline": "Uludağ'da telesiyej arızası: Mahsur kalanlar kurtarıldı",
+      "summary": "Reports differ on how many people were hurt, but reports state that groups including 64 or 72 people were stranded on a ski lift at an area in Uludağ due to an unknown or technical failure. Emergency teams including gendarmerie, fire departments, medical units, and AFAD were dispatched to safely evacuate everyone.",
+      "whyItMatters": "The incident left people suspended at height in freezing temperatures, requiring a coordinated rescue operation by multiple emergency teams.",
+      "topic": "disaster",
+      "time": "2026-12-26T12:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Uludag",
+          "at": [
+            31.7204,
+            41.1398
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Bursa",
+          "at": [
+            29.0611,
+            40.1917
+          ],
+          "country": "TR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "TRT Haber",
+          "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+          "url": "https://trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html",
+          "publishedAt": "2026-12-26T09:53:00.000Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "trthaber.com",
+          "title": "Uludağ'da telesiyej arızası: 72 kişi mahsur kaldı",
+          "url": "https://trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-967974.html",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "malatyaguncel.com",
+          "title": "Bursa Uludağ'da telesiyej arızası: 72 kişi mahsur kaldı",
+          "url": "https://malatyaguncel.com/bursa-uludag-da-telesiyej-arizasi-72-kisi-mahsur-3130570h.htm",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "posta.com.tr",
+          "title": "Uludağ'da telesiyej arızası! Bakan Çiftçi: Mahsur kalan 48 kişi kurtarıldı",
+          "url": "https://posta.com.tr/gundem/uludagda-telesiyej-arizasi-bakan-ciftci-mahsur-kalan-48-kisi-kurtarildi-3080816",
+          "publishedAt": "2026-12-26T12:45:00Z",
+          "language": "tr"
+        },
+        {
+          "outlet": "sozcu.com.tr",
+          "title": "Son dakika... Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı...",
+          "url": "https://sozcu.com.tr/son-dakika-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-p393834",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "tr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.1,
+      "countries": [
+        "TR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 31.7204,
+          "lat": 41.1398,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              31.7204,
+              41.1398
+            ],
+            "label": "Uludag",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              29.0611,
+              40.1917
+            ],
+            "label": "Bursa",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A ski lift belonging to a hotel in the Uludağ region suffered a mechanical or technical issue, causing the system to stop and leave visitors suspended.",
+        "keyPlayers": [
+          {
+            "name": "Bakan Çiftçi",
+            "role": "Made social media statements regarding the rescue efforts"
+          }
+        ],
+        "whatNext": "The rescue work has been completed and necessary health checks are being carried out on those affected.",
+        "timeline": [
+          {
+            "date": "26 December 2026",
+            "label": "The technical failure occurred and rescue operations were carried out"
+          }
+        ],
+        "simpler": "A ski lift in Uludağ broke down, leaving dozens of people stuck in the air. Emergency teams went to the scene and brought everyone down safely."
       }
     },
     {
@@ -3597,6 +4569,150 @@
       }
     },
     {
+      "id": "ev-f79594e97dff",
+      "headline": "Japan's Defence Minister Admits Failures Over Soldier's Death",
+      "summary": "Japanese Defence Minister Shinjiro Koizumi acknowledged communication and administrative failures regarding the death of a soldier during a private training session in September. Five individuals have been arrested following allegations that the 25-year-old lieutenant was beaten and shocked with a stun gun. Prime Minister Sanae Takaichi previously criticized the minister for taking over two months to report the incident to top officials.",
+      "whyItMatters": "The scandal has sparked intense scrutiny over internal reporting procedures within Japan's defence ministry and Self-Defence Force.",
+      "topic": "politics",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Tokyo",
+          "at": [
+            139.751,
+            35.685
+          ],
+          "country": "JP"
+        },
+        {
+          "name": "Japan",
+          "at": [
+            138.442,
+            36.143
+          ],
+          "country": "JP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Japan's defence minister admits failures over soldier's death",
+          "url": "https://bbc.co.uk/news/articles/cwy88y54lv9jo",
+          "publishedAt": "2026-12-26T05:10:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "parisguardian.com",
+          "title": "Japan approves record $82.8 billion defense budget",
+          "url": "https://parisguardian.com/news/279524991/japan-approves-record-usd82-8-billion-defense-budget",
+          "publishedAt": "2026-12-26T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiaone.com",
+          "title": "Japan approves a record $107.5b defense budget, ramping up drones and stealth strike",
+          "url": "https://asiaone.com/money/japan-approves-record-1075b-defense-budget-ramping-drones-and-stealth-strike",
+          "publishedAt": "2026-12-26T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "Japan to expand drone, missile capabilities in defense budget",
+          "url": "https://bignewsnetwork.com/news/279524991/japan-to-expand-drone-missile-capabilities-in-defense-budget",
+          "publishedAt": "2026-12-26T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ghanamma.com",
+          "title": "Japan's defence minister admits communication failures in soldier's death",
+          "url": "https://ghanamma.com/2026/12/26/japans-defence-minister-admits-communication-failures-in-soldiers-death-6",
+          "publishedAt": "2026-12-26T07:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.2,
+      "countries": [
+        "JP"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 139.751,
+          "lat": 35.685,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "JP",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              139.751,
+              35.685
+            ],
+            "label": "Tokyo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-179962435",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/500px-Tokyo_Tower%2C_Minato_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+          "provider": "wikimedia-commons",
+          "author": "David Kernan",
+          "license": {
+            "id": "cc-by",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "alt": "A high-angle night photograph of Tokyo , Japan. The Tokyo Tower is prominently illuminated in its traditional orange \"Landmark Light.\" To the left, several modern skyscrapers are visible, including t…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The incident occurred during a training session in September, but details did not become public or reach the Prime Minister until December.",
+        "keyPlayers": [
+          {
+            "name": "Shinjiro Koizumi",
+            "role": "Japanese Defence Minister"
+          },
+          {
+            "name": "Sanae Takaichi",
+            "role": "Prime Minister of Japan"
+          }
+        ],
+        "whatNext": "The defence ministry plans to review case handling to prevent similar communication breakdowns in the future.",
+        "timeline": [
+          {
+            "date": "19-22 September 2026",
+            "label": "Soldier subjected to abuse during training"
+          },
+          {
+            "date": "24 September 2026",
+            "label": "Victim dies"
+          },
+          {
+            "date": "8 December 2026",
+            "label": "News breaks and Prime Minister is notified"
+          },
+          {
+            "date": "26 December 2026",
+            "label": "Defence Minister admits communication failures"
+          }
+        ],
+        "simpler": "Japan's defence minister admitted he failed to properly report a soldier's hazing death to top leaders for months."
+      }
+    },
+    {
       "id": "ev-e7030837cc0d",
       "headline": "Contractor arrested after partial building collapse in Konya",
       "summary": "Following the partial collapse of a six-story apartment building in Konya that left three people dead and ten injured, the contractor has been arrested. Five other suspects were released under judicial control conditions after being questioned by authorities.",
@@ -4029,6 +5145,110 @@
           }
         ],
         "simpler": "Iran listed the Australian navy as a terrorist organization after Australia previously labeled Iran's Revolutionary Guard Corps as a sponsor of terrorism."
+      }
+    },
+    {
+      "id": "ev-b151570fd43d",
+      "headline": "Seven teenagers hurt as car hits house in Denmark",
+      "summary": "Seven 16- and 17-year-olds were injured when a black Tesla crashed into a house in Næstved, Denmark. The driver has been arrested and detained.",
+      "whyItMatters": "One passenger is in critical condition, and residents had to be evacuated because the building is at risk of collapsing.",
+      "topic": "disaster",
+      "time": "2026-12-26T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Naestved",
+          "at": [
+            11.7842,
+            55.2249
+          ],
+          "country": "DK"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "abcnyheter.no",
+          "title": "Sju tenåringer skadet da Tesla kjørte inn i hus i Danmark",
+          "url": "https://abcnyheter.no/nyheter/sju-tenaringer-skadet-da-tesla-kjorte-inn-i-hus-i-danmark/1773835",
+          "publishedAt": "2026-12-26T11:45:00Z",
+          "language": "no"
+        },
+        {
+          "outlet": "agderposten.no",
+          "title": "Tesla med sju tenåringer kjørte inn i hus i Danmark i 100 km/t",
+          "url": "https://agderposten.no/nyheter/n/nLwx6o/tesla-med-sju-tenaaringer-kjoerte-inn-i-hus-i-danmark-i-100km-t",
+          "publishedAt": "2026-12-26T15:45:00Z",
+          "language": "no"
+        },
+        {
+          "outlet": "nyheter24.se",
+          "title": "Tesla kraschade in i hus i Danmark",
+          "url": "https://nyheter24.se/nyheter/utrikes/1541808-sju-tonaringar-har-kraschat-in-i-ett-hus-i-danmark",
+          "publishedAt": "2026-12-26T11:45:00Z",
+          "language": "sv"
+        },
+        {
+          "outlet": "gp.se",
+          "title": "Sju tonåringar har kraschat in i ett hus i Danmark",
+          "url": "https://gp.se/nyheter/varlden/sju-tonaringar-har-kraschat-in-i-ett-hus-i-danmark.83f58932-c98f-517b-840d-969581c44b9e",
+          "publishedAt": "2026-12-26T08:45:00Z",
+          "language": "sv"
+        },
+        {
+          "outlet": "seoghoer.dk",
+          "title": "Tesla bragede ind i hus: Syv unge kvæstet",
+          "url": "https://seoghoer.dk/krimi/tesla-bragede-ind-i-hus-syv-unge-kvaestet",
+          "publishedAt": "2026-12-26T10:45:00Z",
+          "language": "da"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50.3,
+      "countries": [
+        "DK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 11.7842,
+          "lat": 55.2249,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DK",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              11.7842,
+              55.2249
+            ],
+            "label": "Naestved",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A black Tesla carrying seven teenagers left the road for an unknown reason and drove into a residential house shortly after 1 o'clock in the morning.",
+        "keyPlayers": [
+          {
+            "name": "Morten Nielsen",
+            "role": "Police duty officer"
+          }
+        ],
+        "whatNext": "The 17-year-old driver is detained at a youth institution until January 6.",
+        "timeline": [
+          {
+            "date": "6 January",
+            "label": "Driver detained until this date"
+          }
+        ],
+        "simpler": "Seven teenagers were hurt when a car crashed into a house in Denmark. The driver has been taken into custody by the police."
       }
     },
     {
@@ -9252,94 +10472,6 @@
         ],
         "simpler": "Weather warnings for wind, fog, waves, and haze were put in place for several regions, with strong wind alerts particularly affecting El Hierro."
       }
-    },
-    {
-      "id": "ev-be423e452a89",
-      "headline": "İsmet İnönü remembered on 53rd anniversary of his passing",
-      "summary": "The second president of Turkey, İsmet İnönü, was commemorated at his grave in Anıtkabir on the 53rd anniversary of his death. The official ceremony was attended by family members, political leaders, and military officials.",
-      "whyItMatters": "The commemoration brought together prominent political figures for a national historical remembrance event.",
-      "topic": "politics",
-      "time": "2026-12-25T12:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Bingol",
-          "at": [
-            40.4939,
-            38.8847
-          ],
-          "country": "TR"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "posta.com.tr",
-          "title": "İsmet İnönü, vefatının 53. yılında mezarı başında anıldı",
-          "url": "https://posta.com.tr/gundem/ismet-inonu-vefatinin-53-yilinda-mezari-basinda-anildi-3080506",
-          "publishedAt": "2026-12-25T11:15:00Z",
-          "language": "tr"
-        },
-        {
-          "outlet": "haberler.com",
-          "title": "İsmet İnönü, vefatının 53. yılında Anıtkabir'de düzenlenen törenle anıldı",
-          "url": "https://haberler.com/guncel/ismet-inonu-vefatinin-53-yilinda-anitkabir-de-20560361-haberi",
-          "publishedAt": "2026-12-25T09:15:00Z",
-          "language": "tr"
-        },
-        {
-          "outlet": "mynet.com",
-          "title": "İsmet İnönü mezarı başında anıldı... Törende soğuk rüzgarlar: Özgür Özel, Kemal Kılıçdaroğlu'nun elini sıkmadı",
-          "url": "https://mynet.com/haber/ismet-inonu-mezari-basinda-anildi-torende-soguk-ruzgarlar-ozgur-ozel-kemal-kilicdaroglu-nun-elini-sikmadi-110107326504",
-          "publishedAt": "2026-12-25T09:15:00Z",
-          "language": "tr"
-        },
-        {
-          "outlet": "milliyet.com.tr",
-          "title": "İsmet İnönü, mezarı başında anıldı! Törende soğuk rüzgarlar: Özel, Kılıçdaroğlu'nun elini sıkmadan ayrıldı",
-          "url": "https://milliyet.com.tr/gundem/ismet-inonu-mezari-basinda-anildi-torende-soguk-ruzgarlar-ozel-kilicdaroglunun-elini-sikmadan-ayrildi-7782476",
-          "publishedAt": "2026-12-25T12:15:00Z",
-          "language": "tr"
-        },
-        {
-          "outlet": "evrensel.net",
-          "title": "İsmet İnönü anıldı: Özgür Özel, törenden ayrılırken Kılıçdaroğlu'nun elini sıkmadı",
-          "url": "https://evrensel.net/haber/6015523/ismet-inonu-anildi-ozgur-ozel-torenden-ayrilirken-kilicdaroglu-nun-elini-sikmadi",
-          "publishedAt": "2026-12-25T11:15:00Z",
-          "language": "tr"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 38.6,
-      "countries": [
-        "TR"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 40.4939,
-          "lat": 38.8847,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "TR",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              40.4939,
-              38.8847
-            ],
-            "label": "Bingol",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-81d3b5544305",
