@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "AI",
   "title": "Anguilla",
-  "eventIds": [
-    "ev-711b40ca35b9"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Anguilla in the last 24 hours."
 }

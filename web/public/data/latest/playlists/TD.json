@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "TD",
   "title": "Chad",
   "eventIds": [
-    "ev-aa1e3e777d69",
-    "ev-3cffa8ccf931"
+    "ev-356d0b8af1fc"
   ]
 }

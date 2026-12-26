@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "KI",
   "title": "Kiribati",
-  "eventIds": [
-    "ev-7fb0cf13f873",
-    "ev-d0b35515c532"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Kiribati in the last 24 hours."
 }

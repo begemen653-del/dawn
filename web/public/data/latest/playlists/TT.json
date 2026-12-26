@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "TT",
   "title": "Trinidad and Tobago",
   "eventIds": [
-    "ev-180846f4fe3a"
+    "ev-c6ec6a99d65c",
+    "ev-139f849396bf"
   ]
 }

@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "BY",
   "title": "Belarus",
   "eventIds": [
-    "ev-3de28ef4d918",
-    "ev-5f7ae9fe6cad"
+    "ev-c2ccbaeef577"
   ]
 }

@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "RW",
   "title": "Rwanda",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Rwanda in the last 24 hours."
+  "eventIds": [
+    "ev-49292b8b801d"
+  ]
 }

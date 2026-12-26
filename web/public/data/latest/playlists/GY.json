@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "scope": "GY",
   "title": "Guyana",
-  "eventIds": [
-    "ev-4030ae4300aa"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Guyana in the last 24 hours."
 }
