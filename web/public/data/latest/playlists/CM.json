@@ -3,6 +3,7 @@
   "date": "2026-12-27",
   "scope": "CM",
   "title": "Cameroon",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Cameroon in the last 24 hours."
+  "eventIds": [
+    "ev-91926bd7f990"
+  ]
 }

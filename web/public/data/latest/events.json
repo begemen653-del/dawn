@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T03:31:14.515Z",
+  "generatedAt": "2026-12-27T17:01:12.904Z",
   "events": [
     {
       "id": "ev-813414d25f09",
@@ -346,6 +346,179 @@
           }
         ],
         "simpler": "Bangladesh is increasing security as its ousted former prime minister prepares to return from exile, leading to protests and clashes."
+      }
+    },
+    {
+      "id": "ev-e8b7f220f140",
+      "headline": "Ousted Bangladesh PM Sheikh Hasina faces arrest upon return",
+      "summary": "Ousted Bangladesh Prime Minister Sheikh Hasina faces immediate arrest for crimes against humanity if she crosses the border from India into Bangladesh. Her party plans her homecoming through the Benapole crossing, while a tribunal delegation visits the border to instruct security forces.",
+      "whyItMatters": "The high-profile return threatens to spark fresh political turmoil and security clashes along the India-Bangladesh border.",
+      "topic": "politics",
+      "time": "2026-12-27T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Benapole",
+          "at": [
+            88.9077,
+            23.048
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "Dhaka",
+          "at": [
+            90.4086,
+            23.7231
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "Kolkata",
+          "at": [
+            88.3697,
+            22.5697
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Ex PM Hasina to return to Bangladesh",
+          "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+          "publishedAt": "2026-12-27T13:17:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+          "url": "https://thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+          "publishedAt": "2026-12-27T07:03:22.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Bangladesh tells India Hasina can return only through extradition: Report",
+          "url": "https://aa.com.tr/en/asia-pacific/bangladesh-tells-india-hasina-can-return-only-through-extradition-report/4172289",
+          "publishedAt": "2026-12-27T08:44:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "url": "https://theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "publishedAt": "2026-12-27T07:15:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "massachusettssun.com",
+          "title": "Bangladesh tightens border security ahead of Sheikh Hasina's return",
+          "url": "https://massachusettssun.com/news/279526567/bangladesh-tightens-border-security-ahead-of-sheikh-hasina-s-return",
+          "publishedAt": "2026-12-27T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 87.3,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 88.6387,
+          "lat": 22.80885,
+          "zoom": 6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              88.3697,
+              22.5697
+            ],
+            "to": [
+              88.9077,
+              23.048
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              88.9077,
+              23.048
+            ],
+            "label": "Benapole",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              90.4086,
+              23.7231
+            ],
+            "label": "Dhaka",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              88.3697,
+              22.5697
+            ],
+            "label": "Kolkata",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina has been living in exile in India following her ouster, while authorities in Bangladesh have pursued legal action against her.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Ousted Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Aminul Islam",
+            "role": "Bangladesh Chief Prosecutor"
+          }
+        ],
+        "whatNext": "Sheikh Hasina will attempt to enter Bangladesh through the Benapole border crossing.",
+        "timeline": [
+          {
+            "date": "26 December 2026",
+            "label": "Home Minister makes statements on border security"
+          },
+          {
+            "date": "27 December 2026",
+            "label": "Chief prosecutor warns of immediate arrest"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "Planned return date"
+          }
+        ],
+        "simpler": "Former Bangladesh leader Sheikh Hasina plans to return from India, but prosecutors say she will be arrested immediately at the border."
       }
     },
     {
@@ -1706,6 +1879,146 @@
           }
         ],
         "simpler": "People who support the group Hezbollah are blocking the roads to the airport in Beirut because they are angry at the government. This is causing trouble for travelers and leading to cancelled flights."
+      }
+    },
+    {
+      "id": "ev-29fa7f2b9335",
+      "headline": "Four killed in helicopter crash in Nepal's Dolakha district",
+      "summary": "A helicopter carrying construction equipment for a hydroelectric plant crashed in Nepal's Dolakha district, killing all four people on board. The victims included the pilot, a technician, and two project workers.",
+      "whyItMatters": "The incident highlights ongoing air safety concerns in Nepal's mountainous regions.",
+      "topic": "disaster",
+      "time": "2026-12-27T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Dolakha",
+          "at": [
+            86.0743,
+            27.6791
+          ],
+          "country": "NP"
+        },
+        {
+          "name": "Lamabagar",
+          "at": [
+            86.2094,
+            27.9148
+          ],
+          "country": "NP"
+        },
+        {
+          "name": "Kathmandu",
+          "at": [
+            85.3167,
+            27.7167
+          ],
+          "country": "NP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Four killed in helicopter crash in Nepal",
+          "url": "https://dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-27T09:12:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "At least four killed as Simrik Air helicopter crashes in Nepal’s Dolakha",
+          "url": "https://thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece",
+          "publishedAt": "2026-12-27T07:50:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Nepal helicopter crash kills 4",
+          "url": "https://scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
+          "publishedAt": "2026-12-27T12:07:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thestar.com.my",
+          "title": "A helicopter crash on a mountain in Nepal kills all four people aboard",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/27/a-helicopter-crash-on-a-mountain-in-nepal-kills-all-four-people-aboard",
+          "publishedAt": "2026-12-27T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "the-messenger.com",
+          "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
+          "url": "https://the-messenger.com/news/world/article_b42e132d-512d-575d-83b9-4e30021ccbfe.html",
+          "publishedAt": "2026-12-27T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 74.3,
+      "countries": [
+        "NP"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 86.0743,
+          "lat": 27.6791,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "NP",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              86.0743,
+              27.6791
+            ],
+            "label": "Dolakha",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              86.2094,
+              27.9148
+            ],
+            "label": "Lamabagar",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              85.3167,
+              27.7167
+            ],
+            "label": "Kathmandu",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The helicopter was operated by a private company and was transporting equipment when it reportedly struck a cable bridge before crashing.",
+        "keyPlayers": [
+          {
+            "name": "Bimal Sharma",
+            "role": "Helicopter Pilot"
+          }
+        ],
+        "whatNext": "Police and local authorities are investigating the exact cause of the crash.",
+        "timeline": [
+          {
+            "date": "27 December 2026",
+            "label": "Helicopter crashes in Dolakha district"
+          }
+        ],
+        "simpler": "Four people died when a supply helicopter crashed into a mountain in Nepal."
       }
     },
     {
@@ -3078,6 +3391,130 @@
       }
     },
     {
+      "id": "ev-ce64a18b2cd2",
+      "headline": "Historic Paris department store BHV closes permanently after 170 years",
+      "summary": "The landmark BHV Marais department store in central Paris closed its doors for good after 170 years in business. The company faced mounting financial difficulties, unpaid debts, and a failed search for a buyer during court-supervised restructuring.",
+      "whyItMatters": "The closure ends a long commercial tradition in the French capital and leaves shoppers mourning the loss of a historic retail fixture.",
+      "topic": "business",
+      "time": "2026-12-27T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        },
+        {
+          "name": "France",
+          "at": [
+            2.552,
+            46.696
+          ],
+          "country": "FR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "url": "https://bbc.co.uk/news/articles/c60rrq5gnxpro",
+          "publishedAt": "2026-12-27T16:09:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+          "url": "https://france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+          "publishedAt": "2026-12-27T10:55:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thelocal.fr",
+          "title": "Historic Paris department store BHV shuts for good",
+          "url": "https://thelocal.fr/20261227/historic-paris-department-store-bhv-shuts-for-good",
+          "publishedAt": "2026-12-27T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "estrepublicain.fr",
+          "title": "Paris. Après 170 ans d'histoire, le BHV ferme définitivement ses portes ce dimanche",
+          "url": "https://estrepublicain.fr/economie/2026/12/27/apres-170-ans-d-histoire-le-bhv-ferme-definitivement-ses-portes-ce-dimanche",
+          "publishedAt": "2026-12-27T08:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "boursorama.com",
+          "title": "\"C'est terrible pour la vie du quartier\" : le rideau se ferme sur le BHV, emblématique grand magasin parisien - 27/12/2026 à 14:35",
+          "url": "https://boursorama.com/bourse/actualites/c-est-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien-47aed8ae123bef7aaebda42711d3e470",
+          "publishedAt": "2026-12-27T15:45:00Z",
+          "language": "fr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 59.7,
+      "countries": [
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 2.33333,
+          "lat": 48.8667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "FR",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Founded in 1856 by Xavier Ruel, BHV was bought by Société des Grands Magasins in 2023 but struggled with supplier tensions and recent financial distress.",
+        "keyPlayers": [
+          {
+            "name": "Xavier Ruel",
+            "role": "Founder"
+          },
+          {
+            "name": "Frédéric Merlin",
+            "role": "Head of Société des Grands Magasins"
+          }
+        ],
+        "whatNext": "The company faces liquidation after no viable takeover bids met the conditions to keep the flagship store afloat.",
+        "timeline": [
+          {
+            "date": "Early November 2026",
+            "label": "Company placed under restructuring proceedings"
+          },
+          {
+            "date": "18 December 2026",
+            "label": "Hearing to examine potential takeover bids"
+          },
+          {
+            "date": "27 December 2026",
+            "label": "Permanent closure of the store"
+          }
+        ],
+        "simpler": "A famous Paris department store that sold everything from tools to clothes has closed forever after 170 years because of money troubles."
+      }
+    },
+    {
       "id": "ev-1bda90de8c75",
       "headline": "Russia and Ukraine resume attacks after temporary pause",
       "summary": "Following the end of a temporary ceasefire mediated by the United States, fighting resumed between Russia and Ukraine with airstrikes hitting Kiev and other regions. The renewed attacks resulted in multiple deaths and injuries, as well as damage to residential buildings and water infrastructure in the capital.",
@@ -4207,6 +4644,141 @@
       "deeper": null
     },
     {
+      "id": "ev-3bf8c7a68aa1",
+      "headline": "Hezbollah military chief killed in Israeli strike near Beirut",
+      "summary": "An Israeli strike near Beirut killed Hezbollah's military chief, Bilal Abou Issa, prompting Lebanon's president to condemn a dangerous escalation. In response to the high-ranking commander's death, Hezbollah lifted a road blockade near the capital's airport to allow people to attend his funeral.",
+      "whyItMatters": "The killing close to Beirut and the surrounding regional tensions raise fears of further conflict in the Middle East.",
+      "topic": "conflict",
+      "time": "2026-12-27T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Beirut",
+          "at": [
+            35.5097,
+            33.8719
+          ],
+          "country": "LB"
+        },
+        {
+          "name": "Israel",
+          "at": [
+            34.848,
+            30.911
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Lebanon",
+          "at": [
+            35.993,
+            34.133
+          ],
+          "country": "LB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "bfmtv.com",
+          "title": "Liban: le chef militaire du Hezbollah meurt dans une frappe israélienne au sud de Beyrouth",
+          "url": "https://bfmtv.com/international/moyen-orient/liban/liban-le-chef-militaire-du-hezbollah-meurt-dans-une-frappe-israelienne-au-sud-de-beyrouth_AD-202612270028.html",
+          "publishedAt": "2026-12-27T06:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "20minutes.fr",
+          "title": "Liban : Des frappes israéliennes dans l'Est, le Hezbollah annonce la mort de son chef militaire… Que se passe-t-il ?",
+          "url": "https://20minutes.fr/monde/4272199-20261227-liban-frappes-israeliennes-hezbollah-annonce-mort-chef-militaire-passe",
+          "publishedAt": "2026-12-27T12:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "leparisien.fr",
+          "title": "Liban : le Hezbollah annonce la mort de son chef militaire dans une frappe israélienne et suspend le blocage de l'aéroport de Beyrouth",
+          "url": "https://leparisien.fr/international/israel/liban-le-hezbollah-annonce-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-et-suspend-le-blocage-de-laeroport-de-beyrouth-27-12-2026-LDZAW3CT4ZGJFIW3HQGHKNBIQE.php",
+          "publishedAt": "2026-12-27T10:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "latele.ch",
+          "title": "Israël frappe l'est du Liban après avoir ordonné une évacuation",
+          "url": "https://latele.ch/articles/israel-frappe-l-est-du-liban-apres-un-appel-a-evacuer",
+          "publishedAt": "2026-12-27T09:45:00Z",
+          "language": "fr"
+        },
+        {
+          "outlet": "sudouest.fr",
+          "title": "Guerre au Moyen-Orient : le Liban dénonce une « escalade » après une série de frappes israéliennes, le Hezbollah promet des conséquences « dangereuses » pour la région",
+          "url": "https://sudouest.fr/international/moyen-orient/liban/guerre-au-moyen-orient-le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-le-hezbollah-promet-des-consequences-dangereuses-pour-la-region-32041060.php",
+          "publishedAt": "2026-12-27T15:45:00Z",
+          "language": "fr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.6,
+      "countries": [
+        "LB",
+        "IL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 35.5097,
+          "lat": 33.8719,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "LB",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IL",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              35.5097,
+              33.8719
+            ],
+            "label": "Beirut",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The military confrontation involves Israel and the pro-Iranian Hezbollah movement in Lebanon.",
+        "keyPlayers": [
+          {
+            "name": "Bilal Abou Issa",
+            "role": "Hezbollah military chief"
+          },
+          {
+            "name": "Joseph Aoun",
+            "role": "President of Lebanon"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "26 December 2026",
+            "label": "Strike in Dohat al-Hoss"
+          },
+          {
+            "date": "27 December 2026",
+            "label": "Hezbollah confirms death and lifts airport blockade"
+          }
+        ],
+        "simpler": "A top military leader of the Hezbollah group was killed in an airstrike near Lebanon's capital, causing political tension and street blockades before his funeral."
+      }
+    },
+    {
       "id": "ev-86d7a9e98eef",
       "headline": "Multiple oil tankers hit mines in Strait of Hormuz",
       "summary": "Iran’s Islamic Revolutionary Guard Corps reported that several oil tankers caught fire after striking naval mines in the Strait of Hormuz on December 26, 2026. Reports on the exact number of vessels involved vary, with sources citing between two and five tankers.",
@@ -4311,6 +4883,159 @@
           }
         ],
         "simpler": "Several oil tankers were damaged by underwater mines in a key shipping area. It is not yet clear exactly how many ships were hit."
+      }
+    },
+    {
+      "id": "ev-df669091ff9d",
+      "headline": "Putin says he trusts Trump and sees a 'certain chemistry'",
+      "summary": "Russian President Vladimir Putin stated that he trusts US President Donald Trump and feels a certain chemistry in their relationship. Speaking in an interview, Putin expressed hope that the war in Ukraine could end as soon as possible, though he offered no details on peace concessions.",
+      "whyItMatters": "Stronger personal relations between world leaders could influence international diplomacy and the future trajectory of the war in Ukraine.",
+      "topic": "politics",
+      "time": "2026-12-27T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Kiev",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "sofokleousin.gr",
+          "title": "Πούτιν: Εχουμε χημεία με τον Τραμπ, τον εμπιστεύομαι",
+          "url": "https://sofokleousin.gr/epikairotita/diethni/poutin-exoume-ximeia-me-ton-tramp-ton-empisteyomai",
+          "publishedAt": "2026-12-27T16:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "kenyastar.com",
+          "title": "Putin sees 'certain chemistry' in his relations with Trump",
+          "url": "https://kenyastar.com/news/279527946/putin-sees-certain-chemistry-in-his-relations-with-trump",
+          "publishedAt": "2026-12-27T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "londonlovesbusiness.com",
+          "title": "Putin's 'chemistry' with Trump raises chilling questions over Ukraine's future",
+          "url": "https://londonlovesbusiness.com/putins-chemistry-with-trump-raises-chilling-questions-over-ukraines-future",
+          "publishedAt": "2026-12-27T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thetoc.gr",
+          "title": "Πούτιν για Τραμπ: «Υπάρχει χημεία μεταξύ μας, τον εμπιστεύομαι»",
+          "url": "https://thetoc.gr/diethni/article/poutin-gia-tramp-uparxei-ximeia-metaxu-mas-ton-empisteuomai---ti-eipe-gia-tis-sxeseis-me-tin-europi",
+          "publishedAt": "2026-12-27T15:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "inewsgr.com",
+          "title": "Πούτιν: «Έχουμε χημεία με τον Τραμπ – Είμαστε έτοιμοι να αποκαταστήσουμε τις σχέσεις μας με την Ευρώπη»",
+          "url": "https://inewsgr.com/27/poutin-echoume-chimeia-me-ton-trab--eimaste-etoimoi-na-apokatastisoume-tis-scheseis-mas-me-tin-evropi.htm",
+          "publishedAt": "2026-12-27T13:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.1,
+      "countries": [
+        "RU",
+        "US",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kiev",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The leaders previously met in Shenzhen alongside Chinese President Xi Jinping.",
+        "keyPlayers": [
+          {
+            "name": "Vladimir Putin",
+            "role": "President of Russia"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Russian President Vladimir Putin said he trusts US President Donald Trump and hopes the conflict in Ukraine can end soon."
       }
     },
     {
@@ -4995,6 +5720,311 @@
       }
     },
     {
+      "id": "ev-1e831dcd9d37",
+      "headline": "Russian attacks kill 12 people across Ukraine",
+      "summary": "Russian long-range strikes and drone attacks across multiple regions of Ukraine killed 12 people, according to local officials. Attacks hit apartment blocks, energy infrastructure, and residential areas in places including Donetsk, Kharkiv, and Kyiv.",
+      "whyItMatters": "Ongoing aerial bombardments continue to cause civilian casualties and damage infrastructure across Ukraine.",
+      "topic": "conflict",
+      "time": "2026-12-27T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Kharkiv",
+          "at": [
+            36.2527,
+            49.9808
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Odesa",
+          "at": [
+            30.7386,
+            46.4639
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "watfordobserver.co.uk",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+          "url": "https://watfordobserver.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes",
+          "publishedAt": "2026-12-27T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "keighleynews.co.uk",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes",
+          "url": "https://keighleynews.co.uk/news/national/26848682.russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes",
+          "publishedAt": "2026-12-27T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine",
+          "url": "https://aa.com.tr/en/russia-ukraine-war/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine/4172378",
+          "publishedAt": "2026-12-27T10:14:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thegazette.com",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://thegazette.com/news/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article_84eebef0-526a-5f96-af26-486c024b0d18.html",
+          "publishedAt": "2026-12-27T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "2news.com",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://2news.com/news/national/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article_24fe0275-44c4-5f4c-8cc9-5b4766ea632c.html",
+          "publishedAt": "2026-12-27T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 50,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              36.2527,
+              49.9808
+            ],
+            "label": "Kharkiv",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              30.7386,
+              46.4639
+            ],
+            "label": "Odesa",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as front-line movement has stagnated.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "President of Ukraine"
+          },
+          {
+            "name": "Vitaliy Klitschko",
+            "role": "Mayor of Kyiv"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [],
+        "simpler": "Russian attacks across Ukraine killed 12 people, hitting homes and cities while both sides continue using long-range drones and bombs."
+      }
+    },
+    {
+      "id": "ev-91926bd7f990",
+      "headline": "At least 21 dead in crush at rap concert in Cameroon",
+      "summary": "At least 21 people died in a crush at the entrance of a military stadium in Yaounde, Cameroon, where rapper Tiakola was set to perform. Organizers expected around 15,000 visitors, but a larger crowd gathered, leading to a panic.",
+      "whyItMatters": "The tragedy left numerous people injured and families grieving, with officials warning the death toll could still rise.",
+      "topic": "disaster",
+      "time": "2026-12-27T16:03:38.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Yaounde",
+          "at": [
+            11.5167,
+            3.86667
+          ],
+          "country": "CM"
+        },
+        {
+          "name": "Cameroon",
+          "at": [
+            12.473,
+            4.585
+          ],
+          "country": "CM"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+          "url": "https://tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+          "publishedAt": "2026-12-27T16:03:38.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "shz.de",
+          "title": "Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
+          "url": "https://shz.de/deutschland-welt/panorama/artikel/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-51946972",
+          "publishedAt": "2026-12-27T12:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "hna.de",
+          "title": "Kamerun: Mindestens neun Tote bei Massenpanik vor Konzert",
+          "url": "https://hna.de/welt/kamerun-mindestens-neun-tote-bei-massenpanik-vor-konzert-zr-94654889.html",
+          "publishedAt": "2026-12-27T07:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "derbund.ch",
+          "title": "Massenpanik in Kamerun: Elf Tote bei Tiakola Konzert",
+          "url": "https://derbund.ch/massenpanik-in-kamerun-elf-tote-bei-tiakola-konzert-135245690216",
+          "publishedAt": "2026-12-27T14:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "spiegel.de",
+          "title": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola",
+          "url": "https://spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748",
+          "publishedAt": "2026-12-27T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "France 24",
+          "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+          "url": "https://france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+          "publishedAt": "2026-12-27T15:41:04.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+          "publishedAt": "2026-12-27T15:37:15.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "publishedAt": "2026-12-27T15:21:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+          "url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "publishedAt": "2026-12-27T16:48:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "the-messenger.com",
+          "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+          "url": "https://the-messenger.com/news/world/article_e0577961-aa8b-50a6-a5d4-269c0126e9f3.html",
+          "publishedAt": "2026-12-27T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.9,
+      "countries": [
+        "CM"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 11.5167,
+          "lat": 3.86667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CM",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              11.5167,
+              3.86667
+            ],
+            "label": "Yaounde",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "In January 2022, at least eight people died and 38 others were injured in a crush at the entrance of another stadium in Yaounde during an Africa Cup match between Cameroon and Comoros.",
+        "keyPlayers": [
+          {
+            "name": "Tiakola",
+            "role": "French-Congolese rapper"
+          },
+          {
+            "name": "Paul Atanga Nji",
+            "role": "Minister responsible for territorial administration"
+          },
+          {
+            "name": "Mogue Bopda Tidianie Nalbert",
+            "role": "Central Hospital forensic doctor in Yaounde"
+          }
+        ],
+        "whatNext": "The government plans to share more details later, and the minister responsible for territorial administration intends to release more precise figures.",
+        "timeline": [
+          {
+            "date": "January 2022",
+            "label": "A previous stadium crush in Yaounde killed at least eight people and injured 38."
+          },
+          {
+            "date": "Saturday",
+            "label": "Thousands of people crowded the military stadium in Yaounde for the concert, leading to a mass panic."
+          }
+        ],
+        "simpler": "At least 21 people died in a crowd crush outside a rap concert in Cameroon's capital after more people showed up than expected."
+      }
+    },
+    {
       "id": "ev-3053665f58fd",
       "headline": "Armed robbery at dairy company facilities in Trikala",
       "summary": "Six masked individuals carrying rifles entered a dairy facility in Trikala early Saturday morning, holding security personnel and workers at gunpoint. After failing to open a safe, the intruders took items including laptops before fleeing in one of their two vehicles after the other broke down.",
@@ -5499,6 +6529,266 @@
           }
         ],
         "simpler": "A mother and her young daughter were sent back to Syria after living in the Munich airport for six weeks because they were not allowed to enter Germany."
+      }
+    },
+    {
+      "id": "ev-ec9a920f0423",
+      "headline": "Suspect arrested for deadly arson at Sarajevo restaurant",
+      "summary": "Police in Sarajevo arrested a 32-year-old man suspected of deliberately setting a fire at the 'Bazeni' restaurant and motel in Bentbaša. The December 25 fire resulted in the deaths of three people, including the owner and a Turkish couple with German citizenship.",
+      "whyItMatters": "The arrest brings a suspect into custody following a fatal fire that investigators suspect was tied to external pressures on the owner.",
+      "topic": "society",
+      "time": "2026-12-27T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Sarajevo",
+          "at": [
+            18.3833,
+            43.85
+          ],
+          "country": "BA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "glassrpske.com",
+          "title": "Uhapšen osumnjičeni za podmetanje požara u restoranu na Bentbaši u kojem su poginule tri osobe",
+          "url": "https://glassrpske.com/lat/hronika/hronika_vijesti/uhapsen-osumnjiceni-za-podmetanje-pozara-u-restoranu-na-bentbasi-u-kojem-su-poginule-tri-osobe/668648",
+          "publishedAt": "2026-12-27T07:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "naslovi.net",
+          "title": "Uhapšen osumnjičeni za podmetanje požara u sarajevskom restoranu u kojem su stradale tri osobe",
+          "url": "https://naslovi.net/2026-12-27/n1-info/uhapsen-osumnjiceni-za-podmetanje-pozara-u-sarajevskom-restoranu-u-kojem-su-stradale-tri-osobe/42795221",
+          "publishedAt": "2026-12-27T08:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "rtvbn.com",
+          "title": "Uhapšen osumnjičeni za podmetanje požara u Sarajevu",
+          "url": "https://rtvbn.com/4100964/uhapsen-osumnjiceni-za-podmetanje-pozara-u-sarajevu",
+          "publishedAt": "2026-12-27T08:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "novosti.rs",
+          "title": "Uhapšen osumnjičeni za podmetanje požara u poznatom restoranu u Sarajevu",
+          "url": "https://novosti.rs/planeta/region/1684610/sarajevo-bentbasa-pozar-restoran-motel-podmetanje-hapsenje-najnovije-vesti",
+          "publishedAt": "2026-12-27T08:45:00Z",
+          "language": "sr"
+        },
+        {
+          "outlet": "tanjug.rs",
+          "title": "Mediji: Uhapšen osumnjičeni za podmetanje požara u Sarajevu u kojem je troje stradalo",
+          "url": "https://tanjug.rs/region/hronika/309770/mediji-uhapsen-osumnjiceni-za-podmetanje-pozara-u-sarajevu-u-kojem-je-troje-stradalo/vest",
+          "publishedAt": "2026-12-27T08:45:00Z",
+          "language": "sr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.4,
+      "countries": [
+        "BA",
+        "TR",
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 18.3833,
+          "lat": 43.85,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BA",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "TR",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "DE",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              18.3833,
+              43.85
+            ],
+            "label": "Sarajevo",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Investigators suspect the detained individual acted within a wider criminal group that had pressured the restaurant owner, Fuad Čolpa, prior to the tragedy.",
+        "keyPlayers": [
+          {
+            "name": "Fuad Čolpa",
+            "role": "Restaurant owner and victim"
+          },
+          {
+            "name": "Mersiha Novalić",
+            "role": "Cantonal Ministry of Internal Affairs spokesperson"
+          }
+        ],
+        "whatNext": "The suspect is undergoing criminal processing by investigators.",
+        "timeline": [
+          {
+            "date": "25 December 2026",
+            "label": "Fire breaks out at the restaurant"
+          },
+          {
+            "date": "27 December 2026",
+            "label": "Suspect arrested by Sarajevo police"
+          }
+        ],
+        "simpler": "Police in Sarajevo arrested a man suspected of intentionally starting a deadly restaurant fire that killed three people."
+      }
+    },
+    {
+      "id": "ev-cd6997711eb7",
+      "headline": "Virat Kohli speaks out after fans mob his car in Kabini",
+      "summary": "Indian cricketer Virat Kohli expressed anger on social media after fans blocked his vehicle, banged on windows, and caused distress to his family during a holiday trip to Kabini in Karnataka, India. Karnataka Deputy Chief Minister DK Shivakumar stated that the government could have provided security if notified in advance.",
+      "whyItMatters": "The incident highlights tensions between public sports fandom and the personal safety and privacy of athletes and their families during private trips.",
+      "topic": "society",
+      "time": "2026-12-27T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Karnataka",
+          "at": [
+            76,
+            13.5
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Bengaluru",
+          "at": [
+            77.5833,
+            12.9833
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "prahaar.in",
+          "title": "Virat Kohli: 'फॅनडमच्या नावाखाली हे सहन करणार नाही'; विराट कोहलीने चाहत्यांना सुनावले",
+          "url": "https://prahaar.in/2026/12/27/virat-kohli-will-not-tolerate-this-in-the-name-of-fandom-virat-kohli-lashes-out-at-fans",
+          "publishedAt": "2026-12-27T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ibtimes.co.in",
+          "title": "'Virat didn't inform govt about his visit to Kabini, would have given ample security': Karnataka CM DK Shivakumar responds to Virat Kohli's car mobbed by fans on highway",
+          "url": "https://ibtimes.co.in/virat-didnt-inform-govt-about-his-visit-kabini-would-have-given-ample-security-karnataka-cm-909530",
+          "publishedAt": "2026-12-27T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "geo.tv",
+          "title": "'Our kids were scared': Virat Kohli hits out at fans over highway incident",
+          "url": "https://geo.tv/latest/696684-our-kids-were-scared-virat-kohli-hits-out-at-fans-over-highway-incident",
+          "publishedAt": "2026-12-27T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "saamana.com",
+          "title": "हिंदुस्थानात कुटुंबासह सुट्टीवर असताना चाहत्यांनी गाडी अडवली, मुलं घाबरली; विराट कोहलीचा संताप",
+          "url": "https://saamana.com/virat-kohli-kabini-family-trip-fans-stopped-car-banged-windows-kids-scared-privacy-appeal",
+          "publishedAt": "2026-12-27T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "express.pk",
+          "title": "Karnataka Deputy Chief Minister's statement emerges regarding the unpleasant incident involving Virat Kohli",
+          "url": "https://express.pk/story/2851418/karnataka-deputy-chief-ministers-statement-emerges-regarding-the-unpleasant-incident-involving-virat-kohli-2851418",
+          "publishedAt": "2026-12-27T16:45:00Z",
+          "language": "ur"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47.3,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 76,
+          "lat": 13.5,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              76,
+              13.5
+            ],
+            "label": "Karnataka",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              77.5833,
+              12.9833
+            ],
+            "label": "Bengaluru",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Virat Kohli, actress Anushka Sharma, and their children traveled to Kabini for a family holiday during the Christmas break, during which they encountered aggressive fan behavior on the highway.",
+        "keyPlayers": [
+          {
+            "name": "Virat Kohli",
+            "role": "Indian Cricketer"
+          },
+          {
+            "name": "DK Shivakumar",
+            "role": "Karnataka Deputy Chief Minister"
+          }
+        ],
+        "whatNext": "The sources do not mention any further planned actions regarding the incident.",
+        "timeline": [
+          {
+            "date": "27 December 2026",
+            "label": "Kohli posted about the highway incident and state officials responded"
+          }
+        ],
+        "simpler": "Cricketer Virat Kohli criticized fans for surrounding his car and scaring his children during a family trip in India, prompting a response from local officials about security."
       }
     },
     {
@@ -8466,6 +9756,155 @@
       "deeper": null
     },
     {
+      "id": "ev-9712a8c3f7c4",
+      "headline": "Vietnamese Prime Minister Le Minh Hung travels to China for summit",
+      "summary": "Vietnamese Prime Minister Le Minh Hung left Hanoi to travel to China for the fifth summit of a regional cooperation mechanism. The trip follows an invitation from the Chinese Premier, and marks his first time attending this meeting as head of government.",
+      "whyItMatters": "The visit highlights Vietnam's commitment to regional sub-regional cooperation and its friendly relations with participating nations.",
+      "topic": "politics",
+      "time": "2026-12-27T10:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Hanoi",
+          "at": [
+            105.85,
+            21.0333
+          ],
+          "country": "VN"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Vietnam",
+          "at": [
+            105.387,
+            21.715
+          ],
+          "country": "VN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "baomoi.com",
+          "title": "Thủ tướng Lê Minh Hưng lên đường dự Hội nghị cấp cao Hợp tác Mekong",
+          "url": "https://baomoi.com/thu-tuong-le-minh-hung-len-duong-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-c56859178.epi",
+          "publishedAt": "2026-12-27T03:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "vietbao.vn",
+          "title": "Thủ tướng Lê Minh Hưng lên đường dự Hội nghị cấp cao Hợp tác Mekong-Lan Thương",
+          "url": "https://vietbao.vn/thu-tuong-le-minh-hung-len-duong-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-620141.html",
+          "publishedAt": "2026-12-27T04:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "daidoanket.vn",
+          "title": "Thủ tướng Lê Minh Hưng tới Trung Quốc, bắt đầu chuyến công tác dự Hội nghị cấp cao Hợp tác Mekong",
+          "url": "https://daidoanket.vn/thu-tuong-le-minh-hung-toi-trung-quoc-bat-dau-chuyen-cong-tac-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong.html",
+          "publishedAt": "2026-12-27T07:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "vietnamnet.vn",
+          "title": "Thủ tướng lên đường tới Trung Quốc dự hội nghị cấp cao Mekong",
+          "url": "https://vietnamnet.vn/thu-tuong-len-duong-toi-trung-quoc-du-hoi-nghi-cap-cao-mekong-lan-thuong-2588962.html",
+          "publishedAt": "2026-12-27T03:45:00Z",
+          "language": "vi"
+        },
+        {
+          "outlet": "thanhnien.vn",
+          "title": "Thủ tướng Lê Minh Hưng bắt đầu dự Hội nghị cấp cao Mê Kông",
+          "url": "https://thanhnien.vn/thu-tuong-le-minh-hung-bat-dau-du-hoi-nghi-cap-cao-me-kong-lan-thuong-185261227131525894.htm",
+          "publishedAt": "2026-12-27T06:45:00Z",
+          "language": "vi"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 41.3,
+      "countries": [
+        "VN",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 106.0935,
+          "lat": 26.76565,
+          "zoom": 3.9310536428704865
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "VN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              105.85,
+              21.0333
+            ],
+            "to": [
+              106.337,
+              32.498
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              105.85,
+              21.0333
+            ],
+            "label": "Hanoi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The regional cooperation mechanism brings together six countries along a major shared river to coordinate and develop partnerships.",
+        "keyPlayers": [
+          {
+            "name": "Le Minh Hung",
+            "role": "Prime Minister of Vietnam"
+          },
+          {
+            "name": "Ly Cuong",
+            "role": "Premier of the State Council of the People's Republic of China"
+          }
+        ],
+        "whatNext": "The Prime Minister will participate in summit meetings and related engagements from December 27 to 28, 2026.",
+        "timeline": [
+          {
+            "date": "27 December 2026",
+            "label": "Prime Minister Le Minh Hung departs Hanoi and arrives in China"
+          },
+          {
+            "date": "27-28 December 2026",
+            "label": "Attendance at the fifth regional cooperation summit"
+          }
+        ],
+        "simpler": "The Prime Minister of Vietnam traveled to China to attend a major regional meeting with other neighboring countries."
+      }
+    },
+    {
       "id": "ev-dcff3a25ba5d",
       "headline": "Serbian citizens abroad vote in presidential election",
       "summary": "Serbian citizens living abroad participated in presidential elections across multiple countries, with student movement organizations reporting high voter turnout figures in locations like Ireland, Portugal, and the United Kingdom.",
@@ -10231,84 +11670,6 @@
         ],
         "simpler": "University students in Seoul voted to show they disagree with the impeachment of the country's top judge."
       }
-    },
-    {
-      "id": "ev-01421a6b5d4f",
-      "headline": "Shah Rukh Khan's 'King' Faces Legal Notice Over Fight Scene",
-      "summary": "Shah Rukh Khan's film 'King' has drawn a legal notice over an action sequence featuring women dressed as Maa Durga inside a Durga Puja pandal. Issued by Supreme Court advocate Amita Sachdeva, the notice calls for the removal of the sequence and promotional material, while the filmmakers have reportedly moved to address the backlash.",
-      "whyItMatters": "Depictions of religious figures in popular media can spark swift public controversy and legal challenges, prompting filmmakers to weigh artistic choices against community sensitivities.",
-      "topic": "culture",
-      "time": "2026-12-26T23:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "moneycontrol.com",
-          "title": "Shah Rukh Khan's King faces legal notice over fight scene featuring women dressed as 'Maa Durga'",
-          "url": "https://moneycontrol.com/entertainment/shah-rukh-khan-s-king-faces-legal-notice-over-fight-scene-featuring-women-dressed-as-maa-durga-article-14111525.html",
-          "publishedAt": "2026-12-26T05:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "asiabulletin.com",
-          "title": "SRK's 'King' faces legal notice over fight scene featuring women dressed as 'Maa Durga'",
-          "url": "https://asiabulletin.com/news/279525507/srk-king-faces-legal-notice-over-fight-scene-featuring-women-dressed-as-maa-durga",
-          "publishedAt": "2026-12-26T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "mid-day.com",
-          "title": "Shah Rukh Khan's King gets legal notice over Durga Maa fight sequence",
-          "url": "https://mid-day.com/entertainment/bollywood-news/article/shah-rukh-khans-king-gets-legal-notice-over-durga-maa-fight-sequence-23665634",
-          "publishedAt": "2026-12-26T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiagazette.com",
-          "title": "SRK's 'King' makers remove Durga Puja fight sequence after CBFC objections, Siddharth Anand confirms",
-          "url": "https://indiagazette.com/news/279525942/srk-king-makers-remove-durga-puja-fight-sequence-after-cbfc-objections-siddharth-anand-confirms",
-          "publishedAt": "2026-12-26T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "filmibeat.com",
-          "title": "King Controversy SRK First Reaction | King Durga Puja Scene Controversy Shah Rukh Khan Reaction | Shah Rukh Khan King Durga Puja Scene Reaction | King Movie Scene Removed",
-          "url": "https://filmibeat.com/bollywood/news/2026/king-controversy-srk-shares-first-reaction-to-durga-puja-pandal-fight-scene-if-it-has-hurt-anyone-542387.html",
-          "publishedAt": "2026-12-26T21:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 39.5,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 79.358,
-          "lat": 22.687,
-          "zoom": 3.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
     },
     {
       "id": "ev-39fe38a5ea83",
