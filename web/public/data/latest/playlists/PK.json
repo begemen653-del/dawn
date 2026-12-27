@@ -1,15 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "PK",
   "title": "Pakistan",
   "eventIds": [
-    "ev-34214d2a1e42",
-    "ev-7076dd2b584f",
-    "ev-8642ca86c3a3",
-    "ev-e4a2791812da",
-    "ev-16a5fc8e2416",
-    "ev-68f00a0d00a4",
-    "ev-dc210b9462f4"
+    "ev-fd7cb0ae16d2",
+    "ev-9a934d87e956",
+    "ev-2e2d2846949b",
+    "ev-aecd1dc61ffb",
+    "ev-d00ef5bd4819"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "LV",
   "title": "Latvia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Latvia in the last 24 hours."
+  "eventIds": [
+    "ev-d953879c6c39",
+    "ev-f09439606505"
+  ]
 }

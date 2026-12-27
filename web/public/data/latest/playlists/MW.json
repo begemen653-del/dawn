@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "MW",
   "title": "Malawi",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Malawi in the last 24 hours."
+  "eventIds": [
+    "ev-afe28dff8bf0"
+  ]
 }

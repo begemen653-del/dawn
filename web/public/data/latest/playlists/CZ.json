@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "CZ",
   "title": "Czech Republic",
-  "eventIds": [
-    "ev-279b3383515a",
-    "ev-cfa0e7bca8f2",
-    "ev-57d1ba0e27b8"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Czech Republic in the last 24 hours."
 }

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "EG",
   "title": "Egypt",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Egypt in the last 24 hours."
+  "eventIds": [
+    "ev-6803b44bff6c",
+    "ev-909875541a89"
+  ]
 }

@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "UG",
   "title": "Uganda",
   "eventIds": [
-    "ev-53c795103444",
-    "ev-1a878dd57e6a",
-    "ev-bb5b20588618"
+    "ev-0f6e47a27c44"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "GT",
   "title": "Guatemala",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Guatemala in the last 24 hours."
+  "eventIds": [
+    "ev-7f8802b34075",
+    "ev-2230c0f2e6ae"
+  ]
 }

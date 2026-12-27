@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "KZ",
   "title": "Kazakhstan",
-  "eventIds": [
-    "ev-0ee853901a23",
-    "ev-194376679976",
-    "ev-dfdaf67fad03"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Kazakhstan in the last 24 hours."
 }

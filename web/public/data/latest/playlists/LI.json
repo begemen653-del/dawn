@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "LI",
   "title": "Liechtenstein",
-  "eventIds": [
-    "ev-aa0407a50951"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Liechtenstein in the last 24 hours."
 }

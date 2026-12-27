@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scope": "BF",
   "title": "Burkina Faso",
   "eventIds": [
-    "ev-dc7f2c21acfb",
-    "ev-e4660473529b"
+    "ev-f5e0db686d43"
   ]
 }
