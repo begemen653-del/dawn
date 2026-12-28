@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "AF",
   "title": "Afghanistan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Afghanistan in the last 24 hours."
+  "eventIds": [
+    "ev-7cb1101b1538"
+  ]
 }

@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "TN",
   "title": "Tunisia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Tunisia in the last 24 hours."
+  "eventIds": [
+    "ev-b82d299a883f",
+    "ev-e37549f8b931",
+    "ev-2b397201ecf8"
+  ]
 }

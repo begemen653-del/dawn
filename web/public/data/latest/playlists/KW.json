@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "KW",
   "title": "Kuwait",
-  "eventIds": [
-    "ev-193a0d6fc778",
-    "ev-caeb21641629",
-    "ev-317438c4b063"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Kuwait in the last 24 hours."
 }

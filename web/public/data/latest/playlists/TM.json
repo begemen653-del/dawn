@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "TM",
   "title": "Turkmenistan",
-  "eventIds": [
-    "ev-e54c8d80d0f8"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Turkmenistan in the last 24 hours."
 }

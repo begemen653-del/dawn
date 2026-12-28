@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "asia",
   "title": "Asia",
   "eventIds": [
-    "ev-e8b7f220f140",
-    "ev-29fa7f2b9335",
-    "ev-cd6997711eb7",
-    "ev-9712a8c3f7c4",
     "ev-0598834e7736",
-    "ev-0272d05aec17",
-    "ev-6b08329ea26c",
-    "ev-052cb16f15d9"
+    "ev-290cda50fecb",
+    "ev-bf8c22f4ce50",
+    "ev-f102b136d1e7",
+    "ev-fd0c15892d3e",
+    "ev-22211d7610e6"
   ]
 }

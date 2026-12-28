@@ -1,12 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "TG",
   "title": "Togo",
-  "eventIds": [
-    "ev-e7a99f5a4d8c",
-    "ev-abe7e63ce0ab",
-    "ev-bf16e1c22bde",
-    "ev-eeffc618e6fc"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Togo in the last 24 hours."
 }

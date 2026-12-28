@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "SD",
   "title": "Sudan",
   "eventIds": [
-    "ev-0d02e54e3dc4",
-    "ev-7fcd296ec1c5",
-    "ev-2a5085e93c28"
+    "ev-bc35db9afe57",
+    "ev-68836517afb9"
   ]
 }

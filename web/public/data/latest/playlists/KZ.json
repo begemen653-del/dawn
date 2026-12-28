@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "KZ",
   "title": "Kazakhstan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Kazakhstan in the last 24 hours."
+  "eventIds": [
+    "ev-2066c3342ad7"
+  ]
 }

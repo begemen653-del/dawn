@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "TH",
   "title": "Thailand",
   "eventIds": [
-    "ev-ae16f79ef09d",
-    "ev-c3200197809a",
-    "ev-de849489102f"
+    "ev-e977b27209a4"
   ]
 }

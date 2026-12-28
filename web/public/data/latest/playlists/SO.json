@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "scope": "SO",
   "title": "Somalia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Somalia in the last 24 hours."
+  "eventIds": [
+    "ev-bbc080029f77",
+    "ev-c22caef8dafb",
+    "ev-b85d680aef0f"
+  ]
 }
