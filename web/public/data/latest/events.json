@@ -1,8 +1,206 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T03:31:15.157Z",
+  "generatedAt": "2026-12-28T17:01:26.809Z",
   "events": [
+    {
+      "id": "ev-ec9d05fe309d",
+      "headline": "US Military Launches Strike on Havana Port Facility",
+      "summary": "The United States military carried out a precision strike on a naval shipyard and military facility in the port of Havana. US President Donald Trump stated the operation targeted Cuba's offensive drone and missile program, while Cuba severed diplomatic ties following the attack.",
+      "whyItMatters": "The military action drastically escalates tensions between Washington and Havana, ending years of restored diplomatic relations and prompting the Cuban government to set a deadline for American diplomats to leave the country.",
+      "topic": "conflict",
+      "time": "2026-12-28T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Cuba",
+          "at": [
+            -77.976,
+            21.334
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Trump says US military launched strike on Cuba",
+          "url": "https://dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-28T07:36:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Trump announces US military strike on Cuba",
+          "url": "https://hurriyetdailynews.com/trump-announces-us-military-strike-on-cuba-231090",
+          "publishedAt": "2026-12-28T07:28:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "U.S. launches military strike on Cuba, warns against retaliation",
+          "url": "https://thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
+          "publishedAt": "2026-12-28T16:18:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
+          "url": "https://euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
+          "publishedAt": "2026-12-28T14:54:08.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Cubans in Miami celebrate US strikes on Cuba",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-28T14:45:39.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "yucatan.com.mx",
+          "title": "Estados Unidos lanza un \"ataque de precisión\" contra Cuba",
+          "url": "https://yucatan.com.mx/mundo/2026/12/28/estados-unidos-lanza-un-ataque-de-precision-contra-cuba.html",
+          "publishedAt": "2026-12-28T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "rpp.pe",
+          "title": "Estados Unidos lanza un \"ataque de precisión\" contra Cuba, anunció Trump",
+          "url": "https://rpp.pe/mundo/actualidad/estados-unidos-lanza-un-ataque-de-precision-contra-cuba-anuncio-trump-noticia-1724637",
+          "publishedAt": "2026-12-28T10:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "infolibre.es",
+          "title": "Trump anuncia que Estados Unidos ha lanzado un \"ataque de precisión\" contra Cuba",
+          "url": "https://infolibre.es/internacional/trump-anuncia-estados-unidos-lanzado-ataque-precision-cuba_1_2243539.html",
+          "publishedAt": "2026-12-28T08:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "informe21.com",
+          "title": "EE UU lanza ataque de precisión contra Cuba",
+          "url": "https://informe21.com/post/ee-uu-lanza-ataque-de-precisi%C3%B3n-contra-cuba",
+          "publishedAt": "2026-12-28T11:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elnuevodia.com",
+          "title": "Cuba exige \"respeto a la soberanía cubana\" tras el ataque de Estados Unidos",
+          "url": "https://elnuevodia.com/noticias/mundo/notas/cuba-exige-respeto-a-la-soberania-cubana-tras-el-ataque-de-estados-unidos",
+          "publishedAt": "2026-12-28T10:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "US",
+        "CU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -82.3642,
+          "lat": 23.1319,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-165691170",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg/500px-National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Fraganda",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "El Capitolio, the National Capitol of Cuba, is a neoclassical public building on the Paseo del Prado in central Havana. Brightly coloured classic American cars line the street in front of the Gran Te…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The two countries had previously restored diplomatic relations in 2015 after a 54-year break, but tensions increased recently as Washington tightened its blockade of the island nation.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Miguel Díaz-Canel",
+            "role": "Cuban President"
+          },
+          {
+            "name": "Bruno Rodríguez",
+            "role": "Cuban Foreign Minister"
+          },
+          {
+            "name": "Marco Rubio",
+            "role": "US Secretary of State"
+          },
+          {
+            "name": "Dan Caine",
+            "role": "Chairman of the Joint Chiefs of Staff"
+          }
+        ],
+        "whatNext": "US Secretary of State Marco Rubio is scheduled to hold talks with senior Cuban leaders, while President Trump has warned of a further crippling attack if Cuba retaliates.",
+        "timeline": [
+          {
+            "date": "2015",
+            "label": "US and Cuba restore diplomatic relations after a 54-year break"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "US launches military strike on Havana, and Cuba severs diplomatic relations"
+          }
+        ],
+        "simpler": "The US military bombed a naval shipyard in Cuba's capital, saying it was used to build dangerous drones. In response, Cuba cut off diplomatic ties with the US and told American diplomats to leave."
+      }
+    },
     {
       "id": "ev-51341ff53e22",
       "headline": "Trump warns Cuba over drones and missiles as military tensions rise",
@@ -502,6 +700,147 @@
       }
     },
     {
+      "id": "ev-7f22ed330f16",
+      "headline": "Sheikh Hasina Makes First Public Appearance at India-Bangladesh Border",
+      "summary": "Ousted former Bangladeshi Prime Minister Sheikh Hasina appeared at the border between India and Bangladesh in an attempt to return home from exile. She was blocked by a hostile crowd at the land port and turned back to the Indian side, while deadly clashes erupted nearby.",
+      "whyItMatters": "The failed return attempt highlights deep political divisions in Bangladesh following the 2024 uprising, as supporters and opponents clash amid heightened security and ongoing unrest.",
+      "topic": "politics",
+      "time": "2026-12-28T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Benapole",
+          "at": [
+            88.9077,
+            23.048
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "Gopalganj",
+          "at": [
+            90.05,
+            23.2167
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "Bangladesh",
+          "at": [
+            89.685,
+            24.215
+          ],
+          "country": "BD"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+          "url": "https://theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "publishedAt": "2026-12-28T06:27:01.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+          "url": "https://bbc.co.uk/news/articles/crn44yd9q1d5o",
+          "publishedAt": "2026-12-28T11:38:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+          "url": "https://thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+          "publishedAt": "2026-12-28T16:29:21.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+          "url": "https://aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+          "publishedAt": "2026-12-28T14:06:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "swindonadvertiser.co.uk",
+          "title": "Bangladesh's ousted prime minister turned away from border",
+          "url": "https://swindonadvertiser.co.uk/news/national/26849090.bangladeshs-ousted-prime-minister-turned-away-border",
+          "publishedAt": "2026-12-28T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 81.8,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 88.9077,
+          "lat": 23.048,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              88.9077,
+              23.048
+            ],
+            "label": "Benapole",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              90.05,
+              23.2167
+            ],
+            "label": "Gopalganj",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina fled to India in August 2024 after a deadly student-led uprising ended her 15-year tenure as prime minister, leading to an interim government and a subsequent death sentence in her home country.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Ousted former Prime Minister of Bangladesh"
+          }
+        ],
+        "whatNext": "Sheikh Hasina has vowed to try to return to Bangladesh again despite her initial failed attempt.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Sheikh Hasina flees to India after uprising"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "Sheikh Hasina makes public appearance at the border and is blocked from entering Bangladesh"
+          }
+        ],
+        "simpler": "Bangladesh's former leader, Sheikh Hasina, tried to cross the border from India to return home, but she was met by angry protesters and closed gates. She vowed to try again later."
+      }
+    },
+    {
       "id": "ev-89d8e7c3f68c",
       "headline": "Serbia's student movement declares victory in presidential election",
       "summary": "Serbia's student-backed candidate Radomir Saicic declared victory in the presidential election, securing a vast majority of the vote according to the student movement and election monitors. The election follows the ousting of long-ruling leader Aleksandar Vucic's party by the student movement in October.",
@@ -650,6 +989,140 @@
           }
         ],
         "simpler": "A chemistry academic backed by Serbia's student movement won the presidential election by a large margin, continuing a major political change in the country."
+      }
+    },
+    {
+      "id": "ev-65f3ae61e627",
+      "headline": "Six Hospitalized in Shooting at Northern California Sikh Temple",
+      "summary": "A shooting at a gurdwara in French Camp, California, left six people hospitalized after hundreds gathered at the temple on Sunday evening. Authorities detained one suspect and are investigating whether the incident was targeted and if other suspects were involved.",
+      "whyItMatters": "The violent incident at a place of worship has drawn concern from officials and renewed conversations about public safety and gun violence in the United States.",
+      "topic": "disaster",
+      "time": "2026-12-28T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "French Camp",
+          "at": [
+            -121.271,
+            37.8841
+          ],
+          "country": "US"
+        },
+        {
+          "name": "San Joaquin County",
+          "at": [
+            -121.301,
+            37.9333
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Sikh temple shooting in northern California injures at least six",
+          "url": "https://theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "publishedAt": "2026-12-28T08:24:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Six injured in shooting at gurdwara in California; one arrested",
+          "url": "https://thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece",
+          "publishedAt": "2026-12-28T06:07:36.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Sikh temple shooting in California leaves multiple injured",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+          "publishedAt": "2026-12-28T14:19:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ksl.com",
+          "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+          "url": "https://ksl.com/article/51654942/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized",
+          "publishedAt": "2026-12-28T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wgauradio.com",
+          "title": "Shooting at California Sikh temple leaves 6 hospitalized",
+          "url": "https://wgauradio.com/news/national/6-people/GCFMTS4NLAYIPEUGFRO4KWYLBY",
+          "publishedAt": "2026-12-28T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.1,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -121.271,
+          "lat": 37.8841,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -121.271,
+              37.8841
+            ],
+            "label": "French Camp",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -121.301,
+              37.9333
+            ],
+            "label": "San Joaquin County",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The sources don't say.",
+        "keyPlayers": [
+          {
+            "name": "Xavier Becerra",
+            "role": "Incoming California Governor"
+          },
+          {
+            "name": "Heather Brent",
+            "role": "Public Information Officer for the Sheriff's Office"
+          }
+        ],
+        "whatNext": "Investigators are working to determine the role of the arrested suspect and whether additional suspects were involved.",
+        "timeline": [
+          {
+            "date": "27 December 2026",
+            "label": "Shooting reported at Sikh temple in French Camp"
+          }
+        ],
+        "simpler": "A gunman opened fire at a Sikh temple in northern California, sending six people to the hospital. Police arrested one person and are investigating the attack."
       }
     },
     {
@@ -1121,159 +1594,150 @@
       }
     },
     {
-      "id": "ev-94b5ad407604",
-      "headline": "Manchester United beats Nottingham Forest 2-0",
-      "summary": "Manchester United secured a 2-0 victory against Nottingham Forest at Old Trafford, moving them out of the relegation zone. Tielemans scored the first goal in the 47th minute, followed by Rashford adding the second goal in the 51st minute.",
-      "whyItMatters": "The win provides relief for the team and manager Pochettino after recent fan protests and a difficult stretch in the standings.",
-      "topic": "sports",
-      "time": "2026-12-28T02:15:00Z",
+      "id": "ev-2f55aea27a83",
+      "headline": "Gaza Death Toll Reaches 75,000 as Israeli Operations Continue",
+      "summary": "The Palestinian death toll in the Israel-Hamas war has reached 75,000, according to Gaza's Health Ministry, amid ongoing military operations under Prime Minister Gadi Eisenkot. Meanwhile, an Israeli court upheld a six-month administrative detention order against Palestinian peace activist Mahdi Tounsi.",
+      "whyItMatters": "The rising death toll and the continued detention of activists without trial highlight the ongoing human cost and legal battles amid the fragile ceasefire in the region.",
+      "topic": "conflict",
+      "time": "2026-12-28T16:45:00Z",
       "developing": false,
       "locations": [
         {
-          "name": "Manchester",
+          "name": "Gaza City",
           "at": [
-            -2.25,
-            53.502
+            34.3333,
+            31.4167
           ],
-          "country": "GB"
+          "country": "IL"
         },
         {
-          "name": "Nottingham",
+          "name": "Israel",
           "at": [
-            -1.17,
-            52.97
+            34.848,
+            30.911
           ],
-          "country": "GB"
+          "country": "IL"
         },
         {
-          "name": "London",
+          "name": "Lebanon",
           "at": [
-            -0.116667,
-            51.5
+            35.993,
+            34.133
           ],
-          "country": "GB"
+          "country": "LB"
         }
       ],
       "sources": [
         {
-          "outlet": "excelsior.com.mx",
-          "title": "Manchester United sale de zona de descenso tras victoria sobre Nottingham Forest",
-          "url": "https://excelsior.com.mx/deportes/manchester-united-sale-zona-descenso-tras-victoria-sobre-nottingham-forest",
-          "publishedAt": "2026-12-27T20:15:00Z",
-          "language": "es"
+          "outlet": "The Guardian",
+          "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+          "url": "https://theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+          "publishedAt": "2026-12-28T13:02:52.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ledburyreporter.co.uk",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "url": "https://ledburyreporter.co.uk/news/national/26849783.palestinian-death-toll-israel-hamas-war-reached-75-000",
+          "publishedAt": "2026-12-28T13:45:00Z",
+          "language": "en"
         },
         {
           "outlet": "Al Jazeera",
-          "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-          "url": "https://aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-          "publishedAt": "2026-12-27T19:04:23.000Z",
+          "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+          "url": "https://aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+          "publishedAt": "2026-12-28T11:53:44.000Z",
           "language": "en"
         },
         {
-          "outlet": "Anadolu Agency",
-          "title": "Manchester United beat Nottingham Forest 2-0 to climb out of relegation zone",
-          "url": "https://aa.com.tr/en/sports/manchester-united-beat-nottingham-forest-2-0-to-climb-out-of-relegation-zone/4172711",
-          "publishedAt": "2026-12-27T19:39:32.000Z",
+          "outlet": "messengernewspapers.co.uk",
+          "title": "Palestinian death toll from the Israel-Hamas war reaches 75,000",
+          "url": "https://messengernewspapers.co.uk/news/national/26849783.palestinian-death-toll-israel-hamas-war-reaches-75-000",
+          "publishedAt": "2026-12-28T16:45:00Z",
           "language": "en"
         },
         {
-          "outlet": "publimetro.com.mx",
-          "title": "Manchester United sale del descenso tras vencer al Nottingham Forest",
-          "url": "https://publimetro.com.mx/deportes/2026/12/27/manchester-united-vuelve-a-ganar-y-deja-atras-el-ultimo-lugar-de-la-premier-league",
-          "publishedAt": "2026-12-27T23:15:00Z",
-          "language": "es"
-        },
-        {
-          "outlet": "hurriyet.com.tr",
-          "title": "Manchester United 2-0 Nottingham Forest (Premier Lig)",
-          "url": "https://hurriyet.com.tr/sporarena/manchester-united-2-0-nottingham-forest-premier-lig-43428791",
-          "publishedAt": "2026-12-27T21:15:00Z",
-          "language": "tr"
+          "outlet": "ksat.com",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+          "url": "https://ksat.com/news/world/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+          "publishedAt": "2026-12-28T13:45:00Z",
+          "language": "en"
         }
       ],
       "aiGenerated": true,
-      "importance": 62.8,
+      "importance": 62.5,
       "countries": [
-        "GB"
+        "IL",
+        "LB"
       ],
       "scene": {
         "camera": {
-          "lng": -2.25,
-          "lat": 53.502,
+          "lng": 34.3333,
+          "lat": 31.4167,
           "zoom": 7.2
         },
         "elements": [
           {
             "type": "highlight",
             "id": "country-0",
-            "country": "GB",
-            "tone": "focus"
+            "country": "IL",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "LB",
+            "tone": "neutral"
           },
           {
             "type": "marker",
             "id": "place-0",
             "at": [
-              -2.25,
-              53.502
+              34.3333,
+              31.4167
             ],
-            "label": "Manchester",
+            "label": "Gaza City",
             "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -1.17,
-              52.97
-            ],
-            "label": "Nottingham",
-            "emphasis": "secondary"
-          },
-          {
-            "type": "marker",
-            "id": "place-2",
-            "at": [
-              -0.116667,
-              51.5
-            ],
-            "label": "London",
-            "emphasis": "secondary"
           }
         ]
       },
       "images": [],
       "deeper": {
-        "background": "The team faced constant protests from fans in recent weeks and arrived four hours early to Old Trafford to avoid any arrival issues.",
+        "background": "The war began with a Hamas-led attack on southern Israel on October 7, 2023, followed by a ceasefire that took effect in October 2025.",
         "keyPlayers": [
           {
-            "name": "Pochettino",
-            "role": "Manager"
+            "name": "Gadi Eisenkot",
+            "role": "Israeli Prime Minister"
           },
           {
-            "name": "Tielemans",
-            "role": "Goalscorer"
+            "name": "Mahdi Tounsi",
+            "role": "Palestinian peace activist"
           },
           {
-            "name": "Fernandes",
-            "role": "Playmaker"
+            "name": "Daphne Barak-Erez",
+            "role": "Israeli Supreme Court Judge"
           },
           {
-            "name": "Rashford",
-            "role": "Goalscorer"
+            "name": "Anwar Abu Riala",
+            "role": "Nurse and 75,000th recorded fatality"
           }
         ],
         "whatNext": "The sources don't say.",
         "timeline": [
           {
-            "date": "47'",
-            "label": "Tielemans scores the first goal"
+            "date": "7 October 2023",
+            "label": "Israel-Hamas war begins"
           },
           {
-            "date": "51'",
-            "label": "Rashford scores the second goal"
+            "date": "October 2025",
+            "label": "Ceasefire takes effect"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "Gaza death toll reaches 75,000 and court upholds activist detention"
           }
         ],
-        "simpler": "Manchester United won their football match 2-0 against Nottingham Forest, which helped them move up and out of the danger zone in the league table."
+        "simpler": "Gaza's health ministry says the death toll from the war has reached 75,000 people. At the same time, an Israeli court decided to keep a young Palestinian peace activist in prison without a trial."
       }
     },
     {
@@ -1624,6 +2088,153 @@
           }
         ],
         "simpler": "A group of Caribbean countries offered to help talk through the growing tension between the U.S. and Cuba to prevent any military conflict."
+      }
+    },
+    {
+      "id": "ev-40778a77a05b",
+      "headline": "US military strike on Cuba leaves one person injured, says Díaz-Canel",
+      "summary": "Cuban President Miguel Díaz-Canel confirmed that a United States military attack hit a facility linked to Cuba's armed forces. The offensive caused infrastructure damage and one injury, while firefighters successfully put out the resulting fire.",
+      "whyItMatters": "The strike raises tensions between Washington and Havana, prompting the Cuban government to activate defense councils and warn of a forceful response to any future attacks.",
+      "topic": "conflict",
+      "time": "2026-12-28T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Cuba",
+          "at": [
+            -77.976,
+            21.334
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "diariolibre.com",
+          "title": "Cuba: Díaz-Canel confirma un herido tras ataque de EE. UU. contra Cuba",
+          "url": "https://diariolibre.com/mundo/caribe/2026/12/28/cuba-diaz-canel-confirma-un-herido-tras-ataque-de-ee-uu-contra-cuba/3759961",
+          "publishedAt": "2026-12-28T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "elmostrador.cl",
+          "title": "Díaz-Canel tras ataque de EEUU a Cuba: confirma un herido y advierte que responderá con fuerza",
+          "url": "https://elmostrador.cl/noticias/mundo/2026/12/28/diaz-canel-tras-ataque-de-eeuu-a-cuba-confirma-un-herido-y-advierte-que-respondera-con-fuerza",
+          "publishedAt": "2026-12-28T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "sdpnoticias.com",
+          "title": "Díaz-Canel reporta un herido tras ataque de Estados Unidos y afirma que Cuba está lista para el combate",
+          "url": "https://sdpnoticias.com/internacional/diaz-canel-reporta-un-herido-tras-ataque-de-estados-unidos-y-afirma-que-cuba-esta-lista-para-el-combate",
+          "publishedAt": "2026-12-28T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "infobae.com",
+          "title": "Díaz-Canel confirmó que el ataque de EEUU en La Habana dejó un herido",
+          "url": "https://infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal",
+          "publishedAt": "2026-12-28T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "fmbolivia.com.bo",
+          "title": "Miguel Díaz-Canel reporta un herido tras el ataque de Estados Unidos contra Cuba y rechaza las acusaciones de Donald Trump",
+          "url": "https://fmbolivia.com.bo/internacional/miguel-diaz-canel-reporta-un-herido-tras-el-ataque-de-estados-unidos-contra-cuba-y-rechaza-las-acusaciones-de-donald-trump-22189",
+          "publishedAt": "2026-12-28T13:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53,
+      "countries": [
+        "CU",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.976,
+          "lat": 21.334,
+          "zoom": 4.8
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-165691170",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg/500px-National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Fraganda",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "El Capitolio, the National Capitol of Cuba, is a neoclassical public building on the Paseo del Prado in central Havana. Brightly coloured classic American cars line the street in front of the Gran Te…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The United States launched a military operation against a facility in Cuba belonging to the enterprise system of the Cuban armed forces, ordered by US President Donald Trump.",
+        "keyPlayers": [
+          {
+            "name": "Miguel Díaz-Canel",
+            "role": "President of Cuba"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          }
+        ],
+        "whatNext": "The Cuban government plans to try to avoid a military escalation while keeping defense councils active and remaining ready to repel further aggression.",
+        "timeline": [
+          {
+            "date": "28 December 2026",
+            "label": "Miguel Díaz-Canel reported the US military attack and confirmed one injury."
+          }
+        ],
+        "simpler": "The United States carried out a military attack on a building in Cuba. The Cuban president said one person was hurt and a fire started, but firefighters put it out. Cuba says it wants to avoid more fighting but is ready to defend itself."
       }
     },
     {
@@ -2665,6 +3276,179 @@
       }
     },
     {
+      "id": "ev-7a436fb1cdef",
+      "headline": "Russian strikes on Ukraine kill four and cause power cuts in Kyiv",
+      "summary": "Russian drone and missile bombardments killed four people in Ukraine and caused power outages in Kyiv. The attacks occurred ahead of a planned holiday ceasefire, amid ongoing U.S.-led diplomatic efforts.",
+      "whyItMatters": "The continuing attacks worsen civilian casualties and disrupt energy supplies in Ukraine while peace negotiations are underway.",
+      "topic": "conflict",
+      "time": "2026-12-28T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+          "url": "https://thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+          "publishedAt": "2026-12-28T12:05:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+          "url": "https://euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+          "publishedAt": "2026-12-28T14:56:56.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clickondetroit.com",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
+          "url": "https://clickondetroit.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv",
+          "publishedAt": "2026-12-28T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "irishexaminer.com",
+          "title": "Russian strikes on Ukraine kill four and bring new blackouts across Kyiv",
+          "url": "https://irishexaminer.com/world/arid-41954902.html",
+          "publishedAt": "2026-12-28T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wellandtribune.ca",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+          "url": "https://wellandtribune.ca/news/world/europe/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/article_255e98dd-44e9-53a3-8079-d42afb746311.html",
+          "publishedAt": "2026-12-28T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 44.5,
+      "countries": [
+        "UA",
+        "RU",
+        "US",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The war began with Moscow's full-scale invasion of Ukraine on February 24, 2022.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "Ukrainian President"
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Russian President"
+          },
+          {
+            "name": "Alexander Stubb",
+            "role": "Finnish President"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "24 February 2022",
+            "label": "Full-scale invasion begins"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "Latest strikes and reported casualties"
+          }
+        ],
+        "simpler": "Russian military strikes hit Ukraine, killing four people and cutting power in Kyiv just before a holiday ceasefire."
+      }
+    },
+    {
       "id": "ev-446594a899bc",
       "headline": "Israel carries out a strike near Beirut, killing a Hezbollah commander",
       "summary": "The Lebanese president condemned a dangerous escalation after Israeli strikes, including one near Beirut that killed Hezbollah military chief Bilal Abou Issa. The attack also prompted the Hezbollah movement to lift a blockade blocking access to the capital's airport.",
@@ -2948,6 +3732,128 @@
       "deeper": null
     },
     {
+      "id": "ev-a764d9b37f7f",
+      "headline": "Axis Bank reports cybersecurity incident with operations unaffected",
+      "summary": "Axis Bank announced it detected a cybersecurity incident and initiated precautionary measures, becoming the eleventh financial institution in India to report a cyber attack in recent days. The bank stated that digital banking and payment operations remain fully functional without interruption.",
+      "whyItMatters": "A wave of recent cyber incidents across Indian financial institutions raises sector-wide security concerns, though individual banks report that core services continue to operate normally.",
+      "topic": "business",
+      "time": "2026-12-28T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "morungexpress.com",
+          "title": "Axis Bank detects cybersecurity incident; banking and digital services remain unaffected",
+          "url": "https://morungexpress.com/axis-bank-detects-cybersecurity-incident-banking-and-digital-services-remain-unaffected",
+          "publishedAt": "2026-12-28T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rediff.com",
+          "title": "Axis Bank Cyber Attack: 11th Financial Institution Affected, Operations Normal",
+          "url": "https://rediff.com/business/report/axis-bank-cyber-attack-11th-financial-institution-affected-operations-normal/20261228.htm",
+          "publishedAt": "2026-12-28T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newstodaynet.com",
+          "title": "Axis Filing Adds to Banks' Cyber Strain: Services Hold",
+          "url": "https://newstodaynet.com/2026/12/28/axis-filing-adds-to-banks-cyber-strain-services-hold",
+          "publishedAt": "2026-12-28T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "business-standard.com",
+          "title": "HDFC Bank merchant soundboxes affected, core banking services unaffected",
+          "url": "https://business-standard.com/industry/banking/hdfc-bank-merchant-services-third-party-disruption-core-banking-unaffected-126122800414_1.html",
+          "publishedAt": "2026-12-28T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "indiagazette.com",
+          "title": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector",
+          "url": "https://indiagazette.com/news/279529972/creditaccess-grameen-reports-cyber-incident-as-cybersecurity-concerns-mount-across-india-financial-sector",
+          "publishedAt": "2026-12-28T15:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 43.3,
+      "countries": [
+        "IN",
+        "SG",
+        "BD",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "SG",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "BD",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Several other Indian financial entities, including Saraswat Bank, Bank of Maharashtra, Bank of India, and Indian Bank, recently experienced cyber incidents or disruptions.",
+        "keyPlayers": [],
+        "whatNext": "A detailed assessment of the incident is currently underway.",
+        "timeline": [
+          {
+            "date": "28 December 2026",
+            "label": "Axis Bank reports cybersecurity incident"
+          }
+        ],
+        "simpler": "Axis Bank in India detected a cyber incident, but says all banking services and customer accounts continue to work normally."
+      }
+    },
+    {
       "id": "ev-70d6099e0905",
       "headline": "Four Dead and Two Wounded in St. Petersburg, Florida Apartment Stabbing",
       "summary": "A man fatally stabbed a woman and three children inside a Florida apartment before attempting suicide. Two other children were seriously injured and remain hospitalized in critical condition.",
@@ -3208,6 +4114,130 @@
           }
         ],
         "simpler": "Telecoms company Vodafone was hacked, and some customer information was accessed, but the company says it fixed the problem quickly."
+      }
+    },
+    {
+      "id": "ev-1bff7355b1bc",
+      "headline": "Student assemblies spread across South Korea over Supreme Court Chief Justice impeachment",
+      "summary": "Student assemblies protesting the impeachment of Supreme Court Chief Justice Cho Hee-dae spread rapidly across South Korea. Universities nationwide, including dozens holding meetings on a single day, gathered students to discuss and vote on responses.",
+      "whyItMatters": "The widespread student mobilisations reflect growing political tensions and campus activism across South Korea following the parliamentary impeachment action.",
+      "topic": "politics",
+      "time": "2026-12-28T11:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Seoul",
+          "at": [
+            127,
+            37.5664
+          ],
+          "country": "KR"
+        },
+        {
+          "name": "South Korea",
+          "at": [
+            128.13,
+            36.385
+          ],
+          "country": "KR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "newspim.com",
+          "title": "iM뱅크, '2027년 iM대학생홍보대사' 70명 모집",
+          "url": "https://newspim.com/news/view/20261228001008",
+          "publishedAt": "2026-12-28T08:45:00Z",
+          "language": "ko"
+        },
+        {
+          "outlet": "fnnews.com",
+          "title": "'대법원장 탄핵 규탄' 확산…오늘에만 41개대 학생총회(종합)",
+          "url": "https://fnnews.com/news/202612281031245750",
+          "publishedAt": "2026-12-28T03:45:00Z",
+          "language": "ko"
+        },
+        {
+          "outlet": "inews24.com",
+          "title": "'조희대 탄핵 규탄' 전국 확산⋯오늘만 대학 30여곳 학생총회",
+          "url": "https://inews24.com/view/9992600",
+          "publishedAt": "2026-12-28T07:45:00Z",
+          "language": "ko"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "title": "'조희대 탄핵 규탄' 결의 대학 26곳으로⋯오늘만 41곳 학생총회",
+          "url": "https://etoday.co.kr/news/view/2665887",
+          "publishedAt": "2026-12-28T06:45:00Z",
+          "language": "ko"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 42.4,
+      "countries": [
+        "KR",
+        "CU",
+        "CN",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 127,
+          "lat": 37.5664,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              127,
+              37.5664
+            ],
+            "label": "Seoul",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Student protests intensified following the National Assembly's passage of the impeachment motion against Supreme Court Chief Justice Cho Hee-dae.",
+        "keyPlayers": [
+          {
+            "name": "Cho Hee-dae",
+            "role": "Supreme Court Chief Justice"
+          }
+        ],
+        "whatNext": "Student assemblies and meetings are scheduled to continue at various universities over subsequent days.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "First wave of student assemblies begins at Korea University"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "Peak number of university student assemblies held across the country"
+          }
+        ],
+        "simpler": "University students across South Korea are holding mass meetings to protest the impeachment of the Supreme Court's Chief Justice."
       }
     },
     {
@@ -4485,6 +5515,162 @@
           }
         ],
         "simpler": "Astronauts went outside the space station for six hours to replace a broken cooling pump, but they need to go out one more time to finish fixing it."
+      }
+    },
+    {
+      "id": "ev-31a2d210b0de",
+      "headline": "Singapore Charges Megaspeed Over Nvidia Chip Transfers",
+      "summary": "Singapore has brought criminal charges against Megaspeed, a local data center company, for allegedly handling the proceeds of crime linked to the illegal transfer of servers containing Nvidia chips. Prosecutors accuse Megaspeed of conspiring to transfer hundreds of servers to another company, making Singapore the first country to formally charge the firm.",
+      "whyItMatters": "The charges mark a significant escalation in international investigations into the unauthorized flow of restricted artificial intelligence technology to China, highlighting enforcement actions by financial and legal hubs.",
+      "topic": "business",
+      "time": "2026-12-28T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Singapore",
+          "at": [
+            103.817,
+            1.367
+          ],
+          "country": "SG"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+          "url": "https://npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+          "publishedAt": "2026-12-28T11:48:20.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "url": "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "publishedAt": "2026-12-28T14:35:19.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+          "url": "https://thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+          "publishedAt": "2026-12-28T06:47:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "publishedAt": "2026-12-28T03:37:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thepeterboroughexaminer.com",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://thepeterboroughexaminer.com/business/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/article_64b18a80-4399-52ea-b012-50d9bc2966f9.html",
+          "publishedAt": "2026-12-28T06:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 41.1,
+      "countries": [
+        "SG",
+        "CN",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 103.817,
+          "lat": 1.367,
+          "zoom": 7.5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "SG",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-143514327",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marina_Bay_Singapore-3499.jpg/500px-Marina_Bay_Singapore-3499.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Bijay Chaurasia",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Skyline of the Central Business District of Singapore, Marina Bay Singapore",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Singapore began investigating Megaspeed and several other companies in February 2025 regarding suspected false declarations over computer server purchases. Meanwhile, United States authorities have been investigating Megaspeed since 2024 for potential violations of export controls intended to limit China's access to advanced artificial intelligence chips.",
+        "keyPlayers": [
+          {
+            "name": "Alice Huang",
+            "role": "Former executive at Megaspeed"
+          },
+          {
+            "name": "Jensen Huang",
+            "role": "Chief executive of Nvidia"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "Late 2022",
+            "label": "Nvidia's H100 and A100 chips banned from export to China"
+          },
+          {
+            "date": "January to May 2024",
+            "label": "Period of alleged server transfers involving Megaspeed and Aperia International"
+          },
+          {
+            "date": "February 2025",
+            "label": "Singapore begins investigating Megaspeed and other companies"
+          },
+          {
+            "date": "Monday",
+            "label": "Megaspeed is formally charged during a court hearing in Singapore"
+          }
+        ],
+        "simpler": "Singapore has filed criminal charges against a tech company called Megaspeed. Officials say the company was involved in moving hundreds of computer servers containing restricted Nvidia microchips that were supposed to be kept away from China."
       }
     },
     {
