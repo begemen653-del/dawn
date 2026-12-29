@@ -1,8 +1,175 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:31:22.599Z",
+  "generatedAt": "2026-12-29T17:01:14.413Z",
   "events": [
+    {
+      "id": "ev-40275516f419",
+      "headline": "Bangladesh condemns Sheikh Hasina's failed return attempt",
+      "summary": "Ousted former Prime Minister Sheikh Hasina made a failed attempt to return to Bangladesh from India, leading to condemnation from Dhaka and a demand for her extradition. Hasina appeared at the Petrapole-Benapole border crossing on December 28, 2026, marking her first public appearance since fleeing in August 2024.",
+      "whyItMatters": "The incident has heightened diplomatic friction between Bangladesh and India, with Dhaka raising serious concerns about potential support given to the former leader by Indian authorities.",
+      "topic": "politics",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Benapole",
+          "at": [
+            88.9077,
+            23.048
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "Dhaka",
+          "at": [
+            90.4086,
+            23.7231
+          ],
+          "country": "BD"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+          "url": "https://thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+          "publishedAt": "2026-12-29T06:17:17.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Bangladesh concerned India helped Hasina’s ‘staged’ return bid",
+          "url": "https://hurriyetdailynews.com/bangladesh-concerned-india-helped-hasinas-staged-return-bid-231148",
+          "publishedAt": "2026-12-29T10:56:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "saltlakecitysun.com",
+          "title": "Bangladesh blocks Sheikh Hasina entry as supporters protest",
+          "url": "https://saltlakecitysun.com/news/279530168/bangladesh-blocks-sheikh-hasina-entry-as-supporters-protest",
+          "publishedAt": "2026-12-29T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "azerbaijannews.net",
+          "title": "Sheikh Hasina stopped from entering Bangladesh by authorities",
+          "url": "https://azerbaijannews.net/news/279530168/sheikh-hasina-stopped-from-entering-bangladesh-by-authorities",
+          "publishedAt": "2026-12-29T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailypioneer.com",
+          "title": "Bangladesh Summons Indian Envoy Over Sheikh Hasina's Failed Border Return Attempt",
+          "url": "https://dailypioneer.com/world/bangladesh-summons-indian-envoy-over-sheikh-hasinas-failed-return-attempt",
+          "publishedAt": "2026-12-29T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "BD",
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 83.0622,
+          "lat": 25.857349999999997,
+          "zoom": 3.8762022259994047
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "BD",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IN",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              77.2167,
+              28.6667
+            ],
+            "to": [
+              88.9077,
+              23.048
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              88.9077,
+              23.048
+            ],
+            "label": "Benapole",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              90.4086,
+              23.7231
+            ],
+            "label": "Dhaka",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina left Bangladesh in August 2024 following a student-led uprising that ended her 15-year tenure. She has since been convicted of crimes against humanity by the International Crimes Tribunal and faces a death sentence.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Ousted former Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Tarique Rahman",
+            "role": "Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Dinesh Trivedi",
+            "role": "Indian High Commissioner to Dhaka"
+          }
+        ],
+        "whatNext": "Hasina stated she would try to return again, while the Bangladeshi government has summoned the Indian High Commissioner to push for her extradition.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Sheikh Hasina flees Bangladesh after a student-led uprising."
+          },
+          {
+            "date": "December 28, 2026",
+            "label": "Hasina makes a failed public attempt to enter Bangladesh via the Petrapole-Benapole border."
+          },
+          {
+            "date": "December 29, 2026",
+            "label": "Bangladesh summons the Indian High Commissioner and condemns the return attempt."
+          }
+        ],
+        "simpler": "Former Bangladeshi leader Sheikh Hasina tried to return home from India after living in exile for two years, but protesters and closed gates blocked her. Bangladesh criticized India for letting her reach the border and demanded she be sent back to face justice."
+      }
+    },
     {
       "id": "ev-f0c49513691f",
       "headline": "US military launches strike on a facility in Havana, Trump says",
@@ -186,6 +353,349 @@
       }
     },
     {
+      "id": "ev-15c782d666cd",
+      "headline": "Pope Leo XIV welcomes Chow Chow puppy Max to the Vatican",
+      "summary": "Pope Leo XIV has welcomed a six-month-old Chow Chow puppy named Max into the papal household. The puppy was given as an anonymous gift and will be cared for by papal household staff, including five nuns and two secretaries.",
+      "whyItMatters": "The arrival breaks a longstanding 1976 rule introduced by Pope Paul VI that banned pets from the Apostolic Palace and other Vatican properties.",
+      "topic": "culture",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Rome",
+          "at": [
+            12.4833,
+            41.9
+          ],
+          "country": "IT"
+        },
+        {
+          "name": "Castel Gandolfo",
+          "at": [
+            12.65,
+            41.75
+          ],
+          "country": "IT"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://bbc.co.uk/news/articles/cq7778nxlre4o",
+          "publishedAt": "2026-12-29T11:19:52.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+          "url": "https://france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
+          "publishedAt": "2026-12-29T09:29:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyherald.com",
+          "title": "Vatican confirms chow chow puppy is part of Pope Leo's household",
+          "url": "https://dailyherald.com/2026/12/29/vatican-chow-chow-puppy-pope-leo-household",
+          "publishedAt": "2026-12-29T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo's household",
+          "url": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+          "publishedAt": "2026-12-29T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "oxfordmail.co.uk",
+          "title": "Max the puppy is latest recruit to the papal household",
+          "url": "https://oxfordmail.co.uk/news/national/26851217.max-puppy-latest-recruit-papal-household",
+          "publishedAt": "2026-12-29T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 98.5,
+      "countries": [
+        "VA",
+        "IT"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 12.4833,
+          "lat": 41.9,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "VA",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "IT",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              12.4833,
+              41.9
+            ],
+            "label": "Rome",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              12.65,
+              41.75
+            ],
+            "label": "Castel Gandolfo",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "A 1976 rule under Pope Paul VI banned pets from official Vatican properties. Pope Leo XIV agreed to house the puppy to foster a sense of family among his household staff.",
+        "keyPlayers": [
+          {
+            "name": "Pope Leo XIV",
+            "role": "Leader of the Catholic Church"
+          },
+          {
+            "name": "Max",
+            "role": "Chow Chow puppy"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "June 19",
+            "label": "Max is born, sharing an anniversary with Pope Leo's ordination."
+          },
+          {
+            "date": "November 2026",
+            "label": "Max is given as an anonymous gift to Pope Leo."
+          },
+          {
+            "date": "December 29, 2026",
+            "label": "The Vatican officially confirms Max's presence in the papal household."
+          }
+        ],
+        "simpler": "Pope Leo XIV has a new pet dog named Max, a fluffy white Chow Chow. Although past rules banned pets in the Vatican, the Pope's staff will look after Max to create a family atmosphere."
+      }
+    },
+    {
+      "id": "ev-92e1ee1ac6a0",
+      "headline": "UN Security Council holds emergency meeting following U.S. strikes on Cuba",
+      "summary": "The United Nations Security Council scheduled an emergency meeting to discuss U.S. military strikes on Cuba. The session was requested by Russia and China following U.S. President Donald Trump's order for precision strikes on naval and military facilities in Havana.",
+      "whyItMatters": "Outgoing U.N. Secretary-General António Guterres condemned the strikes as a violation of international law, while international allies and major powers voiced deep concern over the escalation.",
+      "topic": "conflict",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "publishedAt": "2026-12-29T11:20:54.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+          "url": "https://thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+          "publishedAt": "2026-12-29T06:59:49.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asianage.com",
+          "title": "UN Security Council Calls Emergency Meeting Over US Strikes on Cuba",
+          "url": "https://asianage.com/nation/world/un-security-council-calls-emergency-meeting-over-us-strikes-on-cuba-2018289",
+          "publishedAt": "2026-12-29T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "fox5vegas.com",
+          "title": "United Nations holds emergency meeting over US attack on Cuba",
+          "url": "https://fox5vegas.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba",
+          "publishedAt": "2026-12-29T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "clickondetroit.com",
+          "title": "The Latest: UN to hold emergency meeting over US attack on Cuba",
+          "url": "https://clickondetroit.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba",
+          "publishedAt": "2026-12-29T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mz.de",
+          "title": "US-Angriff auf Kuba: USA nach Militärschlag gegen Kuba unter Druck",
+          "url": "https://mz.de/deutschland-und-welt/politik/usa-nach-militarschlag-gegen-kuba-unter-druck-4380890",
+          "publishedAt": "2026-12-29T05:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "tageblatt.de",
+          "title": "USA nach Militärschlag gegen Kuba unter Druck",
+          "url": "https://tageblatt.de/Nachrichten/USA-nach-Militaerschlag-gegen-Kuba-unter-Druck-799458.html",
+          "publishedAt": "2026-12-29T05:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "finanzen.net",
+          "title": "UN-Sicherheitsrat berät nach US-Militärschlag gegen Kuba",
+          "url": "https://finanzen.net/nachricht/aktien/krisendiplomatie-nach-us-angriff-auf-kuba-un-sicherheitsrat-tagt-in-dringlichkeitssitzung-00-16135949",
+          "publishedAt": "2026-12-29T10:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "wlz-online.de",
+          "title": "USA nach Angriff auf Kuba unter Druck: UN-Sicherheitsrat tagt",
+          "url": "https://wlz-online.de/politik/usa-nach-angriff-auf-kuba-unter-druck-un-sicherheitsrat-tagt-zr-94658130.html",
+          "publishedAt": "2026-12-29T15:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "finanznachrichten.de",
+          "title": "USA nach Militärschlag gegen Kuba in der UNO unter Druck",
+          "url": "https://finanznachrichten.de/nachrichten-2026-12/70480682-usa-nach-militaerschlag-gegen-kuba-in-der-uno-unter-druck-095.htm",
+          "publishedAt": "2026-12-29T07:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 93.6,
+      "countries": [
+        "CU",
+        "US",
+        "RU",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -82.3642,
+          "lat": 23.1319,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "U.S. President Donald Trump ordered precision strikes against warehouses at a military facility and naval shipyard in Havana, stating that Cuba possessed weapons posing a direct threat to the U.S. Cuban President Miguel Díaz-Canel denied the allegations.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President"
+          },
+          {
+            "name": "Miguel Díaz-Canel",
+            "role": "President of Cuba"
+          },
+          {
+            "name": "António Guterres",
+            "role": "Outgoing U.N. Secretary-General"
+          }
+        ],
+        "whatNext": "The U.N. Security Council will hold its emergency session to address the situation and international reactions.",
+        "timeline": [
+          {
+            "date": "December 28, 2026",
+            "label": "U.S. forces launch precision strikes on military facilities and a naval shipyard in Havana."
+          },
+          {
+            "date": "December 29, 2026",
+            "label": "The U.N. Security Council convenes an emergency meeting requested by Russia and China."
+          }
+        ],
+        "simpler": "The United Nations Security Council held an emergency meeting after the U.S. launched military strikes in Cuba. While the U.S. said Cuba had dangerous weapons, Cuba denied it, and the U.N. chief called the attack a violation of international law."
+      }
+    },
+    {
       "id": "ev-53ac57d96f2e",
       "headline": "Ousted Prime Minister Sheikh Hasina denied entry into Bangladesh",
       "summary": "Former Bangladeshi Prime Minister Sheikh Hasina was turned back at the India-Bangladesh border after attempting to return home from exile. Facing closed gates and a hostile crowd at the Petrapole check post, Hasina vowed to try again next month.",
@@ -339,6 +849,148 @@
           }
         ],
         "simpler": "Bangladesh's former leader tried to return home from India, but guards and protesters blocked her at the border. She says she will try again next month."
+      }
+    },
+    {
+      "id": "ev-6165b0593d35",
+      "headline": "Four Killed as XEJet Plane Crashes Near Owerri Airport in Nigeria",
+      "summary": "An XEJet Embraer 145 aircraft crashed in a village near Owerri, Nigeria, while flying from Abuja on Monday night. Four of the five crew members on board were killed, including the Ukrainian captain, while the female co-pilot survived. Aviation authorities have recovered the plane's black box to investigate the crash.",
+      "whyItMatters": "The crash resulted in four fatalities among aviation professionals and prompted an official investigation into aviation safety and the cause of the accident.",
+      "topic": "disaster",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Owerri",
+          "at": [
+            7.03041,
+            5.48333
+          ],
+          "country": "NG"
+        },
+        {
+          "name": "Abuja",
+          "at": [
+            7.53333,
+            9.08333
+          ],
+          "country": "NG"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "url": "https://bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "publishedAt": "2026-12-29T13:52:30.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "eppingforestguardian.co.uk",
+          "title": "Ukrainian pilot among four dead in plane crash near Nigerian airport",
+          "url": "https://eppingforestguardian.co.uk/news/national/26852059.ukrainian-pilot-among-four-dead-plane-crash-near-nigerian-airport",
+          "publishedAt": "2026-12-29T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "deccanchronicle.com",
+          "title": "Plane Crashes Near Airport in Nigeria, 4 Killed, Copilot Injured",
+          "url": "https://deccanchronicle.com/world/africa/plane-crashes-near-airport-in-nigeria-4-killed-copilot-injured-2018342",
+          "publishedAt": "2026-12-29T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "maitlandmercury.com.au",
+          "title": "Truck, plane crashes in Nigeria kill at least 45 people",
+          "url": "https://maitlandmercury.com.au/story/9415098/truck-plane-crashes-in-nigeria-kill-at-least-45-people",
+          "publishedAt": "2026-12-29T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wdtimes.com",
+          "title": "Plane crashes in Nigeria, killing 4",
+          "url": "https://wdtimes.com/news/world/plane-crashes-in-nigeria-killing-4/article_26ff9826-f94e-5d57-899d-342da2e43ed2.html",
+          "publishedAt": "2026-12-29T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 82.5,
+      "countries": [
+        "NG",
+        "UA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 7.28187,
+          "lat": 7.283329999999999,
+          "zoom": 5.589498590133118
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "NG",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              7.53333,
+              9.08333
+            ],
+            "to": [
+              7.03041,
+              5.48333
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              7.03041,
+              5.48333
+            ],
+            "label": "Owerri",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              7.53333,
+              9.08333
+            ],
+            "label": "Abuja",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The XEJet plane was travelling from Abuja to Owerri with five crew members on board to pick up passengers. Air traffic controllers lost contact with the aircraft shortly before its scheduled landing time of 21:53 local time.",
+        "keyPlayers": [
+          {
+            "name": "Festus Keyamo",
+            "role": "Aviation Minister of Nigeria"
+          },
+          {
+            "name": "Bola Ahmed Tinubu",
+            "role": "President of Nigeria"
+          }
+        ],
+        "whatNext": "Investigators are bringing the plane's black box to Abuja to determine the cause of the crash.",
+        "timeline": [],
+        "simpler": "A plane carrying five crew members crashed near an airport in Nigeria on Monday night. Four people died, including the pilot from Ukraine, and one co-pilot survived. Authorities are investigating what caused the accident."
       }
     },
     {
@@ -512,6 +1164,474 @@
       }
     },
     {
+      "id": "ev-f9d797ce9d23",
+      "headline": "China Foreign Minister hails US ties while condemning Cuba strikes",
+      "summary": "Chinese Foreign Minister Wang Yi described relations with the United States as historic during a year-end speech in Beijing. However, he strongly criticized recent U.S. military strikes against Cuba as an arbitrary use of force.",
+      "whyItMatters": "The comments highlight the complex balance Beijing is trying to maintain between stabilizing ties with Washington and supporting its traditional communist allies.",
+      "topic": "politics",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Diaoyutai",
+          "at": [
+            111.925,
+            33.8072
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+          "url": "https://thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+          "publishedAt": "2026-12-29T04:36:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "northerndailyleader.com.au",
+          "title": "China condemns US action against Cuba",
+          "url": "https://northerndailyleader.com.au/story/9415056/china-condemns-us-action-against-cuba",
+          "publishedAt": "2026-12-29T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "China condemns US strike on Cuba as 'arbitrary' use of force",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/29/china-condemns-us-strike-on-cuba-as-arbitrary-use-of-force",
+          "publishedAt": "2026-12-29T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "businessday.co.za",
+          "title": "China's top diplomat condemns 'arbitrary use of force' by US against Cuba",
+          "url": "https://businessday.co.za/world/asia/2026-12-29-chinas-top-diplomat-condemns-arbitrary-use-of-force-by-us-against-cuba",
+          "publishedAt": "2026-12-29T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "timesofmalta.com",
+          "title": "Chinese foreign minister hails 'historic' year in US ties",
+          "url": "https://timesofmalta.com/article/chinese-foreign-minister-hails-historic-year-us-ties.1139175",
+          "publishedAt": "2026-12-29T06:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 78.6,
+      "countries": [
+        "CN",
+        "US",
+        "CU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 116.388,
+          "lat": 39.9289,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              111.925,
+              33.8072
+            ],
+            "label": "Diaoyutai",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The two countries have been navigating a shaky truce to a trade war while maintaining high-level diplomatic engagement.",
+        "keyPlayers": [
+          {
+            "name": "Wang Yi",
+            "role": "Chinese Foreign Minister"
+          }
+        ],
+        "whatNext": "China will continue to support Cuba's sovereignty and weigh responses to looming trade and technology restrictions.",
+        "timeline": [
+          {
+            "date": "December 29, 2026",
+            "label": "Wang Yi delivers year-end foreign policy speech"
+          }
+        ],
+        "simpler": "China's top diplomat praised ties with the US but condemned American military strikes on Cuba."
+      }
+    },
+    {
+      "id": "ev-14b544c4f64f",
+      "headline": "UK says it cannot support US military strikes in Cuba",
+      "summary": "British Foreign Secretary Ed Miliband and Prime Minister Andy Burnham stated that the UK has not seen evidence to legally justify U.S. military strikes in Cuba and cannot support them. The UK government urged de-escalation, diplomacy, and dialogue instead of military action.",
+      "whyItMatters": "The divergence highlights a rare public policy disagreement between close allies following the U.S. president's order of precision strikes in Havana.",
+      "topic": "politics",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Chevening",
+          "at": [
+            0.133333,
+            51.2833
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "northwalespioneer.co.uk",
+          "title": "Andy Burnham says UK has not seen 'evidence to justify' US strikes in Cuba",
+          "url": "https://northwalespioneer.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba",
+          "publishedAt": "2026-12-29T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hexham-courant.co.uk",
+          "title": "Miliband says UK Government cannot support Trump's strike against Cuba",
+          "url": "https://hexham-courant.co.uk/news/national/26850529.miliband-says-uk-government-cannot-support-trumps-strike-cuba",
+          "publishedAt": "2026-12-29T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+          "publishedAt": "2026-12-29T11:23:03.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "Can't support Cuba strike, not seen evidence to justify US action: UK",
+          "url": "https://hindustantimes.com/world-news/us-news/cant-support-cuba-strike-not-seen-evidence-to-justify-us-action-uk-101798542058259.html",
+          "publishedAt": "2026-12-29T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kidderminstershuttle.co.uk",
+          "title": "Burnham under pressure to call out Trump over US strike on Cuba",
+          "url": "https://kidderminstershuttle.co.uk/news/national/26850405.burnham-pressure-call-trump-us-strike-cuba",
+          "publishedAt": "2026-12-29T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 78.5,
+      "countries": [
+        "GB",
+        "US",
+        "CU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -40.046,
+          "lat": 37.8685,
+          "zoom": 1.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              -2.116,
+              54.403
+            ],
+            "to": [
+              -77.976,
+              21.334
+            ],
+            "kind": "flight",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              0.133333,
+              51.2833
+            ],
+            "label": "Chevening",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Following U.S. strikes on a military facility and naval shipyard in Havana, international leaders faced pressure to respond.",
+        "keyPlayers": [
+          {
+            "name": "Ed Miliband",
+            "role": "UK Foreign Secretary"
+          },
+          {
+            "name": "Andy Burnham",
+            "role": "UK Prime Minister"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President"
+          }
+        ],
+        "whatNext": "The UK government remains in touch with the U.S. and international partners focusing on de-escalation.",
+        "timeline": [],
+        "simpler": "Britain's government said it cannot back the U.S. military strikes on Cuba because it has seen no legal evidence to justify them."
+      }
+    },
+    {
+      "id": "ev-4fa903c2c904",
+      "headline": "Mongolia enthrones 11-year-old boy as its new spiritual leader",
+      "summary": "An 11-year-old boy born in the United States has been enthroned in Ulaanbaatar as Mongolia's new spiritual leader in a centuries-old ceremony. The selection is recognized by the Dalai Lama but risks provoking criticism and tension with Beijing, which claims authority over Tibetan Buddhism leadership.",
+      "whyItMatters": "The religious enthronement carries deep historical significance while navigating delicate diplomatic sensitivities, as China views the Dalai Lama as a separatist and opposes external interference in religious affairs.",
+      "topic": "culture",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Ulaanbaatar",
+          "at": [
+            106.917,
+            47.9167
+          ],
+          "country": "MN"
+        },
+        {
+          "name": "Mongolia",
+          "at": [
+            104.15,
+            45.997
+          ],
+          "country": "MN"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "An 11-year-old boy is Mongolia's new spiritual leader",
+          "url": "https://euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+          "publishedAt": "2026-12-29T09:38:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Mongolia enthrones boy as Buddhist leader",
+          "url": "https://hurriyetdailynews.com/mongolia-enthrones-boy-as-buddhist-leader-231147",
+          "publishedAt": "2026-12-29T10:51:19.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Mongolia enthrones 11-year-old boy as Buddhist spiritual leader",
+          "url": "https://aa.com.tr/en/eurasia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader/4174833",
+          "publishedAt": "2026-12-29T14:32:47.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "countypress.co.uk",
+          "title": "Mongolia's new spiritual leader enthroned at the age of 11",
+          "url": "https://countypress.co.uk/news/national/26850658.mongolias-new-spiritual-leader-enthroned-age-11",
+          "publishedAt": "2026-12-29T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "thetelegraphandargus.co.uk",
+          "title": "Mongolia's new spiritual leader enthroned at the age of 11 | Bradford Telegraph and Argus",
+          "url": "https://thetelegraphandargus.co.uk/news/national/26850658.mongolias-new-spiritual-leader-enthroned-age-11",
+          "publishedAt": "2026-12-29T11:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.5,
+      "countries": [
+        "MN",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 105.24350000000001,
+          "lat": 39.2475,
+          "zoom": 3.685320133633583
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "MN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "arc",
+            "id": "route",
+            "from": [
+              106.337,
+              32.498
+            ],
+            "to": [
+              104.15,
+              45.997
+            ],
+            "kind": "other",
+            "animated": true
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              106.917,
+              47.9167
+            ],
+            "label": "Ulaanbaatar",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The boy, identified publicly as A. Altannar, was recognized as the 10th reincarnation of the Jebtsundamba Khutuktu, or Bogd Gegeen, by the Dalai Lama during a 2016 visit to Mongolia. China previously took punitive measures against Mongolia following that visit.",
+        "keyPlayers": [
+          {
+            "name": "A. Altannar",
+            "role": "10th Jebtsundamba Khutuktu (new spiritual leader)"
+          },
+          {
+            "name": "The Dalai Lama",
+            "role": "Exiled Tibetan spiritual leader who recognized the reincarnation"
+          },
+          {
+            "name": "Mao Ning",
+            "role": "Chinese foreign ministry spokesperson"
+          }
+        ],
+        "whatNext": "Beijing has urged Mongolia to respect China's position and oppose external interference from the Dalai Lama clique.",
+        "timeline": [
+          {
+            "date": "4 May 2015",
+            "label": "The 10th Jebtsundamba is born in the United States"
+          },
+          {
+            "date": "2016",
+            "label": "The Dalai Lama recognizes the reincarnation during a visit to Mongolia"
+          },
+          {
+            "date": "March 2023",
+            "label": "The recognition of the new Bogd is made public"
+          },
+          {
+            "date": "29 December 2026",
+            "label": "The 11-year-old boy is enthroned at Gandantegchenling Monastery"
+          }
+        ],
+        "simpler": "An 11-year-old boy born in America has been crowned as Mongolia's new top Buddhist leader. The ceremony pleased local believers but angered China, which claims a say in choosing Buddhist leaders and opposes the involvement of the Dalai Lama."
+      }
+    },
+    {
       "id": "ev-e33dea095282",
       "headline": "One dead and five hospitalized in California Sikh temple shooting",
       "summary": "A shooting at a Sikh temple in French Camp, California, left one man dead and five others in the hospital during a three-day festival. Authorities arrested one suspect and stated that the targeted attack stemmed from an earlier altercation rather than anti-religious sentiment.",
@@ -649,6 +1769,344 @@
           }
         ],
         "simpler": "A man was killed and five others were hurt in a shooting at a temple in California during a festival. Police arrested a suspect and said the attack happened after an earlier argument, not because of hate against the religion."
+      }
+    },
+    {
+      "id": "ev-be7781d80f17",
+      "headline": "Bangladesh hit by political violence and rising deaths following Hasina's failed return bid",
+      "summary": "Political violence has continued across several districts in Bangladesh following ousted prime minister Sheikh Hasina's unsuccessful attempt to return from India to revive her party. Clashes, arson, and vandalism have resulted in at least 14 to 17 deaths over recent days.",
+      "whyItMatters": "The unrest highlights ongoing deep political instability in Bangladesh following the collapse of Hasina's government in August 2024, creating security challenges and diplomatic dilemmas for neighboring India.",
+      "topic": "politics",
+      "time": "2026-12-29T14:51:06.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+          "url": "https://thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+          "publishedAt": "2026-12-29T07:09:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+          "url": "https://aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+          "publishedAt": "2026-12-29T12:07:57.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+          "url": "https://scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
+          "publishedAt": "2026-12-29T14:51:06.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Hasina's failed return poses a dilemma for India",
+          "url": "https://dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-29T12:24:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kathmandupost.com",
+          "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+          "url": "https://kathmandupost.com/world/2026/12/29/sheikh-hasina-s-failed-return-threatens-india-s-bangladesh-reset",
+          "publishedAt": "2026-12-29T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.5,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Sheikh Hasina fled Bangladesh in August 2024 after her government collapsed and has since lived in India. Her party announced a planned return, leading her to travel to the border on Monday, where she was unable to cross and subsequently returned to West Bengal.",
+        "keyPlayers": [
+          {
+            "name": "Sheikh Hasina",
+            "role": "Ousted former Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Anwaruzzaman Chowdhury",
+            "role": "Former Sylhet mayor whose residence was attacked"
+          }
+        ],
+        "whatNext": "Reports differ on the exact death toll, with figures ranging from at least 14 to 17 deaths as security forces and authorities monitor ongoing unrest and attacks on political offices.",
+        "timeline": [
+          {
+            "date": "August 2024",
+            "label": "Sheikh Hasina flees Bangladesh after government collapse"
+          },
+          {
+            "date": "28 December 2026",
+            "label": "Sheikh Hasina makes an unsuccessful attempt to cross the border back into Bangladesh"
+          },
+          {
+            "date": "29 December 2026",
+            "label": "Political violence, arson, and clashes continue across multiple districts"
+          }
+        ],
+        "simpler": "Bangladesh is suffering from violent political clashes after former leader Sheikh Hasina tried and failed to return from India. Attacks on offices and homes have left over a dozen people dead as the country remains deeply divided."
+      }
+    },
+    {
+      "id": "ev-09cf7cfd32ff",
+      "headline": "Poundstretcher files notice for administration, putting 3,000 jobs at risk",
+      "summary": "British budget retailer Poundstretcher has filed a notice of intention to appoint administrators after efforts to find a buyer failed. The move puts approximately 3,000 jobs and around 300 shops at risk across the UK.",
+      "whyItMatters": "The potential collapse threatens thousands of high street jobs and follows similar financial struggles in the retail sector, such as the recent administration of rival chain Poundland.",
+      "topic": "business",
+      "time": "2026-12-29T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United Kingdom",
+          "at": [
+            -2.116,
+            54.403
+          ],
+          "country": "GB"
+        },
+        {
+          "name": "Leicester",
+          "at": [
+            -1.13333,
+            52.6333
+          ],
+          "country": "GB"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+          "url": "https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+          "publishedAt": "2026-12-29T14:57:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "lancashiretelegraph.co.uk",
+          "title": "Poundstretcher to appoint administrators with thousands of jobs at risk",
+          "url": "https://lancashiretelegraph.co.uk/news/national/26851452.poundstretcher-appoint-administrators-thousands-jobs-risk",
+          "publishedAt": "2026-12-29T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "stratford-herald.com",
+          "title": "Poundstretcher 'nearing administration' with thousands of jobs at risk",
+          "url": "https://stratford-herald.com/national/poundstretcher-nearing-administration-with-thousands-of-jobs-at-risk-175981",
+          "publishedAt": "2026-12-29T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "chelmsfordcitynews.co.uk",
+          "title": "Poundstretcher files for administration leaving jobs at risk",
+          "url": "https://chelmsfordcitynews.co.uk/news/national/uk-today/26851380.poundstretcher-files-administration-leaving-jobs-risk",
+          "publishedAt": "2026-12-29T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "coventrytelegraph.net",
+          "title": "Poundstretcher on brink as 3,000 jobs and 300 UK stores at risk",
+          "url": "https://coventrytelegraph.net/news/uk-world-news/poundstretcher-brink-3000-jobs-300-35112898",
+          "publishedAt": "2026-12-29T10:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 65.5,
+      "countries": [
+        "GB"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -2.116,
+          "lat": 54.403,
+          "zoom": 5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GB",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -1.13333,
+              52.6333
+            ],
+            "label": "Leicester",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Poundstretcher, owned by the US private equity firm Fortress and founded in 1981, faced significant headwinds over the past year as British consumers cut back on spending during the cost of living crisis. Restructuring advisers Teneo were appointed in November to seek a quickfire sale, but were unable to secure a fully-funded buyer.",
+        "keyPlayers": [
+          {
+            "name": "Fortress",
+            "role": "US private equity firm and owner of Poundstretcher"
+          },
+          {
+            "name": "Teneo",
+            "role": "Restructuring advisers appointed to find prospective buyers"
+          }
+        ],
+        "whatNext": "The notice gives Poundstretcher 10 working days of breathing space from creditors while the ongoing sale process continues and the board focuses on protecting stores and jobs.",
+        "timeline": [
+          {
+            "date": "November",
+            "label": "Teneo appointed to seek buyers for Poundstretcher"
+          },
+          {
+            "date": "29 December 2026",
+            "label": "Poundstretcher files notice of intention to appoint administrators"
+          }
+        ],
+        "simpler": "The discount shop Poundstretcher is in financial trouble and has filed papers that could lead to it being taken over by administrators. This puts about 3,000 jobs at risk, though the stores remain open for now while owners look for a buyer."
+      }
+    },
+    {
+      "id": "ev-6e2777df5690",
+      "headline": "Noah and Sophia remain Germany's most popular baby names in 2026",
+      "summary": "Noah and Sophia have topped the list of most popular newborn baby names in Germany for 2026, according to a ranking by hobby name researcher Knud Bielefeld. The top spots have remained largely unchanged compared to previous years due to the slow-changing nature of naming trends.",
+      "whyItMatters": "The ranking reflects long-term naming preferences among German parents, with traditional favorites retaining their dominance while new entries occasionally break into the top ten.",
+      "topic": "society",
+      "time": "2026-12-29T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
+          "url": "https://tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
+          "publishedAt": "2026-12-29T09:23:29.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "tageblatt.de",
+          "title": "Vornamen-Dauerbrenner: Sophia und Noah bleiben an der Spitze",
+          "url": "https://tageblatt.de/Nachrichten/Vornamen-Dauerbrenner-Sophia-und-Noah-bleiben-an-der-Spitze-799461.html",
+          "publishedAt": "2026-12-29T05:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "azonline.de",
+          "title": "Sophia und Noah bleiben die beliebtesten Vornamen in NRW",
+          "url": "https://azonline.de/nrw/sophia-und-noah-bleiben-die-beliebtesten-vornamen-in-nrw-3775439",
+          "publishedAt": "2026-12-29T05:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "ksta.de",
+          "title": "Sophia und Noah bleiben beliebteste NRW-Vornamen",
+          "url": "https://ksta.de/panorama/sophia-und-noah-bleiben-beliebteste-nrw-vornamen-mohammed-rueckt-auf-1450064",
+          "publishedAt": "2026-12-29T07:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "bbv-net.de",
+          "title": "Beliebteste Vornamen 2026 in Deutschland: Noah und Sophia",
+          "url": "https://bbv-net.de/ueberregionales/beliebteste-vornamen-2026-noah-sophia-ida-mathilda-deutschland-w1293232-6000689126",
+          "publishedAt": "2026-12-29T12:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 60.9,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 9.678,
+          "lat": 50.962,
+          "zoom": 5.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "focus"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Hobby name researcher Knud Bielefeld has researched popular newborn names for 20 years. The latest nationwide statistics are based on more than a third of all names given in Germany, drawn from birth notices across hundreds of cities.",
+        "keyPlayers": [
+          {
+            "name": "Knud Bielefeld",
+            "role": "Vornamen-Experte and researcher"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "2026",
+            "label": "Data compiled for the 2026 baby name rankings"
+          }
+        ],
+        "simpler": "Noah and Sophia were the most popular names given to newborn babies in Germany in 2026. Researchers say parents tend to stick with traditional favorite names for many years before trends change."
       }
     },
     {
@@ -9636,102 +11094,6 @@
       }
     },
     {
-      "id": "ev-626e2af584e0",
-      "headline": "Cybersecurity Incidents Affect Several Indian Financial Institutions",
-      "summary": "Several Indian financial entities, including microfinance lender CreditAccess Grameen and Axis Bank, have reported cybersecurity incidents in recent weeks. Meanwhile, HDFC Bank experienced technical glitches with its merchant app and soundbox services due to an external provider issue.",
-      "whyItMatters": "The cluster of digital security issues across multiple lenders raises growing concerns over the safety and resilience of India's expanding financial infrastructure, though affected institutions report no compromise of customer data or core banking operations.",
-      "topic": "technology",
-      "time": "2026-12-29T02:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Delhi",
-          "at": [
-            77.2167,
-            28.6667
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "webindia123.com",
-          "title": "CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector",
-          "url": "https://news.webindia123.com/news/Articles/Business/20261228/4537736.html",
-          "publishedAt": "2026-12-28T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "rediff.com",
-          "title": "HDFC Bank Glitches, Axis Bank Cyber Attack Impact Financial Services",
-          "url": "https://rediff.com/business/report/hdfc-bank-glitch-axis-bank-cyber-attack-core-services-safe/20261228.htm",
-          "publishedAt": "2026-12-28T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiatimes.com",
-          "title": "Axis Bank reports cybersecurity incident, says no impact on operations",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-reports-cybersecurity-incident-says-no-impact-on-operations/articleshow/137125020.cms",
-          "publishedAt": "2026-12-29T02:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "businesstoday.in",
-          "title": "Axis Bank, Bank of India, CSB Bank, KVB, SBI Life shares fall up to 4% after cybersecurity incidents",
-          "url": "https://businesstoday.in/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28",
-          "publishedAt": "2026-12-28T04:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "business-standard.com",
-          "title": "14 दिन में 9 बैंक साइबर हमलावरों के निशाने पर, AI बना हैकर्स का नया हथियार?",
-          "url": "https://hindi.business-standard.com/personal-finance/banking/ai-cyber-attacks-9-indian-banks-targeted-in-14-days-microsoft-reveals-growing-cybersecurity-threat-id-17950538353",
-          "publishedAt": "2026-12-28T07:15:00Z",
-          "language": "hi"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 33.3,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 79.358,
-          "lat": 22.687,
-          "zoom": 3.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2167,
-              28.6667
-            ],
-            "label": "Delhi",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-bf8a300a555b",
       "headline": "Injured man found in hotel room in Greece",
       "summary": "Police found a 31-year-old man with stab wounds in a hotel room on Monday after the hotel manager called authorities. The man was taken to the hospital in serious condition, and police brought in two men aged 22 and 28 for questioning.",
@@ -10811,102 +12173,6 @@
           "illustrative": true
         }
       ],
-      "deeper": null
-    },
-    {
-      "id": "ev-736fa1821e9c",
-      "headline": "India Finance Minister Reports Surge in Complaints Against Digital Lending Apps",
-      "summary": "Finance Minister Nirmala Sitharaman stated in the Lok Sabha that complaints regarding illegal and unauthorized digital lending applications have risen significantly. The Reserve Bank of India's SACHET portal received 8,936 complaints between April and November 2026.",
-      "whyItMatters": "The rising volume of complaints highlights ongoing financial fraud and harassment issues linked to digital lenders, prompting government action and the revocation of licenses from non-compliant non-banking financial companies.",
-      "topic": "politics",
-      "time": "2026-12-29T00:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "India",
-          "at": [
-            79.358,
-            22.687
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "New Delhi",
-          "at": [
-            77.2,
-            28.6
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "prokerala.com",
-          "title": "Complaints against digital lending apps surge to 8,936 in FY27 so far, govt taking action: FM Sitharaman",
-          "url": "https://prokerala.com/news/articles/a1854471.html",
-          "publishedAt": "2026-12-28T10:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "brazilsun.com",
-          "title": "AI, darknet complicate digital loan fraud control as mule accounts keep re-emerging: FM Sitharaman",
-          "url": "https://brazilsun.com/news/279529426/ai-darknet-complicate-digital-loan-fraud-control-as-mule-accounts-keep-re-emerging-fm-sitharaman",
-          "publishedAt": "2026-12-28T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "asiabulletin.com",
-          "title": "Nirmala Sitharaman hosts women MPs at official residence; PM Modi attends gathering",
-          "url": "https://asiabulletin.com/news/279530440/nirmala-sitharaman-hosts-women-mps-at-official-residence-pm-modi-attends-gathering",
-          "publishedAt": "2026-12-28T21:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "dailypioneer.com",
-          "title": "Digital Lending App Complaints Surge to 8,936 in FY27: Nirmala Sitharaman Highlights Government Action",
-          "url": "https://dailypioneer.com/business/digital-lending-app-complaints-surge-to-8936-till-november-fy27-nirmala-sitharaman",
-          "publishedAt": "2026-12-28T15:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "calcuttanews.net",
-          "title": "Digital lending app complaints rise to 8,936 till November, eight NBFCs lose licences: FM",
-          "url": "https://calcuttanews.net/news/279529338/digital-lending-app-complaints-rise-to-8936-till-november-eight-nbfcs-lose-licences-fm",
-          "publishedAt": "2026-12-28T12:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 31.3,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 79.358,
-          "lat": 22.687,
-          "zoom": 3.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              77.2,
-              28.6
-            ],
-            "label": "New Delhi",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
       "deeper": null
     },
     {
