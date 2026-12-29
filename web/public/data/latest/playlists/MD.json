@@ -1,12 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "MD",
   "title": "Moldova",
-  "eventIds": [
-    "ev-9787193e45d9",
-    "ev-252009c10437",
-    "ev-43332e45bc72",
-    "ev-29affe33aa0b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Moldova in the last 24 hours."
 }

@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "GD",
   "title": "Grenada",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Grenada in the last 24 hours."
+  "eventIds": [
+    "ev-c8741fd42c46"
+  ]
 }

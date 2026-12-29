@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "PH",
   "title": "Philippines",
-  "eventIds": [
-    "ev-273d752a5fc9"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Philippines in the last 24 hours."
 }

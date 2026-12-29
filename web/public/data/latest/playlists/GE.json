@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "GE",
   "title": "Georgia",
   "eventIds": [
-    "ev-e163d23251c8",
-    "ev-294df92992d7"
+    "ev-79ed1a309eb4",
+    "ev-c69748cb03c5"
   ]
 }

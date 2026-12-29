@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "TJ",
   "title": "Tajikistan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Tajikistan in the last 24 hours."
+  "eventIds": [
+    "ev-525f4e176e1c",
+    "ev-12c5222a880c",
+    "ev-fb7c68ca2ce4"
+  ]
 }

@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "AR",
   "title": "Argentina",
   "eventIds": [
-    "ev-18cf0614c71a",
-    "ev-1ca9066575a8",
-    "ev-1fc685ca6141",
-    "ev-3d65a9f673e2",
-    "ev-4c63be81a8a4"
+    "ev-32057d3e1c7d",
+    "ev-8ca0d6fe2be8",
+    "ev-77a9583a0f11",
+    "ev-9aa5ad4d7fad"
   ]
 }

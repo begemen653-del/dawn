@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "UG",
   "title": "Uganda",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Uganda in the last 24 hours."
+  "eventIds": [
+    "ev-4be4ec0cda21"
+  ]
 }

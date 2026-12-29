@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "KZ",
   "title": "Kazakhstan",
   "eventIds": [
-    "ev-2066c3342ad7"
+    "ev-ce59248fc92b",
+    "ev-c4cbdd906aaf"
   ]
 }

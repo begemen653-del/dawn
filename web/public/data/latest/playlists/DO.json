@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "scope": "DO",
   "title": "Dominican Republic",
   "eventIds": [
-    "ev-b61f1a8c5ad8",
-    "ev-c4d1b18a06ec",
-    "ev-3077a961574d"
+    "ev-e5bf83468dea",
+    "ev-48d9ddfd75e8"
   ]
 }
