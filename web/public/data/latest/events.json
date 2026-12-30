@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T03:31:18.851Z",
+  "generatedAt": "2026-12-30T17:01:30.374Z",
   "events": [
     {
       "id": "ev-e24ec0eed065",
@@ -390,6 +390,154 @@
           }
         ],
         "simpler": "Bangladesh's former prime minister tried to return from India but was stopped at the border by authorities. At the same time, a famous former cricket captain and politician was arrested in the capital."
+      }
+    },
+    {
+      "id": "ev-2d2b9bf77670",
+      "headline": "Russia and Ukraine Swap 350 Prisoners Each Ahead of Truce",
+      "summary": "Russia and Ukraine exchanged 350 prisoners of war each in an operation brokered by the United States. The swap is part of a larger planned exchange totaling 3,404 fighters and precedes a short-term New Year ceasefire.",
+      "whyItMatters": "This prisoner exchange represents one of the few areas of ongoing cooperation between the warring sides during Europe's bloodiest conflict since World War II.",
+      "topic": "conflict",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+          "url": "https://france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "publishedAt": "2026-12-30T14:12:25.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
+          "url": "https://thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+          "publishedAt": "2026-12-30T14:25:11.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap",
+          "url": "https://aa.com.tr/en/americas/trump-says-putin-wants-to-end-russia-ukraine-war-announces-major-prisoner-swap/4175961",
+          "publishedAt": "2026-12-30T14:20:41.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "publishedAt": "2026-12-30T16:25:19.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+          "url": "https://dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-30T03:36:00.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 85,
+      "countries": [
+        "RU",
+        "UA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 37.6156,
+          "lat": 55.7522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The swap follows previous exchanges and talks held in Abu Dhabi in November, leading up to a 48-hour US-brokered New Year pause in fighting.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          }
+        ],
+        "whatNext": "The two-day prisoner swap is set to continue on Thursday, followed immediately by a short-term New Year truce.",
+        "timeline": [
+          {
+            "date": "November",
+            "label": "Talks held in Abu Dhabi to broker the exchanges."
+          },
+          {
+            "date": "December 30, 2026",
+            "label": "Russia and Ukraine swapped 350 prisoners of war each."
+          }
+        ],
+        "simpler": "Russia and Ukraine each released 350 prisoners of war in a large exchange arranged by the United States, right before a short holiday ceasefire."
       }
     },
     {
@@ -991,6 +1139,130 @@
       }
     },
     {
+      "id": "ev-d49d997d0803",
+      "headline": "Google Confirms Hacker Stole Code for Two Gemini AI Models",
+      "summary": "An unidentified hacker accessed and copied code from Google's Gemini 4 Hydrogen and Carbon AI models during a testing environment breach on Christmas Eve and Christmas Day. Google stated there is no evidence of model tampering or unauthorized access to user data.",
+      "whyItMatters": "Depending on whether the underlying model weights were also stolen, the security breach could potentially allow actors to bypass AI safety guardrails or advance capabilities illicitly.",
+      "topic": "technology",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "San Francisco",
+          "at": [
+            -122.419,
+            37.7749
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "url": "https://dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-30T10:06:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "Google says hacker accessed code from two AI models",
+          "url": "https://hurriyetdailynews.com/google-says-hacker-accessed-code-from-two-ai-models-231182",
+          "publishedAt": "2026-12-30T06:33:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "heraldbulletin.com",
+          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+          "url": "https://heraldbulletin.com/news/nation_world/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/article_b5bb6cfb-1281-5c71-8c7e-69cf1fcb7b0f.html",
+          "publishedAt": "2026-12-30T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "dailyherald.com",
+          "title": "Hacker stole Gemini 4 AI code in intrusion, Google says",
+          "url": "https://dailyherald.com/2026/12/30/hacker-gemini-4-ai-code-google",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newser.com",
+          "title": "Google Says Hackers Stole Gemini Code",
+          "url": "https://newser.com/story/402464/hackers-breach-google-steal-code-from-new-gemini-models.html",
+          "publishedAt": "2026-12-30T03:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 69.7,
+      "countries": [
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -122.419,
+          "lat": 37.7749,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -122.419,
+              37.7749
+            ],
+            "label": "San Francisco",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The intrusion occurred on December 24 and 25 when an attacker used an employee credential vulnerability to access code in a cloud-based testing environment.",
+        "keyPlayers": [
+          {
+            "name": "Heather Adkins",
+            "role": "Head of Google Information Security"
+          },
+          {
+            "name": "Chris Betz",
+            "role": "Head of Google Information Security"
+          },
+          {
+            "name": "Sella Nevo",
+            "role": "Former Google employee and RAND Center director"
+          }
+        ],
+        "whatNext": "Google is working with law enforcement, including the FBI, to investigate the incident and identify the attacker.",
+        "timeline": [
+          {
+            "date": "December 24-25, 2026",
+            "label": "The unauthorized exfiltration of AI code occurred."
+          },
+          {
+            "date": "December 29, 2026",
+            "label": "Google publicly confirmed the security incident."
+          }
+        ],
+        "simpler": "A hacker stole code for two of Google's advanced artificial intelligence models over Christmas, and experts are unsure if safety controls were compromised."
+      }
+    },
+    {
       "id": "ev-cef1a15db42d",
       "headline": "Felipe VI proposes Alberto Núñez Feijóo for prime minister",
       "summary": "King Felipe VI has chosen Alberto Núñez Feijóo as the candidate to form a government following a round of talks with political leaders. Congress President Cayetana Álvarez de Toledo announced the decision and will meet with party leaders to set a date for the investiture debate.",
@@ -1585,144 +1857,6 @@
       }
     },
     {
-      "id": "ev-ee69accb2b62",
-      "headline": "Powerful nor'easter leaves several dead and disrupts US East Coast",
-      "summary": "A fast-intensifying nor'easter and bomb cyclone swept up the United States' East Coast, bringing heavy snow, strong winds, and flooding to millions of people from North Carolina to Maine. The severe weather caused at least three to four fatalities, knocked out power for hundreds of thousands of customers, and grounded numerous flights.",
-      "whyItMatters": "The storm caused widespread travel chaos and extended power outages for holiday travelers returning home, while the West Coast simultaneously prepared for its own severe winter storms.",
-      "topic": "disaster",
-      "time": "2026-12-30T02:28:36.000Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "West Virginia",
-          "at": [
-            -80.9696,
-            38.468
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Virginia",
-          "at": [
-            -78.2057,
-            37.768
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "DW",
-          "title": "US: Powerful storm kills several people on East Coast",
-          "url": "https://dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-29T03:53:00.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-          "url": "https://theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-          "publishedAt": "2026-12-29T23:41:23.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-          "url": "https://bbc.co.uk/news/articles/cmeqqj05qlj4o",
-          "publishedAt": "2026-12-30T02:28:36.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "hppr.org",
-          "title": "Several dead as powerful storm hits East Coast with rain and snow",
-          "url": "https://hppr.org/npr-news/2026-12-29/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow",
-          "publishedAt": "2026-12-29T08:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "naharnet.com",
-          "title": "Several dead as powerful storm hits US East Coast with rain and snow",
-          "url": "https://naharnet.com/stories/en/324730-several-dead-as-powerful-storm-hits-us-east-coast-with-rain-and-snow",
-          "publishedAt": "2026-12-29T14:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "wiadomosci.gazeta.pl",
-          "title": "Potężna burza uderzyła w USA. Zginęły trzy osoby, tysiące lotów odwołano",
-          "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33196536,potezna-burza-uderzyla-w-usa-trzy-osoby-zginely-pod-zawalonymi.html",
-          "publishedAt": "2026-12-29T08:15:00Z",
-          "language": "pl"
-        },
-        {
-          "outlet": "turystyka.wp.pl",
-          "title": "Gwałtowne burze w USA. Odwołano ponad tysiąc lotów, a trzy osoby zginęły",
-          "url": "https://turystyka.wp.pl/gwaltowne-burze-w-usa-odwolano-ponad-tysiac-lotow-a-trzy-osoby-zginely-7366762711161248a",
-          "publishedAt": "2026-12-29T08:15:00Z",
-          "language": "pl"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 63.8,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -80.9696,
-          "lat": 38.468,
-          "zoom": 5.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "alert"
-          },
-          {
-            "type": "area",
-            "id": "area",
-            "center": [
-              -80.9696,
-              38.468
-            ],
-            "radiusKm": 1000,
-            "tone": "alert"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -80.9696,
-              38.468
-            ],
-            "label": "West Virginia",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -78.2057,
-              37.768
-            ],
-            "label": "Virginia",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-f4f067851cab",
       "headline": "Driver dies after car bursts into flames on Sydney Harbour Bridge",
       "summary": "A driver was found dead inside a car that became engulfed in flames in the northbound lanes of the Sydney Harbour Bridge. New South Wales police stated there was no collision or indication that another vehicle was involved.",
@@ -1969,157 +2103,6 @@
           }
         ],
         "simpler": "A Russian missile flew into Finland by accident because it had a technical problem. Finnish jets shot it down, and Russia's president said sorry and promised to investigate."
-      }
-    },
-    {
-      "id": "ev-205fe2a5020d",
-      "headline": "Democrats condemn U.S. strikes on Cuba and vow action",
-      "summary": "Incoming Democratic congressional leaders condemned overnight U.S. military strikes on Cuba ordered by President Donald Trump. They criticized the administration for failing to consult Congress or provide evidence of a threat, and pledged to use their new congressional majorities to block further military action.",
-      "whyItMatters": "This sets up a major political clash between the White House and the incoming Democratic majority in Congress over presidential war powers and military oversight.",
-      "topic": "politics",
-      "time": "2026-12-29T21:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "United States",
-          "at": [
-            -97.483,
-            39.538
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Cuba",
-          "at": [
-            -77.976,
-            21.334
-          ],
-          "country": "CU"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-          "url": "https://thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-          "publishedAt": "2026-12-29T05:27:58.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-          "url": "https://euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
-          "publishedAt": "2026-12-29T04:52:44.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "Anadolu Agency",
-          "title": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says",
-          "url": "https://aa.com.tr/en/americas/trump-had-no-warning-of-imminent-cuban-attack-before-ordering-strikes-incoming-white-house-press-secretary-says/4175062",
-          "publishedAt": "2026-12-29T19:54:06.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-          "url": "https://theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-          "publishedAt": "2026-12-29T20:16:21.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "lancasteronline.com",
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://lancasteronline.com/news/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_978ad466-961a-5e8c-902a-efb1f85d6fab.html",
-          "publishedAt": "2026-12-29T08:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 63.4,
-      "countries": [
-        "US",
-        "CU"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "CU",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "The strikes follow previous tensions and a contentious political fight over military force, including opposition to a war in Iran that contributed to Democratic victories in November.",
-        "keyPlayers": [
-          {
-            "name": "Donald Trump",
-            "role": "U.S. President"
-          },
-          {
-            "name": "Chuck Schumer",
-            "role": "Incoming Senate Majority Leader"
-          },
-          {
-            "name": "Hakeem Jeffries",
-            "role": "House Democratic Leader"
-          },
-          {
-            "name": "Marco Rubio",
-            "role": "Secretary of State"
-          }
-        ],
-        "whatNext": "Democrats plan to take action once they assume control of Congress on January 3 to try and prevent further military steps by President Trump.",
-        "timeline": [
-          {
-            "date": "November",
-            "label": "Democrats achieve sweeping victories in elections"
-          },
-          {
-            "date": "December 28, 2026",
-            "label": "Incoming Democratic leaders issue statements condemning the strikes"
-          },
-          {
-            "date": "December 29, 2026",
-            "label": "Secretary of State Marco Rubio briefs congressional leaders by phone"
-          },
-          {
-            "date": "January 3",
-            "label": "New Congress takes office"
-          }
-        ],
-        "simpler": "U.S. lawmakers are angry that President Trump ordered military strikes on Cuba without telling Congress first or showing proof of a threat. Democrats are promising to use their new power in Congress to stop him from starting another war."
       }
     },
     {
@@ -2978,6 +2961,419 @@
       }
     },
     {
+      "id": "ev-e29738dda8e4",
+      "headline": "León XIV llama al diálogo entre Estados Unidos y Cuba tras ataques en La Habana",
+      "summary": "El papa León XIV solicitó a las autoridades de Estados Unidos y Cuba que inicien un diálogo inmediato tras los ataques aéreos y operaciones militares en La Habana. Durante su audiencia general en el Vaticano, pidió que el bienestar de la población civil cubana guíe todas las decisiones para evitar una mayor escalada y sufrimiento.",
+      "whyItMatters": "Este llamado busca prevenir que una escalada militar empeore la grave crisis económica y las dificultades que ya enfrenta el pueblo cubano.",
+      "topic": "politics",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Vatican City",
+          "at": [
+            12.453,
+            41.903
+          ],
+          "country": "VA"
+        },
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "entornointeligente.com",
+          "title": "Papa León XIV pide diálogo entre Cuba y Estados Unidos",
+          "url": "https://entornointeligente.com/papa-leon-xiv-pide-dialogo-entre-cuba-y-estados-unidos",
+          "publishedAt": "2026-12-30T11:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "infobae.com",
+          "title": "El papa León XIV pidió diálogo entre Estados Unidos y Cuba",
+          "url": "https://infobae.com/america/america-latina/2026/12/30/el-papa-leon-xiv-llamo-a-un-dialogo-constructivo-entre-estados-unidos-y-cuba",
+          "publishedAt": "2026-12-30T11:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "eju.tv",
+          "title": "El papa León XIV llamó a un diálogo constructivo entre Estados Unidos y Cuba",
+          "url": "https://eju.tv/2026/12/el-papa-leon-xiv-llamo-a-un-dialogo-constructivo-entre-estados-unidos-y-cuba",
+          "publishedAt": "2026-12-30T14:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "excelsior.com.mx",
+          "title": "León XIV llama al diálogo entre EU y Cuba para evitar una mayor escalada",
+          "url": "https://excelsior.com.mx/internacional/leon-xiv-llama-dialogo-eu-cuba-evitar-mayor-escalada",
+          "publishedAt": "2026-12-30T12:45:00Z",
+          "language": "es"
+        },
+        {
+          "outlet": "globalmedia.mx",
+          "title": "León XIV llama al diálogo entre EU y Cuba y evitar una mayor escalada",
+          "url": "https://globalmedia.mx/articles/leon_xiv_llama_al_dialogo_entre_eu_y_cuba_y_evitar_una_mayor_escalada",
+          "publishedAt": "2026-12-30T15:45:00Z",
+          "language": "es"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 58.1,
+      "countries": [
+        "CU",
+        "US",
+        "VA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 12.453,
+          "lat": 41.903,
+          "zoom": 7.5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "VA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-1196825",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vatican_StPaul_Statue.jpg/500px-Vatican_StPaul_Statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatican_StPaul_Statue.jpg",
+          "provider": "wikimedia-commons",
+          "author": "AngMoKio",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 2.5",
+            "url": "https://creativecommons.org/licenses/by-sa/2.5"
+          },
+          "alt": "St. Paul statue in front of St. Peters Basilica (Vatican). (Sculptor: Adamo Tadolini)",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "La intervención del pontífice se produce tras un ataque de Estados Unidos contra el puerto de La Habana y una operación militar estadounidense en la isla.",
+        "keyPlayers": [
+          {
+            "name": "León XIV",
+            "role": "head of the Catholic Church"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "30 December 2026",
+            "label": "Audiencia general en el Vaticano donde León XIV hizo el llamado al diálogo"
+          }
+        ],
+        "simpler": "El líder de la Iglesia católica pidió a Estados Unidos y a Cuba que hablen de forma pacífica y dejen la violencia atrás, tras unos ataques militares en La Habana, para cuidar a las personas que viven en la isla."
+      }
+    },
+    {
+      "id": "ev-fdd0318d217a",
+      "headline": "U.S. stocks decline ahead of Federal Reserve policy minutes",
+      "summary": "Major U.S. stock indexes fell on Wednesday as high-technology shares pulled back and holiday trading volume remained light. Market participants are waiting for the Federal Reserve to release minutes from its recent meeting, where policymakers raised benchmark interest rates. Stock indexes in Asia also saw mixed results on the final trading days of the year.",
+      "whyItMatters": "Federal Reserve interest rate decisions directly influence consumer borrowing costs and corporate financing across the global economy.",
+      "topic": "economy",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Japan",
+          "at": [
+            138.442,
+            36.143
+          ],
+          "country": "JP"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "clickorlando.com",
+          "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+          "url": "https://clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower",
+          "publishedAt": "2026-12-30T05:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ksat.com",
+          "title": "World shares are mixed after a pullback in major tech stocks drags Wall St lower",
+          "url": "https://ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower",
+          "publishedAt": "2026-12-30T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "aol.com",
+          "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+          "url": "https://aol.com/articles/buy-nvidia-stock-jan-5-092202000.html",
+          "publishedAt": "2026-12-30T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "pottsmerc.com",
+          "title": "AI's turbulent 2026: Rogue agents, US-China race and Nvidia's scandal",
+          "url": "https://pottsmerc.com/2026/12/30/ai-turbulent-2026",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sentinelandenterprise.com",
+          "title": "US futures point higher ahead of the release of Fed minutes",
+          "url": "https://sentinelandenterprise.com/2026/12/30/financial-markets-fed-minutes",
+          "publishedAt": "2026-12-30T14:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 57.7,
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "JP",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The U.S. market faced pressure late in the year from inflation concerns, broader economic uncertainty, and stock declines at leading artificial intelligence chipmakers.",
+        "keyPlayers": [
+          {
+            "name": "Jensen Huang",
+            "role": "Chief executive officer of Nvidia"
+          }
+        ],
+        "whatNext": "The Federal Reserve is set to release its meeting minutes, providing detail on discussion among interest rate policymakers.",
+        "timeline": [
+          {
+            "date": "24 December 2026",
+            "label": "Traders work at the New York Stock Exchange during holiday-shortened trading."
+          },
+          {
+            "date": "30 December 2026",
+            "label": "U.S. stock benchmark indexes fall ahead of the Fed policy minutes release."
+          }
+        ],
+        "simpler": "Stock prices in the U.S. dropped slightly as investors waited for official notes explaining why central bank leaders raised interest rates."
+      }
+    },
+    {
+      "id": "ev-968b0b0aa18f",
+      "headline": "Turkey removes Russian S-400 missiles to clear path for U.S. F-35 jets",
+      "summary": "Turkey announced that all Russian-made S-400 missile defense systems have been removed from its territory. The Turkish Defense Ministry notified the U.S. defense chief by letter, though it did not reveal where the missiles were sent. The move addresses a major dispute that led Washington to remove Turkey from its F-35 fighter jet program in 2019.",
+      "whyItMatters": "Removing the Russian weapons opens the door for NATO ally Turkey to purchase advanced American F-35 stealth fighters.",
+      "topic": "politics",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Türkiye (Turkey)",
+          "at": [
+            34.508,
+            39.345
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
+          "url": "https://euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+          "publishedAt": "2026-12-30T09:57:02.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+          "url": "https://dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-30T09:01:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "idahopress.com",
+          "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+          "url": "https://idahopress.com/news/world/turkey-says-its-russian-s-400s-have-left-the-country-clearing-a-key-hurdle-for/article_462d520c-6c2d-50f6-9358-5b63e476ac50.html",
+          "publishedAt": "2026-12-30T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wdbo.com",
+          "title": "Turkey removes Russian S-400 missiles, eyes US F-35 jets",
+          "url": "https://wdbo.com/news/business/turkey-says-its/UZQB3KMX4A5UPDGXYW4K2W5LEM",
+          "publishedAt": "2026-12-30T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "freemalaysiatoday.com",
+          "title": "Russian S-400 systems no longer in Turkey",
+          "url": "https://freemalaysiatoday.com/category/world/2026/12/30/russian-s-400-systems-no-longer-in-turkey",
+          "publishedAt": "2026-12-30T09:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 57,
+      "countries": [
+        "TR",
+        "US",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.508,
+          "lat": 39.345,
+          "zoom": 4.3
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "RU",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The U.S. expelled Turkey from the F-35 program after Ankara bought the Russian S-400 system, fearing Russia could use the air defense radar to collect data on American stealth aircraft.",
+        "keyPlayers": [
+          {
+            "name": "Recep Tayyip Erdogan",
+            "role": "President of Turkey"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          }
+        ],
+        "whatNext": "The U.S. government and Congress will assess whether Turkey has met all legal requirements to re-enter the F-35 fighter jet program.",
+        "timeline": [
+          {
+            "date": "2017",
+            "label": "Turkey agrees to purchase Russian S-400 air defense systems."
+          },
+          {
+            "date": "2019",
+            "label": "The U.S. removes Turkey from the F-35 fighter jet program."
+          },
+          {
+            "date": "14 December 2026",
+            "label": "U.S. President Trump meets Turkish President Erdogan in Florida."
+          },
+          {
+            "date": "30 December 2026",
+            "label": "Turkey officially announces the S-400 systems have left the country."
+          }
+        ],
+        "simpler": "Turkey shipped away Russian missile defense weapons so the U.S. would allow it to buy modern F-35 warplanes again."
+      }
+    },
+    {
       "id": "ev-dc4f58df43d3",
       "headline": "Brazil condemns US military strike on Cuba during UN Security Council meeting",
       "summary": "During an emergency UN Security Council meeting, Brazil's ambassador Sérgio Danese condemned the US military strike on Cuba and dismissed the American justification as a fiction. The session followed American bombings that hit military facilities in Havana.",
@@ -3166,6 +3562,144 @@
       }
     },
     {
+      "id": "ev-2847c55ad89f",
+      "headline": "China criticizes Taiwan over U.S. chip bill and Pentagon releases report",
+      "summary": "China accused Taiwan's ruling party of betraying local interests by supporting a U.S. export-control bill focused on advanced artificial intelligence chips. Meanwhile, an annual Pentagon report stated that China's military increased its operations and capabilities around Taiwan in 2025.",
+      "whyItMatters": "Tensions between Beijing and Taipei continue to rise over trade policies and military maneuvers, drawing close attention from the United States and regional allies.",
+      "topic": "politics",
+      "time": "2026-12-30T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Taiwan",
+          "at": [
+            120.868,
+            23.652
+          ],
+          "country": "TW"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "China blames Taiwan for betraying its own interests over U.S. chip bill",
+          "url": "https://thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
+          "publishedAt": "2026-12-30T05:20:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "goskagit.com",
+          "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+          "url": "https://goskagit.com/news/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article_aefeb6b6-9c95-5daa-8c4c-c34d98e36fed.html",
+          "publishedAt": "2026-12-30T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abcnews.com",
+          "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+          "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+          "publishedAt": "2026-12-30T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mendocinobeacon.com",
+          "title": "Pentagon says China advanced its military capabilities around Taiwan",
+          "url": "https://mendocinobeacon.com/2026/12/30/pentagon-report-china-taiwan",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcwashington.com",
+          "title": "Pentagon says China has advanced its military capabilities",
+          "url": "https://nbcwashington.com/news/national-international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/4201143",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 56.4,
+      "countries": [
+        "CN",
+        "TW",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 116.388,
+          "lat": 39.9289,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "TW",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "China views democratically governed Taiwan as its own territory and opposes its ruling party, while Taiwan's authorities have emphasized complying with U.S. legislation aimed at restricting Beijing's access to advanced chips.",
+        "keyPlayers": [
+          {
+            "name": "Zhu Fenglian",
+            "role": "Spokesperson for China's Taiwan Affairs Office"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "U.S. President"
+          }
+        ],
+        "whatNext": "China has warned that it will take countermeasures if the U.S. legislation is implemented.",
+        "timeline": [
+          {
+            "date": "December 30, 2026",
+            "label": "China accused Taiwan of betraying its interests over a U.S. bill."
+          }
+        ],
+        "simpler": "China criticized Taiwan for supporting a U.S. law about computer chips. At the same time, a U.S. military report said China has increased its military activities and strength near Taiwan."
+      }
+    },
+    {
       "id": "ev-4126fea09d83",
       "headline": "Report claims Raúl Castro asked family to kill him if U.S. tries capture",
       "summary": "According to a report by The Telegraph citing a source close to Cuba's foreign ministry, 95-year-old former Cuban president Raúl Castro has instructed his relatives to take his life if U.S. troops invade and attempt to capture him alive. The report notes that fears were heightened following the U.S. capture of Venezuelan President Nicolás Maduro in Caracas earlier this year.",
@@ -3341,6 +3875,397 @@
           }
         ],
         "simpler": "A British newspaper reported that former Cuban leader Raúl Castro told his family he would rather die than be captured by the U.S. military if they invade."
+      }
+    },
+    {
+      "id": "ev-1f2a302251df",
+      "headline": "Pope Leo urges US and Cuba to hold urgent dialogue after strike",
+      "summary": "Pope Leo XIV has called on the United States and Cuba to engage in sincere dialogue following a US military airstrike on a naval shipyard in Havana. Speaking at the Vatican, the pope expressed deep concern for the Cuban population, urging both nations to prioritize human wellbeing and avoid actions that worsen economic hardships.",
+      "whyItMatters": "The appeal highlights international concern over the military escalation between the United States and Cuba, emphasizing the humanitarian and economic impact on the Cuban people.",
+      "topic": "politics",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Vatican City",
+          "at": [
+            12.453,
+            41.903
+          ],
+          "country": "VA"
+        },
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+          "url": "https://theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+          "publishedAt": "2026-12-30T13:02:45.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Pope Leo urges US and Cuba to end conflict through dialogue",
+          "url": "https://dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-30T12:58:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "abc30.com",
+          "title": "Pope Leo calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+          "url": "https://abc30.com/story/pope-leo-calls-urgent-us-cuba-talks-respect-cuban-sovereignty/20208008",
+          "publishedAt": "2026-12-30T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "wchstv.com",
+          "title": "Pope Leo XIV urges US and Cuba to 'engage in sincere dialogue' after airstrikes",
+          "url": "https://wchstv.com/news/nation-world/pope-leo-xiv-urges-us-and-cuba-to-engage-in-sincere-dialogue-after-airstrikes-holy-see-rome-catholic-trump-administration-missiles-drones-caribbean-island-nation-havana-naval-shipyard-diplomatic-relations",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "ksat.com",
+          "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+          "url": "https://ksat.com/news/world/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty",
+          "publishedAt": "2026-12-30T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 55.2,
+      "countries": [
+        "US",
+        "CU",
+        "VA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 12.453,
+          "lat": 41.903,
+          "zoom": 7.5
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "VA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-1196825",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vatican_StPaul_Statue.jpg/500px-Vatican_StPaul_Statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatican_StPaul_Statue.jpg",
+          "provider": "wikimedia-commons",
+          "author": "AngMoKio",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 2.5",
+            "url": "https://creativecommons.org/licenses/by-sa/2.5"
+          },
+          "alt": "St. Paul statue in front of St. Peters Basilica (Vatican). (Sculptor: Adamo Tadolini)",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The Vatican has a history of intervening in US-Cuba relations, having played a vital role in re-establishing diplomatic ties between the two countries in 2014 under Pope Francis.",
+        "keyPlayers": [
+          {
+            "name": "Pope Leo XIV",
+            "role": "Head of the Catholic Church"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Marco Rubio",
+            "role": "US Secretary of State"
+          }
+        ],
+        "whatNext": "Donald Trump has not ruled out further military strikes, though he has also pointed to recent diplomatic talks between the US and Havana.",
+        "timeline": [
+          {
+            "date": "Monday",
+            "label": "US jets bombed a naval shipyard in Havana."
+          },
+          {
+            "date": "Tuesday",
+            "label": "Donald Trump hailed talks between the US secretary of state and the Cuban government."
+          },
+          {
+            "date": "Wednesday",
+            "label": "Pope Leo XIV called for urgent talks during his weekly general audience."
+          }
+        ],
+        "simpler": "Pope Leo XIV is asking the leaders of the United States and Cuba to talk peacefully instead of fighting, following a US military strike in Havana. He wants them to focus on helping the Cuban people, who are already facing a hard economic crisis."
+      }
+    },
+    {
+      "id": "ev-e05645c9c0fb",
+      "headline": "Gucci and Parent Kering Face Backlash Over Leaked Executive Comments",
+      "summary": "Executives at luxury brand Gucci and its parent company Kering apologized after leaked recordings from an internal staff meeting were made public. Kering Chief Executive Luca de Meo spoke about high-spending customers being milked like cows, while Gucci Chief Executive Francesca Bellettini acknowledged clients were ripped off by price increases. The comments triggered public criticism and a four percent fall in Kering's stock price.",
+      "whyItMatters": "The disparaging comments threaten to alienate top-spending clients who drive a large portion of the luxury brand's sales.",
+      "topic": "business",
+      "time": "2026-12-30T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Milan",
+          "at": [
+            9.2,
+            45.4667
+          ],
+          "country": "IT"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+          "url": "https://theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+          "publishedAt": "2026-12-30T16:21:40.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "2news.com",
+          "title": "Gucci faces backlash after executives say customers were 'ripped off' and milked 'like cows'",
+          "url": "https://2news.com/news/national/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows/article_18cbbc0f-4120-53fe-90be-d2664e3299c8.html",
+          "publishedAt": "2026-12-30T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcwashington.com",
+          "title": "Gucci faces backlash after executives say customers were 'ripped off'",
+          "url": "https://nbcwashington.com/news/national-international/gucci-faces-backlash-customers-milked-like-cows/4201145",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bnnbloomberg.ca",
+          "title": "Gucci executives say customers were 'ripped off'",
+          "url": "https://bnnbloomberg.ca/business/2026/12/30/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows",
+          "publishedAt": "2026-12-30T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "nbcsandiego.com",
+          "title": "Gucci faces backlash after executives say customers were 'ripped off' – NBC 7 San Diego",
+          "url": "https://nbcsandiego.com/news/national-international/gucci-faces-backlash-customers-milked-like-cows/4119430",
+          "publishedAt": "2026-12-30T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 53.4,
+      "countries": [
+        "IT",
+        "FR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 9.2,
+          "lat": 45.4667,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IT",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              9.2,
+              45.4667
+            ],
+            "label": "Milan",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The comments were recorded during an internal company meeting earlier in December. Excerpts from the gathering were later posted on social media, drawing widespread attention.",
+        "keyPlayers": [
+          {
+            "name": "Luca de Meo",
+            "role": "Chief Executive of Kering"
+          },
+          {
+            "name": "Francesca Bellettini",
+            "role": "Chief Executive of Gucci"
+          }
+        ],
+        "whatNext": "The sources do not say what further steps Kering or Gucci will take.",
+        "timeline": [
+          {
+            "date": "December 2026",
+            "label": "Executives address staff at an internal town hall meeting."
+          },
+          {
+            "date": "30 December 2026",
+            "label": "Leaked videos circulate online, leading to executive apologies and stock price declines."
+          }
+        ],
+        "simpler": "Leaders at Gucci and its parent company got into trouble after private meeting videos leaked. In the videos, they spoke disrespectfully about their richest customers and high prices, leading both bosses to apologize."
+      }
+    },
+    {
+      "id": "ev-e0c5a95f607a",
+      "headline": "Massive attack on energy facilities causes power cuts across Ukraine",
+      "summary": "A large-scale attack on Ukraine's energy system left parts of twelve regions without power on the morning of December 30. Power plants, substations, and power lines were targeted, causing nuclear power plants to lower their generation capacity.",
+      "whyItMatters": "Residents across twelve regions face emergency power outages and hourly limits due to extensive damage to network equipment, while repair crews work where security permits.",
+      "topic": "conflict",
+      "time": "2026-12-30T13:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "ukrinform.ua",
+          "title": "Українські АЕС знизили потужність через масовану атаку",
+          "url": "https://ukrinform.ua/rubric-economy/4200260-ukrainski-aes-znizili-potuznist-cerez-masovanu-ataku.html",
+          "publishedAt": "2026-12-30T11:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "unn.ua",
+          "title": "АЕС знизили потужність через масовану атаку РФ, Молдова каже про відключення міждержавних ліній",
+          "url": "https://unn.ua/news/aes-znyzyly-potuzhnist-cherez-masovanu-ataku-rf-moldova-kazhe-pro-vidkliuchennia-mizhderzhavnykh-linii",
+          "publishedAt": "2026-12-30T10:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "korrespondent.net",
+          "title": "Масована атака РФ на енергетику: АЕС знизили потужність",
+          "url": "https://ua.korrespondent.net/ukraine/4941523-masovana-ataka-rf-na-enerhetyku-aes-znyzyly-potuzhnist",
+          "publishedAt": "2026-12-30T11:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "kreschatic.kiev.ua",
+          "title": "Знеструмлення в Україні: які області залишилися без світла",
+          "url": "https://kreschatic.kiev.ua/ukrayina/2026/12/30/v-ukrayini-masshtabni-znestrumlennya-pislya-ataky-rf-yaki-oblasti-zalyshylysya-bez-svitla.html",
+          "publishedAt": "2026-12-30T08:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "ria.ru",
+          "title": "В Киеве и восьми областях Украины действуют аварийные отключения света",
+          "url": "https://ria.ru/20261230/kiev-2142394452.html",
+          "publishedAt": "2026-12-30T07:45:00Z",
+          "language": "ru"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.8,
+      "countries": [
+        "UA",
+        "MD"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 32.141,
+          "lat": 49.725,
+          "zoom": 4.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "MD",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The sources report that the attack happened overnight and into the morning of December 30, hitting energy objects across the country and disconnecting several interstate power lines.",
+        "keyPlayers": [],
+        "whatNext": "Repair teams will start restoration work where safety allows, and a return to normal grid operations will happen gradually as damaged networks are fixed.",
+        "timeline": [
+          {
+            "date": "30 December 2026",
+            "label": "Massive morning attacks target energy infrastructure across Ukraine"
+          }
+        ],
+        "simpler": "Ukraine's energy system was hit by a large attack, causing power plants to reduce power and leaving parts of many regions without electricity."
       }
     },
     {
@@ -4297,6 +5222,152 @@
           }
         ],
         "simpler": "North Korean hackers stole a huge amount of digital money this year by breaking into online companies. The government uses this stolen money to pay for weapons."
+      }
+    },
+    {
+      "id": "ev-f759e62acf18",
+      "headline": "Congress and Samajwadi Party discuss seat-sharing for 2027 Uttar Pradesh elections",
+      "summary": "Leaders from the Congress party and the Samajwadi Party met in New Delhi to negotiate a seat-sharing deal for the upcoming 2027 Uttar Pradesh Assembly elections. Congress MP Priyanka Gandhi Vadra expressed hope that an agreement would be reached and announced soon.",
+      "whyItMatters": "The outcome of these talks will determine how the two parties cooperate to contest the assembly elections in Uttar Pradesh.",
+      "topic": "politics",
+      "time": "2026-12-30T14:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "at": [
+            80.75,
+            27.25
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "webindia123.com",
+          "title": "Final flourish, Akhilesh Yadav-Priyanka Gandhi Vadra meet with hope of clinchin Congress-SP seat-sharing deal",
+          "url": "https://news.webindia123.com/news/Articles/India/20261230/4538399.html",
+          "publishedAt": "2026-12-30T06:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "oneindia.com",
+          "title": "UP Elections 2027: Priyanka Gandhi Hopes Congress-SP Seat-Sharing Deal Will Be Announced Today",
+          "url": "https://oneindia.com/india/up-elections-2027-priyanka-gandhi-hopes-congress-sp-seat-sharing-deal-will-be-announced-today-8303889.html",
+          "publishedAt": "2026-12-30T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "moneycontrol.com",
+          "title": "Priyanka Gandhi hopeful of UP seat-sharing breakthrough with SP: 'Umeed to hai'",
+          "url": "https://moneycontrol.com/news/india/priyanka-gandhi-hopeful-of-up-seat-sharing-breakthrough-with-sp-umeed-to-hai-14113717.html",
+          "publishedAt": "2026-12-30T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bignewsnetwork.com",
+          "title": "\"Can anything end without a climax?\": Akhilesh hints at 'people's alliance' as Congress-SP seat-sharing talks continue",
+          "url": "https://bignewsnetwork.com/news/279533029/can-anything-end-without-a-climax-akhilesh-hints-at-people-alliance-as-congress-sp-seat-sharing-talks-continue",
+          "publishedAt": "2026-12-30T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiabulletin.com",
+          "title": "\"Religion should not come between respect for women\": Ram Gopal Yadav",
+          "url": "https://asiabulletin.com/news/279532846/religion-should-not-come-between-respect-for-women-ram-gopal-yadav",
+          "publishedAt": "2026-12-30T05:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 48.7,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              80.75,
+              27.25
+            ],
+            "label": "Uttar Pradesh",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-12784757",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Delhi_Connaught_Place.jpg/500px-Delhi_Connaught_Place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delhi_Connaught_Place.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Marcin Białek",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Connaught Place, Delhi, India.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The two parties have been holding talks regarding seat allocation and constituencies for the next Assembly elections, with leaders from both sides stating their intention to form an alliance.",
+        "keyPlayers": [
+          {
+            "name": "Akhilesh Yadav",
+            "role": "Samajwadi Party chief"
+          },
+          {
+            "name": "Priyanka Gandhi Vadra",
+            "role": "Congress MP"
+          },
+          {
+            "name": "Ram Gopal Yadav",
+            "role": "Samajwadi Party MP"
+          }
+        ],
+        "whatNext": "An announcement on the seat-sharing arrangement may be made following the ongoing discussions.",
+        "timeline": [
+          {
+            "date": "30 December 2026",
+            "label": "Leaders meet in New Delhi to discuss seat-sharing"
+          }
+        ],
+        "simpler": "Leaders from Congress and the Samajwadi Party are meeting to figure out which party will run in which areas for the upcoming elections in Uttar Pradesh."
       }
     },
     {
@@ -7218,112 +8289,6 @@
           "illustrative": true
         }
       ],
-      "deeper": null
-    },
-    {
-      "id": "ev-989f92ddb7e4",
-      "headline": "Tamil Nadu Declares All 38 Districts Drought-Hit",
-      "summary": "The government of Tamil Nadu has placed all 38 districts under the drought-affected category following a failed northeast monsoon. Chief Minister Vijay announced a Rs 6,000 crore relief package to assist farmers with crop losses and fund rural employment programs.",
-      "whyItMatters": "The drought declaration and financial package aim to support agricultural workers and rural residents facing reduced work opportunities and income due to inadequate rainfall.",
-      "topic": "climate",
-      "time": "2026-12-29T14:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Tamil Nadu",
-          "at": [
-            78,
-            11
-          ],
-          "country": "IN"
-        },
-        {
-          "name": "Chennai",
-          "at": [
-            80.2833,
-            13.0833
-          ],
-          "country": "IN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "oneindia.com",
-          "title": "Tamil Nadu Declares All 38 Districts Drought-Hit, CM Vijay Announces Rs 6,000 Crore Relief",
-          "url": "https://oneindia.com/chennai/tamil-nadu-declares-all-38-districts-drought-hit-cm-vijay-announces-rs-6-000-crore-relief-8302901.html",
-          "publishedAt": "2026-12-29T09:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "hindustantimes.com",
-          "title": "Tamil Nadu declares drought in all 38 districts, CM Vijay announces ₹6,000 crore relief package",
-          "url": "https://hindustantimes.com/india-news/tamil-nadu-declares-drought-in-all-38-districts-cm-vijay-announces-rs-6-000-crore-relief-package-101798526413988.html",
-          "publishedAt": "2026-12-29T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "indiagazette.com",
-          "title": "Tamil Nadu: CM Vijay orders Rs 6,000-crore drought package as 14 more districts declared drought-affected",
-          "url": "https://indiagazette.com/news/279531045/tamil-nadu-cm-vijay-orders-rs-6000-crore-drought-package-as-14-more-districts-declared-drought-affected",
-          "publishedAt": "2026-12-29T06:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "khaskhabar.com",
-          "title": "Sailor from Tamil Nadu killed in alleged US drone strike near Cuba; Minister expresses grief, Chennai News in Hindi",
-          "url": "https://khaskhabar.com/local/tamil-nadu/chennai-news/news-sailor-from-tamil-nadu-killed-in-alleged-us-drone-strike-near-cuba-minister-expresses-grief-news-hindi-1-871742-KKN.html",
-          "publishedAt": "2026-12-29T14:15:00Z",
-          "language": "hi"
-        },
-        {
-          "outlet": "prokerala.com",
-          "title": "Rain, thunderstorms likely in 15 TN districts today; Chennai to witness intermittent showers",
-          "url": "https://prokerala.com/news/articles/a1854733.html",
-          "publishedAt": "2026-12-29T04:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 40.1,
-      "countries": [
-        "IN"
-      ],
-      "scene": {
-        "camera": {
-          "lng": 78,
-          "lat": 11,
-          "zoom": 5.4
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "IN",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              78,
-              11
-            ],
-            "label": "Tamil Nadu",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              80.2833,
-              13.0833
-            ],
-            "label": "Chennai",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
       "deeper": null
     },
     {
