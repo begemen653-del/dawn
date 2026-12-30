@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "NA",
   "title": "Namibia",
   "eventIds": [
-    "ev-76b8b24c14d6"
+    "ev-e23554fdffc6",
+    "ev-842e1c9a6e7b"
   ]
 }

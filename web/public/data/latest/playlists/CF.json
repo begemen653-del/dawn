@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "CF",
   "title": "Central African Republic",
-  "eventIds": [
-    "ev-7a42239e5be1",
-    "ev-f1fab31e08de"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Central African Republic in the last 24 hours."
 }

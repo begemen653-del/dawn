@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "GT",
   "title": "Guatemala",
   "eventIds": [
-    "ev-98bdb34a7397"
+    "ev-0e95fb56f9f0",
+    "ev-c6232a73ed2d",
+    "ev-df1297fab818"
   ]
 }

@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "MN",
   "title": "Mongolia",
   "eventIds": [
-    "ev-4fa903c2c904"
+    "ev-119ab974d956",
+    "ev-b72b143af69e"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "TG",
   "title": "Togo",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Togo in the last 24 hours."
+  "eventIds": [
+    "ev-38cfbc46c015",
+    "ev-89103bc28f98"
+  ]
 }

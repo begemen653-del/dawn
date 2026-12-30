@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "MU",
   "title": "Mauritius",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Mauritius in the last 24 hours."
+  "eventIds": [
+    "ev-65ad746bf1dc",
+    "ev-afa27000170a"
+  ]
 }

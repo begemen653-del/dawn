@@ -1,15 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "middle-east",
   "title": "Middle East",
   "eventIds": [
-    "ev-916c68566f8a",
-    "ev-fd57e1f4d7c3",
-    "ev-d27981e8ac24",
-    "ev-fcdc691e92e0",
-    "ev-6d821d69a7a5",
-    "ev-28a569a894b5",
-    "ev-c1b7d291f2e4"
+    "ev-1300803f4693",
+    "ev-eee44b7f1e31",
+    "ev-e56830c6fd7e",
+    "ev-06d156c61330",
+    "ev-dacc879a459d"
   ]
 }

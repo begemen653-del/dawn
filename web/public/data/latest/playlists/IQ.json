@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "scope": "IQ",
   "title": "Iraq",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Iraq in the last 24 hours."
+  "eventIds": [
+    "ev-dacc879a459d",
+    "ev-ddb0d681749c"
+  ]
 }
