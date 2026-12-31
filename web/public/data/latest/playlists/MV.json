@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "MV",
   "title": "Maldives",
   "eventIds": [
-    "ev-3cec6c2c8414"
+    "ev-89f6b84da727",
+    "ev-3b41a990d6e1"
   ]
 }

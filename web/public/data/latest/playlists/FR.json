@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "FR",
   "title": "France",
   "eventIds": [
-    "ev-e05645c9c0fb",
-    "ev-885dd3699dd6",
-    "ev-e7aae81e7e9e",
-    "ev-3c2306589754",
-    "ev-3ed27ecb1605"
+    "ev-80d7f94dd866",
+    "ev-4bb6e6eabb13",
+    "ev-9c2c4c9cad0e",
+    "ev-737204a2027d",
+    "ev-16cb501cfc3f"
   ]
 }

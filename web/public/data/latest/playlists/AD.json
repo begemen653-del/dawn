@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "AD",
   "title": "Andorra",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Andorra in the last 24 hours."
+  "eventIds": [
+    "ev-79d7f2da7c48"
+  ]
 }

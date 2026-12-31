@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "MK",
   "title": "North Macedonia",
   "eventIds": [
-    "ev-3ec6898b5c1b"
+    "ev-b146d3140ac7",
+    "ev-1c75e78cad8f"
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "LV",
   "title": "Latvia",
   "eventIds": [
-    "ev-df1c85eb9ade",
-    "ev-5767e0b8a029"
+    "ev-5c82542f359d",
+    "ev-0f10d09645f5"
   ]
 }

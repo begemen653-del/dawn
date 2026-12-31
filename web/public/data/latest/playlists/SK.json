@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "SK",
   "title": "Slovakia",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Slovakia in the last 24 hours."
+  "eventIds": [
+    "ev-4c617f02f8ff",
+    "ev-a06c50024e91",
+    "ev-6e2e52139945"
+  ]
 }

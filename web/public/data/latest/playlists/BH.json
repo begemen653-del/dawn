@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "BH",
   "title": "Bahrain",
-  "eventIds": [
-    "ev-37a6040d855f",
-    "ev-97accf5e8596"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Bahrain in the last 24 hours."
 }

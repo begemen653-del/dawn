@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "TO",
   "title": "Tonga",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Tonga in the last 24 hours."
+  "eventIds": [
+    "ev-6fb831552dc3"
+  ]
 }

@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "NA",
   "title": "Namibia",
-  "eventIds": [
-    "ev-e23554fdffc6",
-    "ev-842e1c9a6e7b"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Namibia in the last 24 hours."
 }

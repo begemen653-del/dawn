@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "VA",
   "title": "Vatican City",
-  "eventIds": [
-    "ev-1f2a302251df",
-    "ev-0c8ab6a2d4bc",
-    "ev-86a0f1843156"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Vatican City in the last 24 hours."
 }

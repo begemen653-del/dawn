@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scope": "NE",
   "title": "Niger",
   "eventIds": [
-    "ev-27b2370e058d",
-    "ev-b4ffbd5070b9"
+    "ev-3491afff0555"
   ]
 }
