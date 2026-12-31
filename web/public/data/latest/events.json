@@ -1,8 +1,208 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T03:31:21.384Z",
+  "generatedAt": "2026-12-31T17:01:20.897Z",
   "events": [
+    {
+      "id": "ev-5c1ae426de95",
+      "headline": "US President signs bill banning Chinese cars until 2042",
+      "summary": "US President Donald Trump signed legislation to ban Chinese motor vehicles and related technology from the United States until at least 2042. The measure addresses national security concerns regarding vehicle data collection and aims to protect American automotive jobs.",
+      "whyItMatters": "The ban keeps lower-cost electric models out of the US market while giving domestic automakers a chance to remain competitive, drawing strong criticism from Beijing.",
+      "topic": "business",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        },
+        {
+          "name": "White House",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-31T08:22:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "publishedAt": "2026-12-31T07:20:23.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+          "url": "https://thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "publishedAt": "2026-12-31T09:45:03.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "publishedAt": "2026-12-31T10:27:05.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+          "url": "https://euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+          "publishedAt": "2026-12-31T09:38:04.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "sofokleousin.gr",
+          "title": "Τραμπ: Υπέγραψε νόμο που απαγορεύει τα κινεζικά αυτοκίνητα μέχρι το 2042",
+          "url": "https://sofokleousin.gr/epikairotita/diethni/tramp-ypegrapse-nomo-pou-apagoreyei-ta-kinezika-aytokinita-mexri-",
+          "publishedAt": "2026-12-31T09:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "lykavitos.gr",
+          "title": "Ο Τραμπ υπέγραψε νόμο που απαγορεύει τα κινεζικά αυτοκίνητα μέχρι το 2042",
+          "url": "https://lykavitos.gr/news/planet/o-tramp-ypegrapse-nomo-pou-apagoreyei-ta-kinezika-aytokinita-mexri-to-2042",
+          "publishedAt": "2026-12-31T12:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "bankwars.gr",
+          "title": "Τραμπ: «Μπλόκο» στα κινεζικά αυτοκίνητα στις ΗΠΑ έως το 2042",
+          "url": "https://bankwars.gr/trab-bloko-sta-kinezika-aftokinita-stis-ipa-eos-to-2042",
+          "publishedAt": "2026-12-31T10:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "protothema.gr",
+          "title": "Μπλόκο μέχρι το 2042 στα αυτοκίνητα από την Κίνα στις ΗΠΑ με υπογραφή Τραμπ",
+          "url": "https://protothema.gr/economy/article/1935581/bloko-mehri-to-2042-sta-autokinita-apo-tin-kina-stis-ipa-me-upografi-trab",
+          "publishedAt": "2026-12-31T11:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "newpost.gr",
+          "title": "Μπλόκο Τραμπ στα κινέζικα αυτοκίνητα- Απαγορεύτηκαν στις ΗΠΑ έως τουλάχιστον το 2042",
+          "url": "https://newpost.gr/eidiseis/mploko-tramp-sta-kinezika-aytokinita-apagoreytikan-stis-ipa-eos-toylachiston-to-2042",
+          "publishedAt": "2026-12-31T08:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -97.483,
+          "lat": 39.538,
+          "zoom": 2.7
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "White House",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28359026",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/500px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "\"Capitol Hill\"",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "US lawmakers raised concerns about national security and jobs, leading to the creation of the Connected Vehicle Security Act.",
+        "keyPlayers": [
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          },
+          {
+            "name": "Bernie Moreno",
+            "role": "Republican Senator and co-author of the bill"
+          },
+          {
+            "name": "Elissa Slotkin",
+            "role": "Democratic Senator and co-author of the bill"
+          }
+        ],
+        "whatNext": "The US Commerce Department could keep cars made by Chinese companies out of the US market indefinitely.",
+        "timeline": [
+          {
+            "date": "17 December 2026",
+            "label": "Legislation passed Congress"
+          },
+          {
+            "date": "31 December 2026",
+            "label": "President Trump signed the bill"
+          }
+        ],
+        "simpler": "The US government has made it illegal to sell Chinese cars and heavy-duty trucks in America for many years to protect local car factories and prevent data spying."
+      }
+    },
     {
       "id": "ev-728a9e113308",
       "headline": "U.S. airstrikes hit military facilities in Havana following drone threat concerns",
@@ -168,6 +368,169 @@
           }
         ],
         "simpler": "The United States bombed military buildings and drones in Cuba's capital. President Trump said it was done to protect America from a drone threat, but some experts doubt Cuba's drones were a real danger."
+      }
+    },
+    {
+      "id": "ev-35859888f467",
+      "headline": "Tour bus crash in northeastern Turkey kills 23 people",
+      "summary": "A tour bus carrying passengers from southeastern Turkey toward Georgia plunged about 50 meters into a ravine in Erzurum, Turkey. The crash killed 23 people and injured 25 others amidst difficult winter weather and icy road conditions.",
+      "whyItMatters": "The accident highlights the severe dangers of winter travel and mountain roads in northeastern Turkey, prompting a large-scale rescue operation involving around 250 personnel.",
+      "topic": "disaster",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Erzurum",
+          "at": [
+            41.2769,
+            39.9086
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Anadolu",
+          "at": [
+            35,
+            39
+          ],
+          "country": "TR"
+        },
+        {
+          "name": "Tbilisi",
+          "at": [
+            44.7908,
+            41.725
+          ],
+          "country": "GE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "url": "https://dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-31T08:31:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Hürriyet Daily News",
+          "title": "23 killed as tour bus plunges into ravine in eastern Türkiye",
+          "url": "https://hurriyetdailynews.com/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye-231221",
+          "publishedAt": "2026-12-31T05:54:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "bianet",
+          "title": "23 killed as Georgia-bound tour bus plunges into ravine in eastern Turkey",
+          "url": "https://bianet.org/haber/23-killed-as-georgia-bound-tour-bus-plunges-into-ravine-in-eastern-turkey-326797",
+          "publishedAt": "2026-12-31T07:22:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bus crash on highway in northeast Turkey kills 23 people",
+          "url": "https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+          "publishedAt": "2026-12-31T13:54:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
+          "url": "https://thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
+          "publishedAt": "2026-12-31T06:38:25.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 88.3,
+      "countries": [
+        "TR",
+        "GE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 41.2769,
+          "lat": 39.9086,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "TR",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "GE",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              41.2769,
+              39.9086
+            ],
+            "label": "Erzurum",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              35,
+              39
+            ],
+            "label": "Anadolu",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              44.7908,
+              41.725
+            ],
+            "label": "Tbilisi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-44162775",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Atat%C3%BCrk_%C3%9Cniversitesi_Camii_-_Mosque_of_Ataturk_University_01.jpg/500px-Atat%C3%BCrk_%C3%9Cniversitesi_Camii_-_Mosque_of_Ataturk_University_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_%C3%9Cniversitesi_Camii_-_Mosque_of_Ataturk_University_01.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Zeynel Cebeci",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "An eastern side view of the Mosque of Ataturk University in Erzurum, Turkey.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The bus was part of a convoy of seven coaches organized by a travel agency for New Year celebrations in Georgia, having departed from Diyarbakir.",
+        "keyPlayers": [
+          {
+            "name": "Aydin Barus",
+            "role": "Erzurum Governor"
+          }
+        ],
+        "whatNext": "Inspections and investigations into the cause of the accident will continue.",
+        "timeline": [
+          {
+            "date": "31 December 2026",
+            "label": "Bus plunges into ravine early in the morning"
+          }
+        ],
+        "simpler": "A bus taking Turkish tourists to Georgia for the New Year skidded off a snowy road in eastern Turkey, falling down a steep slope and killing 23 people."
       }
     },
     {
@@ -500,6 +863,350 @@
       }
     },
     {
+      "id": "ev-f760795d3cb4",
+      "headline": "Avalanche buries village in Kashmir, leaving dozens dead and missing",
+      "summary": "A massive avalanche struck the remote village of Gund Gul Sheikh in the Gurez valley of Indian-administered Kashmir after heavy snowfall. Officials report that at least 31 to 65 people have died, with numerous others missing and rescue efforts continuing.",
+      "whyItMatters": "The disaster has severely impacted a remote community cut off by half-a-century record snowfalls, prompting government financial assistance and military rescue operations.",
+      "topic": "disaster",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Kashmir",
+          "at": [
+            76.6667,
+            33.9167
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Jammu",
+          "at": [
+            74.8667,
+            32.7333
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "publishedAt": "2026-12-31T13:29:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+          "url": "https://theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+          "publishedAt": "2026-12-31T14:46:28.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Dozens killed after avalanche buries village in Kashmir",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+          "publishedAt": "2026-12-31T13:28:38.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-31T09:38:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+          "url": "https://euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+          "publishedAt": "2026-12-31T08:37:20.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 80.9,
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 76.6667,
+          "lat": 33.9167,
+          "zoom": 5.4
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "PK",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              76.6667,
+              33.9167
+            ],
+            "label": "Kashmir",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              74.8667,
+              32.7333
+            ],
+            "label": "Jammu",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Heavy snowfall had cut off access to the mountain village near the line of control for a week before villagers reached a mobile network area to report the avalanche.",
+        "keyPlayers": [
+          {
+            "name": "Narendra Modi",
+            "role": "Prime Minister of India"
+          },
+          {
+            "name": "Sujit Kumar",
+            "role": "Inspector General of Police in Kashmir"
+          },
+          {
+            "name": "Jitendra Singh",
+            "role": "Indian Federal Government Minister"
+          }
+        ],
+        "whatNext": "Search, rescue, and relief operations are ongoing despite challenging weather, though establishing the full scale of the disaster remains difficult.",
+        "timeline": [
+          {
+            "date": "31 December 2026",
+            "label": "Authorities report dozens of casualties following rescue discoveries"
+          }
+        ],
+        "simpler": "A huge avalanche buried a mountain village in Kashmir following heavy snow, killing many residents while rescue teams try to reach survivors."
+      }
+    },
+    {
+      "id": "ev-f2a2ce2abdca",
+      "headline": "Russia and Ukraine begin New Year ceasefire and swap prisoners",
+      "summary": "Russia and Ukraine started a two-day New Year ceasefire accompanied by a large exchange of prisoners following American-led negotiations. Despite the truce, both sides reported numerous violations and heavy fighting had continued earlier in the week.",
+      "whyItMatters": "The short-term truce provides a brief moment of relief for some civilians, but power cuts and the resumption of attacks are expected once the pause expires.",
+      "topic": "conflict",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Moscow",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kursk",
+          "at": [
+            36.1873,
+            51.7373
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+          "publishedAt": "2026-12-31T08:29:55.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "publishedAt": "2026-12-31T14:55:56.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "url": "https://aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+          "publishedAt": "2026-12-31T16:05:31.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "url": "https://dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2026-12-31T12:27:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "publishedAt": "2026-12-31T09:56:52.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.3,
+      "countries": [
+        "RU",
+        "UA",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 30.5167,
+          "lat": 50.4333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Moscow",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              36.1873,
+              51.7373
+            ],
+            "label": "Kursk",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-35955498",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG/500px-%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Nick Grapsy",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Vydubychi Monastery : Saint George Cathedral (1696-1701) and bell tower (1727-1733), Kiev, Ukraine",
+          "illustrative": true
+        },
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The current truce follows a 48-hour ceasefire around Christmas, with a third holiday ceasefire planned for Orthodox Christmas.",
+        "keyPlayers": [
+          {
+            "name": "Alexander Khinshtein",
+            "role": "Governor of Russia's Kursk border region"
+          }
+        ],
+        "whatNext": "The current ceasefire is scheduled to last until the evening of January 1, with a final holiday truce planned for January 6 and 7 to mark Orthodox Christmas.",
+        "timeline": [
+          {
+            "date": "December 30, 2026",
+            "label": "Prisoner exchange of 350 POWs each and reported attacks"
+          },
+          {
+            "date": "December 31, 2026",
+            "label": "New Year ceasefire begins and additional prisoners are released"
+          }
+        ],
+        "simpler": "Russia and Ukraine started a temporary two-day ceasefire for the New Year and traded hundreds of prisoners. Even though the pause brought some quiet, both sides said the other broke the rules and fighting is expected to start again soon."
+      }
+    },
+    {
       "id": "ev-90e0cb587124",
       "headline": "Santos soccer player Diógenes Vinicius dies in boat accident",
       "summary": "Diógenes Vinicius da Silva, a 25-year-old goalkeeper for the Brazilian club Santos, died in a boat accident in Armação dos Búzios, Rio de Janeiro state. The tragic incident also claimed the lives of his 11-month-old son, his mother, and the family's nanny, while other family members were rescued alive.",
@@ -821,191 +1528,6 @@
           }
         ],
         "simpler": "China is warning Mongolia after an 11-year-old boy was crowned as Mongolia's top Buddhist leader. Because the boy was chosen by the exiled Dalai Lama, Beijing views the event with anger and suspicion."
-      }
-    },
-    {
-      "id": "ev-f2ad75f1bebc",
-      "headline": "Unknown hacker steals code from two Google AI models",
-      "summary": "An unidentified hacker accessed and copied the code from two of Google's AI models, Gemini 4 Hydrogen and Carbon, during a holiday cyber intrusion. Google stated there is no evidence of model tampering, insider involvement, or unauthorized access to user data.",
-      "whyItMatters": "Experts warn that if the underlying model weights were also stolen, it could potentially allow actors to remove AI safety guardrails or perform large-scale cyberattacks.",
-      "topic": "technology",
-      "time": "2026-12-31T03:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Beijing",
-          "at": [
-            116.388,
-            39.9289
-          ],
-          "country": "CN"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "DW",
-          "title": "Google's Gemini AI code stolen by unknown hacker",
-          "url": "https://dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
-          "publishedAt": "2026-12-30T10:06:00.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "Hürriyet Daily News",
-          "title": "Google says hacker accessed code from two AI models",
-          "url": "https://hurriyetdailynews.com/google-says-hacker-accessed-code-from-two-ai-models-231182",
-          "publishedAt": "2026-12-30T06:33:45.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-          "url": "https://npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-          "publishedAt": "2026-12-30T17:16:54.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo",
-          "publishedAt": "2026-12-30T10:47:35.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "erienewsnow.com",
-          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-          "url": "https://erienewsnow.com/news/national/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/article_2d759507-bcf9-531f-a083-c7efb89efc33.html",
-          "publishedAt": "2026-12-30T11:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "bfmtv.com",
-          "title": "\"C'est un incident sérieux\": Google révèle qu'un pirate a copié des secrets de fabrication de ses modèles d'IA",
-          "url": "https://bfmtv.com/tech/cybersecurite/c-est-un-incident-serieux-google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-ses-modeles-d-ia_AD-202612300052.html",
-          "publishedAt": "2026-12-30T07:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "lnt.ma",
-          "title": "Google révèle qu'un pirate a copié du code de ses modèles d'IA, l'ampleur du vol reste inconnue",
-          "url": "https://lnt.ma/google-revele-quun-pirate-a-copie-du-code-de-ses-modeles-dia-lampleur-du-vol-reste-inconnue",
-          "publishedAt": "2026-12-30T15:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "lematin.ch",
-          "title": "Google: Un pirate vole des secrets d'IA, FBI enquête sur l'intrusion",
-          "url": "https://lematin.ch/story/intelligence-artificielle-un-pirate-a-copie-les-secrets-de-fabrication-de-l-ia-de-google-103693975",
-          "publishedAt": "2026-12-30T06:15:00Z",
-          "language": "fr"
-        },
-        {
-          "outlet": "lequotidien.lu",
-          "title": "IA : Google se fait voler ses secrets",
-          "url": "https://lequotidien.lu/monde/ia-google-se-fait-voler-ses-secrets/1695258",
-          "publishedAt": "2026-12-30T21:15:00Z",
-          "language": "fr"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 70.6,
-      "countries": [
-        "US",
-        "CN",
-        "GB",
-        "FR"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -77.0364,
-          "lat": 38.8951,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "highlight",
-            "id": "country-1",
-            "country": "CN",
-            "tone": "neutral"
-          },
-          {
-            "type": "highlight",
-            "id": "country-2",
-            "country": "GB",
-            "tone": "neutral"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              116.388,
-              39.9289
-            ],
-            "label": "Beijing",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": {
-        "background": "The unauthorized exfiltration occurred over Christmas Eve and Christmas Day after an attacker accessed an employee credential and broke into a private AI testing platform.",
-        "keyPlayers": [
-          {
-            "name": "Heather Adkins",
-            "role": "Google Vice President of Security Engineering"
-          },
-          {
-            "name": "Chris Betz",
-            "role": "Google security chief"
-          },
-          {
-            "name": "Sella Nevo",
-            "role": "Former Google employee and director of the RAND Center on AI, Security, and Technology"
-          }
-        ],
-        "whatNext": "Google is working with law enforcement, including the FBI, to investigate the incident and identify the attacker.",
-        "timeline": [
-          {
-            "date": "24 December 2026",
-            "label": "Cyber intrusion begins"
-          },
-          {
-            "date": "25 December 2026",
-            "label": "Cyber intrusion concludes"
-          },
-          {
-            "date": "29 December 2026",
-            "label": "Google states hack occurred in a testing environment"
-          },
-          {
-            "date": "30 December 2026",
-            "label": "Google officially confirms the incident"
-          }
-        ],
-        "simpler": "A hacker stole software code from two of Google's advanced artificial intelligence models over Christmas, and the company is working with law enforcement to find out who did it."
       }
     },
     {
@@ -1971,130 +2493,6 @@
       "deeper": null
     },
     {
-      "id": "ev-e7268fec850e",
-      "headline": "Judge Says Paid Early Access to Trump Posts Likely Unconstitutional",
-      "summary": "A federal judge in New York ruled that charging Wall Street firms $100,000 a month for early access to President Donald Trump's Truth Social posts likely violates the Constitution. The lawsuit was brought by press groups arguing the practice gives paying subscribers preferential access to government information.",
-      "whyItMatters": "The ruling questions whether a government leader can sell preferential head starts on official announcements and policy news.",
-      "topic": "politics",
-      "time": "2026-12-30T20:15:00Z",
-      "developing": false,
-      "locations": [
-        {
-          "name": "New York",
-          "at": [
-            -73.982,
-            40.752
-          ],
-          "country": "US"
-        },
-        {
-          "name": "Washington",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        },
-        {
-          "name": "White House",
-          "at": [
-            -77.0364,
-            38.8951
-          ],
-          "country": "US"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
-          "url": "https://thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
-          "publishedAt": "2026-12-30T04:41:29.000Z",
-          "language": "en"
-        },
-        {
-          "outlet": "abcnews.com",
-          "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "url": "https://abcnews.com/Business/wireStory/judge-trump-violates-constitution-truth-social-posts-fed-139244590",
-          "publishedAt": "2026-12-30T07:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "weartv.com",
-          "title": "Judge rules $100K a month charge for early access to Trump's posts likely unconstitutional",
-          "url": "https://weartv.com/news/nation-world/judge-rules-100k-a-month-charge-for-early-access-to-trumps-posts-likely-unconstitutional-new-york-tmtg-cuba-rrt",
-          "publishedAt": "2026-12-30T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "fox5ny.com",
-          "title": "Trump's early access to Truth Social posts for Wall Street likely violates Constitution, judge says",
-          "url": "https://fox5ny.com/news/trump-truth-social-constitution",
-          "publishedAt": "2026-12-30T19:15:00Z",
-          "language": "en"
-        },
-        {
-          "outlet": "abc12.com",
-          "title": "Judge rules Trump Media's $100,000 early access plan for president's posts is likely unconstitutional",
-          "url": "https://abc12.com/news/judge-rules-trump-media-s-100-000-early-access-plan-for-president-s-posts-is/article_89683f5c-18b4-552d-9832-d6ffcc970c87.html",
-          "publishedAt": "2026-12-30T14:15:00Z",
-          "language": "en"
-        }
-      ],
-      "aiGenerated": true,
-      "importance": 54,
-      "countries": [
-        "US"
-      ],
-      "scene": {
-        "camera": {
-          "lng": -73.982,
-          "lat": 40.752,
-          "zoom": 7.2
-        },
-        "elements": [
-          {
-            "type": "highlight",
-            "id": "country-0",
-            "country": "US",
-            "tone": "focus"
-          },
-          {
-            "type": "marker",
-            "id": "place-0",
-            "at": [
-              -73.982,
-              40.752
-            ],
-            "label": "New York",
-            "emphasis": "primary"
-          },
-          {
-            "type": "marker",
-            "id": "place-1",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "Washington",
-            "emphasis": "secondary"
-          },
-          {
-            "type": "marker",
-            "id": "place-2",
-            "at": [
-              -77.0364,
-              38.8951
-            ],
-            "label": "White House",
-            "emphasis": "secondary"
-          }
-        ]
-      },
-      "images": [],
-      "deeper": null
-    },
-    {
       "id": "ev-64c4493220f3",
       "headline": "Trump warns Cuba and defends US military strike at regional summit",
       "summary": "United States President Donald Trump warned Cuba that Washington's patience is not unlimited following a US military strike on facilities in Havana. Speaking at the Shield of the Americas summit in Florida, Trump stated that US forces destroyed drones and missiles without causing any deaths.",
@@ -2941,6 +3339,146 @@
       }
     },
     {
+      "id": "ev-f7740279e32f",
+      "headline": "Political row erupts in India over new Delimitation Commission panel",
+      "summary": "Opposition leaders in India, including Lok Sabha LoP Rahul Gandhi and Congress chief Mallikarjun Kharge, sharply criticized the newly formed Delimitation Commission and the inclusion of Chief Election Commissioner Gyanesh Kumar, calling the process a rigged political roadmap to ensure BJP victories. In response, the BJP dismissed the accusations, noting that previous Congress-led governments also included serving CECs on past delimitation panels.",
+      "whyItMatters": "The dispute centers on the neutrality of India's electoral administration and the fairness of redrawing parliamentary and assembly constituencies ahead of future legislative quotas.",
+      "topic": "politics",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "India",
+          "at": [
+            79.358,
+            22.687
+          ],
+          "country": "IN"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "theshillongtimes.com",
+          "title": "Rahul Gandhi questions sanctity of Delimitation Commission, BJP cites ex-officio members during Congress era",
+          "url": "https://theshillongtimes.com/2026/12/31/rahul-gandhi-questions-sanctity-of-delimitation-commission-bjp-cites-ex-officio-members-during-congress-era",
+          "publishedAt": "2026-12-31T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "\"Preparation to end our democracy\": Kharge escalates attack on Delimitation Panel over Gyanesh Kumars inclusion",
+          "url": "https://news.webindia123.com/news/Articles/India/20261231/4538909.html",
+          "publishedAt": "2026-12-31T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "businesstoday.in",
+          "title": "Delimitation panel to redraw seats formed before 2029 women's quota, Gyanesh Kumar on board",
+          "url": "https://businesstoday.in/india/story/delimitation-panel-to-redraw-seats-formed-before-2029-womens-quota-gyanesh-kumar-on-board-576516-2026-12-31",
+          "publishedAt": "2026-12-31T04:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "asiabulletin.com",
+          "title": "\"To call delimitation a fraud is to call Constitution and democracy a fraud\": BJP's Sambit Patra hits back at Rahul Gandhi",
+          "url": "https://asiabulletin.com/news/279535642/to-call-delimitation-a-fraud-is-to-call-constitution-and-democracy-a-fraud-bjp-sambit-patra-hits-back-at-rahul-gandhi",
+          "publishedAt": "2026-12-31T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tribuneindia.com",
+          "title": "Modi, Shah have Delimitation Commission report ready, alleges Rahul Gandhi",
+          "url": "https://tribuneindia.com/news/india/modi-shah-have-delimitation-commission-report-ready-alleges-rahul-gandhi",
+          "publishedAt": "2026-12-31T12:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.3,
+      "countries": [
+        "IN"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-50647461",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg/500px-Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Bijay chaurasia",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "The Lotus Temple, located in New Delhi, India, is a Bahá'í House of Worship completed in 1986. NOTE: This image is a panorama consisting of multiple frames that were merged or stitched in software. A…",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Delimitation exercises to redraw constituency boundaries have historically been carried out in India in 1952, 1963, 1973, and from 2002 to 2008, with the current panel formed ahead of the 2029 women's quota implementation.",
+        "keyPlayers": [
+          {
+            "name": "Rahul Gandhi",
+            "role": "Leader of Opposition in Lok Sabha"
+          },
+          {
+            "name": "Mallikarjun Kharge",
+            "role": "Congress President"
+          },
+          {
+            "name": "Gyanesh Kumar",
+            "role": "Chief Election Commissioner"
+          },
+          {
+            "name": "Sambit Patra",
+            "role": "BJP MP"
+          }
+        ],
+        "whatNext": "The Delimitation Commission is set to steer boundary restructuring tasks across parliamentary and Assembly constituencies nationwide.",
+        "timeline": [
+          {
+            "date": "31 December 2026",
+            "label": "Political exchanges and statements on the Delimitation Commission"
+          }
+        ],
+        "simpler": "Indian opposition leaders accused the government of manipulating the new constituency redrawing panel, while the ruling party defended the appointments."
+      }
+    },
+    {
       "id": "ev-98c4f8365c7e",
       "headline": "UAE orders trial of flydubai co-pilot over hijacking plot",
       "summary": "The United Arab Emirates attorney general ordered an Omani flydubai co-pilot to stand trial on charges including hijacking, attempted murder, and promoting terrorism. Prosecutors say he planned to crash a September flight from Dubai to Tel Aviv into an airport terminal.",
@@ -3226,6 +3764,181 @@
       "deeper": null
     },
     {
+      "id": "ev-29131395be5a",
+      "headline": "Ukraine and Russia complete another major prisoner exchange",
+      "summary": "Ukraine announced the return of 350 service members from Russian captivity as part of the latest stage of a large prisoner exchange. The freed soldiers include members of various military and security branches who defended multiple regions across Ukraine.",
+      "whyItMatters": "The ongoing exchanges bring back captive defenders to their families through international mediation and military efforts amidst ongoing armed conflict.",
+      "topic": "conflict",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Sumy",
+          "at": [
+            34.8003,
+            50.9216
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Kyiv",
+          "at": [
+            30.5167,
+            50.4333
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "rnbo.gov.ua",
+          "title": "Ще 350 українських воїнів повернулися з російського полону - Рада національної безпеки і оборони України",
+          "url": "https://rnbo.gov.ua/ua/Diialnist/8051.html",
+          "publishedAt": "2026-12-31T12:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "uainfo.org",
+          "title": "Україна та РФ провели обмін військовополоненими: ще 350 наших захисників повернулися в Україну,",
+          "url": "https://uainfo.org/blognews/1798712416-vidbulasya-chetverta-chastina-velika-obminu-350-nashih-zahisnikiv.html",
+          "publishedAt": "2026-12-31T12:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "pravda.if.ua",
+          "title": "З полону повернулися ще 350 захисників (ФОТО) - Новини Івано-Франківська",
+          "url": "https://pravda.if.ua/z-polonu-povernulysya-shhe-350-zahysnykiv-foto",
+          "publishedAt": "2026-12-31T11:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "interfax.com.ua",
+          "title": "Із російського полону повернулися 32 військовослужбовці системи МВС",
+          "url": "https://interfax.com.ua/news/general/1260505.html",
+          "publishedAt": "2026-12-31T12:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "mig.com.ua",
+          "title": "Четверта частина великого обміну: в Україну повернулися ще 350 захисників",
+          "url": "https://mig.com.ua/chetverta-chastyna-velykoho-obminu-v-ukrainu-povernulysia-shche-350-zakhysnykiv",
+          "publishedAt": "2026-12-31T16:45:00Z",
+          "language": "uk"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47.7,
+      "countries": [
+        "UA",
+        "RU",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 32.141,
+          "lat": 49.725,
+          "zoom": 4.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34.8003,
+              50.9216
+            ],
+            "label": "Sumy",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              30.5167,
+              50.4333
+            ],
+            "label": "Kyiv",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-35955498",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG/500px-%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D1%83%D0%B1%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-3.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Nick Grapsy",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Vydubychi Monastery : Saint George Cathedral (1696-1701) and bell tower (1727-1733), Kiev, Ukraine",
+          "illustrative": true
+        },
+        {
+          "id": "commons-72893926",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg/500px-2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BB%D0%B0%D0%B2%D1%80%D0%B8.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moahim",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Kyiv Pechersk Lavra , Kyiv , Ukraine.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The swap is part of the largest series of prisoner exchanges between Ukraine and Russia since the beginning of the full-scale war, facilitated with American mediation.",
+        "keyPlayers": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "President of Ukraine"
+          }
+        ],
+        "whatNext": "Ukrainian officials state that further steps remain to secure the return of all remaining captives.",
+        "timeline": [
+          {
+            "date": "31 December 2026",
+            "label": "Another 350 Ukrainian defenders return from captivity"
+          }
+        ],
+        "simpler": "Ukraine and Russia traded another 350 prisoners of war on the final day of the year, bringing more soldiers home to their families."
+      }
+    },
+    {
       "id": "ev-8bb8b011992c",
       "headline": "Stellantis to sell its stake in StarPlus Energy to Samsung SDI",
       "summary": "Stellantis has agreed to sell its 49-percent stake in the StarPlus Energy joint battery venture in Kokomo, Indiana, to partner Samsung SDI for $812 million. The cash deal will give Samsung SDI full ownership of the battery manufacturing operation.",
@@ -3468,6 +4181,125 @@
       "deeper": null
     },
     {
+      "id": "ev-a78ace4d1222",
+      "headline": "Samsung Galaxy S27 series launch rumored for February 2027",
+      "summary": "Reports indicate that Samsung's upcoming Galaxy S27 series, including S27, S27+, S27 Pro, and S27 Ultra models, may be unveiled at a Galaxy Unpacked event on February 17, 2027. Leaks also point to potential hardware upgrades, such as a 6.9-inch display for the Ultra and a 2-megapixel periscope telephoto lens for the future S28 Ultra.",
+      "whyItMatters": "Consumers and tech enthusiasts tracking flagship mobile releases gain early insight into upcoming design changes, processor specs, and potential camera upgrades across Samsung's product lines.",
+      "topic": "technology",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "South Korea",
+          "at": [
+            128.13,
+            36.385
+          ],
+          "country": "KR"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Netherlands",
+          "at": [
+            5.611,
+            52.422
+          ],
+          "country": "NL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "digit.in",
+          "title": "S27 അൾട്രാ ഒപ്പം samsung galaxy s27 pro; 2027 ലെ ലോഞ്ച് തീയതി ലീക്കായോ!",
+          "url": "https://digit.in/ml/news/mobile-phones/samsung-galaxy-s27-pro-s27-ultra-unpacked-2027-date-leaked.html",
+          "publishedAt": "2026-12-31T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "eprice.com.hk",
+          "title": "三星 Galaxy S27 未出已有下代消息 S28 Ultra 傳配 2 億像素長焦-ePrice.HK",
+          "url": "https://eprice.com.hk/mobile/talk/4523/228644/1",
+          "publishedAt": "2026-12-31T09:45:00Z",
+          "language": "zh"
+        },
+        {
+          "outlet": "eprice.com.tw",
+          "title": "三星 Galaxy S27 系列發表日期曝光 傳首度加入 Pro 機型、Ultra 電量再升級",
+          "url": "https://eprice.com.tw/mobile/talk/4523/5828015/1",
+          "publishedAt": "2026-12-31T05:45:00Z",
+          "language": "zh"
+        },
+        {
+          "outlet": "companion.ua",
+          "title": "Samsung Galaxy S27 Ultra: нові кольори та дата презентації",
+          "url": "https://companion.ua/samsung-galaxy-s27-ultra-novi-kolory-ta-data-prezentatsii",
+          "publishedAt": "2026-12-31T07:45:00Z",
+          "language": "uk"
+        },
+        {
+          "outlet": "focus.ua",
+          "title": "Кольори та дизайн Samsung Galaxy S27 Ultra з'явилися в мережі ще до презентації (фото)",
+          "url": "https://focus.ua/uk/digital/780006-kolori-ta-dizayn-samsung-galaxy-s27-ultra-z-yavilisya-v-merezhi-shche-do-prezentaciji-foto",
+          "publishedAt": "2026-12-31T09:45:00Z",
+          "language": "uk"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47.2,
+      "countries": [
+        "KR",
+        "CN",
+        "NL"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 128.13,
+          "lat": 36.385,
+          "zoom": 6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "KR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "CN",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "NL",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Samsung traditionally unveils its flagship smartphone series annually through Galaxy Unpacked events, with past launches occurring in February 2026 for the S26, January 2025 for the S25, and January 2024 for the S24.",
+        "keyPlayers": [],
+        "whatNext": "The sources do not say.",
+        "timeline": [
+          {
+            "date": "17 February 2027",
+            "label": "Expected Galaxy Unpacked event date"
+          }
+        ],
+        "simpler": "Leaks suggest Samsung will announce its new Galaxy S27 phones on February 17, 2027, featuring various design and screen updates."
+      }
+    },
+    {
       "id": "ev-0be9cb8a4662",
       "headline": "Cabinet members will not testify in wiretapping trial",
       "summary": "Cabinet members and deputy ministers will not testify as witnesses in a wiretapping trial. The decision follows a cabinet meeting and relies on legal provisions dating back to 1985 and the 2019 law on the executive state.",
@@ -3562,6 +4394,168 @@
       },
       "images": [],
       "deeper": null
+    },
+    {
+      "id": "ev-ceebb3cf14cf",
+      "headline": "Google discloses Gemini AI code theft as Anthropic reports hacking attempts",
+      "summary": "Google disclosed to the SEC that a hacker exploited an employee credential vulnerability to steal software code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models on Christmas Eve and Christmas Day. Concurrently, a source reported that rival AI firm Anthropic detected and foiled similar break-in attempts around the same time.",
+      "whyItMatters": "The security breaches highlight the growing espionage and cybersecurity risks targeting advanced artificial intelligence technologies and proprietary model code at major U.S. tech firms.",
+      "topic": "technology",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "San Francisco",
+          "at": [
+            -122.419,
+            37.7749
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Paris",
+          "at": [
+            2.33333,
+            48.8667
+          ],
+          "country": "FR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "url": "https://thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+          "publishedAt": "2026-12-31T08:06:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mexicostar.com",
+          "title": "Hacker breaks into Google cloud testing site, takes AI code",
+          "url": "https://mexicostar.com/news/279532262/hacker-breaks-into-google-cloud-testing-site-takes-ai-code",
+          "publishedAt": "2026-12-31T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "afghanistannews.net",
+          "title": "Google discloses theft of Gemini AI model code to SEC",
+          "url": "https://afghanistannews.net/news/279532262/google-discloses-theft-of-gemini-ai-model-code-to-sec",
+          "publishedAt": "2026-12-31T09:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "techaeris.com",
+          "title": "Gemini 4 Code Theft: Google Confirms Christmas Breach",
+          "url": "https://techaeris.com/2026/12/30/gemini-4-code-theft-google-christmas",
+          "publishedAt": "2026-12-31T03:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "donga.com",
+          "title": "Hackers steal code from Google's latest AI models",
+          "url": "https://donga.com/en/article/all/20261231/6520933/1",
+          "publishedAt": "2026-12-31T04:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 46.3,
+      "countries": [
+        "US",
+        "FR",
+        "SA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -77.0364,
+          "lat": 38.8951,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "FR",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "SA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -122.419,
+              37.7749
+            ],
+            "label": "San Francisco",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              2.33333,
+              48.8667
+            ],
+            "label": "Paris",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Advanced AI technologies being developed by U.S. firms have become prime targets for espionage, leading companies to reallocate technical staff to reinforce security measures.",
+        "keyPlayers": [
+          {
+            "name": "Dario Amodei",
+            "role": "Anthropic CEO"
+          },
+          {
+            "name": "Juan Andres Guerrero-Saade",
+            "role": "Security and AI research fellow at SentinelOne"
+          }
+        ],
+        "whatNext": "Google is working with law enforcement to investigate the incident and identify the attacker. Anthropic plans to step up security efforts in January.",
+        "timeline": [
+          {
+            "date": "24-25 December 2026",
+            "label": "Code obtained from Google cloud testing environment"
+          },
+          {
+            "date": "29 December 2026",
+            "label": "Google published blog post about the breach"
+          }
+        ],
+        "simpler": "Hackers stole code from Google's Gemini AI models using a staff login over Christmas, while another AI company, Anthropic, successfully blocked similar hacking attempts."
+      }
     },
     {
       "id": "ev-f305b276b941",
@@ -5151,6 +6145,113 @@
       "deeper": null
     },
     {
+      "id": "ev-1025b6cda77d",
+      "headline": "Car crash into lake in Kastoria leaves 21-year-old dead",
+      "summary": "A car carrying two young women veered off the road and ended up in a lake in Kastoria, Greece. A 21-year-old woman was trapped inside, rescued by firefighters, and later died from her injuries at the hospital.",
+      "whyItMatters": "The incident highlights the dangers of local road accidents, resulting in the tragic loss of a young life and injuring another passenger.",
+      "topic": "disaster",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Kastoria",
+          "at": [
+            21.2667,
+            40.5167
+          ],
+          "country": "GR"
+        },
+        {
+          "name": "Greece",
+          "at": [
+            21.726,
+            39.493
+          ],
+          "country": "GR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "cretalive.gr",
+          "title": "Τραγωδία στην Καστοριά: Νεκρή 21χρονη σε τροχαίο - Το αυτοκίνητό της έπεσε στη λίμνη",
+          "url": "https://cretalive.gr/ellada/tragodia-stin-kastoria-nekri-21hroni-se-trohaio-aytokinito-tis-epese-sti-limni",
+          "publishedAt": "2026-12-31T06:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "typosthes.gr",
+          "title": "Τραγωδία στην Καστοριά: Αυτοκίνητο έπεσε στη λίμνη – Νεκρή 21χρονη που εγκλωβίστηκε στο ΙΧ",
+          "url": "https://typosthes.gr/ellada/453454_tragodia-stin-kastoria-aytokinito-epese-sti-limni-nekri-21hroni-poy-egklobistike-sto",
+          "publishedAt": "2026-12-31T10:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "inewsgr.com",
+          "title": "Τραγωδία με 21χρονη νεκρή στην Καστοριά: Εγκλωβίστηκε στο αυτοκίνητο της που έπεσε στη λίμνη",
+          "url": "https://inewsgr.com/500/tragodia-me-21chroni-nekri-stin-kastoria-egklovistike-sto-aftokinito-tis-pou-epese-sti-limni.htm",
+          "publishedAt": "2026-12-31T07:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "dnews.gr",
+          "title": "Τραγωδία στην Καστοριά: 21χρονη νεκρή μετά από πτώση αυτοκινήτου στη λίμνη",
+          "url": "https://dnews.gr/eidhseis/ellada/631301/tragodia-stin-kastoria-21xroni-nekri-meta-apo-ptosi-aftokinitou-sti-limni",
+          "publishedAt": "2026-12-31T07:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "epikaira.gr",
+          "title": "Καστοριά: Νεκρή η μια 21χρονη από την πτώση οχήματος στη λίμνη",
+          "url": "https://epikaira.gr/kastoria-nekri-i-mia-21chroni-apo-tin-ptosi-ochimatos-sti-limni",
+          "publishedAt": "2026-12-31T16:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 42.6,
+      "countries": [
+        "GR"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 21.2667,
+          "lat": 40.5167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "GR",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              21.2667,
+              40.5167
+            ],
+            "label": "Kastoria",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The vehicle left the road under investigated circumstances around midnight on Wednesday, December 30, overturning and landing in a lake area.",
+        "keyPlayers": [],
+        "whatNext": "The exact causes of the accident are being investigated by the competent police authorities.",
+        "timeline": [
+          {
+            "date": "30 December",
+            "label": "The car accident occurred around midnight."
+          }
+        ],
+        "simpler": "A car fell into a lake in Greece, leading to the death of a 21-year-old woman who was trapped inside, while a second person was injured."
+      }
+    },
+    {
       "id": "ev-d2b0d95ddc04",
       "headline": "Dune: Part Three to screen in China despite Dalai Lama row",
       "summary": "The third film in the Dune series will be released in China starting Thursday after its initial local premiere was canceled earlier in December. The cancellation followed a controversy after the film's costume designer linked a lead actor's robe to the Tibetan spiritual leader.",
@@ -5268,6 +6369,171 @@
           }
         ],
         "simpler": "The movie Dune 3 is going to be shown in China after all, even though its first screening was canceled because of a disagreement involving the Dalai Lama."
+      }
+    },
+    {
+      "id": "ev-b8ea36570e54",
+      "headline": "Chinese President Xi Jinping delivers 2027 New Year message",
+      "summary": "Chinese President Xi Jinping delivered his New Year message from Beijing, reviewing economic progress and innovation achievements from 2026. He expressed hope that people in Taiwan would join in efforts for peaceful cross-Strait relations and reunification.",
+      "whyItMatters": "The annual address outlines the government's official political and economic priorities for the coming year, including cross-strait relations and economic projections.",
+      "topic": "politics",
+      "time": "2026-12-31T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Beijing",
+          "at": [
+            116.388,
+            39.9289
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "China",
+          "at": [
+            106.337,
+            32.498
+          ],
+          "country": "CN"
+        },
+        {
+          "name": "Taiwan",
+          "at": [
+            120.868,
+            23.652
+          ],
+          "country": "TW"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "globaltimes.cn",
+          "title": "Full text: President Xi Jinping's 2027 New Year Message",
+          "url": "https://globaltimes.cn/page/202612/1377259.shtml",
+          "publishedAt": "2026-12-31T12:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "cphpost.dk",
+          "title": "President Xi Jinping's 2027 New Year Message",
+          "url": "https://cphpost.dk/2026-12-31/global/president-xi-jinpings-2027-new-year-message",
+          "publishedAt": "2026-12-31T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "webindia123.com",
+          "title": "China's Xi says he hopes Taiwan will promote peaceful cross-strait relations, \"reunification\" with mainland",
+          "url": "https://news.webindia123.com/news/Articles/World/20261231/4539066.html",
+          "publishedAt": "2026-12-31T14:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "europesun.com",
+          "title": "Xinhua Headlines: Ringing in 2027, Xi urges unity, resolve to forge ahead",
+          "url": "https://europesun.com/news/279535681/xinhua-headlines-ringing-in-2027-xi-urges-unity-resolve-to-forge-ahead",
+          "publishedAt": "2026-12-31T15:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "rockymounttelegram.com",
+          "title": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
+          "url": "https://rockymounttelegram.com/news/world/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year/article_fe712cc2-636e-5453-afb1-233e66cc9204.html",
+          "publishedAt": "2026-12-31T13:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 42.4,
+      "countries": [
+        "CN",
+        "TW",
+        "HK"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 116.388,
+          "lat": 39.9289,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "TW",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "HK",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              116.388,
+              39.9289
+            ],
+            "label": "Beijing",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-84788602",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/National_Speed_Skating_Oval_Beijing_2.jpg/500px-National_Speed_Skating_Oval_Beijing_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Speed_Skating_Oval_Beijing_2.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Arne Müseler",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0 de",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+          },
+          "alt": "National Speed Skating Oval, Beijing, China",
+          "illustrative": true
+        },
+        {
+          "id": "commons-116305099",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Peking_Beihai_Park_Five_dragon_Pavilon-20110104-RM-112315.jpg/500px-Peking_Beihai_Park_Five_dragon_Pavilon-20110104-RM-112315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peking_Beihai_Park_Five_dragon_Pavilon-20110104-RM-112315.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Ermell",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Five Dragons Pavilion at Beihai Park in Beijing",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The New Year message is an annual address delivered by China's leader to outline national achievements and policy directions.",
+        "keyPlayers": [
+          {
+            "name": "Xi Jinping",
+            "role": "President of China"
+          }
+        ],
+        "whatNext": "China aims to continue its economic and industrial development under the 15th Five-Year Plan.",
+        "timeline": [
+          {
+            "date": "December 31, 2026",
+            "label": "New Year message delivered"
+          }
+        ],
+        "simpler": "Chinese President Xi Jinping gave a New Year speech in Beijing, talking about the country's economy and saying he hopes Taiwan will work toward peaceful reunification with mainland China."
       }
     },
     {
