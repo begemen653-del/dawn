@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "KI",
   "title": "Kiribati",
   "eventIds": [
-    "ev-103deece99ac"
+    "ev-49ebcf7e1054",
+    "ev-1aefbd4fd89c"
   ]
 }

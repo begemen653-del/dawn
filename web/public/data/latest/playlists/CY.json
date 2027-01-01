@@ -1,10 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "CY",
   "title": "Cyprus",
-  "eventIds": [
-    "ev-393001d3ee73",
-    "ev-1eaa09c1902d"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Cyprus in the last 24 hours."
 }

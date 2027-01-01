@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "TN",
   "title": "Tunisia",
   "eventIds": [
-    "ev-0ae0b01ce4bf",
-    "ev-a10c6720df3b",
-    "ev-92e1511347e8"
+    "ev-e60b0d3e20e3"
   ]
 }

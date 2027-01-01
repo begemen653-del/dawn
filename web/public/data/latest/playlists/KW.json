@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "KW",
   "title": "Kuwait",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Kuwait in the last 24 hours."
+  "eventIds": [
+    "ev-60a2c01aeb5f"
+  ]
 }

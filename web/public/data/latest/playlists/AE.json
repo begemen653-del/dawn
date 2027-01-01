@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "AE",
   "title": "United Arab Emirates",
   "eventIds": [
-    "ev-98c4f8365c7e",
-    "ev-f709504c8c2a",
-    "ev-9da3f12dc110",
-    "ev-dcb27f94c8df",
-    "ev-28c27cba3a40",
-    "ev-d95cc02ad447"
+    "ev-ee875b9ca51a",
+    "ev-24020bfa48fc",
+    "ev-7e9cc42afac6",
+    "ev-40c05db40266",
+    "ev-1887af413f48",
+    "ev-28668f779bae",
+    "ev-98bfd9e467f5"
   ]
 }

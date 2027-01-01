@@ -1,15 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "CH",
   "title": "Switzerland",
   "eventIds": [
-    "ev-76e9db54f9c0",
-    "ev-a1d9098eafc2",
-    "ev-a40e53f7f4b0",
-    "ev-33ec70fdca6a",
-    "ev-a405e685d22a",
-    "ev-879a36ae87ce",
-    "ev-4f78c21a938f"
+    "ev-bb5948882854",
+    "ev-563ed95ed7ac",
+    "ev-69ce05e195cc",
+    "ev-6ff6cc5609c4",
+    "ev-02da9314846e"
   ]
 }

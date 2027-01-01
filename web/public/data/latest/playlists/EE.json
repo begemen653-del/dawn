@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "EE",
   "title": "Estonia",
   "eventIds": [
-    "ev-c1c4b1292580",
-    "ev-47a7bf67e2ed",
-    "ev-f04595981bba"
+    "ev-a5603b0566b8",
+    "ev-2598dc305419"
   ]
 }

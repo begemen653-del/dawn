@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "LT",
   "title": "Lithuania",
   "eventIds": [
-    "ev-0b3a25a71922",
-    "ev-a54317bc3ff9"
+    "ev-c0f8ee184214",
+    "ev-7e6474940e2e",
+    "ev-9e9cbeb11298",
+    "ev-106af782aa78"
   ]
 }

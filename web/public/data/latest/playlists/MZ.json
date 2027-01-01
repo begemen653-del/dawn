@@ -1,12 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "MZ",
   "title": "Mozambique",
   "eventIds": [
-    "ev-9a8be05f70b1",
-    "ev-22fb3c0c272b",
-    "ev-e0bfd4b653d2",
-    "ev-61990170301f"
+    "ev-2b60f1994664",
+    "ev-d45657abae0e"
   ]
 }

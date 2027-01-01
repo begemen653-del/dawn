@@ -1,14 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "DE",
   "title": "Germany",
   "eventIds": [
-    "ev-e4bbe508f916",
-    "ev-d322d838112a",
-    "ev-5c82542f359d",
-    "ev-a2f4e3a8f3d2",
-    "ev-05e73957f3c5",
-    "ev-9b3a6c3bd830"
+    "ev-69c64e8ad06a",
+    "ev-8394eb40728b",
+    "ev-2c50df95bad6"
   ]
 }

@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scope": "VE",
   "title": "Venezuela",
-  "eventIds": [
-    "ev-79da56f7aa40",
-    "ev-531c0f67ff06",
-    "ev-bd5596914651"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Venezuela in the last 24 hours."
 }
