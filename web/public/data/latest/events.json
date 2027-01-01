@@ -1,8 +1,175 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T03:31:15.882Z",
+  "generatedAt": "2027-01-01T17:01:24.585Z",
   "events": [
+    {
+      "id": "ev-ebab73b78f2a",
+      "headline": "Raúl Castro says Cuba will overcome obstacles following US strike",
+      "summary": "Former Cuban President Raúl Castro stated that his country will overcome all obstacles in his first public remarks since a recent US military strike on a Havana naval yard. Meanwhile, US President Donald Trump said he expects the Castro family to leave Cuba and noted that all options remain on the table.",
+      "whyItMatters": "The exchange deepens decades of tension between the US and Cuba, raising concerns about stability and future political changes on the island.",
+      "topic": "politics",
+      "time": "2027-01-01T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Havana",
+          "at": [
+            -82.3642,
+            23.1319
+          ],
+          "country": "CU"
+        },
+        {
+          "name": "Washington",
+          "at": [
+            -77.0364,
+            38.8951
+          ],
+          "country": "US"
+        },
+        {
+          "name": "Florida",
+          "at": [
+            -81.717,
+            27.8333
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "url": "https://bbc.co.uk/news/articles/c6d99l5721g3o",
+          "publishedAt": "2027-01-01T10:41:37.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
+          "url": "https://france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+          "publishedAt": "2027-01-01T08:45:27.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+          "url": "https://euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+          "publishedAt": "2027-01-01T09:03:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+          "url": "https://theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "publishedAt": "2027-01-01T13:24:26.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Cuba’s Castro makes first address since US attack",
+          "url": "https://aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+          "publishedAt": "2027-01-01T15:30:23.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 100,
+      "countries": [
+        "CU",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -82.3642,
+          "lat": 23.1319,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "CU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "US",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -82.3642,
+              23.1319
+            ],
+            "label": "Havana",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              -77.0364,
+              38.8951
+            ],
+            "label": "Washington",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              -81.717,
+              27.8333
+            ],
+            "label": "Florida",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-55609929",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/FaroCastillodelMoro-Cuba-ene2017.jpg/500px-FaroCastillodelMoro-Cuba-ene2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FaroCastillodelMoro-Cuba-ene2017.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Ezarate",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Lighthouse Castillo del Morro, Cuba",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The US and Cuba have been at odds since Fidel Castro's socialist revolution succeeded over six decades ago.",
+        "keyPlayers": [
+          {
+            "name": "Raúl Castro",
+            "role": "Former Cuban President"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "US President"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "1 January 2027",
+            "label": "Raúl Castro issues a New Year message following the US attack."
+          }
+        ],
+        "simpler": "Former Cuban leader Raúl Castro told his country they will get through tough times after a US military attack hit Havana, while US President Donald Trump said he thinks the Castro family should leave Cuba."
+      }
+    },
     {
       "id": "ev-53061f4047a5",
       "headline": "US raises tariffs on Canadian autos and bans Chinese car sales",
@@ -173,6 +340,153 @@
           }
         ],
         "simpler": "The United States raised taxes on car parts coming from Canada and passed a law to stop selling cars made in China for many years."
+      }
+    },
+    {
+      "id": "ev-5b836ee7a1f3",
+      "headline": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "summary": "Israeli military strikes across the Gaza Strip killed at least 18 Palestinians, marking the highest single-day death toll since Prime Minister Gadi Eisenkot took office. Casualties included seven members of a single family killed by artillery shelling in the Tuffah neighborhood of Gaza City.",
+      "whyItMatters": "The surge in casualties heightens the human toll of the ongoing conflict as international efforts continue to push for demilitarization and ceasefires.",
+      "topic": "conflict",
+      "time": "2027-01-01T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Gaza City",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Shifa",
+          "at": [
+            35.5333,
+            32.45
+          ],
+          "country": "IL"
+        },
+        {
+          "name": "Gaza",
+          "at": [
+            34.3333,
+            31.4167
+          ],
+          "country": "IL"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+          "url": "https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+          "publishedAt": "2027-01-01T15:56:35.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "France 24",
+          "title": "14 killed in Israeli strikes on Gaza",
+          "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+          "publishedAt": "2027-01-01T11:43:12.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+          "url": "https://thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+          "publishedAt": "2027-01-01T14:10:42.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "DW",
+          "title": "Family killed as Israeli strikes on Gaza continue",
+          "url": "https://dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+          "publishedAt": "2027-01-01T12:49:00.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "publishedAt": "2027-01-01T16:22:45.000Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 77.1,
+      "countries": [
+        "IL",
+        "PS"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 34.3333,
+          "lat": 31.4167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IL",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "PS",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza City",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              35.5333,
+              32.45
+            ],
+            "label": "Shifa",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              34.3333,
+              31.4167
+            ],
+            "label": "Gaza",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Near-daily attacks have persisted since Prime Minister Gadi Eisenkot took office three weeks prior amid diplomatic pressure from Washington.",
+        "keyPlayers": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Israeli Prime Minister"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "1 January 2027",
+            "label": "Israeli strikes kill at least 18 people across Gaza."
+          }
+        ],
+        "simpler": "Israeli military strikes in Gaza killed at least 18 people, including several members of one family, marking the deadliest single day since Israel's new government took power."
       }
     },
     {
@@ -530,6 +844,157 @@
       }
     },
     {
+      "id": "ev-7f4733500487",
+      "headline": "Louie Pérez, co-founder of Los Lobos, dies at 73",
+      "summary": "Louie Pérez, the songwriter, drummer, and co-founder of the Latin rock band Los Lobos, has passed away at the age of 73 following a stroke. He helped form the band in Los Angeles in 1973 and was a primary lyricist behind hits like their 1987 cover of La Bamba.",
+      "whyItMatters": "Pérez helped bring traditional Mexican musical traditions to a global rock audience, shaping Chicano culture in music over five decades.",
+      "topic": "culture",
+      "time": "2027-01-01T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Los Angeles",
+          "at": [
+            -118.244,
+            34.0522
+          ],
+          "country": "US"
+        },
+        {
+          "name": "United States",
+          "at": [
+            -97.483,
+            39.538
+          ],
+          "country": "US"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+          "url": "https://bbc.co.uk/news/articles/ckpdd4v6xzx8o",
+          "publishedAt": "2027-01-01T13:48:33.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+          "url": "https://theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+          "publishedAt": "2027-01-01T09:59:43.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "iheart.com",
+          "title": "Co-Founder Of Los Lobos Louie Perez Dies At 73",
+          "url": "https://wsyr.iheart.com/content/2027-01-01-co-founder-of-los-lobos-louie-perez-dies-at-73",
+          "publishedAt": "2027-01-01T16:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "kcra.com",
+          "title": "Louie Pérez, co-founder of Los Lobos, has died",
+          "url": "https://kcra.com/article/louie-perez-los-lobos-dies-at-73/74826095",
+          "publishedAt": "2027-01-01T07:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "guitarplayer.com",
+          "title": "Louie Pérez, Los Lobos co-founder, dies at 73",
+          "url": "https://guitarplayer.com/guitarists/louie-perez-los-lobos-co-founder-dies-at-73",
+          "publishedAt": "2027-01-01T16:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 74.3,
+      "countries": [
+        "US",
+        "MX"
+      ],
+      "scene": {
+        "camera": {
+          "lng": -118.244,
+          "lat": 34.0522,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "US",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "MX",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              -118.244,
+              34.0522
+            ],
+            "label": "Los Angeles",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-28806570",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Skyscraper_Los_Angeles_Downtown_2013.jpg/500px-Skyscraper_Los_Angeles_Downtown_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyscraper_Los_Angeles_Downtown_2013.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Tuxyso",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "Skyscrapers on Bunker Hill , in Downtown Los Angeles. Photographed from the ground plane.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Pérez met high school classmate David Hidalgo in Los Angeles, leading them to form Los Lobos in 1973 with other school friends. The band achieved worldwide fame with their 1987 version of the Mexican folk song La Bamba.",
+        "keyPlayers": [
+          {
+            "name": "Louie Pérez",
+            "role": "Co-founder, songwriter, and multi-instrumentalist of Los Lobos"
+          },
+          {
+            "name": "David Hidalgo",
+            "role": "Co-founder and vocalist-guitarist of Los Lobos"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "1953",
+            "label": "Louie Pérez is born in Los Angeles"
+          },
+          {
+            "date": "1973",
+            "label": "Los Lobos is formed"
+          },
+          {
+            "date": "1987",
+            "label": "The band releases their hit single La Bamba"
+          },
+          {
+            "date": "31 December 2026",
+            "label": "Pérez passes away at 73"
+          }
+        ],
+        "simpler": "Louie Pérez, who helped start the famous band Los Lobos and co-wrote many of their songs, has died at 73 after a stroke."
+      }
+    },
+    {
       "id": "ev-6b3b95b61892",
       "headline": "Tour bus crashes into ravine in eastern Turkey, killing 23",
       "summary": "A tour bus carrying passengers from Turkey to Georgia plunged off an icy highway into a 50-meter ravine in eastern Turkey, killing 23 people and injuring 26 others. The vehicle was navigating freezing temperatures and slippery road conditions when it lost control.",
@@ -835,6 +1300,314 @@
       }
     },
     {
+      "id": "ev-5bce1ac3ef2f",
+      "headline": "Six civilians killed in Ukraine despite New Year ceasefire",
+      "summary": "Despite a short New Year ceasefire agreed between Russia and the Ukraine, official reports state that at least six civilians were killed and fifteen injured in attacks. Both sides reported thousands of mostly minor ceasefire violations during the two-day period.",
+      "whyItMatters": "The brief truce offered only a temporary slowdown in fighting rather than lasting relief for people living through the conflict.",
+      "topic": "conflict",
+      "time": "2027-01-01T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Ukraine",
+          "at": [
+            32.141,
+            49.725
+          ],
+          "country": "UA"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Kharkiv",
+          "at": [
+            36.2527,
+            49.9808
+          ],
+          "country": "UA"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Tagesschau",
+          "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+          "url": "https://tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+          "publishedAt": "2027-01-01T12:15:57.000Z",
+          "language": "de"
+        },
+        {
+          "outlet": "handelsblatt.com",
+          "title": "Ukraine-Krieg: Selenskyj: Ukraine bekommt im Februar erste Gripen-Kampfjets",
+          "url": "https://handelsblatt.com/politik/international/ukraine-krieg-selenskyj-ukraine-bekommt-im-februar-erste-gripen-kampfjets/100281355.html",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "schwaebische.de",
+          "title": "Selenskyj: Ukraine bekommt im Februar erste Gripen-Kampfjets",
+          "url": "https://schwaebische.de/politik/selenskyj-ukraine-bekommt-im-februar-erste-gripen-kampfjets-5120503",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "gea.de",
+          "title": "Selenskyj: Ukraine bekommt im Februar erste Gripen-Kampfjets - Politik-Nachrichten - Reutlinger General-Anzeiger",
+          "url": "https://gea.de/welt/politik_artikel,-selenskyj-ukraine-bekommt-im-februar-erste-gripen-kampfjets-_arid,7180920.html",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "merkur.de",
+          "title": "Ukraine News: Tausende Verstöße gegen Neujahrs-Waffenruhe",
+          "url": "https://merkur.de/politik/ukraine-news-tausende-verstoesse-gegen-neujahrs-waffenruhe-zr-94660723.html",
+          "publishedAt": "2027-01-01T06:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 66.7,
+      "countries": [
+        "UA",
+        "RU"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 32.141,
+          "lat": 49.725,
+          "zoom": 4.6
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "UA",
+            "tone": "alert"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "RU",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              36.2527,
+              49.9808
+            ],
+            "label": "Kharkiv",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-138447154",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pokrovskyi_Monastery_-_View_from_Constitution_Square_in_Kharkiv.jpg/500px-Pokrovskyi_Monastery_-_View_from_Constitution_Square_in_Kharkiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokrovskyi_Monastery_-_View_from_Constitution_Square_in_Kharkiv.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Lystopad",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "View on the Pokrovskyi Monastery from Constitution Square in Kharkiv.",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The two-day ceasefire around the turn of the year was agreed upon following an understanding between Russian leader Vladimir Putin and US President Donald Trump, marking the second of three planned truces.",
+        "keyPlayers": [
+          {
+            "name": "Wolodymyr Selenskyj",
+            "role": "President of Ukraine"
+          },
+          {
+            "name": "Wladimir Putin",
+            "role": "President of Russia"
+          },
+          {
+            "name": "Donald Trump",
+            "role": "President of the United States"
+          }
+        ],
+        "whatNext": "A further ceasefire is planned for the period around January 6 and 7, and Ukraine is expected to receive its first Gripen fighter jets in February.",
+        "timeline": [
+          {
+            "date": "Wednesday evening",
+            "label": "Start of the two-day New Year ceasefire"
+          },
+          {
+            "date": "February",
+            "label": "Ukraine to receive first Gripen fighter jets"
+          }
+        ],
+        "simpler": "Despite a short holiday ceasefire between Russia and Ukraine, fighting continued and six civilians were killed."
+      }
+    },
+    {
+      "id": "ev-76ece438511a",
+      "headline": "Bangladesh and India leaders exchange New Year wishes and call for ties reset",
+      "summary": "Bangladesh Prime Minister Tarique Rahman and Indian Prime Minister Narendra Modi exchanged New Year greetings on social media, with Rahman calling for a reset in bilateral relations for 2027. Modi responded by expressing a shared aspiration for peace, progress, and prosperity.",
+      "whyItMatters": "The exchange offers a positive diplomatic signal following recent diplomatic strains between New Delhi and Dhaka, including tensions surrounding the border crossing attempt of former Prime Minister Sheikh Hasina.",
+      "topic": "politics",
+      "time": "2027-01-01T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "New Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "country": "IN"
+        },
+        {
+          "name": "Dhaka",
+          "at": [
+            90.4086,
+            23.7231
+          ],
+          "country": "BD"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
+          "url": "https://thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+          "publishedAt": "2027-01-01T13:38:56.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newindianexpress.com",
+          "title": "Tarique Rahman seeks reset in India-Bangladesh ties, wishes Modi on New Year",
+          "url": "https://newindianexpress.com/india/2027/Jan/01/tarique-rahman-seeks-reset-in-india-bangladesh-ties-wishes-modi-on-new-year",
+          "publishedAt": "2027-01-01T11:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "title": "Bangladesh, India signal willingness to reset ties in New Year messages",
+          "url": "https://aa.com.tr/en/world/bangladesh-india-signal-willingness-to-reset-ties-in-new-year-messages/4178055",
+          "publishedAt": "2027-01-01T13:11:18.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "hindustantimes.com",
+          "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+          "url": "https://hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html",
+          "publishedAt": "2027-01-01T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "tribuneindia.com",
+          "title": "Amid strained ties, Bangladesh PM Tarique Rahman sends New Year gifts to PM Narendra Modi",
+          "url": "https://tribuneindia.com/news/india/amid-strained-ties-bangladesh-pm-tarique-rahman-sends-new-year-gifts-to-pm-narendra-modi",
+          "publishedAt": "2027-01-01T03:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 60.4,
+      "countries": [
+        "IN",
+        "BD"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 77.2,
+          "lat": 28.6,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "IN",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "BD",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              77.2,
+              28.6
+            ],
+            "label": "New Delhi",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              90.4086,
+              23.7231
+            ],
+            "label": "Dhaka",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-47391373",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Shahbag_Square_%2801%29.jpg/500px-Shahbag_Square_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shahbag_Square_(01).jpg",
+          "provider": "wikimedia-commons",
+          "author": "Moheen Reeyad",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "alt": "Shahbag Square , Dhaka",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "Bilateral relations became strained following the ouster of former Prime Minister Sheikh Hasina in August 2024 and her subsequent stay in India, with fresh friction occurring when she was recently stopped at the Petrapole border crossing.",
+        "keyPlayers": [
+          {
+            "name": "Tarique Rahman",
+            "role": "Prime Minister of Bangladesh"
+          },
+          {
+            "name": "Narendra Modi",
+            "role": "Prime Minister of India"
+          }
+        ],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "28 December 2026",
+            "label": "Sheikh Hasina is prevented from entering Bangladesh at the Petrapole border."
+          },
+          {
+            "date": "1 January 2027",
+            "label": "Tarique Rahman and Narendra Modi exchange New Year messages on X."
+          }
+        ],
+        "simpler": "The leaders of Bangladesh and India exchanged friendly New Year messages, hoping to improve relations after a period of political tension."
+      }
+    },
+    {
       "id": "ev-2c2d7cf5bf0e",
       "headline": "Hungary: 56-year-old man arrested after 9-year-old Roma girl shot dead",
       "summary": "A 56-year-old man was arrested in the south-western Hungarian village of Zalaszentbalázs after shooting and killing a nine-year-old Roma girl in her neighbor's home on Wednesday. Prime Minister Péter Magyar said police would thoroughly investigate potential racist motives behind the killing after threatening messages were posted online.",
@@ -987,6 +1760,129 @@
           }
         ],
         "simpler": "A man in a Hungarian village was arrested after shooting a nine-year-old girl. The prime minister says police will investigate if it was a hate crime."
+      }
+    },
+    {
+      "id": "ev-8a89c9665675",
+      "headline": "New Year celebrations in Germany marred by fireworks accidents",
+      "summary": "Germany's transition into the new year saw multiple accidents involving fireworks, resulting in at least two deaths and numerous injuries. Police also reported multiple arrests and attacks on emergency personnel during the celebrations.",
+      "whyItMatters": "Traditional New Year firework celebrations regularly strain emergency services and spark safety concerns over injuries and attacks on first responders.",
+      "topic": "disaster",
+      "time": "2027-01-01T16:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Berlin",
+          "at": [
+            13.4,
+            52.5167
+          ],
+          "country": "DE"
+        },
+        {
+          "name": "Germany",
+          "at": [
+            9.678,
+            50.962
+          ],
+          "country": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "tz.de",
+          "title": "Silvester 2027: Zwei Tote bei Feuerwerk",
+          "url": "https://tz.de/welt/silvester-2027-bilanz-der-polizei-zu-festnahmen-und-verletzten-toter-deutschland-zr-94660717.html",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "soester-anzeiger.de",
+          "title": "Silvester 2027: Ein Toter bei Feuerwerk",
+          "url": "https://soester-anzeiger.de/deutschland-welt/silvester-2027-bilanz-der-polizei-zu-festnahmen-und-verletzten-toter-deutschland-zr-94660717.html",
+          "publishedAt": "2027-01-01T06:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "az-online.de",
+          "title": "2027 startet meist friedlich",
+          "url": "https://az-online.de/welt/2027-startet-meist-friedlich-wieder-toedliche-boellerunfaelle-zr-94660681.html",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "rnz.de",
+          "title": "Jahreswechsel: 2027 startet meist friedlich",
+          "url": "https://rnz.de/politik/panorama_artikel,-Jahreswechsel-2027-startet-meist-friedlich-Wieder-toedliche-Boellerunfaelle-_arid,2524078.html",
+          "publishedAt": "2027-01-01T09:45:00Z",
+          "language": "de"
+        },
+        {
+          "outlet": "vienna.at",
+          "title": "Zwei Tote und zahlreiche Verletzte nach Böllerunfällen in Deutschland",
+          "url": "https://vienna.at/zwei-tote-und-zahlreiche-verletzte-nach-boellerunfaellen-in-deutschland/11713238",
+          "publishedAt": "2027-01-01T09:45:00Z",
+          "language": "de"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 54.9,
+      "countries": [
+        "DE"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 13.4,
+          "lat": 52.5167,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "DE",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              13.4,
+              52.5167
+            ],
+            "label": "Berlin",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-19581021",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Brandenburger_Tor_nachts.jpg/500px-Brandenburger_Tor_nachts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg",
+          "provider": "wikimedia-commons",
+          "author": "Thomas Wolf , www.foto-tw.de",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "The Brandenburg Gate in Berlin , Germany",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The sources don't say.",
+        "keyPlayers": [],
+        "whatNext": "The sources don't say.",
+        "timeline": [
+          {
+            "date": "1 January 2027",
+            "label": "Reports emerge of New Year fireworks fatalities and injuries"
+          }
+        ],
+        "simpler": "New Year celebrations in Germany led to two deaths from fireworks accidents and multiple injuries, alongside attacks on emergency workers."
       }
     },
     {
@@ -1437,6 +2333,277 @@
       }
     },
     {
+      "id": "ev-ea560351692e",
+      "headline": "Flash floods in Indonesia's Sulawesi island leave at least four dead and 13 missing",
+      "summary": "Torrential rains caused rivers to overflow in the Parigi Moutong district of Central Sulawesi, Indonesia, triggering flash floods that struck three villages on December 31, 2026. Disaster officials reported at least four fatalities and 13 missing residents as search operations continued.",
+      "whyItMatters": "The floods destroyed homes and bridges, displaced dozens of families, and left some communities completely isolated due to cut-off access.",
+      "topic": "disaster",
+      "time": "2027-01-01T11:50:58.000Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Bobalo",
+          "at": [
+            120.321,
+            0.4308
+          ],
+          "country": "ID"
+        },
+        {
+          "name": "Ogoansam",
+          "at": [
+            120.422,
+            0.5026
+          ],
+          "country": "ID"
+        },
+        {
+          "name": "Jakarta",
+          "at": [
+            106.829,
+            -6.17444
+          ],
+          "country": "ID"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+          "url": "https://thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
+          "publishedAt": "2027-01-01T09:58:26.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "newsday.com",
+          "title": "Flash floods hit Indonesia's Sulawesi island, leaving at least 4 people dead and 13 missing",
+          "url": "https://newsday.com/news/nation/indonesia-central-sulawesi-parigi-moutong-flash-flood-t47834",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+          "url": "https://aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+          "publishedAt": "2027-01-01T11:50:58.000Z",
+          "language": "en"
+        },
+        {
+          "outlet": "perthnow.com.au",
+          "title": "At least four dead after flash floods in Indonesia",
+          "url": "https://perthnow.com.au/news/disaster-and-emergency/at-least-four-dead-after-flash-floods-in-indonesia-c-23359116",
+          "publishedAt": "2027-01-01T10:45:00Z",
+          "language": "en"
+        },
+        {
+          "outlet": "mirror.co.uk",
+          "title": "Indonesia flash floods leave four dead and 13 missing on holiday island of Sulawesi",
+          "url": "https://mirror.co.uk/news/world-news/indonesia-sulawesi-flash-floods-deaths-38028951",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "en"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 51.7,
+      "countries": [
+        "ID"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 120.321,
+          "lat": 0.4308,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "ID",
+            "tone": "alert"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              120.321,
+              0.4308
+            ],
+            "label": "Bobalo",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              120.422,
+              0.5026
+            ],
+            "label": "Ogoansam",
+            "emphasis": "secondary"
+          },
+          {
+            "type": "marker",
+            "id": "place-2",
+            "at": [
+              106.829,
+              -6.17444
+            ],
+            "label": "Jakarta",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "Heavy rains on the afternoon of December 31 caused rivers to overflow, inundating residential areas in the villages of Pebounang, Bobalo, and Ogoansam.",
+        "keyPlayers": [
+          {
+            "name": "Muhammad Rizal",
+            "role": "Head of Palu Search and Rescue Agency"
+          }
+        ],
+        "whatNext": "Search and rescue teams are continuing efforts to locate the 13 missing residents.",
+        "timeline": [
+          {
+            "date": "31 December 2026",
+            "label": "Flash floods strike three villages in Central Sulawesi after heavy rains."
+          },
+          {
+            "date": "1 January 2027",
+            "label": "Rescuers recover bodies and continue searching for missing people as waters recede."
+          }
+        ],
+        "simpler": "Severe flash floods on Indonesia's Sulawesi island killed at least four people and left 13 others missing after heavy rain overflowed local rivers."
+      }
+    },
+    {
+      "id": "ev-f9c1bd5429f4",
+      "headline": "Croatian teenager dies from heart attack while night skiing in Bosnia",
+      "summary": "A 15-year-old Croatian citizen passed away from a heart attack while night skiing with his parents at the Jahorina ski center in Bosnia and Herzegovina. The incident occurred during regular night skiing after severe weather warnings had canceled special holiday events.",
+      "whyItMatters": "The sudden tragedy brings grief to the family and prompts an official police investigation into the exact circumstances of the young skier's death.",
+      "topic": "society",
+      "time": "2027-01-01T13:45:00Z",
+      "developing": true,
+      "locations": [
+        {
+          "name": "Jahorina",
+          "at": [
+            18.5656,
+            43.7383
+          ],
+          "country": "BA"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "at": [
+            18.068,
+            44.091
+          ],
+          "country": "BA"
+        },
+        {
+          "name": "Croatia",
+          "at": [
+            16.372,
+            45.806
+          ],
+          "country": "HR"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "danas.rs",
+          "title": "Petnaestogodišnje dete preminulo na Jahorini tokom noćnog skijanja",
+          "url": "https://danas.rs/svet/jahorina-tragedija-dete",
+          "publishedAt": "2027-01-01T11:45:00Z",
+          "language": "sr"
+        },
+        {
+          "outlet": "tportal.hr",
+          "title": "Tragedija na Jahorini: Tijekom noćnog skijanja preminuo 15-godišnjak iz Hrvatske",
+          "url": "https://tportal.hr/vijesti/clanak/tragedija-na-jahorini-tijekom-nocnog-skijanja-preminuo-15-godisnjak-iz-hrvatske-20270101",
+          "publishedAt": "2027-01-01T09:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "rtvbn.com",
+          "title": "Preminuo dječak tokom noćnog skijanja na Jahorini, oglasio se MUP",
+          "url": "https://rtvbn.com/4101216/preminuo-djecak-tokom-nocnog-skijanja-na-jahorini-oglasio-se-mup",
+          "publishedAt": "2027-01-01T13:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "avaz.ba",
+          "title": "Tragedija na Jahorini: Petnaestogodišnjak preminuo tokom noćnog skijanja",
+          "url": "https://avaz.ba/vijesti/crna-hronika/1099587/tragedija-na-jahorini-petnaestogodisnjak-preminuo-tokom-nocnog-skijanja",
+          "publishedAt": "2027-01-01T10:45:00Z",
+          "language": "bs"
+        },
+        {
+          "outlet": "index.hr",
+          "title": "Dječak (15) iz Hrvatske umro na noćnom skijanju na Jahorini",
+          "url": "https://index.hr/vijesti/clanak/dijete-15-umrlo-od-srcanog-udara-dok-je-s-roditeljima-skijalo-na-jahorini/2874872.aspx?index_ref=homepage_comment_box_d&commentId=12844172",
+          "publishedAt": "2027-01-01T10:45:00Z",
+          "language": "hr"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 49.9,
+      "countries": [
+        "HR",
+        "BA"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 18.5656,
+          "lat": 43.7383,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "HR",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "BA",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              18.5656,
+              43.7383
+            ],
+            "label": "Jahorina",
+            "emphasis": "primary"
+          }
+        ]
+      },
+      "images": [],
+      "deeper": {
+        "background": "The boy was visiting the Jahorina Olympic Center with his family when he suffered a cardiac arrest on the slopes.",
+        "keyPlayers": [
+          {
+            "name": "Vesna Josipović",
+            "role": "Spokesperson for the East Sarajevo Police Department"
+          }
+        ],
+        "whatNext": "An investigation and autopsy are being conducted by the East Sarajevo District Prosecutor's Office to determine the circumstances.",
+        "timeline": [
+          {
+            "date": "1 January 2027",
+            "label": "Authorities confirm the teenager's death from a heart attack"
+          }
+        ],
+        "simpler": "A 15-year-old boy from Croatia died from a heart attack while skiing with his parents at a resort in Bosnia and Herzegovina."
+      }
+    },
+    {
       "id": "ev-f7740279e32f",
       "headline": "Justice Satish Chandra Sharma takes charge of India's Delimitation Commission",
       "summary": "Retired Supreme Court judge Justice Satish Chandra Sharma assumed charge as chairperson of India's newly constituted Delimitation Commission in New Delhi. The panel is tasked with redrawing parliamentary and Assembly constituencies over a two-year period.",
@@ -1558,6 +2725,167 @@
           }
         ],
         "simpler": "A retired judge has taken charge of a new commission in India that will redraw the borders of voting districts over the next two years."
+      }
+    },
+    {
+      "id": "ev-a9a2a571222c",
+      "headline": "EU ban on Russian liquefied natural gas takes effect",
+      "summary": "A ban on imports of Russian liquefied natural gas across the 27 member states of the European Union has taken effect. The measure aims to cut off funds for the war against Ukraine and reduce energy dependence on Moscow.",
+      "whyItMatters": "The ban removes a source of income for Russia and pushes EU member states to rely on other suppliers like the United States, while including a safeguard clause in case energy security is threatened.",
+      "topic": "economy",
+      "time": "2027-01-01T15:45:00Z",
+      "developing": false,
+      "locations": [
+        {
+          "name": "Brussels",
+          "at": [
+            4.33333,
+            50.8333
+          ],
+          "country": "BE"
+        },
+        {
+          "name": "Kremlin",
+          "at": [
+            37.6156,
+            55.7522
+          ],
+          "country": "RU"
+        },
+        {
+          "name": "Russia",
+          "at": [
+            44.686,
+            58.249
+          ],
+          "country": "RU"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "voria.gr",
+          "title": "Σε ισχύ από σήμερα η απαγόρευση εισαγωγών ρωσικού LNG στην Ευρωπαϊκή Ένωση",
+          "url": "https://voria.gr/article/se-ishy-apo-simera-i-apagoreysi-eisagogon-rosikoy-lng-stin-eyropaiki-enosi",
+          "publishedAt": "2027-01-01T08:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "kathimerini.gr",
+          "title": "Σε ισχύ η απαγόρευση εισαγωγών ρωσικού υγροποιημένου φυσικού αερίου στην Ε.Ε.",
+          "url": "https://kathimerini.gr/world/564687298/se-ischy-i-apagoreysi-eisagogon-rosikoy-ygropoiimenoy-fysikoy-aerioy-stin-e-e",
+          "publishedAt": "2027-01-01T06:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "kathimerini.com.cy",
+          "title": "Σε ισχύ η απαγόρευση εισαγωγών ρωσικού υγροποιημένου φυσικού αερίου στην ΕΕ",
+          "url": "https://kathimerini.com.cy/gr/oikonomiki/oikonomia/se-isxy-i-apagoreysi-eisagogwn-rosikoy-ygropoiimenoy-fysikoy-aerioy-stin-ee",
+          "publishedAt": "2027-01-01T11:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "protothema.gr",
+          "title": "Τέλος από σήμερα στις εισαγωγές για το ρωσικό LNG στην Ευρωπαϊκή Ενωση",
+          "url": "https://protothema.gr/world/article/1935945/telos-apo-simera-stis-eisagoges-gia-to-rosiko-lng-stin-europaiki-enosi",
+          "publishedAt": "2027-01-01T12:45:00Z",
+          "language": "el"
+        },
+        {
+          "outlet": "sigmalive.com",
+          "title": "ΕΕ: Τέθηκε σε ισχύ η απαγόρευση εισαγωγών ρωσικού ΥΦΑ",
+          "url": "https://sigmalive.com/news/international/1343995/ee-tethike-se-iskhy-i-apaghorefsi-eisaghoghwn-rosikou-yfa",
+          "publishedAt": "2027-01-01T11:45:00Z",
+          "language": "el"
+        }
+      ],
+      "aiGenerated": true,
+      "importance": 47.4,
+      "countries": [
+        "RU",
+        "UA",
+        "BE",
+        "US"
+      ],
+      "scene": {
+        "camera": {
+          "lng": 4.33333,
+          "lat": 50.8333,
+          "zoom": 7.2
+        },
+        "elements": [
+          {
+            "type": "highlight",
+            "id": "country-0",
+            "country": "RU",
+            "tone": "focus"
+          },
+          {
+            "type": "highlight",
+            "id": "country-1",
+            "country": "UA",
+            "tone": "neutral"
+          },
+          {
+            "type": "highlight",
+            "id": "country-2",
+            "country": "BE",
+            "tone": "neutral"
+          },
+          {
+            "type": "marker",
+            "id": "place-0",
+            "at": [
+              4.33333,
+              50.8333
+            ],
+            "label": "Brussels",
+            "emphasis": "primary"
+          },
+          {
+            "type": "marker",
+            "id": "place-1",
+            "at": [
+              37.6156,
+              55.7522
+            ],
+            "label": "Kremlin",
+            "emphasis": "secondary"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": "commons-26104048",
+          "kind": "photo",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Royal_Palace_in_Brussels.JPG/500px-Royal_Palace_in_Brussels.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG",
+          "provider": "wikimedia-commons",
+          "author": "Martin Falbisoner",
+          "license": {
+            "id": "cc-by-sa",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          },
+          "alt": "The Royal Palace of Brussels .",
+          "illustrative": true
+        }
+      ],
+      "deeper": {
+        "background": "The European Union sought to deprive Moscow of revenues used to fund its military actions against Ukraine. In the first eleven months of 2026, Russia accounted for 15% of the EU's liquefied natural gas imports, while the United States supplied 63%.",
+        "keyPlayers": [
+          {
+            "name": "Φρίντριχ Μερτς",
+            "role": "Chancellor of Germany"
+          }
+        ],
+        "whatNext": "If the energy security of one or more member states is threatened, the Commission will allow the affected country or countries to suspend the ban.",
+        "timeline": [
+          {
+            "date": "1 January 2027",
+            "label": "The ban on imports of Russian liquefied natural gas enters into force"
+          }
+        ],
+        "simpler": "The European Union stopped buying liquefied natural gas from Russia to cut off money for the war in Ukraine. The rule includes a safety clause if any country faces energy shortages."
       }
     },
     {
