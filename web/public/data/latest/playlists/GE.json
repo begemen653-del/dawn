@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "GE",
   "title": "Georgia",
   "eventIds": [
-    "ev-6b3b95b61892",
-    "ev-74d72dbc2f00"
+    "ev-5d5e09c4a076"
   ]
 }

@@ -1,16 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "MX",
   "title": "Mexico",
   "eventIds": [
-    "ev-7f4733500487",
-    "ev-e88ff4193b77",
-    "ev-68a47e0650d0",
-    "ev-0ed3fa7876b9",
-    "ev-e8ec2dc89032",
-    "ev-b7d8c9757f23",
-    "ev-68000720c35d",
-    "ev-2bb583906f56"
+    "ev-47185130a137",
+    "ev-96acb3906bed",
+    "ev-6481bbd3ef35",
+    "ev-eec14576d9fd"
   ]
 }

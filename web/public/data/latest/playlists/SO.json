@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "SO",
   "title": "Somalia",
   "eventIds": [
-    "ev-7bf4300a4c6b"
+    "ev-3dfbd787ba74",
+    "ev-afd5c7a41331"
   ]
 }

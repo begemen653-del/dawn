@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "LK",
   "title": "Sri Lanka",
   "eventIds": [
-    "ev-3eef634dbbaa",
-    "ev-a43506675d92"
+    "ev-eaf6975f511a",
+    "ev-5c4ac4e3af54",
+    "ev-762dfb07f5fe"
   ]
 }

@@ -1,12 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "IR",
   "title": "Iran",
   "eventIds": [
-    "ev-bd772d8e9193",
-    "ev-3b311f31c6b1",
-    "ev-705aa2a8d3f7",
-    "ev-f6194bf04fb4"
+    "ev-e08a72e40380",
+    "ev-6505dbf31c47"
   ]
 }

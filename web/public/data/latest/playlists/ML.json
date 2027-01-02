@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "ML",
   "title": "Mali",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Mali in the last 24 hours."
+  "eventIds": [
+    "ev-50d618d084c6"
+  ]
 }

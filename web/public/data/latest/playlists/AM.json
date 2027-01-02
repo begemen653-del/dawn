@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "AM",
   "title": "Armenia",
-  "eventIds": [
-    "ev-f6d9950d959c"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about Armenia in the last 24 hours."
 }

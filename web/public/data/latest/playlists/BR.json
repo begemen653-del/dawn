@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "BR",
   "title": "Brazil",
   "eventIds": [
-    "ev-14c7777d6899",
-    "ev-1a81423f1915",
-    "ev-609b5700fedf",
-    "ev-05baa0506346",
-    "ev-e675bd885199"
+    "ev-dd3cb028c3fe",
+    "ev-2c6f8b65af32",
+    "ev-bc9af9123d97",
+    "ev-7dbb276cb3a3",
+    "ev-261d77d8bd48",
+    "ev-e296d5c5dc5a",
+    "ev-41b7267fd843"
   ]
 }

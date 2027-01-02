@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "YE",
   "title": "Yemen",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Yemen in the last 24 hours."
+  "eventIds": [
+    "ev-b0296608e5e6",
+    "ev-7ec2770a437e",
+    "ev-bf95c6e5942b",
+    "ev-83c9c2978405"
+  ]
 }

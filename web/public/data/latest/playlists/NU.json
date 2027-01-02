@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "NU",
   "title": "Niue",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Niue in the last 24 hours."
+  "eventIds": [
+    "ev-89445ddd50d1"
+  ]
 }

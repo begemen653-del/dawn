@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "north-america",
   "title": "North America",
   "eventIds": [
-    "ev-ebab73b78f2a",
-    "ev-7f4733500487",
-    "ev-a9a2a571222c",
-    "ev-53061f4047a5",
-    "ev-d8542662cbee",
-    "ev-b8e91d088208",
-    "ev-728886e922b8",
-    "ev-93383b9066e8"
+    "ev-e08a72e40380",
+    "ev-0714bb9401e9",
+    "ev-defa49140a6b",
+    "ev-47185130a137",
+    "ev-f99836004aa0",
+    "ev-039d2d7ec7a6",
+    "ev-b01d59d25085"
   ]
 }

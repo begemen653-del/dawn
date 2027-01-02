@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "VG",
   "title": "British Virgin Islands",
-  "eventIds": [
-    "ev-9237486613bc"
-  ]
+  "eventIds": [],
+  "emptyReason": "Almost no news about British Virgin Islands in the last 24 hours."
 }

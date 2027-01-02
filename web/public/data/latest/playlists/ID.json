@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "ID",
   "title": "Indonesia",
   "eventIds": [
-    "ev-ea560351692e",
-    "ev-7a2aca22f355",
-    "ev-a9d89ed02c3e"
+    "ev-ff0642ff522c",
+    "ev-4a36c32ba338",
+    "ev-a4fbe1f1c560",
+    "ev-da4e20797064",
+    "ev-e75cd1718e02"
   ]
 }

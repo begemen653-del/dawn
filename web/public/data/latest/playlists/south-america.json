@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "south-america",
   "title": "South America",
   "eventIds": [
-    "ev-14c7777d6899",
-    "ev-a7038f725081",
-    "ev-e07cc75ee046",
-    "ev-1a81423f1915",
-    "ev-e675bd885199"
+    "ev-067a5d2aa9bb",
+    "ev-c141c09450bf",
+    "ev-dd3cb028c3fe",
+    "ev-ddeeab88a874",
+    "ev-bae084c73a67"
   ]
 }

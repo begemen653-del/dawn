@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "europe",
   "title": "Europe",
   "eventIds": [
-    "ev-5bce1ac3ef2f",
-    "ev-8a89c9665675",
-    "ev-f9c1bd5429f4",
-    "ev-a9a2a571222c",
-    "ev-26ba154ef2a3",
-    "ev-6b3b95b61892",
-    "ev-2c2d7cf5bf0e",
-    "ev-dc54e0be103c"
+    "ev-4d92291545e6",
+    "ev-ac3514d2f084",
+    "ev-eb71d363b88f",
+    "ev-5e2b21638fde",
+    "ev-00fb9c751f41",
+    "ev-3faea5ffeeb9",
+    "ev-5d6fe945b2b0"
   ]
 }

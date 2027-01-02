@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "SR",
   "title": "Suriname",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Suriname in the last 24 hours."
+  "eventIds": [
+    "ev-2fbd225cc190"
+  ]
 }

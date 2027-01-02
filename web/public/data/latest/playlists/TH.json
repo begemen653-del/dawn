@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "TH",
   "title": "Thailand",
   "eventIds": [
-    "ev-7c7c2106e177"
+    "ev-a320671b5b28",
+    "ev-0ea5c38b1a87"
   ]
 }

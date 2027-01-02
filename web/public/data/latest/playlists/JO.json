@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "JO",
   "title": "Jordan",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Jordan in the last 24 hours."
+  "eventIds": [
+    "ev-e4c491e91da6",
+    "ev-8db6b92d9292"
+  ]
 }

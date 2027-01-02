@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "CR",
   "title": "Costa Rica",
-  "eventIds": [],
-  "emptyReason": "Almost no news about Costa Rica in the last 24 hours."
+  "eventIds": [
+    "ev-1cc0009edd4f"
+  ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "GH",
   "title": "Ghana",
   "eventIds": [
-    "ev-1770ff1a556a",
-    "ev-dd0fbe7a61f1",
-    "ev-ff913640546c",
-    "ev-0347ebed30c6"
+    "ev-3c6836c989cf",
+    "ev-8e31e7feee33",
+    "ev-027aa812e194",
+    "ev-eb569c514254"
   ]
 }

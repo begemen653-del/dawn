@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "IN",
   "title": "India",
   "eventIds": [
-    "ev-76ece438511a",
-    "ev-f760795d3cb4",
-    "ev-f7740279e32f",
-    "ev-8eb615fb064a",
-    "ev-f8ac7d062ed7",
-    "ev-8fde07956f39",
-    "ev-b180571bc9b2",
-    "ev-1c61aff36422"
+    "ev-af1b4a5a9c54",
+    "ev-902bb8291160",
+    "ev-6549f64d2505",
+    "ev-03758e7933e2",
+    "ev-4c65027520c0",
+    "ev-ceea5abf42fa"
   ]
 }

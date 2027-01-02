@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "scope": "KE",
   "title": "Kenya",
   "eventIds": [
-    "ev-29f99d265e58"
+    "ev-8ead8be230d4",
+    "ev-3046610902f7"
   ]
 }
